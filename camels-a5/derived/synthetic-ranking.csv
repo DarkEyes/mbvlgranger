@@ -1,0 +1,7 @@
+band,regime,gg_auc,mb_auc,gg_auc_stable
+band_10hz,multifreq,1.0,0.8648888888888889,1.0
+band_10hz,multifreq_variable,0.9997777777777778,0.872,0.9997777777777778
+band_40hz,multifreq,1.0,0.8768888888888889,1.0
+band_40hz,multifreq_variable,1.0,0.868,1.0
+band_80hz,multifreq,1.0,0.9271111111111111,1.0
+band_80hz,multifreq_variable,1.0,0.916,1.0

@@ -1,0 +1,25 @@
+Paper and scope
+The exact causal generator is the installed VLTimeCausality 0.1.5 SimpleSimulationVLtimeseries function used in Appendix C of the 2021 TKDD paper (https://doi.org/10.1145/3441452). At n=200 the causal outputs are tested against direct calls that use the package defaults. The paper's 2020 seed and 15 runif(1000, 250000) draws are reused as package seedVal inputs for Gaussian and AR(1) cases. The process uses unit linear coupling, target innovations of SD 0.1, and AR coefficient 0.2. During the inclusive raw hold 110–170 the target is copied from source index 100 with no target innovation. The package's initialization, trim and padding are preserved. Returned coordinates differ from raw coordinates by the initial trim. The native mapping jumps backward once on entry to the hold; it is preserved as part of the original design.
+
+Each version has 15 Gaussian and 15 AR(1) causal cases and 15 independent controls of each type. The package unconditionally overwrites the hold even when causalFlag is false. Its control call therefore sets both raw hold endpoints to 1, which is trimmed. Each emitted Y is verified against its independent innovation/AR recursion and against the literal negative call outside the overwritten hold. The paper also includes 15 mixed Gaussian/AR nulls. Those are outside this paired comparison, and the reported paper AUCs are context rather than expected exact values.
+
+For the scaled version, canonical variable_lag lengths 001–015 map to Gaussian cases and 016–030 map to AR(1) cases. The integer lag and held source are rounded after multiplying by n/200. The inclusive hold is obtained by scaling the half-open raw interval [110,171) and subtracting one from the rounded endpoint. Dataset IDs, seeds and process settings are retained. The MAT sampling rate is 250 Hz for compatibility with the existing benchmark; the original generator is indexed in samples.
+
+Primary evaluation
+All four maximum-lag proportions stated in paper section 8.1 are used (0.10, 0.20, 0.30, 0.40), with no choice based on results. The original-200 search limits are 20, 40, 60 and 80 samples, and scaled limits use round(fraction*n). Original VLGC uses the installed package with automatic lag and the native BIC-ratio threshold of 0.5. MB-VLGC uses its existing unfiltered variable-lag branch, the inclusive DTW window and the unchanged threshold of 0.5. It internally caps regression order at floor(n/4). Conventional GC uses capped cross-correlation order selection followed by fixed-lag regressions and the conventional nested-model F-test at 0.05. This uses residual degrees of freedom from the actual regression. The package's default auto GC ignores its supplied cap; the runner explicitly bounds its unchanged correlation order rule. The package BIC decision at 0.5 and native F diagnostic are also recorded. Failed estimates stay missing.
+
+Remaining baselines
+Additional baselines are run at the 0.20N maximum-lag setting, the installed package's default horizon used in the paper's Appendix B example. PCMCI+ retains analytic ParCorr and pc_alpha=0.01, the explicit notebook setting and the same installed default; its fit and tested-lag horizon use 0.20N. TE and VLTE retain their previous decisions; TE has no lag-horizon parameter in that existing code path. Analytical GG uses the existing spectral estimator and Breitung–Candelon inference with the fixed 49-frequency grid and Bonferroni at 0.05, fitting SC up to the same horizon. Nested QR evaluates the unchanged SC criterion efficiently; every original-length order and orders for scaled cases shorter than 650 are checked against native VARselect. The native bootstrap uses 199 resamples and the package's adjusted forward-frequency decision. Its scaled timing probe uses the shortest scaled length and a three-minute timeout, kept separate from cohort metrics.
+
+Reproduction from repository root
+- LC_ALL=en_US.UTF-8 Rscript --vanilla gg_differentiation/vlgc_paper_replication/generate.R
+- venv/bin/python -B gg_differentiation/vlgc_paper_replication/pack.py
+- LC_ALL=en_US.UTF-8 Rscript --vanilla gg_differentiation/vlgc_paper_replication/evaluate.R
+- venv/bin/python -B gg_differentiation/vlgc_paper_replication/evaluate_mb.py
+- venv/bin/python -B gg_differentiation/vlgc_paper_replication/report.py
+- LC_ALL=en_US.UTF-8 Rscript --vanilla gg_differentiation/vlgc_paper_replication/additional.R
+- venv/bin/python -B gg_differentiation/vlgc_paper_replication/additional_pcmci.py
+- LC_ALL=en_US.UTF-8 Rscript --vanilla gg_differentiation/vlgc_paper_replication/additional_bootstrap.R
+- venv/bin/python -B gg_differentiation/vlgc_paper_replication/report_additional.py
+
+Suggested environment for Python: OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, VECLIB_MAXIMUM_THREADS=1, MPLBACKEND=Agg, and an existing writable MPLCONFIGDIR. R sessions and estimator warnings are recorded in the execution logs. The prior benchmark directories and notebook were not written.

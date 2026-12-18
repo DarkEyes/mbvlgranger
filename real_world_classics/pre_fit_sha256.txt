@@ -1,0 +1,2 @@
+8beaf2960b44689dc0f9b8dfd8dbc82c71628028159ea912191bdeeed7b18824  real_world_classics/config.json
+90130790106130886c7d27372c70638ba623d70c0516aa52e5b00e4d6878ac22  real_world_classics/protocol.md

@@ -1,0 +1,23 @@
+{
+  "cases": 6,
+  "conditions": 12,
+  "pilot": true,
+  "assertions": "Frozen hashes, reconstructed inputs and truth, original and proposed path reduction parity, frozen first-regressor parity and live design, path moves/window/boundaries, matched schedules, exact truth witnesses",
+  "package_versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "dtaidistance": "2.3.13",
+    "statsmodels": "0.14.4",
+    "matplotlib": "3.10.3"
+  },
+  "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "sha256": {
+    "extraction.py": "8e32df6f80cd24a81b0dfa22cbca2fc726982ddfdd954e169828a63993725081",
+    "native_summary.py": "0d7733d673a5ea7812a621af5708d89dd6eb1cb2b820ad7c38f5a7c39687eb11",
+    "run.py": "de9d844a61b30ba2145e212b616417393d1b531c0aafa9a5c5ed9321e2c01e2c",
+    "summarize.py": "1f8cd2369a58918bfb7acd490051389f7da3e4f408576aab3933608a896dc4d1",
+    "test_extraction.py": "dd2ec446277864340bc7cbe08e2926a825f1bb2d5449877c987e0f81b633fc96",
+    "config.json": "620ae24e14fa4281cd935df53c66a3fab6fda31cb838040c7e8ef1f8c7dfeff1"
+  }
+}

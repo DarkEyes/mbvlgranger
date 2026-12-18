@@ -1,0 +1,103 @@
+{
+  "cohorts": {
+    "multifreq": 30,
+    "multifreq_variable": 30,
+    "random": 150
+  },
+  "requested_bands_hz": {
+    "band_10hz": [
+      1,
+      20
+    ],
+    "band_40hz": [
+      20,
+      60
+    ],
+    "band_80hz": [
+      60,
+      100
+    ]
+  },
+  "effective_bands_hz": {
+    "band_10hz": [
+      1.25,
+      20
+    ],
+    "band_40hz": [
+      20,
+      60
+    ],
+    "band_80hz": [
+      60,
+      100
+    ]
+  },
+  "sampling_rate_hz": 250,
+  "filter": "butter_zerophase",
+  "filter_prototype_order": 4,
+  "horizon": 25,
+  "regression_order": "max(1, signed R CCF peak), selected separately at requested search horizon when auto_lag=True",
+  "auto_lag": true,
+  "dtw_inclusive": true,
+  "allow_neg_lag": {
+    "signed": true,
+    "nonnegative": false
+  },
+  "alpha": 0.05,
+  "gamma": 0.5,
+  "adaptive_lag": false,
+  "noise_aware": false,
+  "evidence": "three nominal band-level F-test p-values",
+  "fisher": "chi-square survival function at -2 sum(log(p)), df=6",
+  "bonferroni": "min(1, 3 * min(p))",
+  "reject_if": "aggregate p <= 0.05",
+  "incomplete": "Retain all inputs and band rows, abstain for both aggregations on any incomplete mode",
+  "max_new_dataset_mode_evaluations": 300,
+  "max_new_band_fits": 900,
+  "archived_positive_band_rows": 360,
+  "missing_or_invalid_positive_band_rows": 0,
+  "notebook_cells": [
+    3,
+    5,
+    7,
+    33
+  ],
+  "source_sha256": {
+    "bandpass-granger.ipynb": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+    "research/frozen/mb_vlgc_search_sensitivity_review.zip": "81795f1c66586c4e906ff176a707aafca528a18b78efe75af2c967046199bcc3",
+    "mb_vlgc_search_sensitivity/benchmark.py": "685169bab7955908f1bf10cecc323a799e4043ac1e8a8d73fd2fe4ce975b351b",
+    "mb_vlgc_search_sensitivity/common.py": "a1e3d4b058ce35ed1be690edabca34602f268dfec1508766a546c96a0d4e388d",
+    "mb_vlgc_search_sensitivity/configurations.json": "b90e4377f2c5a50b97a71b596f0aa03475067224c7ef85b3b9f3d43a7123b8b9",
+    "mb_vlgc_search_sensitivity/results/band_fits_and_timing.csv": "a65ce5f524e94dcb1f9ee2b89d38df7c16768f933b5b394dd090f77de765870a",
+    "mb_vlgc_search_sensitivity/results/predictions.csv": "483378a2c571d3d7f376f357b1dcef74ce371ec9729d31685141f5c7090303e1",
+    "mb_vlgc_search_sensitivity/source/current.json": "6d9314b5a93f81edb604f2c44cbb3d98afb156f332168afb933f8d3c88b52388",
+    "mb_vlgc_search_sensitivity/source/inputs.csv": "4a0745810de949165bbca10875fc21f6586cd89ee3b77c56e764b8baef7d9f2a",
+    "mb_vlgc_search_sensitivity/source/provenance.json": "61bc980c4ba1ad15e7cfeaf60af0938500cce1c9d84ea05f1374d6bbe9fc3d3f",
+    "mb_vlgc_search_sensitivity/source/prior_reference.json": "acceb2a45ff941ade62631680bb2fb1c557ab89d0e311edd3edee2da60b93c62",
+    "mb_vlgc_search_sensitivity/source/sha256.json": "b861ec76f221b3bbdbbb81d7a2aab8628500777287a8e6757c921fe9e9150ed6",
+    "mb_vlgc_search_sensitivity/source/signed_band_fits.csv": "3a26a7ab8bbc0da5b0b32619aac648712477c299a8586e3b7b80f3ea3ad372f7",
+    "mb_vlgc_search_sensitivity/source/restricted_fixed_band_fits.csv": "f06e880fa181dcd2a01c04df250d1f05d978e7c6d18ca8457bd6da7dc6a7c220",
+    "research/frozen/synthetic_final.zip": "48199754333c4a45f3ede03a1d7f5e90b4ea0f458d5cfd114ee28bbf89e5c770",
+    "synthetic_final/config.json": "f7a50b2b304015cbf3fb1f83aef83f0f04aa10e200c1f1dfa685cea70f187ef4",
+    "synthetic_final/dataset_hashes.csv": "4a0745810de949165bbca10875fc21f6586cd89ee3b77c56e764b8baef7d9f2a",
+    "synthetic_final/mb_band_regressions_and_lags.csv": "3a26a7ab8bbc0da5b0b32619aac648712477c299a8586e3b7b80f3ea3ad372f7",
+    "research/frozen/mb_vlgc_fixed_lag_review.zip": "16ba5df51c78884e10f0aec4b4266bc620c8670ea3e9cef3d5b7168dbed410ec",
+    "mb_vlgc_fixed_lag/run.py": "0c5fde2e5190b52ffae3c61eff7bdc943209712c7f7af0df3f2236b66d7ec782",
+    "mb_vlgc_fixed_lag/source/notebook_definitions.json": "6d9314b5a93f81edb604f2c44cbb3d98afb156f332168afb933f8d3c88b52388",
+    "mb_vlgc_fixed_lag/source/inputs.csv": "26f6a62c12722bf6244a89f8e292e79d424b574f4760a3865e170d91a9b46ec8",
+    "mb_vlgc_fixed_lag/results/reference_check.json": "acceb2a45ff941ade62631680bb2fb1c557ab89d0e311edd3edee2da60b93c62",
+    "mb_vlgc_fixed_lag/results/diagnostics.csv": "c2dc25dee8ab797ce3c0d6350db36bac731e55e829ffcc845ac0dc53a1145229"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "platform": "macOS-15.3.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "statsmodels": "0.14.4",
+      "dtaidistance": "2.3.13",
+      "matplotlib": "3.10.3"
+    }
+  }
+}

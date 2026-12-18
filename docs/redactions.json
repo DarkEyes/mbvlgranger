@@ -1,0 +1,57 @@
+{
+  "bandpass-granger.ipynb": {
+    "changes": "Added a historical-source note to cell 0. Replaced superseded classic and EEG demonstration cells 13, 16, 18 and 20 with the reviewed sample-clock/configuration pointers and removed their stale outputs. All evaluated source cells remain exact. Original notebook retained locally.",
+    "original_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+    "release_sha256": "8027d0ac3df4715dbfd9550e85b14711d2c456c442fd24c0a0e6cad98365539a"
+  },
+  "cross_band_failure_diagnostics/provenance/02_primary_attempt.log": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "4b5bdbcf87280803c903cf7caacd56c299571e30d8f568b47a8ce478449db95f",
+    "release_sha256": "d5a7019daf28e15cdd38c4416cbc46477ec05cf22256442af529bb3a1b6959bb"
+  },
+  "eeg_physionet/initial_worker_import.log": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "2bfeac393b3ac1a5ae8b3c3206d826d0f2d7dccad752d7bcb290bb8d4d4bf86d",
+    "release_sha256": "7cc2755afffc460201e92f317d1b9c0fad188bcd2c7d8fc35cbda4033d8ab27a"
+  },
+  "gg_component_validation/README.md": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "1f817e748659d0bb7642d0e75df78f6b7e0d6235d94544b60f6d912e099d7f2b",
+    "release_sha256": "a435cc46d53681be0ea678bdb1c1f8bc2bc318a0a9035ed1b85413409ea5024c"
+  },
+  "gg_component_validation/report.md": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "e65da95823e2a2edc8be9d48503c0630d22523eafa9e78991617092c0425e3af",
+    "release_sha256": "82bc18d01f4e326f8f9e4a96d801a124e245868c7c04888e5634441ff2452429"
+  },
+  "mb_vlgc_benchmark/notebook_initial.log": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "2adc76408a5b0fb8daa6671fdd63687686348e18eba8d6210d0747acc0523d9d",
+    "release_sha256": "509e1b821dec18dabb6f170b6ce98ecb1a6768b5f7b8bf8b84e4ba6dde4dea74"
+  },
+  "mb_vlgc_fixed_lag/run.log": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "75f22a7e47f908c95021c301f793d8666848dcd256a2308ce3e08c0549c1b244",
+    "release_sha256": "c18437b3489ca3e7d1ed8326c5dc74ed7530cd4cb0f8e6dd08769f9d9d73805a"
+  },
+  "real_world_classics/vl_bands.log": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "e75e38e25eaa2c2f5c5ec85e8245819ad7b6e8fdc27f98de1acd2f3fca2bcf4a",
+    "release_sha256": "0238bff159098ca234b072ab59a4865d267995b266026db6024f63c1c7af9b82"
+  },
+  "real_world_classics/vl_broadband.log": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "d762b5d4ed02096eab80c5e6e391da5d9585978203a47aa19efd23415c30eaf1",
+    "release_sha256": "aee5dd7ac93f3dfcf329141ae981e847bb772a383342a1998d013330af424f67"
+  },
+  "real_world_classics/vl_cross.log": {
+    "changes": "Private machine path redacted from archived text; original local record retained.",
+    "original_sha256": "44755cf315b8bc147d49ce243b4410796681ff11b476a06be97a39ecd93e2404",
+    "release_sha256": "d8f32746bb21b1ef131a314d36eb6b3e599f147cd0e410e13b1e22fc0e7ed518"
+  },
+  "synthetic-benchmark/archive/synthetic_final.zip": {
+    "changes": "Only notebook_before.ipynb, with path literals normalized in unused cells 16 and 20. Every other archive member has identical bytes.",
+    "original_sha256": "48199754333c4a45f3ede03a1d7f5e90b4ea0f458d5cfd114ee28bbf89e5c770",
+    "release_sha256": "bc24dd20f1b2dea95f1f875cb089e5e742e41eb6fa631a3809c7f9e68c24c739"
+  }
+}

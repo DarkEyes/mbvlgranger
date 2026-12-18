@@ -1,0 +1,18 @@
+{
+  "evidence_files": 162,
+  "estimator_fits": 0,
+  "median_high_lag_days": 0.0,
+  "median_low_lag_days": 2.0591659426585576,
+  "hybrid_ordered": 27,
+  "ccf_ordered": 30,
+  "positive_low_IQR": 30,
+  "median_hybrid_contrast_days": 1.9481320590790618,
+  "median_ccf_contrast_days": 3.0,
+  "contrast_difference_at_least_one": 17,
+  "rho": 0.4331479421579533,
+  "p": 0.016803445192878536,
+  "n": 30,
+  "representative_gauge": "11476600",
+  "trajectory_start": "1992-10-01",
+  "trajectory_end": "1993-09-30"
+}

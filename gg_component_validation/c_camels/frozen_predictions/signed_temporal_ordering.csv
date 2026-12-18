@@ -1,0 +1,11 @@
+direction,setting,band,usable,negative_characteristic,positive_characteristic,zero_characteristic,fallback,median_characteristic,enhanced_positive
+P_to_Q,primary,broadband,30,0,8,22,0,0.0,28
+P_to_Q,primary,high,30,1,7,22,1,0.0,30
+P_to_Q,primary,low,30,0,30,0,0,2.0591659426585576,30
+P_to_Q,shared,high,30,1,7,22,1,0.0,30
+P_to_Q,shared,low,30,0,30,0,0,2.0591659426585576,30
+Q_to_P,primary,broadband,30,8,0,22,8,0.0,27
+Q_to_P,primary,high,30,7,1,22,7,0.0,30
+Q_to_P,primary,low,30,30,0,0,30,-3.0,30
+Q_to_P,shared,high,30,7,1,22,7,0.0,30
+Q_to_P,shared,low,30,30,0,0,30,-3.0,30

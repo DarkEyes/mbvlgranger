@@ -1,0 +1,14 @@
+{
+  "frozen_experiment": "gg_component_validation/b_synthetic",
+  "fixed_order": 3,
+  "signed_horizon": 96,
+  "common_interior": [192, 1856],
+  "alpha": 0.05,
+  "bic_ratio_threshold": 0.5,
+  "examples": ["cross_low_high_01", "cross_high_low_01", "independent_low_high_01"],
+  "filter_order_primary_cohorts": ["cross", "same", "independent"],
+  "same_row_refits": "First five cases per cross-band direction, Butterworth under all three policies, on the common interior.",
+  "confirmation_rule": "Up to two primary settings with positive net paired gain across cross intended and independent profile outcomes versus fixed Butterworth. Rank by cross detections gained minus independent profile flags gained, then cross detections, then filter and policy names. Use the first three cases in each of the eight cohort-by-profile strata plus cross_low_high_04 (25 cases per setting). The frozen reference has all four cells.",
+  "alignment": "Cross positives and all independent profiles on mixed Butterworth: native from archive, full-horizon DTW with native input polarity, CCF-only with native negative-anchor fallback, strictly lagged unaligned, and direct past-only oracle. Raw oracle for the same 60 rows and isolated filtered oracle for 30 cross positives.",
+  "maximum_new_estimates": {"component_comparison": 180, "filter_order_primary": 810, "matrix_confirmation": 240, "alignment_regression": 360, "total_planned": 1410}
+}

@@ -1,0 +1,36 @@
+Execution changes
+
+- bandpass-granger.ipynb, zero-based cells 3, 5, 7, 30 and 33.
+  Original: notebook definitions run alongside cell entry points. The synthetic benchmark entry points print results and the MB-VLGC entry point writes to existing files.
+  Benchmark runner: run_notebook.py loads the existing imports, function definitions and classes, then invokes cell 33 test_single_file(max_lag=25) and cell 30 run_pcmci_analysis(max_lag=20) on frozen files. The notebook itself is untouched. Only the new output directory is written.
+  Reason and expected impact: reproduce the domain-informed benchmark and PCMCI+ without notebook side effects. Band selection, fit parameters and graph-to-label rules are retained.
+
+- run_notebook.py, evaluate and pool input.
+  Original runner attempt: the multiprocessing queue received pandas-generated named tuples, which could not be pickled.
+  Benchmark runner: the queue receives ordinary tuples containing the same inputs.
+  Reason and expected impact: allow the four workers to run; prediction logic is unaffected.
+  Validation: notebook_initial.log records the failure and notebook_execution.log records the completed retry.
+
+- simulated_dataset.r, lines 57–79 and the method prediction assignments.
+  Original: one tryCatch surrounds all methods, and the TE calls use the ambient RNG.
+  Benchmark runner: run_r.R runs the same GC, VLGC, TE and VLTE calls and decisions separately and records their warnings and errors individually. TE and VLTE have fixed per-file seeds; the packages' shuffling and fitting settings are retained.
+  Reason and expected impact: a failed method cannot suppress another method's prediction. Fixed seeds make stochastic calculations reproducible and may affect individual TE and VLTE predictions compared with an unseeded run.
+  Validation: r_execution.log records attempts and installed R package versions. The benchmark export checks one row per file and method.
+
+Reporting changes
+
+- bandpass-granger.ipynb, cell 30 run_pcmci_analysis exception handling, and summarize.py.
+  Original: the notebook prints a caught PCMCI+ exception and returns a negative result. Historical reports generally summarize successful rows and report binary F1.
+  Benchmark runners: the PCMCI+ wrapper captures a printed failure as missing. The reporting runner exports every method/file row, preserves GG errors, pools individual predictions before computing metrics, averages the two class F1 scores, and derives the matched subset from prediction availability.
+  Reason and expected impact: failed evaluations are visible and excluded from accuracy denominators. The common subset has a single denominator shared across methods.
+  Validation: the export asserts matching labels, unique and complete file/method keys, and a recorded error for every missing prediction.
+
+Requested configurations
+
+- bandpass-granger.ipynb, cell 30 run_pcmci_analysis and run_comprehensive_test.
+  Original: explicit pc_alpha=0.01, analytic ParCorr, fitted tau_min=0 and tau_max=30, X-to-Y decision lags 1–20.
+  Additional configuration: use the installed pc_alpha default, leaving remaining arguments and decisions identical. Tigramite 5.2.8.1 declares default 0.01.
+  Reason and expected impact: the settings are equivalent and should yield identical results.
+  Validation: explicit and omitted calls agreed on the multifrequency probe; the full frozen-benchmark predictions are shared between the two reported rows.
+
+No existing source implementations, input datasets or previous audit artifacts were modified. The final benchmark introduced no further methodological changes.

@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "notebook_fits": 2,
+  "wrapped_fits": 4,
+  "rejected_before_fit": 1,
+  "assertions": [
+    "low notebook diagonal: identical F, p, BIC ratio, decision and lag trajectory",
+    "high notebook diagonal: identical F, p, BIC ratio, decision and lag trajectory",
+    "Distinct-slot cross-pair and swapped inputs recover +2/-2 samples, 2/250 s magnitude",
+    "Constant source gives explicit failure before fitting"
+  ]
+}

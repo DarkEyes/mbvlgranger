@@ -1,0 +1,5 @@
+Verified pre-evaluation freeze, 259 archived source hashes and 210 scored-panel input hashes.
+Verified 694 sealed synthetic_final files against the workspace.
+Verified the authoritative notebook matches the staged source.
+Verified 1,680 distinct estimator attempts, 1,260 MB band traces and matched alignment bounds.
+Frozen GC and TE reproduction across 360 predictions is asserted in summarize.py.

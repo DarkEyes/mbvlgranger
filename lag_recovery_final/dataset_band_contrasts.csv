@@ -1,0 +1,1351 @@
+dataset_id,regime,band_a,band_b,scope,method,n_eligible,n_valid,sum_abs_error,sum_squared_error,n_distinct,n_ordered,coverage,mae_samples,rmse_samples
+multifreq_001,multifreq,band_10hz,band_40hz,all,MB-VLGC,545,545,6496,77488,545,0,1,11.9192661,11.9239178
+multifreq_001,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),545,545,3815,26705,545,0,1,7,7
+multifreq_001,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),545,0,0,0,0,0,0,,
+multifreq_001,multifreq,band_10hz,band_40hz,all,Global CCF,545,522,18270,639450,522,0,0.957798165,35,35
+multifreq_001,multifreq,band_10hz,band_40hz,all,Sliding CCF,545,545,8091,186285,545,238,1,14.8458716,18.4880323
+multifreq_001,multifreq,band_10hz,band_80hz,all,MB-VLGC,545,545,14070,364116,545,0,1,25.8165138,25.8476837
+multifreq_001,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),545,545,5995,65945,545,0,1,11,11
+multifreq_001,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),545,0,0,0,0,0,0,,
+multifreq_001,multifreq,band_10hz,band_80hz,all,Global CCF,545,522,25578,1253322,522,0,0.957798165,49,49
+multifreq_001,multifreq,band_10hz,band_80hz,all,Sliding CCF,545,545,12256,416384,545,137,1,22.4880734,27.6406827
+multifreq_001,multifreq,band_40hz,band_80hz,all,MB-VLGC,552,552,7629,106471,552,3,1,13.8206522,13.8882053
+multifreq_001,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),552,552,2208,8832,552,0,1,4,4
+multifreq_001,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),552,0,0,0,0,0,0,,
+multifreq_001,multifreq,band_40hz,band_80hz,all,Global CCF,552,545,7630,106820,545,0,0.987318841,14,14
+multifreq_001,multifreq,band_40hz,band_80hz,all,Sliding CCF,552,552,9937,230737,552,162,1,18.0018116,20.4450926
+multifreq_002,multifreq,band_10hz,band_40hz,all,MB-VLGC,678,678,612,8570,678,641,1,0.902654867,3.55529436
+multifreq_002,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),678,678,4746,33222,678,0,1,7,7
+multifreq_002,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),678,678,4746,33222,678,0,1,7,7
+multifreq_002,multifreq,band_10hz,band_40hz,all,Global CCF,678,678,0,0,678,678,1,0,0
+multifreq_002,multifreq,band_10hz,band_40hz,all,Sliding CCF,678,678,9264,256480,678,447,1,13.6637168,19.4496552
+multifreq_002,multifreq,band_10hz,band_80hz,all,MB-VLGC,678,678,5638,62650,678,365,1,8.31563422,9.61270668
+multifreq_002,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),678,678,7458,82038,678,0,1,11,11
+multifreq_002,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),678,678,7458,82038,678,0,1,11,11
+multifreq_002,multifreq,band_10hz,band_80hz,all,Global CCF,678,678,7458,82038,678,0,1,11,11
+multifreq_002,multifreq,band_10hz,band_80hz,all,Sliding CCF,678,678,14500,434036,678,313,1,21.3864307,25.3016025
+multifreq_002,multifreq,band_40hz,band_80hz,all,MB-VLGC,685,681,5192,49046,681,203,0.994160584,7.62408223,8.48649268
+multifreq_002,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),685,679,2716,10864,679,0,0.991240876,4,4
+multifreq_002,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),685,679,2716,10864,679,0,0.991240876,4,4
+multifreq_002,multifreq,band_40hz,band_80hz,all,Global CCF,685,678,7458,82038,678,0,0.989781022,11,11
+multifreq_002,multifreq,band_40hz,band_80hz,all,Sliding CCF,685,685,10663,226585,685,301,1,15.5664234,18.1873863
+multifreq_003,multifreq,band_10hz,band_40hz,all,MB-VLGC,1433,1433,10031,70217,1433,0,1,7,7
+multifreq_003,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1433,1433,10031,70217,1433,0,1,7,7
+multifreq_003,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1433,0,0,0,0,0,0,,
+multifreq_003,multifreq,band_10hz,band_40hz,all,Global CCF,1433,1410,18330,238290,1410,0,0.983949756,13,13
+multifreq_003,multifreq,band_10hz,band_40hz,all,Sliding CCF,1433,1433,28522,806218,1433,511,1,19.9036985,23.71937
+multifreq_003,multifreq,band_10hz,band_80hz,all,MB-VLGC,1433,1433,15763,173393,1433,0,1,11,11
+multifreq_003,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1433,1433,15763,173393,1433,0,1,11,11
+multifreq_003,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1433,0,0,0,0,0,0,,
+multifreq_003,multifreq,band_10hz,band_80hz,all,Global CCF,1433,1410,18330,238290,1410,0,0.983949756,13,13
+multifreq_003,multifreq,band_10hz,band_80hz,all,Sliding CCF,1433,1433,24661,625185,1433,436,1,17.209351,20.8872459
+multifreq_003,multifreq,band_40hz,band_80hz,all,MB-VLGC,1440,1440,5760,23040,1440,0,1,4,4
+multifreq_003,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1440,1440,5760,23040,1440,0,1,4,4
+multifreq_003,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1440,0,0,0,0,0,0,,
+multifreq_003,multifreq,band_40hz,band_80hz,all,Global CCF,1440,1419,0,0,1419,1419,0.985416667,0,0
+multifreq_003,multifreq,band_40hz,band_80hz,all,Sliding CCF,1440,1440,17673,427523,1440,1029,1,12.2729167,17.2305244
+multifreq_004,multifreq,band_10hz,band_40hz,all,MB-VLGC,1124,1124,16229,237737,1124,0,1,14.4386121,14.543376
+multifreq_004,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1124,1124,7868,55076,1124,0,1,7,7
+multifreq_004,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1124,0,0,0,0,0,0,,
+multifreq_004,multifreq,band_10hz,band_40hz,all,Global CCF,1124,1102,40774,1508638,1102,0,0.980427046,37,37
+multifreq_004,multifreq,band_10hz,band_40hz,all,Sliding CCF,1124,1124,15627,329075,1124,504,1,13.9030249,17.1105626
+multifreq_004,multifreq,band_10hz,band_80hz,all,MB-VLGC,1124,1124,12364,136004,1124,0,1,11,11
+multifreq_004,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1124,1124,12364,136004,1124,0,1,11,11
+multifreq_004,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1124,0,0,0,0,0,0,,
+multifreq_004,multifreq,band_10hz,band_80hz,all,Global CCF,1124,1102,13224,158688,1102,0,0.980427046,12,12
+multifreq_004,multifreq,band_10hz,band_80hz,all,Sliding CCF,1124,1124,21376,614876,1124,461,1,19.0177936,23.3889441
+multifreq_004,multifreq,band_40hz,band_80hz,all,MB-VLGC,1131,1131,4305,16755,1131,1130,1,3.80636605,3.84893798
+multifreq_004,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1131,1131,4524,18096,1131,0,1,4,4
+multifreq_004,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1131,0,0,0,0,0,0,,
+multifreq_004,multifreq,band_40hz,band_80hz,all,Global CCF,1131,1110,27750,693750,1110,1110,0.981432361,25,25
+multifreq_004,multifreq,band_40hz,band_80hz,all,Sliding CCF,1131,1131,20242,543750,1131,547,1,17.8974359,21.9264505
+multifreq_005,multifreq,band_10hz,band_40hz,all,MB-VLGC,1289,1289,6335,32665,1289,1120,1,4.91466253,5.03401926
+multifreq_005,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1289,1289,9023,63161,1289,0,1,7,7
+multifreq_005,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1289,1289,9023,63161,1289,0,1,7,7
+multifreq_005,multifreq,band_10hz,band_40hz,all,Global CCF,1289,1272,16536,214968,1272,1272,0.986811482,13,13
+multifreq_005,multifreq,band_10hz,band_40hz,all,Sliding CCF,1289,1289,19199,432175,1289,755,1,14.8944919,18.3106331
+multifreq_005,multifreq,band_10hz,band_80hz,all,MB-VLGC,1289,1289,11491,103969,1289,1120,1,8.91466253,8.9810161
+multifreq_005,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1289,1289,14179,155969,1289,0,1,11,11
+multifreq_005,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1289,1289,14179,155969,1289,0,1,11,11
+multifreq_005,multifreq,band_10hz,band_80hz,all,Global CCF,1289,1268,16484,214292,1268,1268,0.983708301,13,13
+multifreq_005,multifreq,band_10hz,band_80hz,all,Sliding CCF,1289,1289,20897,531391,1289,778,1,16.2117921,20.3039548
+multifreq_005,multifreq,band_40hz,band_80hz,all,MB-VLGC,1296,1296,5184,20736,1296,0,1,4,4
+multifreq_005,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1296,1296,5184,20736,1296,0,1,4,4
+multifreq_005,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1296,1296,5184,20736,1296,0,1,4,4
+multifreq_005,multifreq,band_40hz,band_80hz,all,Global CCF,1296,1275,0,0,1275,1275,0.983796296,0,0
+multifreq_005,multifreq,band_40hz,band_80hz,all,Sliding CCF,1296,1296,18477,427537,1296,828,1,14.2569444,18.1628649
+multifreq_006,multifreq,band_10hz,band_40hz,all,MB-VLGC,1719,1719,2143,30467,1719,1584,1,1.24665503,4.20994971
+multifreq_006,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1719,1719,12033,84231,1719,0,1,7,7
+multifreq_006,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1719,1719,12033,84231,1719,0,1,7,7
+multifreq_006,multifreq,band_10hz,band_40hz,all,Global CCF,1719,1719,0,0,1719,1719,1,0,0
+multifreq_006,multifreq,band_10hz,band_40hz,all,Sliding CCF,1719,1719,27544,695498,1719,846,1,16.0232693,20.1145353
+multifreq_006,multifreq,band_10hz,band_80hz,all,MB-VLGC,1719,1719,7821,41679,1719,1584,1,4.54973822,4.92403019
+multifreq_006,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1719,1719,18909,207999,1719,0,1,11,11
+multifreq_006,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1719,1719,18909,207999,1719,0,1,11,11
+multifreq_006,multifreq,band_10hz,band_80hz,all,Global CCF,1719,1698,42450,1061250,1698,1698,0.987783595,25,25
+multifreq_006,multifreq,band_10hz,band_80hz,all,Sliding CCF,1719,1719,39264,1297668,1719,792,1,22.8411867,27.4753896
+multifreq_006,multifreq,band_40hz,band_80hz,all,MB-VLGC,1726,1726,6842,27240,1726,1725,1,3.96407879,3.97267608
+multifreq_006,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1726,1726,6904,27616,1726,0,1,4,4
+multifreq_006,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1726,1726,6904,27616,1726,0,1,4,4
+multifreq_006,multifreq,band_40hz,band_80hz,all,Global CCF,1726,1705,42625,1065625,1705,1705,0.98783314,25,25
+multifreq_006,multifreq,band_40hz,band_80hz,all,Sliding CCF,1726,1726,25099,663535,1726,870,1,14.5417149,19.6070169
+multifreq_007,multifreq,band_10hz,band_40hz,all,MB-VLGC,1066,1066,7462,52234,1066,0,1,7,7
+multifreq_007,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1066,1066,7462,52234,1066,0,1,7,7
+multifreq_007,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1066,0,0,0,0,0,0,,
+multifreq_007,multifreq,band_10hz,band_40hz,all,Global CCF,1066,1043,7301,51107,1043,0,0.978424015,7,7
+multifreq_007,multifreq,band_10hz,band_40hz,all,Sliding CCF,1066,1066,20999,583475,1066,564,1,19.6988743,23.3955104
+multifreq_007,multifreq,band_10hz,band_80hz,all,MB-VLGC,1066,1066,15908,237640,1066,0,1,14.9230769,14.9307344
+multifreq_007,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1066,1066,11726,128986,1066,0,1,11,11
+multifreq_007,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1066,0,0,0,0,0,0,,
+multifreq_007,multifreq,band_10hz,band_80hz,all,Global CCF,1066,1043,39634,1506092,1043,0,0.978424015,38,38
+multifreq_007,multifreq,band_10hz,band_80hz,all,Sliding CCF,1066,1066,20113,562619,1066,522,1,18.8677298,22.9735757
+multifreq_007,multifreq,band_40hz,band_80hz,all,MB-VLGC,1073,1073,8502,67610,1073,0,1,7.92357875,7.9378997
+multifreq_007,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1073,1073,4292,17168,1073,0,1,4,4
+multifreq_007,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1073,0,0,0,0,0,0,,
+multifreq_007,multifreq,band_40hz,band_80hz,all,Global CCF,1073,1050,32550,1009050,1050,0,0.978564772,31,31
+multifreq_007,multifreq,band_40hz,band_80hz,all,Sliding CCF,1073,1073,16252,374024,1073,614,1,15.1463187,18.6702389
+multifreq_008,multifreq,band_10hz,band_40hz,all,MB-VLGC,1839,1839,27544,412692,1839,0,1,14.9777053,14.9803569
+multifreq_008,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1839,1839,12873,90111,1839,0,1,7,7
+multifreq_008,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1839,1839,12873,90111,1839,0,1,7,7
+multifreq_008,multifreq,band_10hz,band_40hz,all,Global CCF,1839,1829,45725,1143125,1829,0,0.994562262,25,25
+multifreq_008,multifreq,band_10hz,band_40hz,all,Sliding CCF,1839,1839,29906,744020,1839,909,1,16.262099,20.1141387
+multifreq_008,multifreq,band_10hz,band_80hz,all,MB-VLGC,1839,1839,26165,375863,1839,0,1,14.2278412,14.2963089
+multifreq_008,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1839,1839,20229,222519,1839,0,1,11,11
+multifreq_008,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1839,1839,20229,222519,1839,0,1,11,11
+multifreq_008,multifreq,band_10hz,band_80hz,all,Global CCF,1839,1829,45725,1143125,1829,0,0.994562262,25,25
+multifreq_008,multifreq,band_10hz,band_80hz,all,Sliding CCF,1839,1839,32014,906952,1839,810,1,17.4083741,22.2075826
+multifreq_008,multifreq,band_40hz,band_80hz,all,MB-VLGC,1846,1846,1424,4640,1846,1845,1,0.771397616,1.58541565
+multifreq_008,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1846,1846,7384,29536,1846,0,1,4,4
+multifreq_008,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1846,1846,7384,29536,1846,0,1,4,4
+multifreq_008,multifreq,band_40hz,band_80hz,all,Global CCF,1846,1846,0,0,1846,1846,1,0,0
+multifreq_008,multifreq,band_40hz,band_80hz,all,Sliding CCF,1846,1846,27568,630232,1846,859,1,14.9339112,18.4771242
+multifreq_009,multifreq,band_10hz,band_40hz,all,MB-VLGC,1101,1101,12489,152381,1101,0,1,11.3433243,11.7644533
+multifreq_009,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1101,1101,7707,53949,1101,0,1,7,7
+multifreq_009,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1101,0,0,0,0,0,0,,
+multifreq_009,multifreq,band_10hz,band_40hz,all,Global CCF,1101,1098,19764,355752,1098,0,0.997275204,18,18
+multifreq_009,multifreq,band_10hz,band_40hz,all,Sliding CCF,1101,1101,16264,369836,1101,684,1,14.7720254,18.3278251
+multifreq_009,multifreq,band_10hz,band_80hz,all,MB-VLGC,1101,1101,12111,133221,1101,0,1,11,11
+multifreq_009,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1101,1101,12111,133221,1101,0,1,11,11
+multifreq_009,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1101,0,0,0,0,0,0,,
+multifreq_009,multifreq,band_10hz,band_80hz,all,Global CCF,1101,1080,7560,52920,1080,1080,0.980926431,7,7
+multifreq_009,multifreq,band_10hz,band_80hz,all,Sliding CCF,1101,1101,20360,546550,1101,802,1,18.4922797,22.2803131
+multifreq_009,multifreq,band_40hz,band_80hz,all,MB-VLGC,1108,1108,3313,10901,1108,1107,1,2.9900722,3.13662998
+multifreq_009,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1108,1108,4432,17728,1108,0,1,4,4
+multifreq_009,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1108,0,0,0,0,0,0,,
+multifreq_009,multifreq,band_40hz,band_80hz,all,Global CCF,1108,1087,27175,679375,1087,1087,0.981046931,25,25
+multifreq_009,multifreq,band_40hz,band_80hz,all,Sliding CCF,1108,1108,19067,424077,1108,638,1,17.2084838,19.5637669
+multifreq_010,multifreq,band_10hz,band_40hz,all,MB-VLGC,1599,1599,8840,49858,1599,1305,1,5.52845528,5.58397152
+multifreq_010,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1599,1599,11193,78351,1599,0,1,7,7
+multifreq_010,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1599,0,0,0,0,0,0,,
+multifreq_010,multifreq,band_10hz,band_40hz,all,Global CCF,1599,1582,18984,227808,1582,1582,0.989368355,12,12
+multifreq_010,multifreq,band_10hz,band_40hz,all,Sliding CCF,1599,1599,31237,898727,1599,602,1,19.5353346,23.7077131
+multifreq_010,multifreq,band_10hz,band_80hz,all,MB-VLGC,1599,1599,21514,290740,1599,21,1,13.4546592,13.4842924
+multifreq_010,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1599,1599,17589,193479,1599,0,1,11,11
+multifreq_010,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1599,0,0,0,0,0,0,,
+multifreq_010,multifreq,band_10hz,band_80hz,all,Global CCF,1599,1599,20787,270231,1599,0,1,13,13
+multifreq_010,multifreq,band_10hz,band_80hz,all,Sliding CCF,1599,1599,32228,944856,1599,444,1,20.1550969,24.3085235
+multifreq_010,multifreq,band_40hz,band_80hz,all,MB-VLGC,1606,1606,12730,101254,1606,0,1,7.92652553,7.94023441
+multifreq_010,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1606,1606,6424,25696,1606,0,1,4,4
+multifreq_010,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1606,0,0,0,0,0,0,,
+multifreq_010,multifreq,band_40hz,band_80hz,all,Global CCF,1606,1589,39725,993125,1589,0,0.989414695,25,25
+multifreq_010,multifreq,band_40hz,band_80hz,all,Sliding CCF,1606,1606,28066,680110,1606,846,1,17.4757161,20.5786466
+multifreq_011,multifreq,band_10hz,band_40hz,all,MB-VLGC,771,771,11448,170678,771,0,1,14.848249,14.8785834
+multifreq_011,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),771,771,5397,37779,771,0,1,7,7
+multifreq_011,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),771,771,5397,37779,771,0,1,7,7
+multifreq_011,multifreq,band_10hz,band_40hz,all,Global CCF,771,749,27713,1025381,749,0,0.971465629,37,37
+multifreq_011,multifreq,band_10hz,band_40hz,all,Sliding CCF,771,771,9614,207110,771,426,1,12.4695201,16.3897883
+multifreq_011,multifreq,band_10hz,band_80hz,all,MB-VLGC,771,771,8481,93291,771,0,1,11,11
+multifreq_011,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),771,771,8481,93291,771,0,1,11,11
+multifreq_011,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),771,771,8481,93291,771,0,1,11,11
+multifreq_011,multifreq,band_10hz,band_80hz,all,Global CCF,771,749,17227,396221,749,0,0.971465629,23,23
+multifreq_011,multifreq,band_10hz,band_80hz,all,Sliding CCF,771,771,13535,374561,771,421,1,17.5551232,22.0411418
+multifreq_011,multifreq,band_40hz,band_80hz,all,MB-VLGC,778,778,3072,12206,778,777,1,3.94858612,3.96092742
+multifreq_011,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),778,778,3112,12448,778,0,1,4,4
+multifreq_011,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),778,778,3112,12448,778,0,1,4,4
+multifreq_011,multifreq,band_40hz,band_80hz,all,Global CCF,778,768,10752,150528,768,768,0.98714653,14,14
+multifreq_011,multifreq,band_40hz,band_80hz,all,Sliding CCF,778,778,13438,326020,778,384,1,17.2724936,20.4706825
+multifreq_012,multifreq,band_10hz,band_40hz,all,MB-VLGC,1834,1834,12838,89866,1834,0,1,7,7
+multifreq_012,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1834,1834,12838,89866,1834,0,1,7,7
+multifreq_012,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1834,0,0,0,0,0,0,,
+multifreq_012,multifreq,band_10hz,band_40hz,all,Global CCF,1834,1817,0,0,1817,1817,0.990730643,0,0
+multifreq_012,multifreq,band_10hz,band_40hz,all,Sliding CCF,1834,1834,29314,758566,1834,1066,1,15.9836423,20.3374745
+multifreq_012,multifreq,band_10hz,band_80hz,all,MB-VLGC,1834,1834,27336,407954,1834,0,1,14.9051254,14.914405
+multifreq_012,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1834,1834,20174,221914,1834,0,1,11,11
+multifreq_012,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1834,0,0,0,0,0,0,,
+multifreq_012,multifreq,band_10hz,band_80hz,all,Global CCF,1834,1824,45600,1140000,1824,0,0.994547437,25,25
+multifreq_012,multifreq,band_10hz,band_80hz,all,Sliding CCF,1834,1834,33699,897363,1834,659,1,18.3745911,22.1199639
+multifreq_012,multifreq,band_40hz,band_80hz,all,MB-VLGC,1841,1838,14524,115294,1838,0,0.998370451,7.90206746,7.92009881
+multifreq_012,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1841,1841,7364,29456,1841,0,1,4,4
+multifreq_012,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1841,0,0,0,0,0,0,,
+multifreq_012,multifreq,band_40hz,band_80hz,all,Global CCF,1841,1824,45600,1140000,1824,0,0.990765888,25,25
+multifreq_012,multifreq,band_40hz,band_80hz,all,Sliding CCF,1841,1841,32590,859616,1841,863,1,17.7023357,21.6085363
+multifreq_013,multifreq,band_10hz,band_40hz,all,MB-VLGC,1849,1849,14402,112918,1849,1581,1,7.78907518,7.8147148
+multifreq_013,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1849,1849,12943,90601,1849,0,1,7,7
+multifreq_013,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1849,1849,12943,90601,1849,0,1,7,7
+multifreq_013,multifreq,band_10hz,band_40hz,all,Global CCF,1849,1844,23972,311636,1844,1844,0.997295836,13,13
+multifreq_013,multifreq,band_10hz,band_40hz,all,Sliding CCF,1849,1849,32520,809260,1849,709,1,17.5878853,20.9206697
+multifreq_013,multifreq,band_10hz,band_80hz,all,MB-VLGC,1849,1849,5094,60050,1849,1578,1,2.7550027,5.69886082
+multifreq_013,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1849,1849,20339,223729,1849,0,1,11,11
+multifreq_013,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1849,1849,20339,223729,1849,0,1,11,11
+multifreq_013,multifreq,band_10hz,band_80hz,all,Global CCF,1849,1849,0,0,1849,1849,1,0,0
+multifreq_013,multifreq,band_10hz,band_80hz,all,Sliding CCF,1849,1849,41189,1276211,1849,699,1,22.2763656,26.2719789
+multifreq_013,multifreq,band_40hz,band_80hz,all,MB-VLGC,1856,1856,13496,101322,1856,0,1,7.27155172,7.38861251
+multifreq_013,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1856,1856,7424,29696,1856,0,1,4,4
+multifreq_013,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1856,1856,7424,29696,1856,0,1,4,4
+multifreq_013,multifreq,band_40hz,band_80hz,all,Global CCF,1856,1851,24063,312819,1851,0,0.997306034,13,13
+multifreq_013,multifreq,band_40hz,band_80hz,all,Sliding CCF,1856,1856,30181,781699,1856,900,1,16.2613147,20.5225249
+multifreq_014,multifreq,band_10hz,band_40hz,all,MB-VLGC,872,872,11780,180334,872,0,1,13.5091743,14.3807178
+multifreq_014,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),872,872,6104,42728,872,0,1,7,7
+multifreq_014,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),872,872,6104,42728,872,0,1,7,7
+multifreq_014,multifreq,band_10hz,band_40hz,all,Global CCF,872,850,34000,1360000,850,0,0.974770642,40,40
+multifreq_014,multifreq,band_10hz,band_40hz,all,Sliding CCF,872,872,15223,391267,872,365,1,17.4575688,21.1825562
+multifreq_014,multifreq,band_10hz,band_80hz,all,MB-VLGC,872,872,12998,193990,872,0,1,14.9059633,14.9152806
+multifreq_014,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),872,872,9592,105512,872,0,1,11,11
+multifreq_014,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),872,872,9592,105512,872,0,1,11,11
+multifreq_014,multifreq,band_10hz,band_80hz,all,Global CCF,872,850,31450,1163650,850,0,0.974770642,37,37
+multifreq_014,multifreq,band_10hz,band_80hz,all,Sliding CCF,872,872,14868,399638,872,455,1,17.0504587,21.4079532
+multifreq_014,multifreq,band_40hz,band_80hz,all,MB-VLGC,879,876,4001,23087,876,542,0.996587031,4.5673516,5.13371433
+multifreq_014,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),879,872,3488,13952,872,0,0.992036405,4,4
+multifreq_014,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),879,872,3488,13952,872,0,0.992036405,4,4
+multifreq_014,multifreq,band_40hz,band_80hz,all,Global CCF,879,876,2628,7884,876,876,0.996587031,3,3
+multifreq_014,multifreq,band_40hz,band_80hz,all,Sliding CCF,879,879,14641,359567,879,583,1,16.6564278,20.2253235
+multifreq_015,multifreq,band_10hz,band_40hz,all,MB-VLGC,502,502,3514,24598,502,0,1,7,7
+multifreq_015,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),502,502,3514,24598,502,0,1,7,7
+multifreq_015,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),502,502,3514,24598,502,0,1,7,7
+multifreq_015,multifreq,band_10hz,band_40hz,all,Global CCF,502,480,5760,69120,480,0,0.956175299,12,12
+multifreq_015,multifreq,band_10hz,band_40hz,all,Sliding CCF,502,502,10233,312093,502,205,1,20.3844622,24.9338967
+multifreq_015,multifreq,band_10hz,band_80hz,all,MB-VLGC,502,502,7525,112817,502,0,1,14.9900398,14.9911661
+multifreq_015,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),502,502,5522,60742,502,0,1,11,11
+multifreq_015,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),502,502,5522,60742,502,0,1,11,11
+multifreq_015,multifreq,band_10hz,band_80hz,all,Global CCF,502,480,17760,657120,480,0,0.956175299,37,37
+multifreq_015,multifreq,band_10hz,band_80hz,all,Sliding CCF,502,502,10554,375050,502,180,1,21.0239044,27.3333414
+multifreq_015,multifreq,band_40hz,band_80hz,all,MB-VLGC,509,509,4067,32513,509,0,1,7.99017682,7.9922605
+multifreq_015,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),509,503,2012,8048,503,0,0.988212181,4,4
+multifreq_015,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),509,503,2012,8048,503,0,0.988212181,4,4
+multifreq_015,multifreq,band_40hz,band_80hz,all,Global CCF,509,492,12300,307500,492,0,0.966601179,25,25
+multifreq_015,multifreq,band_40hz,band_80hz,all,Sliding CCF,509,509,4477,110789,509,370,1,8.7956778,14.7533087
+multifreq_016,multifreq,band_10hz,band_40hz,all,MB-VLGC,960,960,7601,60255,960,881,1,7.91770833,7.92247594
+multifreq_016,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),960,960,6720,47040,960,0,1,7,7
+multifreq_016,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),960,0,0,0,0,0,0,,
+multifreq_016,multifreq,band_10hz,band_40hz,all,Global CCF,960,940,26320,736960,940,940,0.979166667,28,28
+multifreq_016,multifreq,band_10hz,band_40hz,all,Sliding CCF,960,960,12287,262165,960,800,1,12.7989583,16.5253908
+multifreq_016,multifreq,band_10hz,band_80hz,all,MB-VLGC,960,960,1202,17730,960,881,1,1.25208333,4.29752836
+multifreq_016,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),960,960,10560,116160,960,0,1,11,11
+multifreq_016,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),960,0,0,0,0,0,0,,
+multifreq_016,multifreq,band_10hz,band_80hz,all,Global CCF,960,960,0,0,960,960,1,0,0
+multifreq_016,multifreq,band_10hz,band_80hz,all,Sliding CCF,960,960,8427,163937,960,589,1,8.778125,13.0678119
+multifreq_016,multifreq,band_40hz,band_80hz,all,MB-VLGC,967,967,7711,61563,967,0,1,7.97414685,7.97896666
+multifreq_016,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),967,967,3868,15472,967,0,1,4,4
+multifreq_016,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),967,0,0,0,0,0,0,,
+multifreq_016,multifreq,band_40hz,band_80hz,all,Global CCF,967,947,26516,742448,947,0,0.979317477,28,28
+multifreq_016,multifreq,band_40hz,band_80hz,all,Sliding CCF,967,967,14772,356840,967,382,1,15.2761117,19.2098303
+multifreq_017,multifreq,band_10hz,band_40hz,all,MB-VLGC,983,983,14507,215441,983,0,1,14.757884,14.8042844
+multifreq_017,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),983,983,6881,48167,983,0,1,7,7
+multifreq_017,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),983,983,6881,48167,983,0,1,7,7
+multifreq_017,multifreq,band_10hz,band_40hz,all,Global CCF,983,973,24325,608125,973,0,0.98982706,25,25
+multifreq_017,multifreq,band_10hz,band_40hz,all,Sliding CCF,983,983,15279,435239,983,468,1,15.543235,21.0420061
+multifreq_017,multifreq,band_10hz,band_80hz,all,MB-VLGC,983,983,10813,118943,983,0,1,11,11
+multifreq_017,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),983,983,10813,118943,983,0,1,11,11
+multifreq_017,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),983,983,10813,118943,983,0,1,11,11
+multifreq_017,multifreq,band_10hz,band_80hz,all,Global CCF,983,973,13622,190708,973,0,0.98982706,14,14
+multifreq_017,multifreq,band_10hz,band_80hz,all,Sliding CCF,983,983,16397,481367,983,426,1,16.6805697,22.1289801
+multifreq_017,multifreq,band_40hz,band_80hz,all,MB-VLGC,990,990,3880,15342,990,989,1,3.91919192,3.93661907
+multifreq_017,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),990,990,3960,15840,990,0,1,4,4
+multifreq_017,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),990,990,3960,15840,990,0,1,4,4
+multifreq_017,multifreq,band_40hz,band_80hz,all,Global CCF,990,983,10813,118943,983,983,0.992929293,11,11
+multifreq_017,multifreq,band_40hz,band_80hz,all,Sliding CCF,990,990,14028,300426,990,590,1,14.169697,17.4201207
+multifreq_018,multifreq,band_10hz,band_40hz,all,MB-VLGC,1969,1969,13102,90332,1969,1295,1,6.65413916,6.77326324
+multifreq_018,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1969,1969,13783,96481,1969,0,1,7,7
+multifreq_018,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1969,0,0,0,0,0,0,,
+multifreq_018,multifreq,band_10hz,band_40hz,all,Global CCF,1969,1952,46848,1124352,1952,1952,0.991366176,24,24
+multifreq_018,multifreq,band_10hz,band_40hz,all,Sliding CCF,1969,1969,38795,1054223,1969,1073,1,19.7028949,23.138936
+multifreq_018,multifreq,band_10hz,band_80hz,all,MB-VLGC,1969,1969,12323,154185,1969,1252,1,6.25850686,8.84908169
+multifreq_018,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1969,1969,21659,238249,1969,0,1,11,11
+multifreq_018,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1969,0,0,0,0,0,0,,
+multifreq_018,multifreq,band_10hz,band_80hz,all,Global CCF,1969,1969,1969,1969,1969,1969,1,1,1
+multifreq_018,multifreq,band_10hz,band_80hz,all,Sliding CCF,1969,1969,35121,997815,1969,864,1,17.8369731,22.5113819
+multifreq_018,multifreq,band_40hz,band_80hz,all,MB-VLGC,1976,1976,14699,112095,1976,0,1,7.43876518,7.53181511
+multifreq_018,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1976,1976,7904,31616,1976,0,1,4,4
+multifreq_018,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1976,0,0,0,0,0,0,,
+multifreq_018,multifreq,band_40hz,band_80hz,all,Global CCF,1976,1959,48975,1224375,1959,0,0.991396761,25,25
+multifreq_018,multifreq,band_40hz,band_80hz,all,Sliding CCF,1976,1976,30846,783896,1976,1051,1,15.6103239,19.9175426
+multifreq_019,multifreq,band_10hz,band_40hz,all,MB-VLGC,680,680,4760,33320,680,0,1,7,7
+multifreq_019,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),680,680,4760,33320,680,0,1,7,7
+multifreq_019,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),680,0,0,0,0,0,0,,
+multifreq_019,multifreq,band_10hz,band_40hz,all,Global CCF,680,663,0,0,663,663,0.975,0,0
+multifreq_019,multifreq,band_10hz,band_40hz,all,Sliding CCF,680,680,13153,378791,680,353,1,19.3426471,23.6018132
+multifreq_019,multifreq,band_10hz,band_80hz,all,MB-VLGC,680,680,7480,82280,680,0,1,11,11
+multifreq_019,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),680,680,7480,82280,680,0,1,11,11
+multifreq_019,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),680,0,0,0,0,0,0,,
+multifreq_019,multifreq,band_10hz,band_80hz,all,Global CCF,680,659,0,0,659,659,0.969117647,0,0
+multifreq_019,multifreq,band_10hz,band_80hz,all,Sliding CCF,680,680,12975,351937,680,261,1,19.0808824,22.7498222
+multifreq_019,multifreq,band_40hz,band_80hz,all,MB-VLGC,687,687,2748,10992,687,0,1,4,4
+multifreq_019,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),687,687,2748,10992,687,0,1,4,4
+multifreq_019,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),687,0,0,0,0,0,0,,
+multifreq_019,multifreq,band_40hz,band_80hz,all,Global CCF,687,666,0,0,666,666,0.969432314,0,0
+multifreq_019,multifreq,band_40hz,band_80hz,all,Sliding CCF,687,687,12173,340807,687,365,1,17.7190684,22.2728547
+multifreq_020,multifreq,band_10hz,band_40hz,all,MB-VLGC,1662,1662,23849,347975,1662,0,1,14.3495788,14.4696662
+multifreq_020,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1662,1662,11634,81438,1662,0,1,7,7
+multifreq_020,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1662,1662,11634,81438,1662,0,1,7,7
+multifreq_020,multifreq,band_10hz,band_40hz,all,Global CCF,1662,1652,41300,1032500,1652,0,0.993983153,25,25
+multifreq_020,multifreq,band_10hz,band_40hz,all,Sliding CCF,1662,1662,23798,534540,1662,895,1,14.3188929,17.9338939
+multifreq_020,multifreq,band_10hz,band_80hz,all,MB-VLGC,1662,1662,18282,201102,1662,0,1,11,11
+multifreq_020,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1662,1662,18282,201102,1662,0,1,11,11
+multifreq_020,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1662,1662,18282,201102,1662,0,1,11,11
+multifreq_020,multifreq,band_10hz,band_80hz,all,Global CCF,1662,1641,0,0,1641,1641,0.987364621,0,0
+multifreq_020,multifreq,band_10hz,band_80hz,all,Sliding CCF,1662,1662,30518,928442,1662,729,1,18.3622142,23.6353414
+multifreq_020,multifreq,band_40hz,band_80hz,all,MB-VLGC,1669,1669,6307,24463,1669,1668,1,3.77890953,3.8284827
+multifreq_020,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1669,1662,6648,26592,1662,0,0.995805872,4,4
+multifreq_020,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1669,1662,6648,26592,1662,0,0.995805872,4,4
+multifreq_020,multifreq,band_40hz,band_80hz,all,Global CCF,1669,1648,41200,1030000,1648,1648,0.987417615,25,25
+multifreq_020,multifreq,band_40hz,band_80hz,all,Sliding CCF,1669,1669,28832,699932,1669,614,1,17.275015,20.4785761
+multifreq_021,multifreq,band_10hz,band_40hz,all,MB-VLGC,1182,1182,8274,57918,1182,0,1,7,7
+multifreq_021,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1182,1182,8274,57918,1182,0,1,7,7
+multifreq_021,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1182,1182,8274,57918,1182,0,1,7,7
+multifreq_021,multifreq,band_10hz,band_40hz,all,Global CCF,1182,1159,15067,195871,1159,0,0.980541455,13,13
+multifreq_021,multifreq,band_10hz,band_40hz,all,Sliding CCF,1182,1182,23714,587016,1182,529,1,20.0626058,22.2851844
+multifreq_021,multifreq,band_10hz,band_80hz,all,MB-VLGC,1182,1179,26970,681080,1179,0,0.997461929,22.8753181,24.0348912
+multifreq_021,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1182,1182,13002,143022,1182,0,1,11,11
+multifreq_021,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1182,1182,13002,143022,1182,0,1,11,11
+multifreq_021,multifreq,band_10hz,band_80hz,all,Global CCF,1182,1156,60112,3125824,1156,0,0.978003384,52,52
+multifreq_021,multifreq,band_10hz,band_80hz,all,Sliding CCF,1182,1182,21269,706733,1182,563,1,17.9940778,24.4522567
+multifreq_021,multifreq,band_40hz,band_80hz,all,MB-VLGC,1189,1179,18717,361271,1179,0,0.991589571,15.8753181,17.5049006
+multifreq_021,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1189,1183,4732,18928,1183,0,0.994953743,4,4
+multifreq_021,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1189,1183,4732,18928,1183,0,0.994953743,4,4
+multifreq_021,multifreq,band_40hz,band_80hz,all,Global CCF,1189,1162,45318,1767402,1162,0,0.977291842,39,39
+multifreq_021,multifreq,band_40hz,band_80hz,all,Sliding CCF,1189,1189,22812,607420,1189,402,1,19.1858705,22.6023511
+multifreq_022,multifreq,band_10hz,band_40hz,all,MB-VLGC,1723,1723,21798,277424,1723,4,1,12.6511898,12.6890578
+multifreq_022,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1723,1723,12061,84427,1723,0,1,7,7
+multifreq_022,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1723,1723,12061,84427,1723,0,1,7,7
+multifreq_022,multifreq,band_10hz,band_40hz,all,Global CCF,1723,1723,20676,248112,1723,0,1,12,12
+multifreq_022,multifreq,band_10hz,band_40hz,all,Sliding CCF,1723,1723,28322,764528,1723,872,1,16.4376088,21.0646409
+multifreq_022,multifreq,band_10hz,band_80hz,all,MB-VLGC,1723,1723,14984,131584,1723,1645,1,8.69645966,8.73894294
+multifreq_022,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1723,1723,18953,208483,1723,0,1,11,11
+multifreq_022,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1723,1723,18953,208483,1723,0,1,11,11
+multifreq_022,multifreq,band_10hz,band_80hz,all,Global CCF,1723,1702,22126,287638,1702,1702,0.987811956,13,13
+multifreq_022,multifreq,band_10hz,band_80hz,all,Sliding CCF,1723,1723,32632,919032,1723,638,1,18.9390598,23.0952505
+multifreq_022,multifreq,band_40hz,band_80hz,all,MB-VLGC,1730,1730,6886,27464,1730,1730,1,3.98034682,3.9843625
+multifreq_022,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1730,1730,6920,27680,1730,0,1,4,4
+multifreq_022,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1730,1730,6920,27680,1730,0,1,4,4
+multifreq_022,multifreq,band_40hz,band_80hz,all,Global CCF,1730,1709,42725,1068125,1709,1709,0.987861272,25,25
+multifreq_022,multifreq,band_40hz,band_80hz,all,Sliding CCF,1730,1730,25111,541131,1730,903,1,14.5150289,17.6859403
+multifreq_023,multifreq,band_10hz,band_40hz,all,MB-VLGC,1221,1221,12496,134632,1221,0,1,10.2342342,10.5006532
+multifreq_023,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1221,1221,8547,59829,1221,0,1,7,7
+multifreq_023,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1221,1221,8547,59829,1221,0,1,7,7
+multifreq_023,multifreq,band_10hz,band_40hz,all,Global CCF,1221,1210,27830,640090,1210,0,0.990990991,23,23
+multifreq_023,multifreq,band_10hz,band_40hz,all,Sliding CCF,1221,1221,17845,394997,1221,705,1,14.6150696,17.9861854
+multifreq_023,multifreq,band_10hz,band_80hz,all,MB-VLGC,1221,1221,18000,266216,1221,0,1,14.7420147,14.7658769
+multifreq_023,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1221,1221,13431,147741,1221,0,1,11,11
+multifreq_023,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1221,1221,13431,147741,1221,0,1,11,11
+multifreq_023,multifreq,band_10hz,band_80hz,all,Global CCF,1221,1210,31460,817960,1210,0,0.990990991,26,26
+multifreq_023,multifreq,band_10hz,band_80hz,all,Sliding CCF,1221,1221,18199,396675,1221,738,1,14.9049959,18.0243488
+multifreq_023,multifreq,band_40hz,band_80hz,all,MB-VLGC,1228,1228,5530,32728,1228,765,1,4.50325733,5.16250577
+multifreq_023,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1228,1228,4912,19648,1228,0,1,4,4
+multifreq_023,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1228,1228,4912,19648,1228,0,1,4,4
+multifreq_023,multifreq,band_40hz,band_80hz,all,Global CCF,1228,1228,3684,11052,1228,1228,1,3,3
+multifreq_023,multifreq,band_40hz,band_80hz,all,Sliding CCF,1228,1228,15255,333989,1228,758,1,12.4226384,16.4917559
+multifreq_024,multifreq,band_10hz,band_40hz,all,MB-VLGC,707,707,5330,40942,707,602,1,7.53889675,7.60982764
+multifreq_024,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),707,707,4949,34643,707,0,1,7,7
+multifreq_024,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),707,0,0,0,0,0,0,,
+multifreq_024,multifreq,band_10hz,band_40hz,all,Global CCF,707,687,19236,538608,687,687,0.971711457,28,28
+multifreq_024,multifreq,band_10hz,band_40hz,all,Sliding CCF,707,707,12224,342056,707,402,1,17.2899576,21.9957563
+multifreq_024,multifreq,band_10hz,band_80hz,all,MB-VLGC,707,707,1826,24528,707,599,1,2.58274399,5.89008228
+multifreq_024,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),707,707,7777,85547,707,0,1,11,11
+multifreq_024,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),707,0,0,0,0,0,0,,
+multifreq_024,multifreq,band_10hz,band_80hz,all,Global CCF,707,707,0,0,707,707,1,0,0
+multifreq_024,multifreq,band_10hz,band_80hz,all,Sliding CCF,707,707,10495,261385,707,314,1,14.844413,19.2278455
+multifreq_024,multifreq,band_40hz,band_80hz,all,MB-VLGC,714,714,5540,43464,714,0,1,7.75910364,7.80217595
+multifreq_024,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),714,714,2856,11424,714,0,1,4,4
+multifreq_024,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),714,0,0,0,0,0,0,,
+multifreq_024,multifreq,band_40hz,band_80hz,all,Global CCF,714,694,19432,544096,694,0,0.971988796,28,28
+multifreq_024,multifreq,band_40hz,band_80hz,all,Sliding CCF,714,714,12475,316961,714,375,1,17.4719888,21.0694796
+multifreq_025,multifreq,band_10hz,band_40hz,all,MB-VLGC,1373,1373,17746,232082,1373,10,1,12.9249818,13.0012605
+multifreq_025,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1373,1373,9611,67277,1373,0,1,7,7
+multifreq_025,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1373,0,0,0,0,0,0,,
+multifreq_025,multifreq,band_10hz,band_40hz,all,Global CCF,1373,1373,16476,197712,1373,0,1,12,12
+multifreq_025,multifreq,band_10hz,band_40hz,all,Sliding CCF,1373,1373,20468,491916,1373,605,1,14.9075018,18.9282388
+multifreq_025,multifreq,band_10hz,band_80hz,all,MB-VLGC,1373,1373,17847,234065,1373,14,1,12.9985433,13.0566863
+multifreq_025,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1373,1373,15103,166133,1373,0,1,11,11
+multifreq_025,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1373,0,0,0,0,0,0,,
+multifreq_025,multifreq,band_10hz,band_80hz,all,Global CCF,1373,1373,16476,197712,1373,0,1,12,12
+multifreq_025,multifreq,band_10hz,band_80hz,all,Sliding CCF,1373,1373,26429,793879,1373,439,1,19.2490896,24.0459472
+multifreq_025,multifreq,band_40hz,band_80hz,all,MB-VLGC,1380,1380,153,567,1380,1368,1,0.110869565,0.64099108
+multifreq_025,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1380,1380,5520,22080,1380,0,1,4,4
+multifreq_025,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1380,0,0,0,0,0,0,,
+multifreq_025,multifreq,band_40hz,band_80hz,all,Global CCF,1380,1380,0,0,1380,1380,1,0,0
+multifreq_025,multifreq,band_40hz,band_80hz,all,Sliding CCF,1380,1380,21170,495118,1380,650,1,15.3405797,18.9415195
+multifreq_026,multifreq,band_10hz,band_40hz,all,MB-VLGC,1424,1424,18458,242698,1424,16,1,12.9620787,13.0550369
+multifreq_026,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1424,1424,9968,69776,1424,0,1,7,7
+multifreq_026,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1424,1424,9968,69776,1424,0,1,7,7
+multifreq_026,multifreq,band_10hz,band_40hz,all,Global CCF,1424,1424,17088,205056,1424,0,1,12,12
+multifreq_026,multifreq,band_10hz,band_40hz,all,Sliding CCF,1424,1424,22274,546004,1424,745,1,15.6418539,19.581363
+multifreq_026,multifreq,band_10hz,band_80hz,all,MB-VLGC,1424,1424,27775,612305,1424,318,1,19.5049157,20.7361874
+multifreq_026,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1424,1424,15664,172304,1424,0,1,11,11
+multifreq_026,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1424,1424,15664,172304,1424,0,1,11,11
+multifreq_026,multifreq,band_10hz,band_80hz,all,Global CCF,1424,1424,32752,753296,1424,0,1,23,23
+multifreq_026,multifreq,band_10hz,band_80hz,all,Sliding CCF,1424,1424,22216,566136,1424,762,1,15.6011236,19.9390927
+multifreq_026,multifreq,band_40hz,band_80hz,all,MB-VLGC,1431,1431,12740,129770,1431,441,1,8.90286513,9.52285859
+multifreq_026,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1431,1424,5696,22784,1424,0,0.995108316,4,4
+multifreq_026,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1431,1424,5696,22784,1424,0,0.995108316,4,4
+multifreq_026,multifreq,band_40hz,band_80hz,all,Global CCF,1431,1424,15664,172304,1424,0,0.995108316,11,11
+multifreq_026,multifreq,band_40hz,band_80hz,all,Sliding CCF,1431,1431,19884,458704,1431,860,1,13.8951782,17.9038507
+multifreq_027,multifreq,band_10hz,band_40hz,all,MB-VLGC,1084,1084,5951,36175,1084,796,1,5.4898524,5.77683055
+multifreq_027,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1084,1084,7588,53116,1084,0,1,7,7
+multifreq_027,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1084,1084,7588,53116,1084,0,1,7,7
+multifreq_027,multifreq,band_10hz,band_40hz,all,Global CCF,1084,1067,24541,564443,1067,1067,0.984317343,23,23
+multifreq_027,multifreq,band_10hz,band_40hz,all,Sliding CCF,1084,1084,15785,331243,1084,740,1,14.5618081,17.4806957
+multifreq_027,multifreq,band_10hz,band_80hz,all,MB-VLGC,1084,1084,5355,44135,1084,796,1,4.9400369,6.38082633
+multifreq_027,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1084,1084,11924,131164,1084,0,1,11,11
+multifreq_027,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1084,1084,11924,131164,1084,0,1,11,11
+multifreq_027,multifreq,band_10hz,band_80hz,all,Global CCF,1084,1063,24449,562327,1063,1063,0.980627306,23,23
+multifreq_027,multifreq,band_10hz,band_80hz,all,Sliding CCF,1084,1084,17283,433749,1084,693,1,15.9437269,20.0034361
+multifreq_027,multifreq,band_40hz,band_80hz,all,MB-VLGC,1091,1091,4364,17456,1091,0,1,4,4
+multifreq_027,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1091,1091,4364,17456,1091,0,1,4,4
+multifreq_027,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1091,1091,4364,17456,1091,0,1,4,4
+multifreq_027,multifreq,band_40hz,band_80hz,all,Global CCF,1091,1070,0,0,1070,1070,0.980751604,0,0
+multifreq_027,multifreq,band_40hz,band_80hz,all,Sliding CCF,1091,1091,15756,442708,1091,629,1,14.4417965,20.1440277
+multifreq_028,multifreq,band_10hz,band_40hz,all,MB-VLGC,569,569,8502,127214,569,0,1,14.9420035,14.9524143
+multifreq_028,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),569,569,3983,27881,569,0,1,7,7
+multifreq_028,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),569,0,0,0,0,0,0,,
+multifreq_028,multifreq,band_10hz,band_40hz,all,Global CCF,569,546,20748,788424,546,0,0.959578207,38,38
+multifreq_028,multifreq,band_10hz,band_40hz,all,Sliding CCF,569,569,10442,276226,569,156,1,18.3514938,22.0331273
+multifreq_028,multifreq,band_10hz,band_80hz,all,MB-VLGC,569,569,6259,68849,569,0,1,11,11
+multifreq_028,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),569,569,6259,68849,569,0,1,11,11
+multifreq_028,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),569,0,0,0,0,0,0,,
+multifreq_028,multifreq,band_10hz,band_80hz,all,Global CCF,569,546,13104,314496,546,0,0.959578207,24,24
+multifreq_028,multifreq,band_10hz,band_80hz,all,Sliding CCF,569,569,10729,295381,569,208,1,18.8558875,22.7842714
+multifreq_028,multifreq,band_40hz,band_80hz,all,MB-VLGC,576,576,2291,9131,576,575,1,3.97743056,3.98151109
+multifreq_028,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),576,576,2304,9216,576,0,1,4,4
+multifreq_028,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),576,0,0,0,0,0,0,,
+multifreq_028,multifreq,band_40hz,band_80hz,all,Global CCF,576,566,7924,110936,566,566,0.982638889,14,14
+multifreq_028,multifreq,band_40hz,band_80hz,all,Sliding CCF,576,576,6931,123139,576,349,1,12.0329861,14.6213196
+multifreq_029,multifreq,band_10hz,band_40hz,all,MB-VLGC,1558,1558,23103,363145,1558,0,1,14.8286264,15.2670915
+multifreq_029,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1558,1558,10906,76342,1558,0,1,7,7
+multifreq_029,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1558,1558,10906,76342,1558,0,1,7,7
+multifreq_029,multifreq,band_10hz,band_40hz,all,Global CCF,1558,1535,62935,2580335,1535,0,0.985237484,41,41
+multifreq_029,multifreq,band_10hz,band_40hz,all,Sliding CCF,1558,1558,23584,592858,1558,978,1,15.1373556,19.5070508
+multifreq_029,multifreq,band_10hz,band_80hz,all,MB-VLGC,1558,1558,22173,318707,1558,0,1,14.2317073,14.3025039
+multifreq_029,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1558,1558,17138,188518,1558,0,1,11,11
+multifreq_029,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1558,1558,17138,188518,1558,0,1,11,11
+multifreq_029,multifreq,band_10hz,band_80hz,all,Global CCF,1558,1535,58330,2216540,1535,0,0.985237484,38,38
+multifreq_029,multifreq,band_10hz,band_80hz,all,Sliding CCF,1558,1558,30605,894717,1558,596,1,19.6437741,23.9639894
+multifreq_029,multifreq,band_40hz,band_80hz,all,MB-VLGC,1565,1562,5534,24452,1562,1332,0.998083067,3.54289373,3.95655019
+multifreq_029,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1565,1559,6236,24944,1559,0,0.996166134,4,4
+multifreq_029,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1565,1559,6236,24944,1559,0,0.996166134,4,4
+multifreq_029,multifreq,band_40hz,band_80hz,all,Global CCF,1565,1562,4686,14058,1562,1562,0.998083067,3,3
+multifreq_029,multifreq,band_40hz,band_80hz,all,Sliding CCF,1565,1565,22951,491817,1565,464,1,14.6651757,17.7273818
+multifreq_030,multifreq,band_10hz,band_40hz,all,MB-VLGC,1912,1912,22854,296828,1912,0,1,11.9529289,12.4597259
+multifreq_030,multifreq,band_10hz,band_40hz,all,Broadband VLGC (notebook),1912,1912,13384,93688,1912,0,1,7,7
+multifreq_030,multifreq,band_10hz,band_40hz,all,Broadband VLGC (native R),1912,1912,13384,93688,1912,0,1,7,7
+multifreq_030,multifreq,band_10hz,band_40hz,all,Global CCF,1912,1889,71782,2727716,1889,0,0.987970711,38,38
+multifreq_030,multifreq,band_10hz,band_40hz,all,Sliding CCF,1912,1912,33458,870358,1912,855,1,17.498954,21.3356078
+multifreq_030,multifreq,band_10hz,band_80hz,all,MB-VLGC,1912,1912,21032,231352,1912,0,1,11,11
+multifreq_030,multifreq,band_10hz,band_80hz,all,Broadband VLGC (notebook),1912,1912,21032,231352,1912,0,1,11,11
+multifreq_030,multifreq,band_10hz,band_80hz,all,Broadband VLGC (native R),1912,1912,21032,231352,1912,0,1,11,11
+multifreq_030,multifreq,band_10hz,band_80hz,all,Global CCF,1912,1889,24557,319241,1889,0,0.987970711,13,13
+multifreq_030,multifreq,band_10hz,band_80hz,all,Sliding CCF,1912,1912,35834,1014048,1912,827,1,18.7416318,23.0295426
+multifreq_030,multifreq,band_40hz,band_80hz,all,MB-VLGC,1919,1919,6798,25504,1919,1569,1,3.54247004,3.64558025
+multifreq_030,multifreq,band_40hz,band_80hz,all,Broadband VLGC (notebook),1919,1919,7676,30704,1919,0,1,4,4
+multifreq_030,multifreq,band_40hz,band_80hz,all,Broadband VLGC (native R),1919,1919,7676,30704,1919,0,1,4,4
+multifreq_030,multifreq,band_40hz,band_80hz,all,Global CCF,1919,1898,47450,1186250,1898,1898,0.9890568,25,25
+multifreq_030,multifreq,band_40hz,band_80hz,all,Sliding CCF,1919,1919,35339,903791,1919,962,1,18.4153205,21.7018381
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,545,545,3822,27418,544,0,1,7.01284404,7.09283137
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),545,545,3822,27418,544,0,1,7.01284404,7.09283137
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),545,0,0,0,0,0,0,,
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,all,Global CCF,545,523,6253,75795,522,5,0.959633028,11.9560229,12.0384184
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,545,545,7726,174952,544,219,1,14.1761468,17.9168313
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,24,24,175,1889,23,0,1,7.29166667,8.87177171
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),24,24,175,1889,23,0,1,7.29166667,8.87177171
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),24,0,0,0,0,0,0,,
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,24,24,265,3939,23,5,1,11.0416667,12.811128
+multifreq_variable_001,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,24,24,283,4119,23,7,1,11.7916667,13.1005725
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,545,545,14063,364605,545,0,1,25.8036697,25.8650343
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),545,545,5995,66715,545,0,1,11,11.0640338
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),545,0,0,0,0,0,0,,
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,all,Global CCF,545,523,25104,1205762,523,0,0.959633028,48,48.0153338
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,545,545,13451,460925,545,90,1,24.6807339,29.0815052
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,22,22,565,15361,22,0,1,25.6818182,26.4239905
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),22,22,242,3432,22,0,1,11,12.489996
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),22,0,0,0,0,0,0,,
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,22,22,1056,51458,22,0,1,48,48.3632092
+multifreq_variable_001,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,22,22,297,5467,22,11,1,13.5,15.7638828
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,552,552,10361,196725,551,6,1,18.7699275,18.878185
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),552,552,2273,10051,551,0,1,4.11775362,4.26712237
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),552,0,0,0,0,0,0,,
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,all,Global CCF,552,528,19031,686979,527,6,0.956521739,36.0435606,36.0707165
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,552,552,10501,259149,551,152,1,19.0235507,21.6673216
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,24,24,472,10390,23,6,1,19.6666667,20.8066496
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),24,24,161,1603,23,0,1,6.70833333,8.17261688
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),24,0,0,0,0,0,0,,
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,24,24,887,33795,23,6,1,36.9583333,37.5249917
+multifreq_variable_001,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,24,24,366,6344,23,6,1,15.25,16.2583312
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,678,678,708,9472,677,635,1,1.04424779,3.7377134
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),678,678,4703,32851,677,0,1,6.93657817,6.96080472
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),678,678,4703,32851,677,0,1,6.93657817,6.96080472
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,all,Global CCF,678,678,69,511,677,673,1,0.101769912,0.868151666
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,678,678,8359,212225,677,397,1,12.3289086,17.6922645
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,15,15,96,902,14,9,1,6.4,7.75456855
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),15,15,62,364,14,0,1,4.13333333,4.92612085
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),15,15,62,364,14,0,1,4.13333333,4.92612085
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,15,15,69,511,14,10,1,4.6,5.83666571
+multifreq_variable_002,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,15,15,259,5919,14,5,1,17.2666667,19.8645413
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,678,678,5467,60795,677,368,1,8.06342183,9.46932635
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),678,678,7355,80613,677,0,1,10.8480826,10.9040465
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),678,678,7355,80613,677,0,1,10.8480826,10.9040465
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,all,Global CCF,678,678,7355,80613,677,0,1,10.8480826,10.9040465
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,678,678,12952,337438,677,318,1,19.1032448,22.309105
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,20,20,108,816,19,3,1,5.4,6.38748777
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),20,20,117,995,19,0,1,5.85,7.05336799
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),20,20,117,995,19,0,1,5.85,7.05336799
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,20,20,117,995,19,0,1,5.85,7.05336799
+multifreq_variable_002,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,20,20,579,17231,19,6,1,28.95,29.352172
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,685,678,5071,48735,677,224,0.989781022,7.47935103,8.47823867
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),685,679,2802,12306,678,0,0.991240876,4.12665685,4.25719524
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),685,679,2802,12306,678,0,0.991240876,4.12665685,4.25719524
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,all,Global CCF,685,678,7418,82500,677,12,0.989781022,10.9410029,11.03093
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,685,685,10748,236926,684,350,1,15.6905109,18.5977787
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,29,29,273,3807,28,12,1,9.4137931,11.4575679
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),29,29,202,1906,28,0,1,6.96551724,8.10704249
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),29,29,202,1906,28,0,1,6.96551724,8.10704249
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,29,29,279,3971,28,12,1,9.62068966,11.7017535
+multifreq_variable_002,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,29,29,518,14242,28,12,1,17.862069,22.160854
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1433,1433,8137,47425,1432,1017,1,5.67829728,5.7528172
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1433,1433,9993,69887,1432,0,1,6.97348221,6.98353162
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1433,0,0,0,0,0,0,,
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1433,1416,17036,205246,1415,1413,0.988136776,12.0310734,12.0394244
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1433,1433,26771,765861,1432,522,1,18.6817865,23.1180864
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,12,12,46,242,11,2,1,3.83333333,4.4907312
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),12,12,46,258,11,0,1,3.83333333,4.63680925
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),12,0,0,0,0,0,0,,
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,12,12,188,3070,11,9,1,15.6666667,15.9947908
+multifreq_variable_003,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,12,12,64,570,11,7,1,5.33333333,6.89202438
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1433,1433,13876,135566,1433,1018,1,9.68318214,9.7264038
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1433,1433,15736,172940,1433,0,1,10.9811584,10.9856215
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1433,0,0,0,0,0,0,,
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1433,1412,16971,204117,1412,1412,0.985345429,12.0191218,12.02326
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1433,1433,26442,695130,1433,424,1,18.4521982,22.0246959
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,10,10,77,637,10,4,1,7.7,7.98122798
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),10,10,83,757,10,0,1,8.3,8.70057469
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),10,0,0,0,0,0,0,,
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,10,10,147,2229,10,10,1,14.7,14.9298359
+multifreq_variable_003,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,10,10,165,2925,10,8,1,16.5,17.1026314
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1440,1440,5789,23601,1439,0,1,4.02013889,4.04840504
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1440,1440,5789,23601,1439,0,1,4.02013889,4.04840504
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1440,0,0,0,0,0,0,,
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1440,1419,73,425,1418,1415,0.985416667,0.0514446794,0.547272048
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1440,1440,18981,454919,1439,988,1,13.18125,17.7740252
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,18,18,101,849,17,0,1,5.61111111,6.86779926
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),18,18,101,849,17,0,1,5.61111111,6.86779926
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),18,0,0,0,0,0,0,,
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,18,18,73,425,17,14,1,4.05555556,4.85912658
+multifreq_variable_003,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,18,18,493,17869,17,3,1,27.3888889,31.5074947
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1124,1124,16172,236486,1123,3,1,14.3879004,14.5050611
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1124,1124,7828,54738,1123,0,1,6.96441281,6.97848753
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1124,0,0,0,0,0,0,,
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1124,1102,40722,1505180,1101,3,0.980427046,36.9528131,36.9575712
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1124,1124,16223,363829,1123,531,1,14.433274,17.9914224
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,14,14,153,1899,13,3,1,10.9285714,11.6465814
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),14,14,58,348,13,0,1,4.14285714,4.98569382
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),14,0,0,0,0,0,0,,
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,14,14,466,15708,13,3,1,33.2857143,33.4962684
+multifreq_variable_004,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,14,14,292,6978,13,6,1,20.8571429,22.3255139
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1124,1124,16598,247298,1123,10,1,14.7669039,14.8329368
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1124,1124,12246,134304,1123,0,1,10.8950178,10.9310358
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1124,0,0,0,0,0,0,,
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1124,1102,40546,1495082,1101,10,0.980427046,36.7931034,36.8333915
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1124,1124,21307,615743,1123,410,1,18.9564057,23.4054279
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,25,25,180,1828,24,10,1,7.2,8.55102333
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),25,25,157,1325,24,0,1,6.28,7.28010989
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),25,0,0,0,0,0,0,,
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,25,25,697,20669,24,10,1,27.88,28.7534346
+multifreq_variable_004,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,25,25,194,2368,24,5,1,7.76,9.73242005
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1131,1131,1034,8270,1130,1009,1,0.91423519,2.70409193
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1131,1131,4654,20384,1130,0,1,4.11494253,4.24534904
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1131,0,0,0,0,0,0,,
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1131,1131,286,3696,1130,1113,1,0.252873563,1.80773463
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1131,1131,18749,489037,1130,536,1,16.5773652,20.7940726
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,33,33,314,4182,32,15,1,9.51515152,11.2573209
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),33,33,262,2816,32,0,1,7.93939394,9.23760431
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),33,0,0,0,0,0,0,,
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,33,33,286,3696,32,15,1,8.66666667,10.5830052
+multifreq_variable_004,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,33,33,215,1945,32,26,1,6.51515152,7.67719962
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1289,1289,6321,32535,1289,1119,1,4.9038014,5.02399209
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1289,1289,9016,63098,1289,0,1,6.99456943,6.99650805
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1289,1289,9016,63098,1289,0,1,6.99456943,6.99650805
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1289,1272,16543,215185,1272,1272,0.986811482,13.0055031,13.0065598
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1289,1289,18681,420395,1289,793,1,14.4926299,18.0593582
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,8,8,42,238,8,4,1,5.25,5.45435606
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),8,8,49,329,8,0,1,6.125,6.41287767
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),8,8,49,329,8,0,1,6.125,6.41287767
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,8,8,111,1569,8,8,1,13.875,14.0044636
+multifreq_variable_005,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,8,8,210,5712,8,8,1,26.25,26.7207784
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1289,1289,11472,103686,1289,1119,1,8.89992242,8.96878476
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1289,1289,14167,155765,1289,0,1,10.9906905,10.9928039
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1289,1289,14167,155765,1289,0,1,10.9906905,10.9928039
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1289,1268,16496,214664,1268,1268,0.983708301,13.0094637,13.0112788
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1289,1289,21079,534031,1289,782,1,16.3529868,20.3543283
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,9,9,68,550,9,9,1,7.55555556,7.8173596
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),9,9,87,885,9,0,1,9.66666667,9.91631652
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),9,9,87,885,9,0,1,9.66666667,9.91631652
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,9,9,129,1893,9,9,1,14.3333333,14.5028733
+multifreq_variable_005,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,9,9,180,4368,9,9,1,20,22.0302822
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1296,1296,5181,20781,1295,0,1,3.99768519,4.00433793
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1296,1296,5181,20781,1295,0,1,3.99768519,4.00433793
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1296,1296,5181,20781,1295,0,1,3.99768519,4.00433793
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1296,1275,25,85,1274,1273,0.983796296,0.0196078431,0.25819889
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1296,1296,18479,429505,1295,814,1,14.2584877,18.2046197
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,11,11,41,221,10,0,1,3.72727273,4.48228838
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),11,11,41,221,10,0,1,3.72727273,4.48228838
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),11,11,41,221,10,0,1,3.72727273,4.48228838
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,11,11,25,85,10,9,1,2.27272727,2.77979725
+multifreq_variable_005,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,11,11,189,4109,10,4,1,17.1818182,19.327324
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1719,1719,13654,109526,1718,1574,1,7.94299011,7.98216453
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1719,1719,12005,84161,1718,0,1,6.98371146,6.99709073
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1719,1719,12005,84161,1718,0,1,6.98371146,6.99709073
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1719,1702,42620,1068160,1701,1695,0.990110529,25.0411281,25.0517678
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1719,1719,27247,674035,1718,899,1,15.8504945,19.8017369
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,21,21,204,2864,20,10,1,9.71428571,11.6782256
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),21,21,119,959,20,0,1,5.66666667,6.75771164
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),21,21,119,959,20,0,1,5.66666667,6.75771164
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,21,21,595,17535,20,14,1,28.3333333,28.8963666
+multifreq_variable_006,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,21,21,516,15672,20,14,1,24.5714286,27.3182304
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1719,1719,7842,42092,1719,1581,1,4.56195462,4.94836632
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1719,1719,18915,208277,1719,0,1,11.0034904,11.0073485
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1719,1719,18915,208277,1719,0,1,11.0034904,11.0073485
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1719,1698,42444,1061096,1698,1698,0.987783595,24.9964664,24.998186
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1719,1719,37416,1173994,1719,812,1,21.7661431,26.1333449
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,13,13,59,411,13,12,1,4.53846154,5.62275596
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),13,13,149,1851,13,0,1,11.4615385,11.9325025
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),13,13,149,1851,13,0,1,11.4615385,11.9325025
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,13,13,319,7971,13,13,1,24.5384615,24.7619435
+multifreq_variable_006,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,13,13,263,5955,13,6,1,20.2307692,21.4027317
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1726,1726,6982,29098,1725,0,1,4.04519119,4.10592653
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1726,1726,6982,29098,1725,0,1,4.04519119,4.10592653
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1726,1726,6982,29098,1725,0,1,4.04519119,4.10592653
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1726,1705,106,874,1704,1703,0.98783314,0.062170088,0.715967856
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1726,1726,25152,669240,1725,883,1,14.5724218,19.6911259
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,20,20,158,1802,19,0,1,7.9,9.49210198
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),20,20,158,1802,19,0,1,7.9,9.49210198
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),20,20,158,1802,19,0,1,7.9,9.49210198
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,20,20,106,874,19,18,1,5.3,6.61059755
+multifreq_variable_006,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,20,20,379,12799,19,5,1,18.95,25.2972331
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1066,1066,7449,52487,1065,0,1,6.98780488,7.01693208
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1066,1066,7449,52487,1065,0,1,6.98780488,7.01693208
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1066,0,0,0,0,0,0,,
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1066,1043,7288,51360,1042,0,0.978424015,6.98753595,7.017305
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1066,1066,21669,628237,1065,573,1,20.3273921,24.2763367
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,23,23,148,1380,22,0,1,6.43478261,7.74596669
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),23,23,148,1380,22,0,1,6.43478261,7.74596669
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),23,0,0,0,0,0,0,,
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,23,23,148,1380,22,0,1,6.43478261,7.74596669
+multifreq_variable_007,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,23,23,269,5055,22,21,1,11.6956522,14.8250669
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1066,1066,15875,237141,1066,0,1,14.8921201,14.9150503
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1066,1066,11741,129611,1066,0,1,11.0140713,11.026618
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1066,0,0,0,0,0,0,,
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1066,1043,39649,1507527,1043,0,0.978424015,38.0143816,38.0180988
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1066,1066,19768,531418,1066,464,1,18.5440901,22.3274707
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,16,16,246,4154,16,0,1,15.375,16.112883
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),16,16,191,2561,16,0,1,11.9375,12.6515809
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),16,0,0,0,0,0,0,,
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,16,16,623,24539,16,0,1,38.9375,39.1623225
+multifreq_variable_007,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,16,16,197,4235,16,9,1,12.3125,16.2692194
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1073,1073,8524,69068,1072,2,1,7.94408201,8.02303301
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1073,1073,4368,18638,1072,0,1,4.07082945,4.16773208
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1073,0,0,0,0,0,0,,
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1073,1050,32620,1014300,1049,2,0.978564772,31.0666667,31.0805405
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1073,1073,15965,359675,1072,611,1,14.8788444,18.3086054
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,21,21,229,3309,20,2,1,10.9047619,12.5527459
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),21,21,160,1806,20,0,1,7.61904762,9.2736185
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),21,0,0,0,0,0,0,,
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,21,21,721,25431,20,2,1,34.3333333,34.7994253
+multifreq_variable_007,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,21,21,455,10255,20,2,1,21.6666667,22.0982654
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1839,1839,27391,409863,1838,10,1,14.8945079,14.9289235
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1839,1839,12833,89801,1838,0,1,6.97824905,6.98794892
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1839,1839,12833,89801,1838,0,1,6.97824905,6.98794892
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1839,1829,45575,1137415,1828,10,0.994562262,24.917988,24.9374833
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1839,1839,30213,745175,1838,938,1,16.4290375,20.129745
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,21,21,162,1896,20,10,1,7.71428571,9.50187951
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),21,21,107,719,20,0,1,5.0952381,5.85133277
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),21,21,107,719,20,0,1,5.0952381,5.85133277
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,21,21,375,7415,20,10,1,17.8571429,18.7908286
+multifreq_variable_008,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,21,21,283,5721,20,13,1,13.4761905,16.5054104
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1839,1839,25971,372241,1838,9,1,14.1223491,14.227259
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1839,1839,20112,220840,1838,0,1,10.9363785,10.9584216
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1839,1839,20112,220840,1838,0,1,10.9363785,10.9584216
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1839,1829,45518,1135650,1828,9,0.994562262,24.8868234,24.9181273
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1839,1839,31208,861300,1838,846,1,16.9700924,21.6414502
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,24,24,167,1801,23,9,1,6.95833333,8.66265933
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),24,24,147,1225,23,0,1,6.125,7.14434508
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),24,24,147,1225,23,0,1,6.125,7.14434508
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,24,24,393,7525,23,9,1,16.375,17.7071078
+multifreq_variable_008,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,24,24,531,13783,23,14,1,22.125,23.9643833
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1846,1846,1821,10739,1845,1828,1,0.986457205,2.41193763
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1846,1846,7599,33735,1845,0,1,4.11646804,4.27488572
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1846,1846,7599,33735,1845,0,1,4.11646804,4.27488572
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1846,1846,363,4655,1845,1829,1,0.196641387,1.58797622
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1846,1846,26455,581615,1845,886,1,14.3309859,17.7501469
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,39,39,419,6177,38,22,1,10.7435897,12.585095
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),39,39,371,4823,38,0,1,9.51282051,11.1205515
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),39,39,371,4823,38,0,1,9.51282051,11.1205515
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,39,39,363,4655,38,22,1,9.30769231,10.9251533
+multifreq_variable_008,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,39,39,394,6604,38,34,1,10.1025641,13.0128142
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1101,1101,12802,159942,1101,0,1,11.6276113,12.0527903
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1101,1101,7742,54754,1101,0,1,7.03178928,7.05203187
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1101,0,0,0,0,0,0,,
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1101,1100,17635,283035,1100,0,0.999091735,16.0318182,16.0407152
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1101,1101,17211,411413,1101,675,1,15.6321526,19.3306005
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,15,15,188,2766,15,0,1,12.5333333,13.5793962
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),15,15,140,1540,15,0,1,9.33333333,10.1324561
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),15,0,0,0,0,0,0,,
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,15,15,275,5275,15,0,1,18.3333333,18.7527776
+multifreq_variable_009,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,15,15,285,6461,15,10,1,19,20.7541161
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1101,1101,12056,133096,1100,0,1,10.9500454,10.9948382
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1101,1101,12056,133096,1100,0,1,10.9500454,10.9948382
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1101,0,0,0,0,0,0,,
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1101,1080,9795,90355,1079,1075,0.980926431,9.06944444,9.14669542
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1101,1101,20246,533224,1100,802,1,18.3887375,22.0070173
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,26,26,231,3021,25,0,1,8.88461538,10.7792536
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),26,26,231,3021,25,0,1,8.88461538,10.7792536
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),26,0,0,0,0,0,0,,
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,26,26,309,4981,25,21,1,11.8846154,13.8411316
+multifreq_variable_009,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,26,26,555,12237,25,21,1,21.3461538,21.694558
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1108,1108,3465,12651,1107,1095,1,3.12725632,3.37903389
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1108,1108,4454,18118,1107,0,1,4.0198556,4.04375884
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1108,0,0,0,0,0,0,,
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1108,1087,27285,686145,1086,1075,0.981046931,25.101196,25.1242542
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1108,1108,19018,420698,1107,635,1,17.1642599,19.48567
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,21,21,160,1616,20,9,1,7.61904762,8.77225062
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),21,21,106,726,20,0,1,5.04761905,5.87974732
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),21,0,0,0,0,0,0,,
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,21,21,635,19895,20,9,1,30.2380952,30.7795541
+multifreq_variable_009,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,21,21,254,4210,20,12,1,12.0952381,14.1589615
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1599,1599,8869,50211,1599,1291,1,5.54659162,5.60370422
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1599,1599,11193,78353,1599,0,1,7,7.00008934
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1599,0,0,0,0,0,0,,
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1599,1582,18984,227810,1582,1582,0.989368355,12,12.0000527
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1599,1599,29820,819352,1599,613,1,18.6491557,22.6365912
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,4,4,24,154,4,2,1,6,6.20483682
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),4,4,28,198,4,0,1,7,7.03562364
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),4,0,0,0,0,0,0,,
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,4,4,48,578,4,4,1,12,12.0208153
+multifreq_variable_010,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,4,4,72,2138,4,2,1,18,23.119256
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1599,1599,21488,290298,1599,21,1,13.438399,13.4740387
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1599,1599,17535,192677,1599,0,1,10.9662289,10.977178
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1599,0,0,0,0,0,0,,
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1599,1599,20733,269213,1599,0,1,12.9662289,12.9754904
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1599,1599,31704,941886,1599,508,1,19.8273921,24.2702885
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,13,13,140,1672,13,0,1,10.7692308,11.3408723
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),13,13,89,771,13,0,1,6.84615385,7.70114877
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),13,0,0,0,0,0,0,,
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,13,13,115,1179,13,0,1,8.84615385,9.5232509
+multifreq_variable_010,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,13,13,268,6606,13,11,1,20.6153846,22.542268
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1606,1606,12681,100771,1605,6,1,7.89601494,7.92127359
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1606,1606,6412,25650,1605,0,1,3.99252802,3.99641807
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1606,0,0,0,0,0,0,,
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1606,1589,39671,990811,1588,6,0.989414695,24.9660164,24.9708578
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1606,1606,27617,669205,1605,839,1,17.1961395,20.4129992
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,13,13,55,349,12,6,1,4.23076923,5.18132742
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),13,13,40,162,12,0,1,3.07692308,3.53009043
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),13,0,0,0,0,0,0,,
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,13,13,271,5811,12,6,1,20.8461538,21.1423745
+multifreq_variable_010,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,13,13,392,12510,12,4,1,30.1538462,31.0210846
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,771,771,10903,158433,770,7,1,14.1413748,14.3349319
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),771,771,5354,37422,770,0,1,6.94422827,6.96684756
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),771,771,5354,37422,770,0,1,6.94422827,6.96684756
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,all,Global CCF,771,749,27614,1019084,748,7,0.971465629,36.8678238,36.8862141
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,771,771,9642,213306,770,449,1,12.5058366,16.633144
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,19,19,148,1780,18,7,1,7.78947368,9.67906042
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),19,19,90,574,18,0,1,4.73684211,5.49641031
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),19,19,90,574,18,0,1,4.73684211,5.49641031
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,19,19,604,19714,18,7,1,31.7894737,32.2114723
+multifreq_variable_011,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,19,19,111,1029,18,11,1,5.84210526,7.35920476
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,771,771,8481,93319,771,0,1,11,11.0016506
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),771,771,8481,93319,771,0,1,11,11.0016506
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),771,771,8481,93319,771,0,1,11,11.0016506
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,all,Global CCF,771,749,17227,396249,749,0,0.971465629,23,23.0008127
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,771,771,14338,396038,771,412,1,18.5966278,22.6642442
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,8,8,88,996,8,0,1,11,11.1579568
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),8,8,88,996,8,0,1,11,11.1579568
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),8,8,88,996,8,0,1,11,11.1579568
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,8,8,184,4260,8,0,1,23,23.0759615
+multifreq_variable_011,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,8,8,178,4434,8,1,1,22.25,23.5425147
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,778,778,2983,11951,778,777,1,3.83419023,3.91933445
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),778,778,3211,14269,778,0,1,4.12724936,4.28259465
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),778,778,3211,14269,778,0,1,4.12724936,4.28259465
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,all,Global CCF,778,768,10653,148785,768,768,0.98714653,13.8710938,13.9187093
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,778,778,13321,325993,778,369,1,17.122108,20.4698349
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,19,19,115,823,19,19,1,6.05263158,6.5814732
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),19,19,175,2125,19,0,1,9.21052632,10.5755428
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),19,19,175,2125,19,0,1,9.21052632,10.5755428
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,19,19,167,1981,19,19,1,8.78947368,10.2109333
+multifreq_variable_011,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,19,19,320,5758,19,16,1,16.8421053,17.4084069
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1834,1834,12795,89505,1833,0,1,6.97655398,6.98592603
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1834,1834,12795,89505,1833,0,1,6.97655398,6.98592603
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1834,1834,12795,89505,1833,0,1,6.97655398,6.98592603
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1834,1817,139,1501,1816,1807,0.990730643,0.0764997248,0.908893259
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1834,1834,30153,766539,1833,1032,1,16.4411123,20.4440748
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,20,20,97,619,19,0,1,4.85,5.56327242
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),20,20,97,619,19,0,1,4.85,5.56327242
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),20,20,97,619,19,0,1,4.85,5.56327242
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,20,20,139,1501,19,10,1,6.95,8.66314031
+multifreq_variable_012,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,20,20,546,16012,19,7,1,27.3,28.2948759
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1834,1834,27338,408020,1834,0,1,14.9062159,14.9156114
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1834,1834,20176,221964,1834,0,1,11.0010905,11.0012391
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1834,1834,20176,221964,1834,0,1,11.0010905,11.0012391
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1834,1824,45602,1140106,1824,0,0.994547437,25.0010965,25.0011623
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1834,1834,33812,895568,1834,654,1,18.436205,22.0978295
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,5,5,77,1191,5,0,1,15.4,15.4337293
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),5,5,57,655,5,0,1,11.4,11.4455231
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),5,5,57,655,5,0,1,11.4,11.4455231
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,5,5,127,3231,5,0,1,25.4,25.4204642
+multifreq_variable_012,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,5,5,63,799,5,1,1,12.6,12.6412025
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1841,1841,14683,119143,1841,0,1,7.97555676,8.04465403
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1841,1834,7471,31921,1834,0,0.996197719,4.0736096,4.17194504
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1841,1834,7471,31921,1834,0,0.996197719,4.0736096,4.17194504
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1841,1824,45735,1148247,1824,0,0.990765888,25.0740132,25.0902647
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1841,1841,33132,899020,1841,858,1,17.9967409,22.0982449
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,19,19,287,4873,19,0,1,15.1052632,16.0147958
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),19,19,211,2881,19,0,1,11.1052632,12.3138775
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),19,19,211,2881,19,0,1,11.1052632,12.3138775
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,19,19,610,20122,19,0,1,32.1052632,32.5430888
+multifreq_variable_012,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,19,19,675,25741,19,2,1,35.5263158,36.8074649
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1849,1849,14385,112845,1849,1577,1,7.77988102,7.81218834
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1849,1849,12956,90978,1849,0,1,7.00703083,7.01454874
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1849,1849,12956,90978,1849,0,1,7.00703083,7.01454874
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1849,1844,23959,311493,1844,1844,0.997295836,12.9929501,12.997017
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1849,1849,33237,839309,1849,681,1,17.9756625,21.305537
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,14,14,99,883,14,14,1,7.07142857,7.94175224
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),14,14,111,1063,14,0,1,7.92857143,8.71370021
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),14,14,111,1063,14,0,1,7.92857143,8.71370021
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,14,14,169,2223,14,14,1,12.0714286,12.6010204
+multifreq_variable_013,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,14,14,175,2523,14,5,1,12.5,13.4243914
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1849,1849,5125,60305,1849,1574,1,2.77176852,5.71094799
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1849,1849,20339,224009,1849,0,1,11,11.0068812
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1849,1849,20339,224009,1849,0,1,11,11.0068812
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1849,1849,56,280,1849,1849,1,0.0302866414,0.389144198
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1849,1849,41926,1315276,1849,693,1,22.6749594,26.6710425
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,16,16,92,872,16,10,1,5.75,7.38241153
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),16,16,176,2216,16,0,1,11,11.7686023
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),16,16,176,2216,16,0,1,11,11.7686023
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,16,16,56,280,16,16,1,3.5,4.18330013
+multifreq_variable_013,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,16,16,316,8816,16,0,1,19.75,23.4733892
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1856,1856,13488,101314,1855,3,1,7.26724138,7.38832082
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1856,1856,7423,29787,1855,0,1,3.99946121,4.00612408
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1856,1856,7423,29787,1855,0,1,3.99946121,4.00612408
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1856,1851,24050,312676,1850,3,0.997306034,12.9929768,12.9970283
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1856,1856,30177,776885,1855,900,1,16.2591595,20.4592346
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,14,14,77,537,13,3,1,5.5,6.19331437
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),14,14,55,315,13,0,1,3.92857143,4.74341649
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),14,14,55,315,13,0,1,3.92857143,4.74341649
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,14,14,169,2223,13,3,1,12.0714286,12.6010204
+multifreq_variable_013,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,14,14,119,1071,13,4,1,8.5,8.74642784
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,872,872,11620,176790,871,6,1,13.3256881,14.2387087
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),872,872,6064,42418,871,0,1,6.95412844,6.97456059
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),872,872,6064,42418,871,0,1,6.95412844,6.97456059
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,all,Global CCF,872,850,33870,1351110,849,9,0.974770642,39.8470588,39.8690504
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,872,872,14764,383112,871,407,1,16.9311927,20.9606446
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,21,21,174,2160,20,6,1,8.28571429,10.1418511
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),21,21,107,719,20,0,1,5.0952381,5.85133277
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),21,21,107,719,20,0,1,5.0952381,5.85133277
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,21,21,710,24710,20,9,1,33.8095238,34.3025752
+multifreq_variable_014,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,21,21,278,4130,20,9,1,13.2380952,14.0237893
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,872,872,12983,193645,872,0,1,14.8887615,14.9020117
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),872,872,9577,105287,872,0,1,10.9827982,10.9882652
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),872,872,9577,105287,872,0,1,10.9827982,10.9882652
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,all,Global CCF,872,850,31435,1162645,850,0,0.974770642,36.9823529,36.9840188
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,872,872,14251,393337,872,472,1,16.3428899,21.2385155
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,11,11,150,2130,11,0,1,13.6363636,13.9153284
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),11,11,106,1106,11,0,1,9.63636364,10.0272356
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),11,11,106,1106,11,0,1,9.63636364,10.0272356
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,11,11,392,14054,11,0,1,35.6363636,35.7440396
+multifreq_variable_014,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,11,11,27,105,11,11,1,2.45454545,3.0895719
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,879,876,4120,25392,875,536,0.996587031,4.70319635,5.38389277
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),879,872,3609,16459,871,0,0.992036405,4.13876147,4.3445368
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),879,872,3609,16459,871,0,0.992036405,4.13876147,4.3445368
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,all,Global CCF,879,876,2695,8781,875,873,0.996587031,3.07648402,3.16606579
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,879,879,14041,334959,878,565,1,15.9738339,19.5209697
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,24,24,221,2851,23,12,1,9.20833333,10.899159
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),24,24,217,2891,23,0,1,9.04166667,10.9753512
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),24,24,217,2891,23,0,1,9.04166667,10.9753512
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,24,24,139,1113,23,21,1,5.79166667,6.80991924
+multifreq_variable_014,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,24,24,361,7131,23,5,1,15.0416667,17.2373142
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,502,502,7205,106683,501,10,1,14.3525896,14.5779263
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),502,502,3481,24411,501,0,1,6.93426295,6.97334138
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),502,502,3481,24411,501,0,1,6.93426295,6.97334138
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,all,Global CCF,502,480,17617,648353,479,10,0.956175299,36.7020833,36.7523525
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,502,502,9553,304325,501,202,1,19.0298805,24.6216388
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,23,23,144,1876,22,10,1,6.26086957,9.03134638
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),23,23,128,940,22,0,1,5.56521739,6.39293088
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),23,23,128,940,22,0,1,5.56521739,6.39293088
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,23,23,708,22720,22,10,1,30.7826087,31.4297007
+multifreq_variable_015,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,23,23,538,15420,22,15,1,23.3913043,25.8927554
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,502,502,7283,107977,501,10,1,14.5079681,14.6660706
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),502,502,5411,59221,501,0,1,10.7788845,10.861405
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),502,502,5411,59221,501,0,1,10.7788845,10.861405
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,all,Global CCF,502,480,17539,644107,479,10,0.956175299,36.5395833,36.6318111
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,502,502,11984,420312,501,108,1,23.87251,28.9357029
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,27,27,211,2531,26,10,1,7.81481481,9.68198021
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),27,27,186,1746,26,0,1,6.88888889,8.04155872
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),27,27,186,1746,26,0,1,6.88888889,8.04155872
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,27,27,778,23950,26,10,1,28.8148148,29.783167
+multifreq_variable_015,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,27,27,524,13926,26,10,1,19.4074074,22.7107415
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,509,509,634,7244,508,464,1,1.24557957,3.77250939
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),509,503,2240,12520,502,0,0.988212181,4.45328032,4.98905362
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),509,503,2240,12520,502,0,0.988212181,4.45328032,4.98905362
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,all,Global CCF,509,509,384,5096,508,491,1,0.754420432,3.16414093
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,509,509,5873,156725,508,365,1,11.5383104,17.5472979
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,40,40,461,6391,39,13,1,11.525,12.6402136
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),40,40,388,5112,39,0,1,9.7,11.3048662
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),40,40,388,5112,39,0,1,9.7,11.3048662
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,40,40,384,5096,39,22,1,9.6,11.2871608
+multifreq_variable_015,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,40,40,632,11446,39,35,1,15.8,16.9159688
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,960,960,7648,61862,959,873,1,7.96666667,8.02742694
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),960,960,6699,47117,959,0,1,6.978125,7.00572682
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),960,0,0,0,0,0,0,,
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,all,Global CCF,960,940,26383,741447,939,933,0.979166667,28.0670213,28.08511
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,960,960,14641,332657,959,757,1,15.2510417,18.6149861
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,22,22,224,3030,21,15,1,10.1818182,11.7357263
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),22,22,133,1155,21,0,1,6.04545455,7.24568837
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),22,0,0,0,0,0,0,,
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,22,22,679,21735,21,15,1,30.8636364,31.4317442
+multifreq_variable_016,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,22,22,236,3062,21,10,1,10.7272727,11.7975344
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,960,960,1296,18524,960,879,1,1.35,4.39270228
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),960,960,10552,116328,960,0,1,10.9916667,11.0079517
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),960,0,0,0,0,0,0,,
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,all,Global CCF,960,960,64,344,960,960,1,0.0666666667,0.5986095
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,960,960,10000,192902,960,564,1,10.4166667,14.175316
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,17,17,79,569,17,16,1,4.64705882,5.7853771
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),17,17,179,2225,17,0,1,10.5294118,11.4403826
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),17,0,0,0,0,0,0,,
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,17,17,64,344,17,17,1,3.76470588,4.49836572
+multifreq_variable_016,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,17,17,118,1352,17,15,1,6.94117647,8.91792643
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,967,967,7766,63466,966,4,1,8.03102378,8.10134872
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),967,967,3943,16935,966,0,1,4.07755946,4.18484487
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),967,0,0,0,0,0,0,,
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,all,Global CCF,967,947,26571,746551,946,4,0.979317477,28.0580781,28.0772618
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,967,967,14983,354575,966,367,1,15.4943123,19.1487672
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,23,23,239,3375,22,4,1,10.3913043,12.1135928
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),23,23,167,1831,22,0,1,7.26086957,8.92237052
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),23,0,0,0,0,0,0,,
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,23,23,699,22135,22,4,1,30.3913043,31.0224323
+multifreq_variable_016,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,23,23,127,1023,22,18,1,5.52173913,6.66920242
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,983,983,14530,216278,983,0,1,14.7812818,14.8330142
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),983,983,6906,48662,983,0,1,7.02543235,7.03587667
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),983,983,6906,48662,983,0,1,7.02543235,7.03587667
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,all,Global CCF,983,973,24350,609520,973,0,0.98982706,25.0256937,25.0286578
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,983,983,14646,403678,983,460,1,14.8992879,20.2647281
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,11,11,190,3370,11,0,1,17.2727273,17.5032465
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),11,11,102,1034,11,0,1,9.27272727,9.69535971
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),11,11,102,1034,11,0,1,9.27272727,9.69535971
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,11,11,300,8270,11,0,1,27.2727273,27.4193031
+multifreq_variable_017,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,11,11,184,3646,11,8,1,16.7272727,18.2058932
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,983,983,10838,119638,983,0,1,11.0254323,11.0320904
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),983,983,10838,119638,983,0,1,11.0254323,11.0320904
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),983,983,10838,119638,983,0,1,11.0254323,11.0320904
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,all,Global CCF,983,973,13647,191553,973,0,0.98982706,14.0256937,14.0309817
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,983,983,16400,469484,983,440,1,16.6836216,21.8541359
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,11,11,146,2026,11,0,1,13.2727273,13.5713602
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),11,11,146,2026,11,0,1,13.2727273,13.5713602
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),11,11,146,2026,11,0,1,13.2727273,13.5713602
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,11,11,179,3001,11,0,1,16.2727273,16.5172087
+multifreq_variable_017,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,11,11,107,1609,11,10,1,9.72727273,12.0943262
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,990,990,3878,15338,990,989,1,3.91717172,3.93610585
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),990,990,3960,15850,990,0,1,4,4.00126243
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),990,990,3960,15850,990,0,1,4,4.00126243
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,all,Global CCF,990,983,10813,118953,983,983,0.992929293,11,11.0004624
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,990,990,14064,297278,990,580,1,14.2060606,17.3286124
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,6,6,23,99,6,6,1,3.83333333,4.0620192
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),6,6,24,106,6,0,1,4,4.2031734
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),6,6,24,106,6,0,1,4,4.2031734
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,6,6,66,736,6,6,1,11,11.0754985
+multifreq_variable_017,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,6,6,90,2530,6,3,1,15,20.5345238
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1969,1969,12796,87780,1969,1334,1,6.49873032,6.6769009
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1969,1969,13822,97326,1969,0,1,7.01980701,7.03058688
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1969,0,0,0,0,0,0,,
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1969,1952,46809,1122779,1952,1952,0.991366176,23.9800205,23.9832058
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1969,1969,38902,1049554,1969,1052,1,19.7572372,23.0876397
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,14,14,90,892,14,9,1,6.42857143,7.98212288
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),14,14,137,1531,14,0,1,9.78571429,10.4573966
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),14,0,0,0,0,0,0,,
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,14,14,297,6491,14,14,1,21.2142857,21.5323677
+multifreq_variable_018,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,14,14,73,531,14,14,1,5.21428571,6.15861766
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1969,1969,11191,92865,1968,1334,1,5.68359573,6.86757124
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1969,1969,21619,238341,1968,0,1,10.9796851,11.0021236
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1969,0,0,0,0,0,0,,
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1969,1948,46798,1125360,1947,1945,0.989334688,24.023614,24.0353948
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1969,1969,34221,921195,1968,883,1,17.3798883,21.6298211
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,24,24,156,1876,23,13,1,6.5,8.84119147
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),24,24,224,2996,23,0,1,9.33333333,11.1728838
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),24,0,0,0,0,0,0,,
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,24,24,622,17136,23,21,1,25.9166667,26.7207784
+multifreq_variable_018,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,24,24,242,6018,23,11,1,10.0833333,15.8350876
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1976,1976,7909,31769,1975,0,1,4.00253036,4.00966696
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1976,1976,7909,31769,1975,0,1,4.00253036,4.00966696
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1976,0,0,0,0,0,0,,
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1976,1955,97,833,1954,1945,0.98937247,0.0496163683,0.652753366
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1976,1976,31555,804291,1975,1120,1,15.9691296,20.174981
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,18,18,77,441,17,0,1,4.27777778,4.94974747
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),18,18,77,441,17,0,1,4.27777778,4.94974747
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),18,0,0,0,0,0,0,,
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,18,18,97,833,17,8,1,5.38888889,6.80277721
+multifreq_variable_018,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,18,18,361,9711,17,7,1,20.0555556,23.2271393
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,680,680,5877,51615,680,0,1,8.64264706,8.7123138
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),680,680,4800,34320,680,0,1,7.05882353,7.1042655
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),680,0,0,0,0,0,0,,
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,all,Global CCF,680,670,12770,243830,670,0,0.985294118,19.0597015,19.0768282
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,680,680,12033,340889,680,351,1,17.6955882,22.389894
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,17,17,187,2473,17,0,1,11,12.0611189
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),17,17,159,1833,17,0,1,9.35294118,10.3838109
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),17,0,0,0,0,0,0,,
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,17,17,363,8097,17,0,1,21.3529412,21.8241636
+multifreq_variable_019,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,17,17,264,4236,17,11,1,15.5294118,15.7853245
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,680,680,7480,83050,680,0,1,11,11.0513507
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),680,680,7480,83050,680,0,1,11,11.0513507
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),680,0,0,0,0,0,0,,
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,all,Global CCF,680,659,110,770,659,659,0.969117647,0.166919575,1.08094266
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,680,680,12750,327818,680,267,1,18.75,21.9564408
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,22,22,242,3432,22,0,1,11,12.489996
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),22,22,242,3432,22,0,1,11,12.489996
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),22,0,0,0,0,0,0,,
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,22,22,110,770,22,22,1,5,5.91607978
+multifreq_variable_019,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,22,22,403,7643,22,11,1,18.3181818,18.6389134
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,687,687,1689,4631,686,602,1,2.45851528,2.5963248
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),687,687,2750,11112,686,0,1,4.00291121,4.02177479
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),687,0,0,0,0,0,0,,
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,all,Global CCF,687,666,12694,242386,665,659,0.969432314,19.0600601,19.0772887
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,687,687,10808,304474,686,442,1,15.7321689,21.0521637
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,17,17,70,404,16,8,1,4.11764706,4.87490573
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),17,17,70,392,16,0,1,4.11764706,4.80196038
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),17,0,0,0,0,0,0,,
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,17,17,363,8097,16,10,1,21.3529412,21.8241636
+multifreq_variable_019,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,17,17,64,404,16,10,1,3.76470588,4.87490573
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1662,1662,23835,347659,1662,0,1,14.3411552,14.4630947
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1662,1662,11646,81666,1662,0,1,7.00722022,7.00979202
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1662,1662,11646,81666,1662,0,1,7.00722022,7.00979202
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1662,1652,41312,1033160,1652,0,0.993983153,25.0072639,25.007989
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1662,1662,22974,515520,1662,932,1,13.8231047,17.6119421
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,9,9,117,1581,9,0,1,13,13.2539302
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),9,9,75,669,9,0,1,8.33333333,8.6216781
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),9,9,75,669,9,0,1,8.33333333,8.6216781
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,9,9,237,6285,9,0,1,26.3333333,26.4259973
+multifreq_variable_020,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,9,9,252,7440,9,0,1,28,28.7518115
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1662,1662,18197,200087,1661,0,1,10.9488568,10.9722053
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1662,1662,18197,200087,1661,0,1,10.9488568,10.9722053
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1662,1662,18197,200087,1661,0,1,10.9488568,10.9722053
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1662,1641,135,1295,1640,1636,0.987364621,0.0822669104,0.888342814
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1662,1662,29113,877089,1661,764,1,17.5168472,22.9723975
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,22,22,157,1647,21,0,1,7.13636364,8.6523775
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),22,22,157,1647,21,0,1,7.13636364,8.6523775
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),22,22,157,1647,21,0,1,7.13636364,8.6523775
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,22,22,135,1295,21,17,1,6.13636364,7.6722641
+multifreq_variable_020,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,22,22,105,855,21,10,1,4.77272727,6.23407061
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1669,1669,6422,26624,1668,1656,1,3.84781306,3.99400389
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1669,1662,6663,26901,1661,0,0.995805872,4.00902527,4.02317295
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1669,1662,6663,26901,1661,0,0.995805872,4.00902527,4.02317295
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1669,1648,41317,1037095,1647,1636,0.987417615,25.0709951,25.0859566
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1669,1669,29605,722021,1668,628,1,17.7381666,20.7992055
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,19,19,193,2485,18,7,1,10.1578947,11.4363226
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),19,19,91,613,18,0,1,4.78947368,5.68006672
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),19,19,91,613,18,0,1,4.78947368,5.68006672
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,19,19,592,18970,18,7,1,31.1578947,31.5978014
+multifreq_variable_020,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,19,19,178,2998,18,14,1,9.36842105,12.561428
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1182,1182,8243,57765,1181,0,1,6.97377327,6.99074806
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1182,1182,8243,57765,1181,0,1,6.97377327,6.99074806
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1182,1182,8243,57765,1181,0,1,6.97377327,6.99074806
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1182,1159,15016,195106,1158,4,0.980541455,12.9559965,12.9745886
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1182,1182,21914,533732,1181,558,1,18.5397631,21.2497039
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,18,18,95,729,17,0,1,5.27777778,6.36396103
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),18,18,95,729,17,0,1,5.27777778,6.36396103
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),18,18,95,729,17,0,1,5.27777778,6.36396103
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,18,18,183,2277,17,4,1,10.1666667,11.2472219
+multifreq_variable_021,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,18,18,252,5364,17,4,1,14,17.2626765
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1182,1179,26925,678371,1178,4,0.997461929,22.8371501,23.9870441
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1182,1182,12917,142007,1181,0,1,10.928088,10.960898
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1182,1182,12917,142007,1181,0,1,10.928088,10.960898
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1182,1156,60007,3116199,1155,4,0.978003384,51.9091696,51.9198794
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1182,1182,21508,721606,1181,570,1,18.1962775,24.7082126
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,22,22,389,8431,21,4,1,17.6818182,19.5761915
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),22,22,157,1647,21,0,1,7.13636364,8.6523775
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),22,22,157,1647,21,0,1,7.13636364,8.6523775
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,22,22,1039,49863,21,4,1,47.2272727,47.6077725
+multifreq_variable_021,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,22,22,313,10695,21,11,1,14.2272727,22.0485003
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1189,1179,18735,362121,1178,11,0.991589571,15.8905852,17.5254813
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1189,1183,4810,20242,1182,0,0.994953743,4.06593407,4.13651247
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1189,1183,4810,20242,1182,0,0.994953743,4.06593407,4.13651247
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1189,1162,45264,1764936,1161,11,0.977291842,38.9535284,38.9727828
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1189,1189,21873,578011,1188,422,1,18.3961312,22.0484023
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,28,28,466,10562,27,11,1,16.6428571,19.4220052
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),28,28,190,1762,27,0,1,6.78571429,7.93275308
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),28,28,190,1762,27,0,1,6.78571429,7.93275308
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,28,28,1038,40122,27,11,1,37.0714286,37.854043
+multifreq_variable_021,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,28,28,553,12693,27,15,1,19.75,21.2913463
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1723,1723,21760,276746,1722,5,1,12.6291352,12.6735428
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1723,1723,12042,84392,1722,0,1,6.98897272,6.99854889
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1723,1723,12042,84392,1722,0,1,6.98897272,6.99854889
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1723,1723,20655,247867,1722,1,1,11.987812,11.9940738
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1723,1723,27861,748297,1722,827,1,16.1700522,20.8398392
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,15,15,158,1892,14,1,1,10.5333333,11.2309097
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),15,15,86,700,14,0,1,5.73333333,6.83130051
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),15,15,86,700,14,0,1,5.73333333,6.83130051
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,15,15,159,1915,14,1,1,10.6,11.2989675
+multifreq_variable_022,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,15,15,81,613,14,13,1,5.4,6.39270417
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1723,1723,14980,131548,1723,1643,1,8.69413813,8.73774741
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1723,1723,18965,208807,1723,0,1,11.0069646,11.0085441
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1723,1723,18965,208807,1723,0,1,11.0069646,11.0085441
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1723,1702,22114,287386,1702,1702,0.987811956,12.9929495,12.9943041
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1723,1723,31913,904983,1723,712,1,18.5217644,22.9180452
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,9,9,86,856,9,9,1,9.55555556,9.75249256
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),9,9,111,1413,9,0,1,12.3333333,12.5299641
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),9,9,111,1413,9,0,1,12.3333333,12.5299641
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,9,9,105,1269,9,9,1,11.6666667,11.8743421
+multifreq_variable_022,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,9,9,117,2397,9,9,1,13,16.3197222
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1730,1730,6872,27402,1730,1730,1,3.97225434,3.97986261
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1730,1730,6953,28153,1730,0,1,4.01907514,4.03403153
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1730,1730,6953,28153,1730,0,1,4.01907514,4.03403153
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1730,1709,42692,1066684,1709,1709,0.987861272,24.9806905,24.9831306
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1730,1730,24301,516433,1730,985,1,14.0468208,17.2776209
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,12,12,34,130,12,12,1,2.83333333,3.29140294
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),12,12,81,665,12,0,1,6.75,7.44423714
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),12,12,81,665,12,0,1,6.75,7.44423714
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,12,12,267,6059,12,12,1,22.25,22.4703508
+multifreq_variable_022,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,12,12,63,473,12,12,1,5.25,6.2782694
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1221,1221,12545,136149,1221,0,1,10.2743653,10.5596469
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1221,1221,8601,60971,1221,0,1,7.04422604,7.06649127
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1221,1221,8601,60971,1221,0,1,7.04422604,7.06649127
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1221,1210,27884,642960,1210,0,0.990990991,23.0446281,23.0515054
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1221,1221,18401,414391,1221,676,1,15.0704341,18.4224474
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,13,13,190,3104,13,0,1,14.6153846,15.4521594
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),13,13,145,1779,13,0,1,11.1538462,11.6981261
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),13,13,145,1779,13,0,1,11.1538462,11.6981261
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,13,13,353,9747,13,0,1,27.1538462,27.3819143
+multifreq_variable_023,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,13,13,112,1914,13,10,1,8.61538462,12.1338687
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1221,1221,17914,265442,1220,4,1,14.6715807,14.7443961
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1221,1221,13386,147936,1220,0,1,10.963145,11.0072569
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1221,1221,13386,147936,1220,0,1,10.963145,11.0072569
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1221,1210,31395,816205,1209,4,0.990990991,25.946281,25.9720925
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1221,1221,19817,472889,1220,696,1,16.2301392,19.6798495
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,27,27,325,5463,26,4,1,12.037037,14.2243922
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),27,27,252,3462,26,0,1,9.33333333,11.3235252
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),27,27,252,3462,26,0,1,9.33333333,11.3235252
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,27,27,637,16497,26,4,1,23.5925926,24.7184142
+multifreq_variable_023,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,27,27,717,22059,26,8,1,26.5555556,28.5832119
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1228,1228,5529,32795,1227,760,1,4.502443,5.16778735
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1228,1228,4925,19937,1227,0,1,4.01058632,4.02931037
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1228,1228,4925,19937,1227,0,1,4.01058632,4.02931037
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1228,1228,3721,11579,1227,1216,1,3.03013029,3.07069261
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1228,1228,15495,338141,1227,720,1,12.6180782,16.5939483
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,18,18,94,662,17,6,1,5.22222222,6.06446847
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),18,18,85,577,17,0,1,4.72222222,5.66176258
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),18,18,85,577,17,0,1,4.72222222,5.66176258
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,18,18,91,689,17,6,1,5.05555556,6.18690373
+multifreq_variable_023,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,18,18,213,2925,17,11,1,11.8333333,12.7475488
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,707,707,3127,26331,707,597,1,4.42291372,6.10272738
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),707,707,4954,34798,707,0,1,7.00707214,7.01564225
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),707,0,0,0,0,0,0,,
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,all,Global CCF,707,707,25,85,707,707,1,0.0353606789,0.346736656
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,707,707,12731,359167,707,389,1,18.0070721,22.5392005
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,11,11,67,789,11,9,1,6.09090909,8.46919552
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),11,11,82,694,11,0,1,7.45454545,7.9429786
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),11,0,0,0,0,0,0,,
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,11,11,25,85,11,11,1,2.27272727,2.77979725
+multifreq_variable_024,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,11,11,209,8029,11,6,1,19,27.0168298
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,707,707,1922,25312,707,599,1,2.718529,5.9834756
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),707,707,7737,85107,707,0,1,10.9434229,10.971675
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),707,0,0,0,0,0,0,,
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,all,Global CCF,707,707,70,440,707,707,1,0.099009901,0.788890328
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,707,707,10898,260988,707,299,1,15.4144272,19.213238
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,17,17,107,1251,17,15,1,6.29411765,8.57835854
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),17,17,147,1617,17,0,1,8.64705882,9.75282764
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),17,0,0,0,0,0,0,,
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,17,17,70,440,17,17,1,4.11764706,5.08747019
+multifreq_variable_024,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,17,17,484,14136,17,10,1,28.4705882,28.8362517
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,714,714,2517,16577,713,353,1,3.52521008,4.81841124
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),714,714,2853,11479,713,0,1,3.99579832,4.00961729
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),714,0,0,0,0,0,0,,
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,all,Global CCF,714,714,65,415,713,707,1,0.0910364146,0.762386052
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,714,714,13217,351707,713,410,1,18.5112045,22.1942973
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,16,16,88,654,15,4,1,5.5,6.39335593
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),16,16,61,311,15,0,1,3.8125,4.40879802
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),16,0,0,0,0,0,0,,
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,16,16,65,415,15,9,1,4.0625,5.0928872
+multifreq_variable_024,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,16,16,546,20776,15,9,1,34.125,36.0347055
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1373,1373,17764,232716,1373,10,1,12.9380918,13.0190068
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1373,1373,9631,67649,1373,0,1,7.01456664,7.01932615
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1373,0,0,0,0,0,0,,
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1373,1373,16496,198284,1373,0,1,12.0145666,12.017346
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1373,1373,20279,489937,1373,607,1,14.7698471,18.8901258
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,9,9,143,2377,9,0,1,15.8888889,16.2514957
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),9,9,83,813,9,0,1,9.22222222,9.50438495
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),9,0,0,0,0,0,0,,
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,9,9,128,1868,9,0,1,14.2222222,14.4067885
+multifreq_variable_025,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,9,9,67,1181,9,7,1,7.44444444,11.4552269
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1373,1373,12402,114314,1373,1116,1,9.03277495,9.12461275
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1373,1373,15088,166098,1373,0,1,10.989075,10.9988412
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1373,0,0,0,0,0,0,,
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1373,1366,1407,1631,1366,1366,0.994901675,1.03001464,1.09270173
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1373,1373,27070,809914,1373,399,1,19.7159505,24.2875767
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,16,16,129,1455,16,12,1,8.0625,9.53611556
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),16,16,161,1901,16,0,1,10.0625,10.9001147
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),16,0,0,0,0,0,0,,
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,16,16,57,281,16,16,1,3.5625,4.19076365
+multifreq_variable_025,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,16,16,229,3791,16,7,1,14.3125,15.3927743
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1380,1380,5484,22094,1379,1374,1,3.97391304,4.00126791
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1380,1380,5505,22005,1379,0,1,3.98913043,3.99320074
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1380,0,0,0,0,0,0,,
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1380,1373,15138,167108,1372,1368,0.994927536,11.0254916,11.0322311
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1380,1380,21702,503286,1379,609,1,15.726087,19.0971202
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,11,11,78,646,10,6,1,7.09090909,7.66337215
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),11,11,29,101,10,0,1,2.63636364,3.03015151
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),11,0,0,0,0,0,0,,
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,11,11,156,2306,10,6,1,14.1818182,14.4788247
+multifreq_variable_025,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,11,11,116,1498,10,5,1,10.5454545,11.6696966
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1424,1424,18094,236288,1423,50,1,12.7064607,12.8814822
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1424,1424,9926,69432,1423,0,1,6.97050562,6.98272346
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1424,1424,9926,69432,1423,0,1,6.97050562,6.98272346
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1424,1424,17016,203992,1423,5,1,11.9494382,11.9688266
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1424,1424,22284,552036,1423,655,1,15.6488764,19.6892288
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,17,17,98,1048,16,8,1,5.76470588,7.8515641
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),17,17,77,489,16,0,1,4.52941176,5.3632738
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),17,17,77,489,16,0,1,4.52941176,5.3632738
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,17,17,132,1384,16,5,1,7.76470588,9.02284682
+multifreq_variable_026,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,17,17,258,7384,16,5,1,15.1764706,20.8411358
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1424,1424,27627,607957,1423,320,1,19.4009831,20.662432
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1424,1424,15577,171155,1423,0,1,10.9389045,10.9632622
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1424,1424,15577,171155,1423,0,1,10.9389045,10.9632622
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1424,1424,32653,749771,1423,3,1,22.9304775,22.9461234
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1424,1424,22553,551487,1423,647,1,15.8377809,19.6794359
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,19,19,250,5056,18,5,1,13.1578947,16.3127332
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),19,19,122,1150,18,0,1,6.42105263,7.77986605
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),19,19,122,1150,18,0,1,6.42105263,7.77986605
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,19,19,338,6526,18,3,1,17.7894737,18.533043
+multifreq_variable_026,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,19,19,265,7027,18,11,1,13.9473684,19.2312793
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1431,1431,12976,137390,1430,441,1,9.06778477,9.79845821
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1431,1424,5779,24233,1423,0,0.995108316,4.05828652,4.12523408
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1431,1424,5779,24233,1423,0,0.995108316,4.05828652,4.12523408
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1431,1424,15649,173375,1423,10,0.995108316,10.9894663,11.0341337
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1431,1431,20435,474189,1430,865,1,14.2802236,18.2035429
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,28,28,373,6131,27,6,1,13.3214286,14.7974419
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),28,28,195,1897,27,0,1,6.96428571,8.23103882
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),28,28,195,1897,27,0,1,6.96428571,8.23103882
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,28,28,293,4459,27,10,1,10.4642857,12.6194295
+multifreq_variable_026,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,28,28,444,9108,27,16,1,15.8571429,18.0356789
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1084,1084,7587,88561,1083,612,1,6.99907749,9.03871338
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1084,1084,7573,53263,1083,0,1,6.98616236,7.00967965
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1084,1084,7573,53263,1083,0,1,6.98616236,7.00967965
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1084,1084,2213,4753,1083,1080,1,2.04151292,2.09396427
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1084,1084,16735,366619,1083,649,1,15.4381919,18.3904706
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,19,19,176,2686,18,3,1,9.26315789,11.8898453
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),19,19,118,1078,18,0,1,6.21052632,7.53238622
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),19,19,118,1078,18,0,1,6.21052632,7.53238622
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,19,19,83,493,18,15,1,4.36842105,5.09385595
+multifreq_variable_027,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,19,19,431,10601,18,3,1,22.6842105,23.6209096
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1084,1084,5566,46956,1084,781,1,5.13468635,6.58159123
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1084,1084,11937,131645,1084,0,1,11.0119926,11.0201509
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1084,1084,11937,131645,1084,0,1,11.0119926,11.0201509
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1084,1063,24436,561924,1063,1063,0.980627306,22.9877705,22.9917569
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1084,1084,17019,419687,1084,616,1,15.7001845,19.6765121
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,14,14,156,1888,14,7,1,11.1428571,11.6128008
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),14,14,167,2175,14,0,1,11.9285714,12.4642345
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),14,14,167,2175,14,0,1,11.9285714,12.4642345
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,14,14,309,7003,14,14,1,22.0714286,22.3654708
+multifreq_variable_027,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,14,14,177,2387,14,0,1,12.6428571,13.0575649
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1091,1091,4341,17429,1090,1088,1,3.97891842,3.99690531
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1091,1091,4406,18216,1090,0,1,4.03849679,4.08614838
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1091,1091,4406,18216,1090,0,1,4.03849679,4.08614838
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1091,1070,26710,667190,1069,1068,0.980751604,24.9626168,24.9708241
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1091,1091,16468,439490,1090,636,1,15.0944088,20.0706817
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,17,17,89,523,16,15,1,5.23529412,5.54659408
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),17,17,110,1032,16,0,1,6.47058824,7.79139797
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),17,17,110,1032,16,0,1,6.47058824,7.79139797
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,17,17,385,9065,16,15,1,22.6470588,23.0918881
+multifreq_variable_027,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,17,17,220,3488,16,15,1,12.9411765,14.3239824
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,569,569,8343,124169,569,0,1,14.6625659,14.7723796
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),569,569,4017,28833,569,0,1,7.05975395,7.11850481
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),569,569,4017,28833,569,0,1,7.05975395,7.11850481
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,all,Global CCF,569,546,20782,791484,546,0,0.959578207,38.0622711,38.0736706
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,569,569,10647,289453,569,226,1,18.711775,22.5544839
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,18,18,280,5066,18,0,1,15.5555556,16.776306
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),18,18,160,1834,18,0,1,8.88888889,10.0940026
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),18,18,160,1834,18,0,1,8.88888889,10.0940026
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,18,18,718,29052,18,0,1,39.8888889,40.1746189
+multifreq_variable_028,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,18,18,636,24772,18,8,1,35.3333333,37.0974692
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,569,569,6269,69739,569,0,1,11.0175747,11.0708693
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),569,569,6269,69739,569,0,1,11.0175747,11.0708693
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),569,569,6269,69739,569,0,1,11.0175747,11.0708693
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,all,Global CCF,569,546,13114,315646,546,0,0.959578207,24.018315,24.0438397
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,569,569,10391,261135,569,273,1,18.2618629,21.4228087
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,21,21,241,3431,21,0,1,11.4761905,12.7820559
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),21,21,241,3431,21,0,1,11.4761905,12.7820559
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),21,21,241,3431,21,0,1,11.4761905,12.7820559
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,21,21,514,13246,21,0,1,24.4761905,25.1149737
+multifreq_variable_028,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,21,21,453,13641,21,9,1,21.5714286,25.4866912
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,576,576,2274,9404,575,569,1,3.94791667,4.04059264
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),576,570,2286,9304,569,0,0.989583333,4.01052632,4.04014938
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),576,570,2286,9304,569,0,0.989583333,4.01052632,4.04014938
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,all,Global CCF,576,566,7948,111984,565,560,0.982638889,14.0424028,14.0659728
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,576,576,7462,142414,575,373,1,12.9548611,15.7240748
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,17,17,108,888,16,11,1,6.35294118,7.22739885
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),17,17,74,456,16,0,1,4.35294118,5.17914369
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),17,17,74,456,16,0,1,4.35294118,5.17914369
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,17,17,262,4380,16,11,1,15.4117647,16.0513881
+multifreq_variable_028,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,17,17,251,5681,16,8,1,14.7647059,18.2804943
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1558,1558,23131,364027,1558,0,1,14.8465982,15.2856205
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1558,1558,10936,77102,1558,0,1,7.01925546,7.03475692
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1558,1558,10936,77102,1558,0,1,7.01925546,7.03475692
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1558,1535,62965,2583135,1535,0,0.985237484,41.019544,41.0222391
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1558,1558,23763,593751,1558,992,1,15.2522465,19.5217367
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,16,16,233,4161,16,0,1,14.5625,16.1264534
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),16,16,142,1544,16,0,1,8.875,9.82344135
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),16,16,142,1544,16,0,1,8.875,9.82344135
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,16,16,686,29696,16,0,1,42.875,43.0813185
+multifreq_variable_029,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,16,16,294,7156,16,10,1,18.375,21.148286
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1558,1558,22083,316881,1558,0,1,14.1739409,14.2614726
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1558,1558,17138,189088,1558,0,1,11,11.0166172
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1558,1558,17138,189088,1558,0,1,11,11.0166172
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1558,1535,58330,2217110,1535,0,0.985237484,38,38.0048857
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1558,1558,29977,873803,1558,607,1,19.2406932,23.6822542
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,20,20,285,4699,20,0,1,14.25,15.3280788
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),20,20,220,2990,20,0,1,11,12.2270193
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),20,20,220,2990,20,0,1,11,12.2270193
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,20,20,760,29450,20,0,1,38,38.3731677
+multifreq_variable_029,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,20,20,220,2990,20,0,1,11,12.2270193
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1565,1562,5502,24612,1561,1335,0.998083067,3.52240717,3.96947379
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1565,1559,6236,25044,1558,0,0.996166134,4,4.00800994
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1565,1559,6236,25044,1558,0,0.996166134,4,4.00800994
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1565,1562,4722,14578,1561,1556,0.998083067,3.02304738,3.05498061
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1565,1565,23014,499116,1564,484,1,14.7054313,17.8584423
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,16,16,90,692,15,3,1,5.625,6.57647322
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),16,16,64,356,15,0,1,4,4.71699057
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),16,16,64,356,15,0,1,4,4.71699057
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,16,16,84,664,15,10,1,5.25,6.44204936
+multifreq_variable_029,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,16,16,94,764,15,11,1,5.875,6.91013748
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,all,MB-VLGC,1912,1912,22797,296217,1911,8,1,11.9231172,12.4468956
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (notebook),1912,1912,13391,94403,1911,0,1,7.00366109,7.02666023
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,all,Broadband VLGC (native R),1912,1912,13391,94403,1911,0,1,7.00366109,7.02666023
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,all,Global CCF,1912,1889,71717,2724401,1888,8,0.987970711,37.9655903,37.9769022
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,all,Sliding CCF,1912,1912,32657,848421,1911,837,1,17.0800209,21.0650144
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,held_either,MB-VLGC,27,27,282,3844,26,8,1,10.4444444,11.9319056
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (notebook),27,27,196,2038,26,0,1,7.25925926,8.68800791
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,held_either,Broadband VLGC (native R),27,27,196,2038,26,0,1,7.25925926,8.68800791
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,held_either,Global CCF,27,27,961,35673,26,8,1,35.5925926,36.3486206
+multifreq_variable_030,multifreq_variable,band_10hz,band_40hz,held_either,Sliding CCF,27,27,279,3465,26,18,1,10.3333333,11.3284303
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,all,MB-VLGC,1912,1912,20969,231237,1911,0,1,10.9670502,10.9972657
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (notebook),1912,1912,20969,231237,1911,0,1,10.9670502,10.9972657
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,all,Broadband VLGC (native R),1912,1912,20969,231237,1911,0,1,10.9670502,10.9972657
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,all,Global CCF,1912,1889,24464,318586,1888,8,0.987970711,12.9507676,12.9866568
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,all,Sliding CCF,1912,1912,34841,966571,1911,823,1,18.2222803,22.4839669
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,held_either,MB-VLGC,31,31,278,3636,30,0,1,8.96774194,10.8300657
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (notebook),31,31,278,3636,30,0,1,8.96774194,10.8300657
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,held_either,Broadband VLGC (native R),31,31,278,3636,30,0,1,8.96774194,10.8300657
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,held_either,Global CCF,31,31,310,4584,30,8,1,10,12.1602207
+multifreq_variable_030,multifreq_variable,band_10hz,band_80hz,held_either,Sliding CCF,31,31,337,5247,30,7,1,10.8709677,13.0099218
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,all,MB-VLGC,1919,1919,6966,28696,1918,1554,1,3.63001563,3.8669913
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (notebook),1919,1919,7846,33854,1918,0,1,4.08858781,4.20017618
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,all,Broadband VLGC (native R),1919,1919,7846,33854,1918,0,1,4.08858781,4.20017618
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,all,Global CCF,1919,1898,47520,1193460,1897,1882,0.9890568,25.0368809,25.0758596
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,all,Sliding CCF,1919,1919,34309,848557,1918,974,1,17.8785826,21.0282447
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,held_either,MB-VLGC,36,36,282,3596,35,20,1,7.83333333,9.9944429
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (notebook),36,36,314,3726,35,0,1,8.72222222,10.173495
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,held_either,Broadband VLGC (native R),36,36,314,3726,35,0,1,8.72222222,10.173495
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,held_either,Global CCF,36,36,970,29710,35,20,1,26.9444444,28.7276483
+multifreq_variable_030,multifreq_variable,band_40hz,band_80hz,held_either,Sliding CCF,36,36,742,18570,35,16,1,20.6111111,22.7119645

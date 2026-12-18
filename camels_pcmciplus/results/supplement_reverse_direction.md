@@ -1,0 +1,10 @@
+# Supplement · Lagged streamflow-to-precipitation detection
+
+| Representation | PCMCI+ native | PCMCI+ Holm | GG adjusted | VLGC native |
+| --- | ---: | ---: | ---: | ---: |
+| Broadband | 13/30 | 10/30 | 17/30 | 27/30 |
+| High frequency (3–10 days) | 26/30 | 26/30 | 16/30 | 30/30 |
+| Low frequency (30–240 days) | 0/30 | 0/30 | 15/30 | 30/30 |
+| Integrated MB-VLGC | — | — | — | 30/30 |
+
+Counts are detections per successful fit or available archived decision, out of 30 selected basins per row. Broadband is primary. PCMCI+ uses at least one directed edge at a positive lag. Holm counts retain native edges at adjusted p ≤ 0.01 within each basin and representation. The GG band flags come from the archived broadband VAR spectrum. The integrated row carries forward the archived MB-VLGC decision.

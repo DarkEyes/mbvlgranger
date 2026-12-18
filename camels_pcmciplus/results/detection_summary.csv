@@ -1,0 +1,7 @@
+direction,representation,selected,pcmci_successful,pcmci_detected,pcmci_holm_detected,pcmci_native_edges,pcmci_holm_edges,gg_successful,gg_detected,gg_pointwise,vlgc_successful,vlgc_detected,median_shortest_lag_days,median_strongest_lag_days
+P_to_Q,broadband,30,30,25,19,56,34,30,26,30,30,28,1.0,1.0
+P_to_Q,high,30,30,27,26,46,44,30,25,29,30,30,1.0,1.0
+P_to_Q,low,30,30,1,1,1,1,30,23,30,30,30,11.0,11.0
+Q_to_P,broadband,30,30,13,10,15,12,30,17,25,30,27,1.0,1.0
+Q_to_P,high,30,30,26,26,57,56,30,16,24,30,30,1.0,3.0
+Q_to_P,low,30,30,0,0,0,0,30,15,20,30,30,,

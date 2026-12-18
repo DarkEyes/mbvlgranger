@@ -1,0 +1,13 @@
+direction,representation,comparator,selected,paired,unavailable,both_positive,pcmci_only,comparator_only,both_negative,agree,discordant
+P_to_Q,broadband,GG,30,30,0,23,2,3,2,25,5
+P_to_Q,broadband,VLGC,30,30,0,25,0,3,2,27,3
+P_to_Q,high,GG,30,30,0,24,3,1,2,26,4
+P_to_Q,high,VLGC,30,30,0,27,0,3,0,27,3
+P_to_Q,low,GG,30,30,0,1,0,22,7,8,22
+P_to_Q,low,VLGC,30,30,0,1,0,29,0,1,29
+Q_to_P,broadband,GG,30,30,0,12,1,5,12,24,6
+Q_to_P,broadband,VLGC,30,30,0,13,0,14,3,16,14
+Q_to_P,high,GG,30,30,0,13,13,3,1,14,16
+Q_to_P,high,VLGC,30,30,0,26,0,4,0,26,4
+Q_to_P,low,GG,30,30,0,0,0,15,15,15,15
+Q_to_P,low,VLGC,30,30,0,0,0,30,0,0,30

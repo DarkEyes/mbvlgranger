@@ -1,0 +1,1081 @@
+cohort,regime,band,model,proportion,scope,support,method,stage,n_eligible,n_valid,sum_abs_error,sum_squared_error,n_datasets,coverage,mae_samples,rmse_samples
+frozen,basic,unfiltered,all,,all,available,Broadband VLGC (native R),effective,34533,34533,1630411,540051389,30,1,47.2131295,125.054807
+frozen,basic,unfiltered,all,,all,available,Broadband VLGC (native R),selected,34533,34533,1630411,540051389,30,1,47.2131295,125.054807
+frozen,basic,unfiltered,all,,all,available,Broadband VLGC (notebook),effective,34533,34533,7675,79441,30,1,0.22225118,1.51671924
+frozen,basic,unfiltered,all,,all,available,Broadband VLGC (notebook),raw,34533,34533,13591,211365,30,1,0.393565575,2.47399822
+frozen,basic,unfiltered,all,,all,available,Broadband VLGC (notebook),selected,34533,34533,7675,79441,30,1,0.22225118,1.51671924
+frozen,basic,unfiltered,all,,all,available,Global CCF,estimate,34533,34533,0,0,30,1,0,0
+frozen,basic,unfiltered,all,,all,available,MB-VLGC,effective,34533,34533,7675,79441,30,1,0.22225118,1.51671924
+frozen,basic,unfiltered,all,,all,available,MB-VLGC,raw,34533,34533,13591,211365,30,1,0.393565575,2.47399822
+frozen,basic,unfiltered,all,,all,available,MB-VLGC,selected,34533,34533,7675,79441,30,1,0.22225118,1.51671924
+frozen,basic,unfiltered,all,,all,available,Sliding CCF,estimate,34533,34533,0,0,30,1,0,0
+frozen,basic,unfiltered,all,,all,common,Broadband VLGC (native R),effective,34533,34533,1630411,540051389,30,1,47.2131295,125.054807
+frozen,basic,unfiltered,all,,all,common,Broadband VLGC (notebook),effective,34533,34533,7675,79441,30,1,0.22225118,1.51671924
+frozen,basic,unfiltered,all,,all,common,Global CCF,estimate,34533,34533,0,0,30,1,0,0
+frozen,basic,unfiltered,all,,all,common,MB-VLGC,effective,34533,34533,7675,79441,30,1,0.22225118,1.51671924
+frozen,basic,unfiltered,all,,all,common,Sliding CCF,estimate,34533,34533,0,0,30,1,0,0
+frozen,broadband,other,all,,all,available,Broadband VLGC (native R),effective,34679,33405,2878031,1.09868843e+09,30,0.96326307,86.1556953,181.355837
+frozen,broadband,other,all,,all,available,Broadband VLGC (native R),selected,34679,33405,2878031,1.09868843e+09,30,0.96326307,86.1556953,181.355837
+frozen,broadband,other,all,,all,available,Broadband VLGC (notebook),effective,34679,34679,33901,177059,30,1,0.977565674,2.25956959
+frozen,broadband,other,all,,all,available,Broadband VLGC (notebook),raw,34679,33405,41839,288979,30,0.96326307,1.25247717,2.94121928
+frozen,broadband,other,all,,all,available,Broadband VLGC (notebook),selected,34679,34659,58841,1028799,30,0.999423282,1.69771199,5.44825282
+frozen,broadband,other,all,,all,available,Global CCF,estimate,34679,34629,83178,996824,30,0.998558205,2.40197522,5.36524141
+frozen,broadband,other,all,,all,available,MB-VLGC,effective,34679,34654,121766,825022,30,0.999279103,3.51376464,4.8792838
+frozen,broadband,other,all,,all,available,MB-VLGC,raw,34679,33651,214871,2107001,30,0.9703567,6.3852783,7.91285821
+frozen,broadband,other,all,,all,available,MB-VLGC,selected,34679,34666,135044,1181862,30,0.999625133,3.89557491,5.83890647
+frozen,broadband,other,all,,all,available,Sliding CCF,estimate,34679,34679,305758,5960872,30,1,8.81680556,13.1105713
+frozen,broadband,other,all,,all,common,Broadband VLGC (native R),effective,33362,33362,2874377,1.09705746e+09,30,1,86.1572148,181.337928
+frozen,broadband,other,all,,all,common,Broadband VLGC (notebook),effective,33362,33362,24834,113784,30,1,0.744379833,1.84677744
+frozen,broadband,other,all,,all,common,Global CCF,estimate,33362,33362,74309,934741,30,1,2.22735448,5.29321588
+frozen,broadband,other,all,,all,common,MB-VLGC,effective,33362,33362,113861,772437,30,1,3.41289491,4.81177704
+frozen,broadband,other,all,,all,common,Sliding CCF,estimate,33362,33362,285987,5560461,30,1,8.57223788,12.9100927
+frozen,broadband,signal,all,,all,available,Broadband VLGC (native R),effective,34679,33405,2878031,1.09868843e+09,30,0.96326307,86.1556953,181.355837
+frozen,broadband,signal,all,,all,available,Broadband VLGC (native R),selected,34679,33405,2878031,1.09868843e+09,30,0.96326307,86.1556953,181.355837
+frozen,broadband,signal,all,,all,available,Broadband VLGC (notebook),effective,34679,34679,33901,177059,30,1,0.977565674,2.25956959
+frozen,broadband,signal,all,,all,available,Broadband VLGC (notebook),raw,34679,33405,41839,288979,30,0.96326307,1.25247717,2.94121928
+frozen,broadband,signal,all,,all,available,Broadband VLGC (notebook),selected,34679,34659,58841,1028799,30,0.999423282,1.69771199,5.44825282
+frozen,broadband,signal,all,,all,available,Global CCF,estimate,34679,34679,6370,31850,30,1,0.183684651,0.958344016
+frozen,broadband,signal,all,,all,available,MB-VLGC,effective,34679,34679,30639,149245,30,1,0.883502985,2.07451516
+frozen,broadband,signal,all,,all,available,MB-VLGC,raw,34679,34679,47075,330925,30,1,1.35744975,3.08909672
+frozen,broadband,signal,all,,all,available,MB-VLGC,selected,34679,34679,30639,149245,30,1,0.883502985,2.07451516
+frozen,broadband,signal,all,,all,available,Sliding CCF,estimate,34679,34679,22181,465689,30,1,0.639608985,3.66449984
+frozen,broadband,signal,all,,all,common,Broadband VLGC (native R),effective,33405,33405,2878031,1.09868843e+09,30,1,86.1556953,181.355837
+frozen,broadband,signal,all,,all,common,Broadband VLGC (notebook),effective,33405,33405,24983,114633,30,1,0.747882054,1.85246107
+frozen,broadband,signal,all,,all,common,Global CCF,estimate,33405,33405,0,0,30,1,0,0
+frozen,broadband,signal,all,,all,common,MB-VLGC,effective,33405,33405,23334,106344,30,1,0.698518186,1.78422967
+frozen,broadband,signal,all,,all,common,Sliding CCF,estimate,33405,33405,2740,51464,30,1,0.0820236492,1.24121219
+frozen,multifreq,band_10hz,all,,all,available,Broadband VLGC (native R),effective,37228,22268,1646816,442158100,30,0.598151929,73.954374,140.912067
+frozen,multifreq,band_10hz,all,,all,available,Broadband VLGC (native R),selected,37228,22268,1646816,442158100,30,0.598151929,73.954374,140.912067
+frozen,multifreq,band_10hz,all,,all,available,Broadband VLGC (notebook),effective,37228,37228,386350,5283222,30,1,10.3779413,11.9128199
+frozen,multifreq,band_10hz,all,,all,available,Broadband VLGC (notebook),raw,37228,27032,496516,10357422,30,0.726120125,18.3677123,19.5743228
+frozen,multifreq,band_10hz,all,,all,available,Broadband VLGC (notebook),selected,37228,37094,576836,15181790,30,0.996400559,15.5506551,20.2306416
+frozen,multifreq,band_10hz,all,,all,available,Global CCF,estimate,37228,36915,745205,22686209,30,0.99159235,20.1870513,24.7901713
+frozen,multifreq,band_10hz,all,,all,available,MB-VLGC,effective,37228,37228,439399,6358935,30,1,11.8029172,13.0694509
+frozen,multifreq,band_10hz,all,,all,available,MB-VLGC,raw,37228,16374,306126,6487114,30,0.439830235,18.6958593,19.9043671
+frozen,multifreq,band_10hz,all,,all,available,MB-VLGC,selected,37228,36915,777162,23239962,30,0.99159235,21.0527428,25.0909018
+frozen,multifreq,band_10hz,all,,all,available,Sliding CCF,estimate,37228,37228,667107,18857575,30,1,17.9194961,22.5065055
+frozen,multifreq,band_10hz,all,,all,common,Broadband VLGC (native R),effective,22092,22092,1624769,433679171,30,1,73.5455821,140.109236
+frozen,multifreq,band_10hz,all,,all,common,Broadband VLGC (notebook),effective,22092,22092,240360,3452452,30,1,10.8799565,12.5010447
+frozen,multifreq,band_10hz,all,,all,common,Global CCF,estimate,22092,22092,449287,13708833,30,1,20.3370903,24.9105161
+frozen,multifreq,band_10hz,all,,all,common,MB-VLGC,effective,22092,22092,256312,3702168,30,1,11.6020279,12.945253
+frozen,multifreq,band_10hz,all,,all,common,Sliding CCF,estimate,22092,22092,379030,10736338,30,1,17.1568894,22.0450237
+frozen,multifreq,band_40hz,all,,all,available,Broadband VLGC (native R),effective,37438,22342,1665566,462699404,30,0.596773332,74.5486528,143.909163
+frozen,multifreq,band_40hz,all,,all,available,Broadband VLGC (native R),selected,37438,22387,1665801,462700749,30,0.597975319,74.4093,143.764663
+frozen,multifreq,band_40hz,all,,all,available,Broadband VLGC (notebook),effective,37438,37393,297567,2665873,30,0.998798013,7.95782633,8.44354016
+frozen,multifreq,band_40hz,all,,all,available,Broadband VLGC (notebook),raw,37438,27193,319868,4770440,30,0.726347561,11.7628802,13.2449602
+frozen,multifreq,band_40hz,all,,all,available,Broadband VLGC (notebook),selected,37438,37304,490289,9929175,30,0.996420749,13.1430678,16.3146921
+frozen,multifreq,band_40hz,all,,all,available,Global CCF,estimate,37438,37211,402265,9822625,30,0.993936642,10.8103787,16.2471845
+frozen,multifreq,band_40hz,all,,all,available,MB-VLGC,effective,37438,37429,159617,1207299,30,0.999759603,4.26452751,5.67941113
+frozen,multifreq,band_40hz,all,,all,available,MB-VLGC,raw,37438,21193,58566,511688,30,0.56608259,2.76345963,4.91367465
+frozen,multifreq,band_40hz,all,,all,available,MB-VLGC,selected,37438,37217,419339,9952843,30,0.994096907,11.2674047,16.3532055
+frozen,multifreq,band_40hz,all,,all,available,Sliding CCF,estimate,37438,37438,499541,11603153,30,1,13.343154,17.6048241
+frozen,multifreq,band_40hz,all,,all,common,Broadband VLGC (native R),effective,22269,22269,1656023,459265317,30,1,74.3644977,143.608937
+frozen,multifreq,band_40hz,all,,all,common,Broadband VLGC (notebook),effective,22269,22269,161066,1180256,30,1,7.23274507,7.28010681
+frozen,multifreq,band_40hz,all,,all,common,Global CCF,estimate,22269,22269,135165,2848875,30,1,6.06964839,11.3106181
+frozen,multifreq,band_40hz,all,,all,common,MB-VLGC,effective,22269,22269,69857,506373,30,1,3.1369617,4.76853432
+frozen,multifreq,band_40hz,all,,all,common,Sliding CCF,estimate,22269,22269,291873,6768577,30,1,13.1066954,17.4340517
+frozen,multifreq,band_80hz,all,,all,available,Broadband VLGC (native R),effective,37558,22382,1679746,475414010,30,0.595931626,75.0489679,145.74261
+frozen,multifreq,band_80hz,all,,all,available,Broadband VLGC (native R),selected,37558,22455,1679890,475414352,30,0.597875286,74.8114006,145.505569
+frozen,multifreq,band_80hz,all,,all,available,Broadband VLGC (notebook),effective,37558,37485,256028,2800312,30,0.99805634,6.83014539,8.64319782
+frozen,multifreq,band_80hz,all,,all,available,Broadband VLGC (notebook),raw,37558,27285,226686,2748238,30,0.726476383,8.30808136,10.0361049
+frozen,multifreq,band_80hz,all,,all,available,Broadband VLGC (notebook),selected,37558,37424,449743,8536641,30,0.996432185,12.0175021,15.1031803
+frozen,multifreq,band_80hz,all,,all,available,Global CCF,estimate,37558,37274,415943,9450705,30,0.992438362,11.1590653,15.9231543
+frozen,multifreq,band_80hz,all,,all,available,MB-VLGC,effective,37558,37536,105930,656192,30,0.999414239,2.82209079,4.18110882
+frozen,multifreq,band_80hz,all,,all,available,MB-VLGC,raw,37558,21365,51572,489952,30,0.568853507,2.41385443,4.78878478
+frozen,multifreq,band_80hz,all,,all,available,MB-VLGC,selected,37558,37321,411600,9297360,30,0.99368976,11.0286434,15.7834954
+frozen,multifreq,band_80hz,all,,all,available,Sliding CCF,estimate,37558,37558,483844,9204086,30,1,12.8825816,15.6544965
+frozen,multifreq,band_80hz,all,,all,common,Broadband VLGC (native R),effective,22234,22234,1660167,467039735,30,1,74.667941,144.933278
+frozen,multifreq,band_80hz,all,,all,common,Broadband VLGC (notebook),effective,22234,22234,117868,844438,30,1,5.30125034,6.16275757
+frozen,multifreq,band_80hz,all,,all,common,Global CCF,estimate,22234,22234,294243,6579915,30,1,13.233921,17.2028872
+frozen,multifreq,band_80hz,all,,all,common,MB-VLGC,effective,22234,22234,77679,503903,30,1,3.49370334,4.76063266
+frozen,multifreq,band_80hz,all,,all,common,Sliding CCF,estimate,22234,22234,295020,5560008,30,1,13.2688675,15.8135329
+frozen,multifreq_variable,band_10hz,all,,all,available,Broadband VLGC (native R),effective,37228,24671,1941070,552905760,30,0.662700118,78.6782052,149.703578
+frozen,multifreq_variable,band_10hz,all,,all,available,Broadband VLGC (native R),selected,37228,24671,1941070,552905760,30,0.662700118,78.6782052,149.703578
+frozen,multifreq_variable,band_10hz,all,,all,available,Broadband VLGC (notebook),effective,37228,37228,383110,5270458,30,1,10.2909101,11.8984208
+frozen,multifreq_variable,band_10hz,all,,all,available,Broadband VLGC (notebook),raw,37228,25599,471410,10071046,30,0.687627592,18.4151725,19.834707
+frozen,multifreq_variable,band_10hz,all,,all,available,Broadband VLGC (notebook),selected,37228,37093,575013,15218859,30,0.996373697,15.5019276,20.2555979
+frozen,multifreq_variable,band_10hz,all,,all,available,Global CCF,estimate,37228,36941,708310,20816868,30,0.992290749,19.1740884,23.7385053
+frozen,multifreq_variable,band_10hz,all,,all,available,MB-VLGC,effective,37228,37228,438464,6329518,30,1,11.7778017,13.0391856
+frozen,multifreq_variable,band_10hz,all,,all,available,MB-VLGC,raw,37228,17807,323465,6686725,30,0.478322768,18.1650475,19.3781071
+frozen,multifreq_variable,band_10hz,all,,all,available,MB-VLGC,selected,37228,36941,741493,21401373,30,0.992290749,20.0723586,24.0694682
+frozen,multifreq_variable,band_10hz,all,,all,available,Sliding CCF,estimate,37228,37228,668008,18879848,30,1,17.9436983,22.519793
+frozen,multifreq_variable,band_10hz,all,,all,common,Broadband VLGC (native R),effective,24462,24462,1917244,543565494,30,1,78.3764206,149.066467
+frozen,multifreq_variable,band_10hz,all,,all,common,Broadband VLGC (notebook),effective,24462,24462,243307,3470073,30,1,9.94632491,11.9103171
+frozen,multifreq_variable,band_10hz,all,,all,common,Global CCF,estimate,24462,24462,516035,15660011,30,1,21.0953724,25.3017203
+frozen,multifreq_variable,band_10hz,all,,all,common,MB-VLGC,effective,24462,24462,292606,4253376,30,1,11.9616548,13.1862379
+frozen,multifreq_variable,band_10hz,all,,all,common,Sliding CCF,estimate,24462,24462,421404,11861538,30,1,17.2268825,22.0203654
+frozen,multifreq_variable,band_10hz,all,,held,available,Broadband VLGC (native R),effective,200,121,8194,1174240,30,0.605,67.7190083,98.5112319
+frozen,multifreq_variable,band_10hz,all,,held,available,Broadband VLGC (native R),selected,200,121,8194,1174240,30,0.605,67.7190083,98.5112319
+frozen,multifreq_variable,band_10hz,all,,held,available,Broadband VLGC (notebook),effective,200,200,2515,41395,30,1,12.575,14.3866257
+frozen,multifreq_variable,band_10hz,all,,held,available,Broadband VLGC (notebook),raw,200,156,3265,75043,30,0.78,20.9294872,21.9327352
+frozen,multifreq_variable,band_10hz,all,,held,available,Broadband VLGC (notebook),selected,200,200,3363,91349,30,1,16.815,21.3715933
+frozen,multifreq_variable,band_10hz,all,,held,available,Global CCF,estimate,200,200,5029,174255,30,1,25.145,29.5173678
+frozen,multifreq_variable,band_10hz,all,,held,available,MB-VLGC,effective,200,200,3120,57268,30,1,15.6,16.9215839
+frozen,multifreq_variable,band_10hz,all,,held,available,MB-VLGC,raw,200,74,1672,40968,30,0.37,22.5945946,23.5291653
+frozen,multifreq_variable,band_10hz,all,,held,available,MB-VLGC,selected,200,200,5236,179496,30,1,26.18,29.9579706
+frozen,multifreq_variable,band_10hz,all,,held,available,Sliding CCF,estimate,200,200,3722,105146,30,1,18.61,22.9288028
+frozen,multifreq_variable,band_10hz,all,,held,common,Broadband VLGC (native R),effective,121,121,8194,1174240,30,1,67.7190083,98.5112319
+frozen,multifreq_variable,band_10hz,all,,held,common,Broadband VLGC (notebook),effective,121,121,1605,27135,30,1,13.2644628,14.9751861
+frozen,multifreq_variable,band_10hz,all,,held,common,Global CCF,estimate,121,121,3283,117263,30,1,27.1322314,31.1306232
+frozen,multifreq_variable,band_10hz,all,,held,common,MB-VLGC,effective,121,121,1917,34651,30,1,15.8429752,16.9225264
+frozen,multifreq_variable,band_10hz,all,,held,common,Sliding CCF,estimate,121,121,2526,76784,30,1,20.8760331,25.1908418
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,Broadband VLGC (native R),effective,170,102,6543,886555,30,0.6,64.1470588,93.2293714
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,Broadband VLGC (native R),selected,170,102,6543,886555,30,0.6,64.1470588,93.2293714
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,Broadband VLGC (notebook),effective,170,170,2219,37401,30,1,13.0529412,14.8325953
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,Broadband VLGC (notebook),raw,170,134,2851,66317,30,0.788235294,21.2761194,22.2464151
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,Broadband VLGC (notebook),selected,170,170,2932,80416,30,1,17.2470588,21.7493746
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,Global CCF,estimate,170,170,4410,155214,30,1,25.9411765,30.2162792
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,MB-VLGC,effective,170,170,2755,51943,30,1,16.2058824,17.4799044
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,MB-VLGC,raw,170,61,1429,36049,30,0.358823529,23.4262295,24.3098172
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,MB-VLGC,selected,170,170,4584,159874,30,1,26.9647059,30.6665175
+frozen,multifreq_variable,band_10hz,all,,nonbase,available,Sliding CCF,estimate,170,170,3252,91448,30,1,19.1294118,23.1933053
+frozen,multifreq_variable,band_10hz,all,,nonbase,common,Broadband VLGC (native R),effective,102,102,6543,886555,30,1,64.1470588,93.2293714
+frozen,multifreq_variable,band_10hz,all,,nonbase,common,Broadband VLGC (notebook),effective,102,102,1420,24506,30,1,13.9215686,15.5001581
+frozen,multifreq_variable,band_10hz,all,,nonbase,common,Global CCF,estimate,102,102,2856,103768,30,1,28,31.8956632
+frozen,multifreq_variable,band_10hz,all,,nonbase,common,MB-VLGC,effective,102,102,1669,31017,30,1,16.3627451,17.4381259
+frozen,multifreq_variable,band_10hz,all,,nonbase,common,Sliding CCF,estimate,102,102,2209,67517,30,1,21.6568627,25.728027
+frozen,multifreq_variable,band_40hz,all,,all,available,Broadband VLGC (native R),effective,37438,24746,1975906,577520530,30,0.660986164,79.8474905,152.767584
+frozen,multifreq_variable,band_40hz,all,,all,available,Broadband VLGC (native R),selected,37438,24804,1976170,577521956,30,0.662535392,79.671424,152.589057
+frozen,multifreq_variable,band_40hz,all,,all,available,Broadband VLGC (notebook),effective,37438,37380,290181,2506323,30,0.998450772,7.76300161,8.18839664
+frozen,multifreq_variable,band_40hz,all,,all,available,Broadband VLGC (notebook),raw,37438,25753,309757,4799253,30,0.687883968,12.0279967,13.6512654
+frozen,multifreq_variable,band_40hz,all,,all,available,Broadband VLGC (notebook),selected,37438,37303,484438,9817114,30,0.996394038,12.9865694,16.2225842
+frozen,multifreq_variable,band_40hz,all,,all,available,Global CCF,estimate,37438,37248,387051,9350569,30,0.994924943,10.3911888,15.8440987
+frozen,multifreq_variable,band_40hz,all,,all,available,MB-VLGC,effective,37438,37432,161511,1235417,30,0.999839735,4.31478414,5.744937
+frozen,multifreq_variable,band_40hz,all,,all,available,MB-VLGC,raw,37438,21916,69691,621189,30,0.585394519,3.17991422,5.32391646
+frozen,multifreq_variable,band_40hz,all,,all,available,MB-VLGC,selected,37438,37254,407761,9510643,30,0.995085208,10.9454287,15.9778553
+frozen,multifreq_variable,band_40hz,all,,all,available,Sliding CCF,estimate,37438,37438,493928,11452318,30,1,13.1932261,17.490023
+frozen,multifreq_variable,band_40hz,all,,all,common,Broadband VLGC (native R),effective,24673,24673,1962650,571292592,30,1,79.5464678,152.166243
+frozen,multifreq_variable,band_40hz,all,,all,common,Broadband VLGC (notebook),effective,24673,24673,178604,1332578,30,1,7.23884408,7.34912002
+frozen,multifreq_variable,band_40hz,all,,all,common,Global CCF,estimate,24673,24673,185464,4104394,30,1,7.5168808,12.8977378
+frozen,multifreq_variable,band_40hz,all,,all,common,MB-VLGC,effective,24673,24673,87980,659744,30,1,3.5658412,5.17102628
+frozen,multifreq_variable,band_40hz,all,,all,common,Sliding CCF,estimate,24673,24673,317037,7263255,30,1,12.8495521,17.157526
+frozen,multifreq_variable,band_40hz,all,,held,available,Broadband VLGC (native R),effective,290,204,15248,2985090,30,0.703448276,74.745098,120.966087
+frozen,multifreq_variable,band_40hz,all,,held,available,Broadband VLGC (native R),selected,290,204,15248,2985090,30,0.703448276,74.745098,120.966087
+frozen,multifreq_variable,band_40hz,all,,held,available,Broadband VLGC (notebook),effective,290,290,2968,40644,30,1,10.2344828,11.8385693
+frozen,multifreq_variable,band_40hz,all,,held,available,Broadband VLGC (notebook),raw,290,210,3775,84413,30,0.724137931,17.9761905,20.0491064
+frozen,multifreq_variable,band_40hz,all,,held,available,Broadband VLGC (notebook),selected,290,290,4560,125006,30,1,15.7241379,20.7618682
+frozen,multifreq_variable,band_40hz,all,,held,available,Global CCF,estimate,290,290,4492,121286,30,1,15.4896552,20.4506133
+frozen,multifreq_variable,band_40hz,all,,held,available,MB-VLGC,effective,290,290,2990,39096,30,1,10.3103448,11.6109342
+frozen,multifreq_variable,band_40hz,all,,held,available,MB-VLGC,raw,290,179,1798,23988,30,0.617241379,10.0446927,11.5763195
+frozen,multifreq_variable,band_40hz,all,,held,available,MB-VLGC,selected,290,290,4931,128259,30,1,17.0034483,21.0302737
+frozen,multifreq_variable,band_40hz,all,,held,available,Sliding CCF,estimate,290,290,5319,142477,30,1,18.3413793,22.1652882
+frozen,multifreq_variable,band_40hz,all,,held,common,Broadband VLGC (native R),effective,204,204,15248,2985090,30,1,74.745098,120.966087
+frozen,multifreq_variable,band_40hz,all,,held,common,Broadband VLGC (notebook),effective,204,204,2156,30920,30,1,10.5686275,12.3113211
+frozen,multifreq_variable,band_40hz,all,,held,common,Global CCF,estimate,204,204,2502,58008,30,1,12.2647059,16.8627679
+frozen,multifreq_variable,band_40hz,all,,held,common,MB-VLGC,effective,204,204,2040,26316,30,1,10,11.3578167
+frozen,multifreq_variable,band_40hz,all,,held,common,Sliding CCF,estimate,204,204,3738,101298,30,1,18.3235294,22.2835999
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,Broadband VLGC (native R),effective,260,185,14047,2763771,30,0.711538462,75.9297297,122.22644
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,Broadband VLGC (native R),selected,260,185,14047,2763771,30,0.711538462,75.9297297,122.22644
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,Broadband VLGC (notebook),effective,260,260,2746,38762,30,1,10.5615385,12.2100211
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,Broadband VLGC (notebook),raw,260,188,3494,79812,30,0.723076923,18.5851064,20.6041723
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,Broadband VLGC (notebook),selected,260,260,4203,118075,30,1,16.1653846,21.3104344
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,Global CCF,estimate,260,260,4205,114309,30,1,16.1730769,20.9678325
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,MB-VLGC,effective,260,260,2840,38002,30,1,10.9230769,12.0897286
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,MB-VLGC,raw,260,160,1711,23261,30,0.615384615,10.69375,12.0574147
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,MB-VLGC,selected,260,260,4597,120955,30,1,17.6807692,21.568763
+frozen,multifreq_variable,band_40hz,all,,nonbase,available,Sliding CCF,estimate,260,260,4893,132025,30,1,18.8192308,22.5341621
+frozen,multifreq_variable,band_40hz,all,,nonbase,common,Broadband VLGC (native R),effective,185,185,14047,2763771,30,1,75.9297297,122.22644
+frozen,multifreq_variable,band_40hz,all,,nonbase,common,Broadband VLGC (notebook),effective,185,185,2021,29945,30,1,10.9243243,12.7226123
+frozen,multifreq_variable,band_40hz,all,,nonbase,common,Global CCF,estimate,185,185,2380,55312,30,1,12.8648649,17.2911476
+frozen,multifreq_variable,band_40hz,all,,nonbase,common,MB-VLGC,effective,185,185,1951,25691,30,1,10.5459459,11.7843231
+frozen,multifreq_variable,band_40hz,all,,nonbase,common,Sliding CCF,estimate,185,185,3486,95172,30,1,18.8432432,22.6813413
+frozen,multifreq_variable,band_80hz,all,,all,available,Broadband VLGC (native R),effective,37558,24786,1999762,592692806,30,0.659939294,80.6811103,154.636355
+frozen,multifreq_variable,band_80hz,all,,all,available,Broadband VLGC (native R),selected,37558,24880,1999948,592693256,30,0.66244209,80.3837621,154.344019
+frozen,multifreq_variable,band_80hz,all,,all,available,Broadband VLGC (notebook),effective,37558,37464,247546,2544500,30,0.997497204,6.60756993,8.24127024
+frozen,multifreq_variable,band_80hz,all,,all,available,Broadband VLGC (notebook),raw,37558,25841,227560,2890818,30,0.688029182,8.80616075,10.5768347
+frozen,multifreq_variable,band_80hz,all,,all,available,Broadband VLGC (notebook),selected,37558,37423,442784,8315710,30,0.996405559,11.8318681,14.9066608
+frozen,multifreq_variable,band_80hz,all,,all,available,Global CCF,estimate,37558,37267,453639,10193883,30,0.992251984,12.1726729,16.5389375
+frozen,multifreq_variable,band_80hz,all,,all,available,MB-VLGC,effective,37558,37533,115499,712039,30,0.999334363,3.07726534,4.35557254
+frozen,multifreq_variable,band_80hz,all,,all,available,MB-VLGC,raw,37558,19136,50235,489159,30,0.509505298,2.62515677,5.05591126
+frozen,multifreq_variable,band_80hz,all,,all,available,MB-VLGC,selected,37558,37314,448537,10041283,30,0.993503381,12.0206089,16.4043377
+frozen,multifreq_variable,band_80hz,all,,all,available,Sliding CCF,estimate,37558,37558,484071,9222671,30,1,12.8886256,15.6702935
+frozen,multifreq_variable,band_80hz,all,,all,common,Broadband VLGC (native R),effective,24628,24628,1980265,584449129,30,1,80.407057,154.048965
+frozen,multifreq_variable,band_80hz,all,,all,common,Broadband VLGC (notebook),effective,24628,24628,145435,1163581,30,1,5.90527042,6.87359181
+frozen,multifreq_variable,band_80hz,all,,all,common,Global CCF,estimate,24628,24628,302834,6716280,30,1,12.2963294,16.5139066
+frozen,multifreq_variable,band_80hz,all,,all,common,MB-VLGC,effective,24628,24628,81101,527299,30,1,3.29304044,4.62715344
+frozen,multifreq_variable,band_80hz,all,,all,common,Sliding CCF,estimate,24628,24628,321773,6029697,30,1,13.0653321,15.6470753
+frozen,multifreq_variable,band_80hz,all,,held,available,Broadband VLGC (native R),effective,337,208,20720,4906714,30,0.617210682,99.6153846,153.59027
+frozen,multifreq_variable,band_80hz,all,,held,available,Broadband VLGC (native R),selected,337,208,20720,4906714,30,0.617210682,99.6153846,153.59027
+frozen,multifreq_variable,band_80hz,all,,held,available,Broadband VLGC (notebook),effective,337,337,2756,32738,30,1,8.17804154,9.85623663
+frozen,multifreq_variable,band_80hz,all,,held,available,Broadband VLGC (notebook),raw,337,255,3640,71340,30,0.756676558,14.2745098,16.7261683
+frozen,multifreq_variable,band_80hz,all,,held,available,Broadband VLGC (notebook),selected,337,337,4205,97241,30,1,12.4777448,16.986729
+frozen,multifreq_variable,band_80hz,all,,held,available,Global CCF,estimate,337,337,5099,127221,30,1,15.1305638,19.4296265
+frozen,multifreq_variable,band_80hz,all,,held,available,MB-VLGC,effective,337,337,2852,33288,30,1,8.46290801,9.93868442
+frozen,multifreq_variable,band_80hz,all,,held,available,MB-VLGC,raw,337,205,1803,23559,30,0.608308605,8.79512195,10.7201656
+frozen,multifreq_variable,band_80hz,all,,held,available,MB-VLGC,selected,337,337,5302,130572,30,1,15.7329377,19.6838514
+frozen,multifreq_variable,band_80hz,all,,held,available,Sliding CCF,estimate,337,337,5677,131313,30,1,16.8456973,19.7396256
+frozen,multifreq_variable,band_80hz,all,,held,common,Broadband VLGC (native R),effective,208,208,20720,4906714,30,1,99.6153846,153.59027
+frozen,multifreq_variable,band_80hz,all,,held,common,Broadband VLGC (notebook),effective,208,208,1747,20753,30,1,8.39903846,9.98869553
+frozen,multifreq_variable,band_80hz,all,,held,common,Global CCF,estimate,208,208,2981,72345,30,1,14.3317308,18.6497319
+frozen,multifreq_variable,band_80hz,all,,held,common,MB-VLGC,effective,208,208,1793,21523,30,1,8.62019231,10.1723135
+frozen,multifreq_variable,band_80hz,all,,held,common,Sliding CCF,estimate,208,208,3094,66264,30,1,14.875,17.8487233
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,Broadband VLGC (native R),effective,307,189,18717,4431239,30,0.615635179,99.031746,153.119917
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,Broadband VLGC (native R),selected,307,189,18717,4431239,30,0.615635179,99.031746,153.119917
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,Broadband VLGC (notebook),effective,307,307,2551,30367,30,1,8.30944625,9.9456176
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,Broadband VLGC (notebook),raw,307,233,3468,69146,30,0.758957655,14.8841202,17.226838
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,Broadband VLGC (notebook),selected,307,307,3865,90901,30,1,12.5895765,17.2073956
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,Global CCF,estimate,307,307,4752,119778,30,1,15.4788274,19.7523759
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,MB-VLGC,effective,307,307,2751,32683,30,1,8.96091205,10.3179108
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,MB-VLGC,raw,307,189,1744,23136,30,0.615635179,9.22751323,11.0640272
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,MB-VLGC,selected,307,307,4957,123307,30,1,16.1465798,20.0412441
+frozen,multifreq_variable,band_80hz,all,,nonbase,available,Sliding CCF,estimate,307,307,5217,122437,30,1,16.9934853,19.9704179
+frozen,multifreq_variable,band_80hz,all,,nonbase,common,Broadband VLGC (native R),effective,189,189,18717,4431239,30,1,99.031746,153.119917
+frozen,multifreq_variable,band_80hz,all,,nonbase,common,Broadband VLGC (notebook),effective,189,189,1649,20093,30,1,8.72486772,10.3107793
+frozen,multifreq_variable,band_80hz,all,,nonbase,common,Global CCF,estimate,189,189,2756,67644,30,1,14.5820106,18.918371
+frozen,multifreq_variable,band_80hz,all,,nonbase,common,MB-VLGC,effective,189,189,1726,21128,30,1,9.13227513,10.5730015
+frozen,multifreq_variable,band_80hz,all,,nonbase,common,Sliding CCF,estimate,189,189,2809,60531,30,1,14.8624339,17.8960845
+frozen,variable,unfiltered,ar1,,all,available,Broadband VLGC (native R),effective,18737,18737,1089918,277238180,15,1,58.1692907,121.640022
+frozen,variable,unfiltered,ar1,,all,available,Broadband VLGC (native R),selected,18737,18737,1089918,277238180,15,1,58.1692907,121.640022
+frozen,variable,unfiltered,ar1,,all,available,Broadband VLGC (notebook),effective,18737,18737,1596215,575698621,15,1,85.1905321,175.286135
+frozen,variable,unfiltered,ar1,,all,available,Broadband VLGC (notebook),raw,18737,18737,1802899,672716325,15,1,96.2213268,189.481125
+frozen,variable,unfiltered,ar1,,all,available,Broadband VLGC (notebook),selected,18737,18737,1596215,575698621,15,1,85.1905321,175.286135
+frozen,variable,unfiltered,ar1,,all,available,Global CCF,estimate,18737,18737,1520905,537566211,15,1,81.171212,169.381492
+frozen,variable,unfiltered,ar1,,all,available,MB-VLGC,effective,18737,18737,1596215,575698621,15,1,85.1905321,175.286135
+frozen,variable,unfiltered,ar1,,all,available,MB-VLGC,raw,18737,18737,1802899,672716325,15,1,96.2213268,189.481125
+frozen,variable,unfiltered,ar1,,all,available,MB-VLGC,selected,18737,18737,1596215,575698621,15,1,85.1905321,175.286135
+frozen,variable,unfiltered,ar1,,all,available,Sliding CCF,estimate,18737,14374,375371,157118817,15,0.767145221,26.1145819,104.550299
+frozen,variable,unfiltered,ar1,,all,common,Broadband VLGC (native R),effective,14374,14374,269520,76699574,15,1,18.7505218,73.0478866
+frozen,variable,unfiltered,ar1,,all,common,Broadband VLGC (notebook),effective,14374,14374,354824,143336306,15,1,24.6851259,99.8594762
+frozen,variable,unfiltered,ar1,,all,common,Global CCF,estimate,14374,14374,340300,140386850,15,1,23.6746904,98.8267229
+frozen,variable,unfiltered,ar1,,all,common,MB-VLGC,effective,14374,14374,354824,143336306,15,1,24.6851259,99.8594762
+frozen,variable,unfiltered,ar1,,all,common,Sliding CCF,estimate,14374,14374,375371,157118817,15,1,26.1145819,104.550299
+frozen,variable,unfiltered,ar1,,held,available,Broadband VLGC (native R),effective,5863,5863,1044160,264917670,15,1,178.093126,212.56684
+frozen,variable,unfiltered,ar1,,held,available,Broadband VLGC (native R),selected,5863,5863,1044160,264917670,15,1,178.093126,212.56684
+frozen,variable,unfiltered,ar1,,held,available,Broadband VLGC (notebook),effective,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,held,available,Broadband VLGC (notebook),raw,5863,5863,1779450,671440572,15,1,303.505032,338.41051
+frozen,variable,unfiltered,ar1,,held,available,Broadband VLGC (notebook),selected,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,held,available,Global CCF,estimate,5863,5863,1520905,537566211,15,1,259.4073,302.800114
+frozen,variable,unfiltered,ar1,,held,available,MB-VLGC,effective,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,held,available,MB-VLGC,raw,5863,5863,1779450,671440572,15,1,303.505032,338.41051
+frozen,variable,unfiltered,ar1,,held,available,MB-VLGC,selected,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,held,available,Sliding CCF,estimate,5863,1500,375371,157118817,15,0.255841719,250.247333,323.644679
+frozen,variable,unfiltered,ar1,,held,common,Broadband VLGC (native R),effective,1500,1500,223762,64379064,15,1,149.174667,207.169921
+frozen,variable,unfiltered,ar1,,held,common,Broadband VLGC (notebook),effective,1500,1500,353759,143307251,15,1,235.839333,309.09249
+frozen,variable,unfiltered,ar1,,held,common,Global CCF,estimate,1500,1500,340300,140386850,15,1,226.866667,305.926843
+frozen,variable,unfiltered,ar1,,held,common,MB-VLGC,effective,1500,1500,353759,143307251,15,1,235.839333,309.09249
+frozen,variable,unfiltered,ar1,,held,common,Sliding CCF,estimate,1500,1500,375371,157118817,15,1,250.247333,323.644679
+frozen,variable,unfiltered,ar1,,nonbase,available,Broadband VLGC (native R),effective,5863,5863,1044160,264917670,15,1,178.093126,212.56684
+frozen,variable,unfiltered,ar1,,nonbase,available,Broadband VLGC (native R),selected,5863,5863,1044160,264917670,15,1,178.093126,212.56684
+frozen,variable,unfiltered,ar1,,nonbase,available,Broadband VLGC (notebook),effective,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,nonbase,available,Broadband VLGC (notebook),raw,5863,5863,1779450,671440572,15,1,303.505032,338.41051
+frozen,variable,unfiltered,ar1,,nonbase,available,Broadband VLGC (notebook),selected,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,nonbase,available,Global CCF,estimate,5863,5863,1520905,537566211,15,1,259.4073,302.800114
+frozen,variable,unfiltered,ar1,,nonbase,available,MB-VLGC,effective,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,nonbase,available,MB-VLGC,raw,5863,5863,1779450,671440572,15,1,303.505032,338.41051
+frozen,variable,unfiltered,ar1,,nonbase,available,MB-VLGC,selected,5863,5863,1595150,575669566,15,1,272.070612,313.347827
+frozen,variable,unfiltered,ar1,,nonbase,available,Sliding CCF,estimate,5863,1500,375371,157118817,15,0.255841719,250.247333,323.644679
+frozen,variable,unfiltered,ar1,,nonbase,common,Broadband VLGC (native R),effective,1500,1500,223762,64379064,15,1,149.174667,207.169921
+frozen,variable,unfiltered,ar1,,nonbase,common,Broadband VLGC (notebook),effective,1500,1500,353759,143307251,15,1,235.839333,309.09249
+frozen,variable,unfiltered,ar1,,nonbase,common,Global CCF,estimate,1500,1500,340300,140386850,15,1,226.866667,305.926843
+frozen,variable,unfiltered,ar1,,nonbase,common,MB-VLGC,effective,1500,1500,353759,143307251,15,1,235.839333,309.09249
+frozen,variable,unfiltered,ar1,,nonbase,common,Sliding CCF,estimate,1500,1500,375371,157118817,15,1,250.247333,323.644679
+frozen,variable,unfiltered,gaussian,,all,available,Broadband VLGC (native R),effective,20358,20358,1267689,336421065,15,1,62.2698202,128.550579
+frozen,variable,unfiltered,gaussian,,all,available,Broadband VLGC (native R),selected,20358,20358,1267689,336421065,15,1,62.2698202,128.550579
+frozen,variable,unfiltered,gaussian,,all,available,Broadband VLGC (notebook),effective,20358,20358,1868971,708639905,15,1,91.8052363,186.571476
+frozen,variable,unfiltered,gaussian,,all,available,Broadband VLGC (notebook),raw,20358,20358,2097917,818447111,15,1,103.051233,200.506176
+frozen,variable,unfiltered,gaussian,,all,available,Broadband VLGC (notebook),selected,20358,20358,1868971,708639905,15,1,91.8052363,186.571476
+frozen,variable,unfiltered,gaussian,,all,available,Global CCF,estimate,20358,20358,1782221,665418055,15,1,87.5440122,180.792219
+frozen,variable,unfiltered,gaussian,,all,available,MB-VLGC,effective,20358,20358,1868971,708639905,15,1,91.8052363,186.571476
+frozen,variable,unfiltered,gaussian,,all,available,MB-VLGC,raw,20358,20358,2097917,818447111,15,1,103.051233,200.506176
+frozen,variable,unfiltered,gaussian,,all,available,MB-VLGC,selected,20358,20358,1868971,708639905,15,1,91.8052363,186.571476
+frozen,variable,unfiltered,gaussian,,all,available,Sliding CCF,estimate,20358,15491,397860,177820000,15,0.760929364,25.6833,107.139737
+frozen,variable,unfiltered,gaussian,,all,common,Broadband VLGC (native R),effective,15491,15491,297668,92041912,15,1,19.2155445,77.0820203
+frozen,variable,unfiltered,gaussian,,all,common,Broadband VLGC (notebook),effective,15491,15491,385682,168259046,15,1,24.8971661,104.21962
+frozen,variable,unfiltered,gaussian,,all,common,Global CCF,estimate,15491,15491,369700,165563450,15,1,23.8654703,103.381423
+frozen,variable,unfiltered,gaussian,,all,common,MB-VLGC,effective,15491,15491,385682,168259046,15,1,24.8971661,104.21962
+frozen,variable,unfiltered,gaussian,,all,common,Sliding CCF,estimate,15491,15491,397860,177820000,15,1,25.6833,107.139737
+frozen,variable,unfiltered,gaussian,,held,available,Broadband VLGC (native R),effective,6367,6367,1215756,321498562,15,1,190.946443,224.709841
+frozen,variable,unfiltered,gaussian,,held,available,Broadband VLGC (native R),selected,6367,6367,1215756,321498562,15,1,190.946443,224.709841
+frozen,variable,unfiltered,gaussian,,held,available,Broadband VLGC (notebook),effective,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,held,available,Broadband VLGC (notebook),raw,6367,6367,2072606,817133400,15,1,325.523166,358.244108
+frozen,variable,unfiltered,gaussian,,held,available,Broadband VLGC (notebook),selected,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,held,available,Global CCF,estimate,6367,6367,1782221,665418055,15,1,279.915345,323.280765
+frozen,variable,unfiltered,gaussian,,held,available,MB-VLGC,effective,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,held,available,MB-VLGC,raw,6367,6367,2072606,817133400,15,1,325.523166,358.244108
+frozen,variable,unfiltered,gaussian,,held,available,MB-VLGC,selected,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,held,available,Sliding CCF,estimate,6367,1500,390470,176297412,15,0.23558976,260.313333,342.828832
+frozen,variable,unfiltered,gaussian,,held,common,Broadband VLGC (native R),effective,1500,1500,245735,77119409,15,1,163.823333,226.744216
+frozen,variable,unfiltered,gaussian,,held,common,Broadband VLGC (notebook),effective,1500,1500,384344,168219778,15,1,256.229333,334.882843
+frozen,variable,unfiltered,gaussian,,held,common,Global CCF,estimate,1500,1500,369700,165563450,15,1,246.466667,332.228285
+frozen,variable,unfiltered,gaussian,,held,common,MB-VLGC,effective,1500,1500,384344,168219778,15,1,256.229333,334.882843
+frozen,variable,unfiltered,gaussian,,held,common,Sliding CCF,estimate,1500,1500,390470,176297412,15,1,260.313333,342.828832
+frozen,variable,unfiltered,gaussian,,nonbase,available,Broadband VLGC (native R),effective,6367,6367,1215756,321498562,15,1,190.946443,224.709841
+frozen,variable,unfiltered,gaussian,,nonbase,available,Broadband VLGC (native R),selected,6367,6367,1215756,321498562,15,1,190.946443,224.709841
+frozen,variable,unfiltered,gaussian,,nonbase,available,Broadband VLGC (notebook),effective,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,nonbase,available,Broadband VLGC (notebook),raw,6367,6367,2072606,817133400,15,1,325.523166,358.244108
+frozen,variable,unfiltered,gaussian,,nonbase,available,Broadband VLGC (notebook),selected,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,nonbase,available,Global CCF,estimate,6367,6367,1782221,665418055,15,1,279.915345,323.280765
+frozen,variable,unfiltered,gaussian,,nonbase,available,MB-VLGC,effective,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,nonbase,available,MB-VLGC,raw,6367,6367,2072606,817133400,15,1,325.523166,358.244108
+frozen,variable,unfiltered,gaussian,,nonbase,available,MB-VLGC,selected,6367,6367,1867633,708600637,15,1,293.33014,333.605609
+frozen,variable,unfiltered,gaussian,,nonbase,available,Sliding CCF,estimate,6367,1500,390470,176297412,15,0.23558976,260.313333,342.828832
+frozen,variable,unfiltered,gaussian,,nonbase,common,Broadband VLGC (native R),effective,1500,1500,245735,77119409,15,1,163.823333,226.744216
+frozen,variable,unfiltered,gaussian,,nonbase,common,Broadband VLGC (notebook),effective,1500,1500,384344,168219778,15,1,256.229333,334.882843
+frozen,variable,unfiltered,gaussian,,nonbase,common,Global CCF,estimate,1500,1500,369700,165563450,15,1,246.466667,332.228285
+frozen,variable,unfiltered,gaussian,,nonbase,common,MB-VLGC,effective,1500,1500,384344,168219778,15,1,256.229333,334.882843
+frozen,variable,unfiltered,gaussian,,nonbase,common,Sliding CCF,estimate,1500,1500,390470,176297412,15,1,260.313333,342.828832
+frozen,variable,unfiltered,pooled,,all,available,Broadband VLGC (native R),effective,39095,39095,2357607,613659245,30,1,60.3045658,125.286141
+frozen,variable,unfiltered,pooled,,all,available,Broadband VLGC (native R),selected,39095,39095,2357607,613659245,30,1,60.3045658,125.286141
+frozen,variable,unfiltered,pooled,,all,available,Broadband VLGC (notebook),effective,39095,39095,3465186,1.28433853e+09,30,1,88.6350173,181.250472
+frozen,variable,unfiltered,pooled,,all,available,Broadband VLGC (notebook),raw,39095,39095,3900816,1.49116344e+09,30,1,99.7778744,195.299897
+frozen,variable,unfiltered,pooled,,all,available,Broadband VLGC (notebook),selected,39095,39095,3465186,1.28433853e+09,30,1,88.6350173,181.250472
+frozen,variable,unfiltered,pooled,,all,available,Global CCF,estimate,39095,39095,3303126,1.20298427e+09,30,1,84.4897301,175.416065
+frozen,variable,unfiltered,pooled,,all,available,MB-VLGC,effective,39095,39095,3465186,1.28433853e+09,30,1,88.6350173,181.250472
+frozen,variable,unfiltered,pooled,,all,available,MB-VLGC,raw,39095,39095,3900816,1.49116344e+09,30,1,99.7778744,195.299897
+frozen,variable,unfiltered,pooled,,all,available,MB-VLGC,selected,39095,39095,3465186,1.28433853e+09,30,1,88.6350173,181.250472
+frozen,variable,unfiltered,pooled,,all,available,Sliding CCF,estimate,39095,29865,773231,334938817,30,0.763908428,25.8908756,105.901346
+frozen,variable,unfiltered,pooled,,all,common,Broadband VLGC (native R),effective,29865,29865,567188,168741486,30,1,18.9917294,75.1674254
+frozen,variable,unfiltered,pooled,,all,common,Broadband VLGC (notebook),effective,29865,29865,740506,311595352,30,1,24.7951113,102.144321
+frozen,variable,unfiltered,pooled,,all,common,Global CCF,estimate,29865,29865,710000,305950300,30,1,23.7736481,101.214837
+frozen,variable,unfiltered,pooled,,all,common,MB-VLGC,effective,29865,29865,740506,311595352,30,1,24.7951113,102.144321
+frozen,variable,unfiltered,pooled,,all,common,Sliding CCF,estimate,29865,29865,773231,334938817,30,1,25.8908756,105.901346
+frozen,variable,unfiltered,pooled,,held,available,Broadband VLGC (native R),effective,12230,12230,2259916,586416232,30,1,184.784628,218.972594
+frozen,variable,unfiltered,pooled,,held,available,Broadband VLGC (native R),selected,12230,12230,2259916,586416232,30,1,184.784628,218.972594
+frozen,variable,unfiltered,pooled,,held,available,Broadband VLGC (notebook),effective,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,held,available,Broadband VLGC (notebook),raw,12230,12230,3852056,1.48857397e+09,30,1,314.967784,348.876713
+frozen,variable,unfiltered,pooled,,held,available,Broadband VLGC (notebook),selected,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,held,available,Global CCF,estimate,12230,12230,3303126,1.20298427e+09,30,1,270.083892,313.629384
+frozen,variable,unfiltered,pooled,,held,available,MB-VLGC,effective,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,held,available,MB-VLGC,raw,12230,12230,3852056,1.48857397e+09,30,1,314.967784,348.876713
+frozen,variable,unfiltered,pooled,,held,available,MB-VLGC,selected,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,held,available,Sliding CCF,estimate,12230,3000,765841,333416229,30,0.245298446,255.280333,333.374779
+frozen,variable,unfiltered,pooled,,held,common,Broadband VLGC (native R),effective,3000,3000,469497,141498473,30,1,156.499,217.17771
+frozen,variable,unfiltered,pooled,,held,common,Broadband VLGC (notebook),effective,3000,3000,738103,311527029,30,1,246.034333,322.24578
+frozen,variable,unfiltered,pooled,,held,common,Global CCF,estimate,3000,3000,710000,305950300,30,1,236.666667,319.348451
+frozen,variable,unfiltered,pooled,,held,common,MB-VLGC,effective,3000,3000,738103,311527029,30,1,246.034333,322.24578
+frozen,variable,unfiltered,pooled,,held,common,Sliding CCF,estimate,3000,3000,765841,333416229,30,1,255.280333,333.374779
+frozen,variable,unfiltered,pooled,,nonbase,available,Broadband VLGC (native R),effective,12230,12230,2259916,586416232,30,1,184.784628,218.972594
+frozen,variable,unfiltered,pooled,,nonbase,available,Broadband VLGC (native R),selected,12230,12230,2259916,586416232,30,1,184.784628,218.972594
+frozen,variable,unfiltered,pooled,,nonbase,available,Broadband VLGC (notebook),effective,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,nonbase,available,Broadband VLGC (notebook),raw,12230,12230,3852056,1.48857397e+09,30,1,314.967784,348.876713
+frozen,variable,unfiltered,pooled,,nonbase,available,Broadband VLGC (notebook),selected,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,nonbase,available,Global CCF,estimate,12230,12230,3303126,1.20298427e+09,30,1,270.083892,313.629384
+frozen,variable,unfiltered,pooled,,nonbase,available,MB-VLGC,effective,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,nonbase,available,MB-VLGC,raw,12230,12230,3852056,1.48857397e+09,30,1,314.967784,348.876713
+frozen,variable,unfiltered,pooled,,nonbase,available,MB-VLGC,selected,12230,12230,3462783,1.2842702e+09,30,1,283.13843,324.0522
+frozen,variable,unfiltered,pooled,,nonbase,available,Sliding CCF,estimate,12230,3000,765841,333416229,30,0.245298446,255.280333,333.374779
+frozen,variable,unfiltered,pooled,,nonbase,common,Broadband VLGC (native R),effective,3000,3000,469497,141498473,30,1,156.499,217.17771
+frozen,variable,unfiltered,pooled,,nonbase,common,Broadband VLGC (notebook),effective,3000,3000,738103,311527029,30,1,246.034333,322.24578
+frozen,variable,unfiltered,pooled,,nonbase,common,Global CCF,estimate,3000,3000,710000,305950300,30,1,236.666667,319.348451
+frozen,variable,unfiltered,pooled,,nonbase,common,MB-VLGC,effective,3000,3000,738103,311527029,30,1,246.034333,322.24578
+frozen,variable,unfiltered,pooled,,nonbase,common,Sliding CCF,estimate,3000,3000,765841,333416229,30,1,255.280333,333.374779
+proportion,proportion,unfiltered,ar1,0,all,available,Broadband VLGC (native R),effective,2925,2925,515,3353,15,1,0.176068376,1.07066558
+proportion,proportion,unfiltered,ar1,0,all,available,Broadband VLGC (native R),selected,2925,2925,515,3353,15,1,0.176068376,1.07066558
+proportion,proportion,unfiltered,ar1,0,all,available,Broadband VLGC (notebook),effective,2925,2925,29,63,15,1,0.00991452991,0.146759877
+proportion,proportion,unfiltered,ar1,0,all,available,Broadband VLGC (notebook),raw,2925,2925,268,1100,15,1,0.0916239316,0.613244141
+proportion,proportion,unfiltered,ar1,0,all,available,Broadband VLGC (notebook),selected,2925,2925,29,63,15,1,0.00991452991,0.146759877
+proportion,proportion,unfiltered,ar1,0,all,available,Global CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,ar1,0,all,available,MB-VLGC,effective,2925,2925,29,63,15,1,0.00991452991,0.146759877
+proportion,proportion,unfiltered,ar1,0,all,available,MB-VLGC,raw,2925,2925,268,1100,15,1,0.0916239316,0.613244141
+proportion,proportion,unfiltered,ar1,0,all,available,MB-VLGC,selected,2925,2925,29,63,15,1,0.00991452991,0.146759877
+proportion,proportion,unfiltered,ar1,0,all,available,Sliding CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,ar1,0,all,common,Broadband VLGC (native R),effective,2925,2925,515,3353,15,1,0.176068376,1.07066558
+proportion,proportion,unfiltered,ar1,0,all,common,Broadband VLGC (notebook),effective,2925,2925,29,63,15,1,0.00991452991,0.146759877
+proportion,proportion,unfiltered,ar1,0,all,common,Global CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,ar1,0,all,common,MB-VLGC,effective,2925,2925,29,63,15,1,0.00991452991,0.146759877
+proportion,proportion,unfiltered,ar1,0,all,common,Sliding CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,ar1,0.19,all,available,Broadband VLGC (native R),effective,2895,2895,5981,92007,15,1,2.06597582,5.63749476
+proportion,proportion,unfiltered,ar1,0.19,all,available,Broadband VLGC (native R),selected,2895,2895,5981,92007,15,1,2.06597582,5.63749476
+proportion,proportion,unfiltered,ar1,0.19,all,available,Broadband VLGC (notebook),effective,2895,2895,6477,94161,15,1,2.2373057,5.70310342
+proportion,proportion,unfiltered,ar1,0.19,all,available,Broadband VLGC (notebook),raw,2895,2895,8703,130375,15,1,3.00621762,6.71077807
+proportion,proportion,unfiltered,ar1,0.19,all,available,Broadband VLGC (notebook),selected,2895,2895,6477,94161,15,1,2.2373057,5.70310342
+proportion,proportion,unfiltered,ar1,0.19,all,available,Global CCF,estimate,2895,2895,5320,69160,15,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,ar1,0.19,all,available,MB-VLGC,effective,2895,2895,6477,94161,15,1,2.2373057,5.70310342
+proportion,proportion,unfiltered,ar1,0.19,all,available,MB-VLGC,raw,2895,2895,8703,130375,15,1,3.00621762,6.71077807
+proportion,proportion,unfiltered,ar1,0.19,all,available,MB-VLGC,selected,2895,2895,6477,94161,15,1,2.2373057,5.70310342
+proportion,proportion,unfiltered,ar1,0.19,all,available,Sliding CCF,estimate,2895,2895,5356,69592,15,1,1.85008636,4.90292641
+proportion,proportion,unfiltered,ar1,0.19,all,common,Broadband VLGC (native R),effective,2895,2895,5981,92007,15,1,2.06597582,5.63749476
+proportion,proportion,unfiltered,ar1,0.19,all,common,Broadband VLGC (notebook),effective,2895,2895,6477,94161,15,1,2.2373057,5.70310342
+proportion,proportion,unfiltered,ar1,0.19,all,common,Global CCF,estimate,2895,2895,5320,69160,15,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,ar1,0.19,all,common,MB-VLGC,effective,2895,2895,6477,94161,15,1,2.2373057,5.70310342
+proportion,proportion,unfiltered,ar1,0.19,all,common,Sliding CCF,estimate,2895,2895,5356,69592,15,1,1.85008636,4.90292641
+proportion,proportion,unfiltered,ar1,0.19,held,available,Broadband VLGC (native R),effective,560,560,4570,54136,15,1,8.16071429,9.83216297
+proportion,proportion,unfiltered,ar1,0.19,held,available,Broadband VLGC (native R),selected,560,560,4570,54136,15,1,8.16071429,9.83216297
+proportion,proportion,unfiltered,ar1,0.19,held,available,Broadband VLGC (notebook),effective,560,560,6420,93952,15,1,11.4642857,12.9526611
+proportion,proportion,unfiltered,ar1,0.19,held,available,Broadband VLGC (notebook),raw,560,560,7946,125848,15,1,14.1892857,14.9909497
+proportion,proportion,unfiltered,ar1,0.19,held,available,Broadband VLGC (notebook),selected,560,560,6420,93952,15,1,11.4642857,12.9526611
+proportion,proportion,unfiltered,ar1,0.19,held,available,Global CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.19,held,available,MB-VLGC,effective,560,560,6420,93952,15,1,11.4642857,12.9526611
+proportion,proportion,unfiltered,ar1,0.19,held,available,MB-VLGC,raw,560,560,7946,125848,15,1,14.1892857,14.9909497
+proportion,proportion,unfiltered,ar1,0.19,held,available,MB-VLGC,selected,560,560,6420,93952,15,1,11.4642857,12.9526611
+proportion,proportion,unfiltered,ar1,0.19,held,available,Sliding CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.19,held,common,Broadband VLGC (native R),effective,560,560,4570,54136,15,1,8.16071429,9.83216297
+proportion,proportion,unfiltered,ar1,0.19,held,common,Broadband VLGC (notebook),effective,560,560,6420,93952,15,1,11.4642857,12.9526611
+proportion,proportion,unfiltered,ar1,0.19,held,common,Global CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.19,held,common,MB-VLGC,effective,560,560,6420,93952,15,1,11.4642857,12.9526611
+proportion,proportion,unfiltered,ar1,0.19,held,common,Sliding CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,Broadband VLGC (native R),effective,532,532,4553,53847,15,1,8.55827068,10.0606245
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,Broadband VLGC (native R),selected,532,532,4553,53847,15,1,8.55827068,10.0606245
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,Broadband VLGC (notebook),effective,532,532,6415,93927,15,1,12.0582707,13.2873817
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,Broadband VLGC (notebook),raw,532,532,7788,124460,15,1,14.6390977,15.2953381
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,Broadband VLGC (notebook),selected,532,532,6415,93927,15,1,12.0582707,13.2873817
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,Global CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,MB-VLGC,effective,532,532,6415,93927,15,1,12.0582707,13.2873817
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,MB-VLGC,raw,532,532,7788,124460,15,1,14.6390977,15.2953381
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,MB-VLGC,selected,532,532,6415,93927,15,1,12.0582707,13.2873817
+proportion,proportion,unfiltered,ar1,0.19,nonbase,available,Sliding CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.19,nonbase,common,Broadband VLGC (native R),effective,532,532,4553,53847,15,1,8.55827068,10.0606245
+proportion,proportion,unfiltered,ar1,0.19,nonbase,common,Broadband VLGC (notebook),effective,532,532,6415,93927,15,1,12.0582707,13.2873817
+proportion,proportion,unfiltered,ar1,0.19,nonbase,common,Global CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.19,nonbase,common,MB-VLGC,effective,532,532,6415,93927,15,1,12.0582707,13.2873817
+proportion,proportion,unfiltered,ar1,0.19,nonbase,common,Sliding CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.38,all,available,Broadband VLGC (native R),effective,2850,2850,14776,326204,15,1,5.1845614,10.6984833
+proportion,proportion,unfiltered,ar1,0.38,all,available,Broadband VLGC (native R),selected,2850,2850,14776,326204,15,1,5.1845614,10.6984833
+proportion,proportion,unfiltered,ar1,0.38,all,available,Broadband VLGC (notebook),effective,2850,2850,12755,187775,15,1,4.4754386,8.117017
+proportion,proportion,unfiltered,ar1,0.38,all,available,Broadband VLGC (notebook),raw,2850,2850,16706,261056,15,1,5.86175439,9.57071557
+proportion,proportion,unfiltered,ar1,0.38,all,available,Broadband VLGC (notebook),selected,2850,2850,12755,187775,15,1,4.4754386,8.117017
+proportion,proportion,unfiltered,ar1,0.38,all,available,Global CCF,estimate,2850,2850,10450,135850,15,1,3.66666667,6.90410506
+proportion,proportion,unfiltered,ar1,0.38,all,available,MB-VLGC,effective,2850,2850,12755,187775,15,1,4.4754386,8.117017
+proportion,proportion,unfiltered,ar1,0.38,all,available,MB-VLGC,raw,2850,2850,16706,261056,15,1,5.86175439,9.57071557
+proportion,proportion,unfiltered,ar1,0.38,all,available,MB-VLGC,selected,2850,2850,12755,187775,15,1,4.4754386,8.117017
+proportion,proportion,unfiltered,ar1,0.38,all,available,Sliding CCF,estimate,2850,2850,12716,235984,15,1,4.46175439,9.09952765
+proportion,proportion,unfiltered,ar1,0.38,all,common,Broadband VLGC (native R),effective,2850,2850,14776,326204,15,1,5.1845614,10.6984833
+proportion,proportion,unfiltered,ar1,0.38,all,common,Broadband VLGC (notebook),effective,2850,2850,12755,187775,15,1,4.4754386,8.117017
+proportion,proportion,unfiltered,ar1,0.38,all,common,Global CCF,estimate,2850,2850,10450,135850,15,1,3.66666667,6.90410506
+proportion,proportion,unfiltered,ar1,0.38,all,common,MB-VLGC,effective,2850,2850,12755,187775,15,1,4.4754386,8.117017
+proportion,proportion,unfiltered,ar1,0.38,all,common,Sliding CCF,estimate,2850,2850,12716,235984,15,1,4.46175439,9.09952765
+proportion,proportion,unfiltered,ar1,0.38,held,available,Broadband VLGC (native R),effective,1100,1100,13103,261595,15,1,11.9118182,15.4212074
+proportion,proportion,unfiltered,ar1,0.38,held,available,Broadband VLGC (native R),selected,1100,1100,13103,261595,15,1,11.9118182,15.4212074
+proportion,proportion,unfiltered,ar1,0.38,held,available,Broadband VLGC (notebook),effective,1100,1100,12697,187543,15,1,11.5427273,13.0573212
+proportion,proportion,unfiltered,ar1,0.38,held,available,Broadband VLGC (notebook),raw,1100,1100,15692,254328,15,1,14.2654545,15.2055014
+proportion,proportion,unfiltered,ar1,0.38,held,available,Broadband VLGC (notebook),selected,1100,1100,12697,187543,15,1,11.5427273,13.0573212
+proportion,proportion,unfiltered,ar1,0.38,held,available,Global CCF,estimate,1100,1100,10450,135850,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.38,held,available,MB-VLGC,effective,1100,1100,12697,187543,15,1,11.5427273,13.0573212
+proportion,proportion,unfiltered,ar1,0.38,held,available,MB-VLGC,raw,1100,1100,15692,254328,15,1,14.2654545,15.2055014
+proportion,proportion,unfiltered,ar1,0.38,held,available,MB-VLGC,selected,1100,1100,12697,187543,15,1,11.5427273,13.0573212
+proportion,proportion,unfiltered,ar1,0.38,held,available,Sliding CCF,estimate,1100,1100,12071,208249,15,1,10.9736364,13.7592613
+proportion,proportion,unfiltered,ar1,0.38,held,common,Broadband VLGC (native R),effective,1100,1100,13103,261595,15,1,11.9118182,15.4212074
+proportion,proportion,unfiltered,ar1,0.38,held,common,Broadband VLGC (notebook),effective,1100,1100,12697,187543,15,1,11.5427273,13.0573212
+proportion,proportion,unfiltered,ar1,0.38,held,common,Global CCF,estimate,1100,1100,10450,135850,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.38,held,common,MB-VLGC,effective,1100,1100,12697,187543,15,1,11.5427273,13.0573212
+proportion,proportion,unfiltered,ar1,0.38,held,common,Sliding CCF,estimate,1100,1100,12071,208249,15,1,10.9736364,13.7592613
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,Broadband VLGC (native R),effective,1045,1045,13060,259746,15,1,12.4976077,15.76581
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,Broadband VLGC (native R),selected,1045,1045,13060,259746,15,1,12.4976077,15.76581
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,Broadband VLGC (notebook),effective,1045,1045,12692,187518,15,1,12.1454545,13.3956359
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,Broadband VLGC (notebook),raw,1045,1045,15369,251703,15,1,14.707177,15.5197975
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,Broadband VLGC (notebook),selected,1045,1045,12692,187518,15,1,12.1454545,13.3956359
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,Global CCF,estimate,1045,1045,10450,135850,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,MB-VLGC,effective,1045,1045,12692,187518,15,1,12.1454545,13.3956359
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,MB-VLGC,raw,1045,1045,15369,251703,15,1,14.707177,15.5197975
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,MB-VLGC,selected,1045,1045,12692,187518,15,1,12.1454545,13.3956359
+proportion,proportion,unfiltered,ar1,0.38,nonbase,available,Sliding CCF,estimate,1045,1045,11946,204010,15,1,11.4315789,13.9722897
+proportion,proportion,unfiltered,ar1,0.38,nonbase,common,Broadband VLGC (native R),effective,1045,1045,13060,259746,15,1,12.4976077,15.76581
+proportion,proportion,unfiltered,ar1,0.38,nonbase,common,Broadband VLGC (notebook),effective,1045,1045,12692,187518,15,1,12.1454545,13.3956359
+proportion,proportion,unfiltered,ar1,0.38,nonbase,common,Global CCF,estimate,1045,1045,10450,135850,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.38,nonbase,common,MB-VLGC,effective,1045,1045,12692,187518,15,1,12.1454545,13.3956359
+proportion,proportion,unfiltered,ar1,0.38,nonbase,common,Sliding CCF,estimate,1045,1045,11946,204010,15,1,11.4315789,13.9722897
+proportion,proportion,unfiltered,ar1,0.57,all,available,Broadband VLGC (native R),effective,2790,2790,26865,806087,15,1,9.62903226,16.997649
+proportion,proportion,unfiltered,ar1,0.57,all,available,Broadband VLGC (native R),selected,2790,2790,26865,806087,15,1,9.62903226,16.997649
+proportion,proportion,unfiltered,ar1,0.57,all,available,Broadband VLGC (notebook),effective,2790,2790,18761,277517,15,1,6.72437276,9.97338753
+proportion,proportion,unfiltered,ar1,0.57,all,available,Broadband VLGC (notebook),raw,2790,2790,24368,392942,15,1,8.73405018,11.8675788
+proportion,proportion,unfiltered,ar1,0.57,all,available,Broadband VLGC (notebook),selected,2790,2790,18761,277517,15,1,6.72437276,9.97338753
+proportion,proportion,unfiltered,ar1,0.57,all,available,Global CCF,estimate,2790,2790,15390,200070,15,1,5.51612903,8.46815667
+proportion,proportion,unfiltered,ar1,0.57,all,available,MB-VLGC,effective,2790,2790,18761,277517,15,1,6.72437276,9.97338753
+proportion,proportion,unfiltered,ar1,0.57,all,available,MB-VLGC,raw,2790,2790,24368,392942,15,1,8.73405018,11.8675788
+proportion,proportion,unfiltered,ar1,0.57,all,available,MB-VLGC,selected,2790,2790,18761,277517,15,1,6.72437276,9.97338753
+proportion,proportion,unfiltered,ar1,0.57,all,available,Sliding CCF,estimate,2790,2790,25015,627605,15,1,8.96594982,14.9982675
+proportion,proportion,unfiltered,ar1,0.57,all,common,Broadband VLGC (native R),effective,2790,2790,26865,806087,15,1,9.62903226,16.997649
+proportion,proportion,unfiltered,ar1,0.57,all,common,Broadband VLGC (notebook),effective,2790,2790,18761,277517,15,1,6.72437276,9.97338753
+proportion,proportion,unfiltered,ar1,0.57,all,common,Global CCF,estimate,2790,2790,15390,200070,15,1,5.51612903,8.46815667
+proportion,proportion,unfiltered,ar1,0.57,all,common,MB-VLGC,effective,2790,2790,18761,277517,15,1,6.72437276,9.97338753
+proportion,proportion,unfiltered,ar1,0.57,all,common,Sliding CCF,estimate,2790,2790,25015,627605,15,1,8.96594982,14.9982675
+proportion,proportion,unfiltered,ar1,0.57,held,available,Broadband VLGC (native R),effective,1620,1620,25384,743922,15,1,15.6691358,21.4292116
+proportion,proportion,unfiltered,ar1,0.57,held,available,Broadband VLGC (native R),selected,1620,1620,25384,743922,15,1,15.6691358,21.4292116
+proportion,proportion,unfiltered,ar1,0.57,held,available,Broadband VLGC (notebook),effective,1620,1620,18712,277314,15,1,11.5506173,13.0836341
+proportion,proportion,unfiltered,ar1,0.57,held,available,Broadband VLGC (notebook),raw,1620,1620,23315,385805,15,1,14.3919753,15.4321494
+proportion,proportion,unfiltered,ar1,0.57,held,available,Broadband VLGC (notebook),selected,1620,1620,18712,277314,15,1,11.5506173,13.0836341
+proportion,proportion,unfiltered,ar1,0.57,held,available,Global CCF,estimate,1620,1620,15390,200070,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.57,held,available,MB-VLGC,effective,1620,1620,18712,277314,15,1,11.5506173,13.0836341
+proportion,proportion,unfiltered,ar1,0.57,held,available,MB-VLGC,raw,1620,1620,23315,385805,15,1,14.3919753,15.4321494
+proportion,proportion,unfiltered,ar1,0.57,held,available,MB-VLGC,selected,1620,1620,18712,277314,15,1,11.5506173,13.0836341
+proportion,proportion,unfiltered,ar1,0.57,held,available,Sliding CCF,estimate,1620,1620,23032,563042,15,1,14.217284,18.642875
+proportion,proportion,unfiltered,ar1,0.57,held,common,Broadband VLGC (native R),effective,1620,1620,25384,743922,15,1,15.6691358,21.4292116
+proportion,proportion,unfiltered,ar1,0.57,held,common,Broadband VLGC (notebook),effective,1620,1620,18712,277314,15,1,11.5506173,13.0836341
+proportion,proportion,unfiltered,ar1,0.57,held,common,Global CCF,estimate,1620,1620,15390,200070,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,ar1,0.57,held,common,MB-VLGC,effective,1620,1620,18712,277314,15,1,11.5506173,13.0836341
+proportion,proportion,unfiltered,ar1,0.57,held,common,Sliding CCF,estimate,1620,1620,23032,563042,15,1,14.217284,18.642875
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,Broadband VLGC (native R),effective,1539,1539,25384,743922,15,1,16.4938272,21.9859072
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,Broadband VLGC (native R),selected,1539,1539,25384,743922,15,1,16.4938272,21.9859072
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,Broadband VLGC (notebook),effective,1539,1539,18702,277264,15,1,12.1520468,13.4223152
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,Broadband VLGC (notebook),raw,1539,1539,22824,381784,15,1,14.8304094,15.7503262
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,Broadband VLGC (notebook),selected,1539,1539,18702,277264,15,1,12.1520468,13.4223152
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,Global CCF,estimate,1539,1539,15390,200070,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,MB-VLGC,effective,1539,1539,18702,277264,15,1,12.1520468,13.4223152
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,MB-VLGC,raw,1539,1539,22824,381784,15,1,14.8304094,15.7503262
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,MB-VLGC,selected,1539,1539,18702,277264,15,1,12.1520468,13.4223152
+proportion,proportion,unfiltered,ar1,0.57,nonbase,available,Sliding CCF,estimate,1539,1539,22432,545140,15,1,14.5756985,18.8206542
+proportion,proportion,unfiltered,ar1,0.57,nonbase,common,Broadband VLGC (native R),effective,1539,1539,25384,743922,15,1,16.4938272,21.9859072
+proportion,proportion,unfiltered,ar1,0.57,nonbase,common,Broadband VLGC (notebook),effective,1539,1539,18702,277264,15,1,12.1520468,13.4223152
+proportion,proportion,unfiltered,ar1,0.57,nonbase,common,Global CCF,estimate,1539,1539,15390,200070,15,1,10,11.4017543
+proportion,proportion,unfiltered,ar1,0.57,nonbase,common,MB-VLGC,effective,1539,1539,18702,277264,15,1,12.1520468,13.4223152
+proportion,proportion,unfiltered,ar1,0.57,nonbase,common,Sliding CCF,estimate,1539,1539,22432,545140,15,1,14.5756985,18.8206542
+proportion,proportion,unfiltered,ar1,0.76,all,available,Broadband VLGC (native R),effective,2715,2704,43098,1644434,15,0.995948435,15.9386095,24.6606705
+proportion,proportion,unfiltered,ar1,0.76,all,available,Broadband VLGC (native R),selected,2715,2715,43140,1644658,15,1,15.8895028,24.6123388
+proportion,proportion,unfiltered,ar1,0.76,all,available,Broadband VLGC (notebook),effective,2715,2704,26459,419301,15,0.995948435,9.78513314,12.4525876
+proportion,proportion,unfiltered,ar1,0.76,all,available,Broadband VLGC (notebook),raw,2715,2355,27389,481585,15,0.867403315,11.6301486,14.3001641
+proportion,proportion,unfiltered,ar1,0.76,all,available,Broadband VLGC (notebook),selected,2715,2674,32039,723565,15,0.984898711,11.9816754,16.4497035
+proportion,proportion,unfiltered,ar1,0.76,all,available,Global CCF,estimate,2715,2637,30628,699116,15,0.971270718,11.6147137,16.2824426
+proportion,proportion,unfiltered,ar1,0.76,all,available,MB-VLGC,effective,2715,2704,26459,419301,15,0.995948435,9.78513314,12.4525876
+proportion,proportion,unfiltered,ar1,0.76,all,available,MB-VLGC,raw,2715,2355,27389,481585,15,0.867403315,11.6301486,14.3001641
+proportion,proportion,unfiltered,ar1,0.76,all,available,MB-VLGC,selected,2715,2674,32039,723565,15,0.984898711,11.9816754,16.4497035
+proportion,proportion,unfiltered,ar1,0.76,all,available,Sliding CCF,estimate,2715,2715,38910,1050482,15,1,14.3314917,19.6702279
+proportion,proportion,unfiltered,ar1,0.76,all,common,Broadband VLGC (native R),effective,2637,2637,41052,1526172,15,1,15.5676906,24.0572885
+proportion,proportion,unfiltered,ar1,0.76,all,common,Broadband VLGC (notebook),effective,2637,2637,25488,402668,15,1,9.66552901,12.357155
+proportion,proportion,unfiltered,ar1,0.76,all,common,Global CCF,estimate,2637,2637,30628,699116,15,1,11.6147137,16.2824426
+proportion,proportion,unfiltered,ar1,0.76,all,common,MB-VLGC,effective,2637,2637,25488,402668,15,1,9.66552901,12.357155
+proportion,proportion,unfiltered,ar1,0.76,all,common,Sliding CCF,estimate,2637,2637,37935,1036671,15,1,14.3856655,19.8273836
+proportion,proportion,unfiltered,ar1,0.76,held,available,Broadband VLGC (native R),effective,2120,2116,40290,1518784,15,0.998113208,19.0406427,26.7910771
+proportion,proportion,unfiltered,ar1,0.76,held,available,Broadband VLGC (native R),selected,2120,2120,40318,1518980,15,1,19.0179245,26.7675176
+proportion,proportion,unfiltered,ar1,0.76,held,available,Broadband VLGC (notebook),effective,2120,2116,25495,407791,15,0.998113208,12.0486767,13.882286
+proportion,proportion,unfiltered,ar1,0.76,held,available,Broadband VLGC (notebook),raw,2120,1840,26374,466818,15,0.867924528,14.3336957,15.9281334
+proportion,proportion,unfiltered,ar1,0.76,held,available,Broadband VLGC (notebook),selected,2120,2079,29400,649360,15,0.980660377,14.1414141,17.6732134
+proportion,proportion,unfiltered,ar1,0.76,held,available,Global CCF,estimate,2120,2057,27168,598376,15,0.970283019,13.2075839,17.0557153
+proportion,proportion,unfiltered,ar1,0.76,held,available,MB-VLGC,effective,2120,2116,25495,407791,15,0.998113208,12.0486767,13.882286
+proportion,proportion,unfiltered,ar1,0.76,held,available,MB-VLGC,raw,2120,1840,26374,466818,15,0.867924528,14.3336957,15.9281334
+proportion,proportion,unfiltered,ar1,0.76,held,available,MB-VLGC,selected,2120,2079,29400,649360,15,0.980660377,14.1414141,17.6732134
+proportion,proportion,unfiltered,ar1,0.76,held,available,Sliding CCF,estimate,2120,2120,36221,986497,15,1,17.0853774,21.5714806
+proportion,proportion,unfiltered,ar1,0.76,held,common,Broadband VLGC (native R),effective,2057,2057,38275,1400689,15,1,18.6071949,26.0947844
+proportion,proportion,unfiltered,ar1,0.76,held,common,Broadband VLGC (notebook),effective,2057,2057,24564,391358,15,1,11.9416626,13.7933565
+proportion,proportion,unfiltered,ar1,0.76,held,common,Global CCF,estimate,2057,2057,27168,598376,15,1,13.2075839,17.0557153
+proportion,proportion,unfiltered,ar1,0.76,held,common,MB-VLGC,effective,2057,2057,24564,391358,15,1,11.9416626,13.7933565
+proportion,proportion,unfiltered,ar1,0.76,held,common,Sliding CCF,estimate,2057,2057,35477,976319,15,1,17.2469616,21.7860615
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,Broadband VLGC (native R),effective,2014,2011,39777,1494079,15,0.998510427,19.7797116,27.2571689
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,Broadband VLGC (native R),selected,2014,2014,39798,1494226,15,1,19.7606753,27.2382004
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,Broadband VLGC (notebook),effective,2014,2011,25173,400771,15,0.998510427,12.5176529,14.1169901
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,Broadband VLGC (notebook),raw,2014,1748,25797,460783,15,0.867924528,14.7580092,16.2359427
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,Broadband VLGC (notebook),selected,2014,1974,28826,632834,15,0.980139027,14.6028369,17.9048764
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,Global CCF,estimate,2014,1954,26504,578740,15,0.97020854,13.5639713,17.2099445
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,MB-VLGC,effective,2014,2011,25173,400771,15,0.998510427,12.5176529,14.1169901
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,MB-VLGC,raw,2014,1748,25797,460783,15,0.867924528,14.7580092,16.2359427
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,MB-VLGC,selected,2014,1974,28826,632834,15,0.980139027,14.6028369,17.9048764
+proportion,proportion,unfiltered,ar1,0.76,nonbase,available,Sliding CCF,estimate,2014,2014,34946,953756,15,1,17.3515392,21.7615041
+proportion,proportion,unfiltered,ar1,0.76,nonbase,common,Broadband VLGC (native R),effective,1954,1954,37769,1376033,15,1,19.3290686,26.5370196
+proportion,proportion,unfiltered,ar1,0.76,nonbase,common,Broadband VLGC (notebook),effective,1954,1954,24252,384388,15,1,12.4114637,14.0256382
+proportion,proportion,unfiltered,ar1,0.76,nonbase,common,Global CCF,estimate,1954,1954,26504,578740,15,1,13.5639713,17.2099445
+proportion,proportion,unfiltered,ar1,0.76,nonbase,common,MB-VLGC,effective,1954,1954,24252,384388,15,1,12.4114637,14.0256382
+proportion,proportion,unfiltered,ar1,0.76,nonbase,common,Sliding CCF,estimate,1954,1954,34220,943838,15,1,17.5127943,21.977913
+proportion,proportion,unfiltered,ar1,0.95,all,available,Broadband VLGC (native R),effective,2700,1921,42109,1791329,15,0.711481481,21.920354,30.5368331
+proportion,proportion,unfiltered,ar1,0.95,all,available,Broadband VLGC (native R),selected,2700,1980,42507,1795055,15,0.733333333,21.4681818,30.10969
+proportion,proportion,unfiltered,ar1,0.95,all,available,Broadband VLGC (notebook),effective,2700,2641,37511,693175,15,0.978148148,14.2033321,16.2008293
+proportion,proportion,unfiltered,ar1,0.95,all,available,Broadband VLGC (notebook),raw,2700,1620,32459,943343,15,0.6,20.0364198,24.1311105
+proportion,proportion,unfiltered,ar1,0.95,all,available,Broadband VLGC (notebook),selected,2700,2562,57563,1819811,15,0.948888889,22.4679938,26.651618
+proportion,proportion,unfiltered,ar1,0.95,all,available,Global CCF,estimate,2700,2463,60167,1955431,15,0.912222222,24.4283394,28.1766295
+proportion,proportion,unfiltered,ar1,0.95,all,available,MB-VLGC,effective,2700,2641,37511,693175,15,0.978148148,14.2033321,16.2008293
+proportion,proportion,unfiltered,ar1,0.95,all,available,MB-VLGC,raw,2700,1620,32459,943343,15,0.6,20.0364198,24.1311105
+proportion,proportion,unfiltered,ar1,0.95,all,available,MB-VLGC,selected,2700,2562,57563,1819811,15,0.948888889,22.4679938,26.651618
+proportion,proportion,unfiltered,ar1,0.95,all,available,Sliding CCF,estimate,2700,2700,56587,1709635,15,1,20.9581481,25.1634288
+proportion,proportion,unfiltered,ar1,0.95,all,common,Broadband VLGC (native R),effective,1843,1843,40782,1723222,15,1,22.1280521,30.5779205
+proportion,proportion,unfiltered,ar1,0.95,all,common,Broadband VLGC (notebook),effective,1843,1843,25936,499050,15,1,14.0727075,16.4554348
+proportion,proportion,unfiltered,ar1,0.95,all,common,Global CCF,estimate,1843,1843,36021,949417,15,1,19.544764,22.6968629
+proportion,proportion,unfiltered,ar1,0.95,all,common,MB-VLGC,effective,1843,1843,25936,499050,15,1,14.0727075,16.4554348
+proportion,proportion,unfiltered,ar1,0.95,all,common,Sliding CCF,estimate,1843,1843,35555,1033267,15,1,19.2919154,23.6779234
+proportion,proportion,unfiltered,ar1,0.95,held,available,Broadband VLGC (native R),effective,2700,1921,42109,1791329,15,0.711481481,21.920354,30.5368331
+proportion,proportion,unfiltered,ar1,0.95,held,available,Broadband VLGC (native R),selected,2700,1980,42507,1795055,15,0.733333333,21.4681818,30.10969
+proportion,proportion,unfiltered,ar1,0.95,held,available,Broadband VLGC (notebook),effective,2700,2641,37511,693175,15,0.978148148,14.2033321,16.2008293
+proportion,proportion,unfiltered,ar1,0.95,held,available,Broadband VLGC (notebook),raw,2700,1620,32459,943343,15,0.6,20.0364198,24.1311105
+proportion,proportion,unfiltered,ar1,0.95,held,available,Broadband VLGC (notebook),selected,2700,2562,57563,1819811,15,0.948888889,22.4679938,26.651618
+proportion,proportion,unfiltered,ar1,0.95,held,available,Global CCF,estimate,2700,2463,60167,1955431,15,0.912222222,24.4283394,28.1766295
+proportion,proportion,unfiltered,ar1,0.95,held,available,MB-VLGC,effective,2700,2641,37511,693175,15,0.978148148,14.2033321,16.2008293
+proportion,proportion,unfiltered,ar1,0.95,held,available,MB-VLGC,raw,2700,1620,32459,943343,15,0.6,20.0364198,24.1311105
+proportion,proportion,unfiltered,ar1,0.95,held,available,MB-VLGC,selected,2700,2562,57563,1819811,15,0.948888889,22.4679938,26.651618
+proportion,proportion,unfiltered,ar1,0.95,held,available,Sliding CCF,estimate,2700,2700,56587,1709635,15,1,20.9581481,25.1634288
+proportion,proportion,unfiltered,ar1,0.95,held,common,Broadband VLGC (native R),effective,1843,1843,40782,1723222,15,1,22.1280521,30.5779205
+proportion,proportion,unfiltered,ar1,0.95,held,common,Broadband VLGC (notebook),effective,1843,1843,25936,499050,15,1,14.0727075,16.4554348
+proportion,proportion,unfiltered,ar1,0.95,held,common,Global CCF,estimate,1843,1843,36021,949417,15,1,19.544764,22.6968629
+proportion,proportion,unfiltered,ar1,0.95,held,common,MB-VLGC,effective,1843,1843,25936,499050,15,1,14.0727075,16.4554348
+proportion,proportion,unfiltered,ar1,0.95,held,common,Sliding CCF,estimate,1843,1843,35555,1033267,15,1,19.2919154,23.6779234
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,Broadband VLGC (native R),effective,2565,1826,39678,1677010,15,0.711890838,21.7294633,30.3052199
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,Broadband VLGC (native R),selected,2565,1881,40066,1680684,15,0.733333333,21.3003721,29.8915637
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,Broadband VLGC (notebook),effective,2565,2510,36210,663574,15,0.978557505,14.4262948,16.2595237
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,Broadband VLGC (notebook),raw,2565,1539,31295,913873,15,0.6,20.3346329,24.3682091
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,Broadband VLGC (notebook),selected,2565,2431,55142,1751324,15,0.947758285,22.6828466,26.8405104
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,Global CCF,estimate,2565,2338,57195,1865293,15,0.911500975,24.4632164,28.2456307
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,MB-VLGC,effective,2565,2510,36210,663574,15,0.978557505,14.4262948,16.2595237
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,MB-VLGC,raw,2565,1539,31295,913873,15,0.6,20.3346329,24.3682091
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,MB-VLGC,selected,2565,2431,55142,1751324,15,0.947758285,22.6828466,26.8405104
+proportion,proportion,unfiltered,ar1,0.95,nonbase,available,Sliding CCF,estimate,2565,2565,53999,1643261,15,1,21.0522417,25.3110166
+proportion,proportion,unfiltered,ar1,0.95,nonbase,common,Broadband VLGC (native R),effective,1750,1750,38364,1608988,15,1,21.9222857,30.3219675
+proportion,proportion,unfiltered,ar1,0.95,nonbase,common,Broadband VLGC (notebook),effective,1750,1750,24825,470399,15,1,14.1857143,16.3951038
+proportion,proportion,unfiltered,ar1,0.95,nonbase,common,Global CCF,estimate,1750,1750,33987,889047,15,1,19.4211429,22.5394511
+proportion,proportion,unfiltered,ar1,0.95,nonbase,common,MB-VLGC,effective,1750,1750,24825,470399,15,1,14.1857143,16.3951038
+proportion,proportion,unfiltered,ar1,0.95,nonbase,common,Sliding CCF,estimate,1750,1750,33804,988190,15,1,19.3165714,23.7629964
+proportion,proportion,unfiltered,gaussian,0,all,available,Broadband VLGC (native R),effective,2925,2925,741,5363,15,1,0.253333333,1.35406952
+proportion,proportion,unfiltered,gaussian,0,all,available,Broadband VLGC (native R),selected,2925,2925,741,5363,15,1,0.253333333,1.35406952
+proportion,proportion,unfiltered,gaussian,0,all,available,Broadband VLGC (notebook),effective,2925,2925,38,104,15,1,0.012991453,0.188561808
+proportion,proportion,unfiltered,gaussian,0,all,available,Broadband VLGC (notebook),raw,2925,2925,302,1222,15,1,0.103247863,0.646357314
+proportion,proportion,unfiltered,gaussian,0,all,available,Broadband VLGC (notebook),selected,2925,2925,38,104,15,1,0.012991453,0.188561808
+proportion,proportion,unfiltered,gaussian,0,all,available,Global CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,gaussian,0,all,available,MB-VLGC,effective,2925,2925,38,104,15,1,0.012991453,0.188561808
+proportion,proportion,unfiltered,gaussian,0,all,available,MB-VLGC,raw,2925,2925,302,1222,15,1,0.103247863,0.646357314
+proportion,proportion,unfiltered,gaussian,0,all,available,MB-VLGC,selected,2925,2925,38,104,15,1,0.012991453,0.188561808
+proportion,proportion,unfiltered,gaussian,0,all,available,Sliding CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,gaussian,0,all,common,Broadband VLGC (native R),effective,2925,2925,741,5363,15,1,0.253333333,1.35406952
+proportion,proportion,unfiltered,gaussian,0,all,common,Broadband VLGC (notebook),effective,2925,2925,38,104,15,1,0.012991453,0.188561808
+proportion,proportion,unfiltered,gaussian,0,all,common,Global CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,gaussian,0,all,common,MB-VLGC,effective,2925,2925,38,104,15,1,0.012991453,0.188561808
+proportion,proportion,unfiltered,gaussian,0,all,common,Sliding CCF,estimate,2925,2925,0,0,15,1,0,0
+proportion,proportion,unfiltered,gaussian,0.19,all,available,Broadband VLGC (native R),effective,2895,2895,6263,101943,15,1,2.16338515,5.93409399
+proportion,proportion,unfiltered,gaussian,0.19,all,available,Broadband VLGC (native R),selected,2895,2895,6263,101943,15,1,2.16338515,5.93409399
+proportion,proportion,unfiltered,gaussian,0.19,all,available,Broadband VLGC (notebook),effective,2895,2895,6517,94587,15,1,2.25112263,5.71598975
+proportion,proportion,unfiltered,gaussian,0.19,all,available,Broadband VLGC (notebook),raw,2895,2895,8985,133751,15,1,3.10362694,6.79710901
+proportion,proportion,unfiltered,gaussian,0.19,all,available,Broadband VLGC (notebook),selected,2895,2895,6517,94587,15,1,2.25112263,5.71598975
+proportion,proportion,unfiltered,gaussian,0.19,all,available,Global CCF,estimate,2895,2895,5320,69160,15,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,gaussian,0.19,all,available,MB-VLGC,effective,2895,2895,6517,94587,15,1,2.25112263,5.71598975
+proportion,proportion,unfiltered,gaussian,0.19,all,available,MB-VLGC,raw,2895,2895,8985,133751,15,1,3.10362694,6.79710901
+proportion,proportion,unfiltered,gaussian,0.19,all,available,MB-VLGC,selected,2895,2895,6517,94587,15,1,2.25112263,5.71598975
+proportion,proportion,unfiltered,gaussian,0.19,all,available,Sliding CCF,estimate,2895,2895,5320,69160,15,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,gaussian,0.19,all,common,Broadband VLGC (native R),effective,2895,2895,6263,101943,15,1,2.16338515,5.93409399
+proportion,proportion,unfiltered,gaussian,0.19,all,common,Broadband VLGC (notebook),effective,2895,2895,6517,94587,15,1,2.25112263,5.71598975
+proportion,proportion,unfiltered,gaussian,0.19,all,common,Global CCF,estimate,2895,2895,5320,69160,15,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,gaussian,0.19,all,common,MB-VLGC,effective,2895,2895,6517,94587,15,1,2.25112263,5.71598975
+proportion,proportion,unfiltered,gaussian,0.19,all,common,Sliding CCF,estimate,2895,2895,5320,69160,15,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,gaussian,0.19,held,available,Broadband VLGC (native R),effective,560,560,4585,55295,15,1,8.1875,9.9368542
+proportion,proportion,unfiltered,gaussian,0.19,held,available,Broadband VLGC (native R),selected,560,560,4585,55295,15,1,8.1875,9.9368542
+proportion,proportion,unfiltered,gaussian,0.19,held,available,Broadband VLGC (notebook),effective,560,560,6442,94312,15,1,11.5035714,12.977453
+proportion,proportion,unfiltered,gaussian,0.19,held,available,Broadband VLGC (notebook),raw,560,560,8058,128058,15,1,14.3892857,15.1220038
+proportion,proportion,unfiltered,gaussian,0.19,held,available,Broadband VLGC (notebook),selected,560,560,6442,94312,15,1,11.5035714,12.977453
+proportion,proportion,unfiltered,gaussian,0.19,held,available,Global CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.19,held,available,MB-VLGC,effective,560,560,6442,94312,15,1,11.5035714,12.977453
+proportion,proportion,unfiltered,gaussian,0.19,held,available,MB-VLGC,raw,560,560,8058,128058,15,1,14.3892857,15.1220038
+proportion,proportion,unfiltered,gaussian,0.19,held,available,MB-VLGC,selected,560,560,6442,94312,15,1,11.5035714,12.977453
+proportion,proportion,unfiltered,gaussian,0.19,held,available,Sliding CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.19,held,common,Broadband VLGC (native R),effective,560,560,4585,55295,15,1,8.1875,9.9368542
+proportion,proportion,unfiltered,gaussian,0.19,held,common,Broadband VLGC (notebook),effective,560,560,6442,94312,15,1,11.5035714,12.977453
+proportion,proportion,unfiltered,gaussian,0.19,held,common,Global CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.19,held,common,MB-VLGC,effective,560,560,6442,94312,15,1,11.5035714,12.977453
+proportion,proportion,unfiltered,gaussian,0.19,held,common,Sliding CCF,estimate,560,560,5320,69160,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,Broadband VLGC (native R),effective,532,532,4568,55006,15,1,8.58646617,10.1683203
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,Broadband VLGC (native R),selected,532,532,4568,55006,15,1,8.58646617,10.1683203
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,Broadband VLGC (notebook),effective,532,532,6437,94287,15,1,12.0996241,13.312821
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,Broadband VLGC (notebook),raw,532,532,7884,126566,15,1,14.8195489,15.4242022
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,Broadband VLGC (notebook),selected,532,532,6437,94287,15,1,12.0996241,13.312821
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,Global CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,MB-VLGC,effective,532,532,6437,94287,15,1,12.0996241,13.312821
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,MB-VLGC,raw,532,532,7884,126566,15,1,14.8195489,15.4242022
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,MB-VLGC,selected,532,532,6437,94287,15,1,12.0996241,13.312821
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,available,Sliding CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,common,Broadband VLGC (native R),effective,532,532,4568,55006,15,1,8.58646617,10.1683203
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,common,Broadband VLGC (notebook),effective,532,532,6437,94287,15,1,12.0996241,13.312821
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,common,Global CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,common,MB-VLGC,effective,532,532,6437,94287,15,1,12.0996241,13.312821
+proportion,proportion,unfiltered,gaussian,0.19,nonbase,common,Sliding CCF,estimate,532,532,5320,69160,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.38,all,available,Broadband VLGC (native R),effective,2850,2850,15781,369547,15,1,5.53719298,11.387081
+proportion,proportion,unfiltered,gaussian,0.38,all,available,Broadband VLGC (native R),selected,2850,2850,15781,369547,15,1,5.53719298,11.387081
+proportion,proportion,unfiltered,gaussian,0.38,all,available,Broadband VLGC (notebook),effective,2850,2850,12753,186819,15,1,4.47473684,8.09632795
+proportion,proportion,unfiltered,gaussian,0.38,all,available,Broadband VLGC (notebook),raw,2850,2850,16785,262097,15,1,5.88947368,9.58977892
+proportion,proportion,unfiltered,gaussian,0.38,all,available,Broadband VLGC (notebook),selected,2850,2850,12753,186819,15,1,4.47473684,8.09632795
+proportion,proportion,unfiltered,gaussian,0.38,all,available,Global CCF,estimate,2850,2850,10450,135850,15,1,3.66666667,6.90410506
+proportion,proportion,unfiltered,gaussian,0.38,all,available,MB-VLGC,effective,2850,2850,12753,186819,15,1,4.47473684,8.09632795
+proportion,proportion,unfiltered,gaussian,0.38,all,available,MB-VLGC,raw,2850,2850,16785,262097,15,1,5.88947368,9.58977892
+proportion,proportion,unfiltered,gaussian,0.38,all,available,MB-VLGC,selected,2850,2850,12753,186819,15,1,4.47473684,8.09632795
+proportion,proportion,unfiltered,gaussian,0.38,all,available,Sliding CCF,estimate,2850,2850,12821,238637,15,1,4.49859649,9.15053445
+proportion,proportion,unfiltered,gaussian,0.38,all,common,Broadband VLGC (native R),effective,2850,2850,15781,369547,15,1,5.53719298,11.387081
+proportion,proportion,unfiltered,gaussian,0.38,all,common,Broadband VLGC (notebook),effective,2850,2850,12753,186819,15,1,4.47473684,8.09632795
+proportion,proportion,unfiltered,gaussian,0.38,all,common,Global CCF,estimate,2850,2850,10450,135850,15,1,3.66666667,6.90410506
+proportion,proportion,unfiltered,gaussian,0.38,all,common,MB-VLGC,effective,2850,2850,12753,186819,15,1,4.47473684,8.09632795
+proportion,proportion,unfiltered,gaussian,0.38,all,common,Sliding CCF,estimate,2850,2850,12821,238637,15,1,4.49859649,9.15053445
+proportion,proportion,unfiltered,gaussian,0.38,held,available,Broadband VLGC (native R),effective,1100,1100,13469,272937,15,1,12.2445455,15.7519696
+proportion,proportion,unfiltered,gaussian,0.38,held,available,Broadband VLGC (native R),selected,1100,1100,13469,272937,15,1,12.2445455,15.7519696
+proportion,proportion,unfiltered,gaussian,0.38,held,available,Broadband VLGC (notebook),effective,1100,1100,12689,186571,15,1,11.5354545,13.0234404
+proportion,proportion,unfiltered,gaussian,0.38,held,available,Broadband VLGC (notebook),raw,1100,1100,15747,255221,15,1,14.3154545,15.2321729
+proportion,proportion,unfiltered,gaussian,0.38,held,available,Broadband VLGC (notebook),selected,1100,1100,12689,186571,15,1,11.5354545,13.0234404
+proportion,proportion,unfiltered,gaussian,0.38,held,available,Global CCF,estimate,1100,1100,10450,135850,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.38,held,available,MB-VLGC,effective,1100,1100,12689,186571,15,1,11.5354545,13.0234404
+proportion,proportion,unfiltered,gaussian,0.38,held,available,MB-VLGC,raw,1100,1100,15747,255221,15,1,14.3154545,15.2321729
+proportion,proportion,unfiltered,gaussian,0.38,held,available,MB-VLGC,selected,1100,1100,12689,186571,15,1,11.5354545,13.0234404
+proportion,proportion,unfiltered,gaussian,0.38,held,available,Sliding CCF,estimate,1100,1100,12217,213437,15,1,11.1063636,13.9295957
+proportion,proportion,unfiltered,gaussian,0.38,held,common,Broadband VLGC (native R),effective,1100,1100,13469,272937,15,1,12.2445455,15.7519696
+proportion,proportion,unfiltered,gaussian,0.38,held,common,Broadband VLGC (notebook),effective,1100,1100,12689,186571,15,1,11.5354545,13.0234404
+proportion,proportion,unfiltered,gaussian,0.38,held,common,Global CCF,estimate,1100,1100,10450,135850,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.38,held,common,MB-VLGC,effective,1100,1100,12689,186571,15,1,11.5354545,13.0234404
+proportion,proportion,unfiltered,gaussian,0.38,held,common,Sliding CCF,estimate,1100,1100,12217,213437,15,1,11.1063636,13.9295957
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,Broadband VLGC (native R),effective,1045,1045,13394,270084,15,1,12.8172249,16.0764918
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,Broadband VLGC (native R),selected,1045,1045,13394,270084,15,1,12.8172249,16.0764918
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,Broadband VLGC (notebook),effective,1045,1045,12680,186530,15,1,12.1339713,13.3602997
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,Broadband VLGC (notebook),raw,1045,1045,15432,252692,15,1,14.7674641,15.5502581
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,Broadband VLGC (notebook),selected,1045,1045,12680,186530,15,1,12.1339713,13.3602997
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,Global CCF,estimate,1045,1045,10450,135850,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,MB-VLGC,effective,1045,1045,12680,186530,15,1,12.1339713,13.3602997
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,MB-VLGC,raw,1045,1045,15432,252692,15,1,14.7674641,15.5502581
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,MB-VLGC,selected,1045,1045,12680,186530,15,1,12.1339713,13.3602997
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,available,Sliding CCF,estimate,1045,1045,12092,209198,15,1,11.5712919,14.1488329
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,common,Broadband VLGC (native R),effective,1045,1045,13394,270084,15,1,12.8172249,16.0764918
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,common,Broadband VLGC (notebook),effective,1045,1045,12680,186530,15,1,12.1339713,13.3602997
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,common,Global CCF,estimate,1045,1045,10450,135850,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,common,MB-VLGC,effective,1045,1045,12680,186530,15,1,12.1339713,13.3602997
+proportion,proportion,unfiltered,gaussian,0.38,nonbase,common,Sliding CCF,estimate,1045,1045,12092,209198,15,1,11.5712919,14.1488329
+proportion,proportion,unfiltered,gaussian,0.57,all,available,Broadband VLGC (native R),effective,2790,2790,26721,791481,15,1,9.57741935,16.8429495
+proportion,proportion,unfiltered,gaussian,0.57,all,available,Broadband VLGC (native R),selected,2790,2790,26721,791481,15,1,9.57741935,16.8429495
+proportion,proportion,unfiltered,gaussian,0.57,all,available,Broadband VLGC (notebook),effective,2790,2790,18781,277301,15,1,6.73154122,9.96950548
+proportion,proportion,unfiltered,gaussian,0.57,all,available,Broadband VLGC (notebook),raw,2790,2790,24644,396824,15,1,8.83297491,11.9260565
+proportion,proportion,unfiltered,gaussian,0.57,all,available,Broadband VLGC (notebook),selected,2790,2790,18781,277301,15,1,6.73154122,9.96950548
+proportion,proportion,unfiltered,gaussian,0.57,all,available,Global CCF,estimate,2790,2790,15390,200070,15,1,5.51612903,8.46815667
+proportion,proportion,unfiltered,gaussian,0.57,all,available,MB-VLGC,effective,2790,2790,18781,277301,15,1,6.73154122,9.96950548
+proportion,proportion,unfiltered,gaussian,0.57,all,available,MB-VLGC,raw,2790,2790,24644,396824,15,1,8.83297491,11.9260565
+proportion,proportion,unfiltered,gaussian,0.57,all,available,MB-VLGC,selected,2790,2790,18781,277301,15,1,6.73154122,9.96950548
+proportion,proportion,unfiltered,gaussian,0.57,all,available,Sliding CCF,estimate,2790,2790,23421,576037,15,1,8.39462366,14.3688856
+proportion,proportion,unfiltered,gaussian,0.57,all,common,Broadband VLGC (native R),effective,2790,2790,26721,791481,15,1,9.57741935,16.8429495
+proportion,proportion,unfiltered,gaussian,0.57,all,common,Broadband VLGC (notebook),effective,2790,2790,18781,277301,15,1,6.73154122,9.96950548
+proportion,proportion,unfiltered,gaussian,0.57,all,common,Global CCF,estimate,2790,2790,15390,200070,15,1,5.51612903,8.46815667
+proportion,proportion,unfiltered,gaussian,0.57,all,common,MB-VLGC,effective,2790,2790,18781,277301,15,1,6.73154122,9.96950548
+proportion,proportion,unfiltered,gaussian,0.57,all,common,Sliding CCF,estimate,2790,2790,23421,576037,15,1,8.39462366,14.3688856
+proportion,proportion,unfiltered,gaussian,0.57,held,available,Broadband VLGC (native R),effective,1620,1620,25132,723022,15,1,15.5135802,21.1260473
+proportion,proportion,unfiltered,gaussian,0.57,held,available,Broadband VLGC (native R),selected,1620,1620,25132,723022,15,1,15.5135802,21.1260473
+proportion,proportion,unfiltered,gaussian,0.57,held,available,Broadband VLGC (notebook),effective,1620,1620,18719,277021,15,1,11.5549383,13.0767204
+proportion,proportion,unfiltered,gaussian,0.57,held,available,Broadband VLGC (notebook),raw,1620,1620,23454,388298,15,1,14.4777778,15.4819289
+proportion,proportion,unfiltered,gaussian,0.57,held,available,Broadband VLGC (notebook),selected,1620,1620,18719,277021,15,1,11.5549383,13.0767204
+proportion,proportion,unfiltered,gaussian,0.57,held,available,Global CCF,estimate,1620,1620,15390,200070,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.57,held,available,MB-VLGC,effective,1620,1620,18719,277021,15,1,11.5549383,13.0767204
+proportion,proportion,unfiltered,gaussian,0.57,held,available,MB-VLGC,raw,1620,1620,23454,388298,15,1,14.4777778,15.4819289
+proportion,proportion,unfiltered,gaussian,0.57,held,available,MB-VLGC,selected,1620,1620,18719,277021,15,1,11.5549383,13.0767204
+proportion,proportion,unfiltered,gaussian,0.57,held,available,Sliding CCF,estimate,1620,1620,22125,531357,15,1,13.6574074,18.1107192
+proportion,proportion,unfiltered,gaussian,0.57,held,common,Broadband VLGC (native R),effective,1620,1620,25132,723022,15,1,15.5135802,21.1260473
+proportion,proportion,unfiltered,gaussian,0.57,held,common,Broadband VLGC (notebook),effective,1620,1620,18719,277021,15,1,11.5549383,13.0767204
+proportion,proportion,unfiltered,gaussian,0.57,held,common,Global CCF,estimate,1620,1620,15390,200070,15,1,9.5,11.1130554
+proportion,proportion,unfiltered,gaussian,0.57,held,common,MB-VLGC,effective,1620,1620,18719,277021,15,1,11.5549383,13.0767204
+proportion,proportion,unfiltered,gaussian,0.57,held,common,Sliding CCF,estimate,1620,1620,22125,531357,15,1,13.6574074,18.1107192
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,Broadband VLGC (native R),effective,1539,1539,25094,722202,15,1,16.3053931,21.6625727
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,Broadband VLGC (native R),selected,1539,1539,25094,722202,15,1,16.3053931,21.6625727
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,Broadband VLGC (notebook),effective,1539,1539,18710,276980,15,1,12.157245,13.4154392
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,Broadband VLGC (notebook),raw,1539,1539,22961,384243,15,1,14.9194282,15.8009672
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,Broadband VLGC (notebook),selected,1539,1539,18710,276980,15,1,12.157245,13.4154392
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,Global CCF,estimate,1539,1539,15390,200070,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,MB-VLGC,effective,1539,1539,18710,276980,15,1,12.157245,13.4154392
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,MB-VLGC,raw,1539,1539,22961,384243,15,1,14.9194282,15.8009672
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,MB-VLGC,selected,1539,1539,18710,276980,15,1,12.157245,13.4154392
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,available,Sliding CCF,estimate,1539,1539,21588,514158,15,1,14.0272904,18.2780133
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,common,Broadband VLGC (native R),effective,1539,1539,25094,722202,15,1,16.3053931,21.6625727
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,common,Broadband VLGC (notebook),effective,1539,1539,18710,276980,15,1,12.157245,13.4154392
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,common,Global CCF,estimate,1539,1539,15390,200070,15,1,10,11.4017543
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,common,MB-VLGC,effective,1539,1539,18710,276980,15,1,12.157245,13.4154392
+proportion,proportion,unfiltered,gaussian,0.57,nonbase,common,Sliding CCF,estimate,1539,1539,21588,514158,15,1,14.0272904,18.2780133
+proportion,proportion,unfiltered,gaussian,0.76,all,available,Broadband VLGC (native R),effective,2715,2711,41785,1546535,15,0.998526703,15.4131317,23.884443
+proportion,proportion,unfiltered,gaussian,0.76,all,available,Broadband VLGC (native R),selected,2715,2715,41830,1547044,15,1,15.4069982,23.8707693
+proportion,proportion,unfiltered,gaussian,0.76,all,available,Broadband VLGC (notebook),effective,2715,2711,24000,353846,15,0.998526703,8.85282184,11.4246364
+proportion,proportion,unfiltered,gaussian,0.76,all,available,Broadband VLGC (notebook),raw,2715,2715,31839,550001,15,1,11.7270718,14.2330122
+proportion,proportion,unfiltered,gaussian,0.76,all,available,Broadband VLGC (notebook),selected,2715,2715,24008,353872,15,1,8.8427256,11.4166368
+proportion,proportion,unfiltered,gaussian,0.76,all,available,Global CCF,estimate,2715,2704,20354,262962,15,0.995948435,7.52736686,9.86150396
+proportion,proportion,unfiltered,gaussian,0.76,all,available,MB-VLGC,effective,2715,2711,24000,353846,15,0.998526703,8.85282184,11.4246364
+proportion,proportion,unfiltered,gaussian,0.76,all,available,MB-VLGC,raw,2715,2715,31839,550001,15,1,11.7270718,14.2330122
+proportion,proportion,unfiltered,gaussian,0.76,all,available,MB-VLGC,selected,2715,2715,24008,353872,15,1,8.8427256,11.4166368
+proportion,proportion,unfiltered,gaussian,0.76,all,available,Sliding CCF,estimate,2715,2715,38074,1024916,15,1,14.0235727,19.4293924
+proportion,proportion,unfiltered,gaussian,0.76,all,common,Broadband VLGC (native R),effective,2704,2704,41785,1546535,15,1,15.4530325,23.9153385
+proportion,proportion,unfiltered,gaussian,0.76,all,common,Broadband VLGC (notebook),effective,2704,2704,23970,353714,15,1,8.86464497,11.4372807
+proportion,proportion,unfiltered,gaussian,0.76,all,common,Global CCF,estimate,2704,2704,20354,262962,15,1,7.52736686,9.86150396
+proportion,proportion,unfiltered,gaussian,0.76,all,common,MB-VLGC,effective,2704,2704,23970,353714,15,1,8.86464497,11.4372807
+proportion,proportion,unfiltered,gaussian,0.76,all,common,Sliding CCF,estimate,2704,2704,37948,1023112,15,1,14.0340237,19.4517306
+proportion,proportion,unfiltered,gaussian,0.76,held,available,Broadband VLGC (native R),effective,2120,2116,39626,1458210,15,0.998113208,18.7268431,26.251384
+proportion,proportion,unfiltered,gaussian,0.76,held,available,Broadband VLGC (native R),selected,2120,2120,39671,1458719,15,1,18.7127358,26.2311837
+proportion,proportion,unfiltered,gaussian,0.76,held,available,Broadband VLGC (notebook),effective,2120,2116,23493,347911,15,0.998113208,11.102552,12.8226045
+proportion,proportion,unfiltered,gaussian,0.76,held,available,Broadband VLGC (notebook),raw,2120,2120,30782,538592,15,1,14.5198113,15.9390348
+proportion,proportion,unfiltered,gaussian,0.76,held,available,Broadband VLGC (notebook),selected,2120,2120,23501,347937,15,1,11.0853774,12.8109807
+proportion,proportion,unfiltered,gaussian,0.76,held,available,Global CCF,estimate,2120,2116,19398,247150,15,0.998113208,9.16729679,10.8074311
+proportion,proportion,unfiltered,gaussian,0.76,held,available,MB-VLGC,effective,2120,2116,23493,347911,15,0.998113208,11.102552,12.8226045
+proportion,proportion,unfiltered,gaussian,0.76,held,available,MB-VLGC,raw,2120,2120,30782,538592,15,1,14.5198113,15.9390348
+proportion,proportion,unfiltered,gaussian,0.76,held,available,MB-VLGC,selected,2120,2120,23501,347937,15,1,11.0853774,12.8109807
+proportion,proportion,unfiltered,gaussian,0.76,held,available,Sliding CCF,estimate,2120,2120,35810,969860,15,1,16.8915094,21.3888086
+proportion,proportion,unfiltered,gaussian,0.76,held,common,Broadband VLGC (native R),effective,2116,2116,39626,1458210,15,1,18.7268431,26.251384
+proportion,proportion,unfiltered,gaussian,0.76,held,common,Broadband VLGC (notebook),effective,2116,2116,23493,347911,15,1,11.102552,12.8226045
+proportion,proportion,unfiltered,gaussian,0.76,held,common,Global CCF,estimate,2116,2116,19398,247150,15,1,9.16729679,10.8074311
+proportion,proportion,unfiltered,gaussian,0.76,held,common,MB-VLGC,effective,2116,2116,23493,347911,15,1,11.102552,12.8226045
+proportion,proportion,unfiltered,gaussian,0.76,held,common,Sliding CCF,estimate,2116,2116,35778,969434,15,1,16.9083176,21.4043129
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,Broadband VLGC (native R),effective,2014,2011,39360,1447048,15,0.998510427,19.5723521,26.8247346
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,Broadband VLGC (native R),selected,2014,2014,39393,1447413,15,1,19.5595829,26.8081288
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,Broadband VLGC (notebook),effective,2014,2011,23344,346064,15,0.998510427,11.6081551,13.1181374
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,Broadband VLGC (notebook),raw,2014,2014,30080,532060,15,1,14.9354518,16.2536376
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,Broadband VLGC (notebook),selected,2014,2014,23348,346074,15,1,11.59285,13.108553
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,Global CCF,estimate,2014,2011,19228,244592,15,0.998510427,9.56141223,11.0284655
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,MB-VLGC,effective,2014,2011,23344,346064,15,0.998510427,11.6081551,13.1181374
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,MB-VLGC,raw,2014,2014,30080,532060,15,1,14.9354518,16.2536376
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,MB-VLGC,selected,2014,2014,23348,346074,15,1,11.59285,13.108553
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,available,Sliding CCF,estimate,2014,2014,34580,937120,15,1,17.1698113,21.5708804
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,common,Broadband VLGC (native R),effective,2011,2011,39360,1447048,15,1,19.5723521,26.8247346
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,common,Broadband VLGC (notebook),effective,2011,2011,23344,346064,15,1,11.6081551,13.1181374
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,common,Global CCF,estimate,2011,2011,19228,244592,15,1,9.56141223,11.0284655
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,common,MB-VLGC,effective,2011,2011,23344,346064,15,1,11.6081551,13.1181374
+proportion,proportion,unfiltered,gaussian,0.76,nonbase,common,Sliding CCF,estimate,2011,2011,34549,936695,15,1,17.1800099,21.5820685
+proportion,proportion,unfiltered,gaussian,0.95,all,available,Broadband VLGC (native R),effective,2700,1920,41697,1708419,15,0.711111111,21.7171875,29.8295418
+proportion,proportion,unfiltered,gaussian,0.95,all,available,Broadband VLGC (native R),selected,2700,1980,42342,1718856,15,0.733333333,21.3848485,29.4636911
+proportion,proportion,unfiltered,gaussian,0.95,all,available,Broadband VLGC (notebook),effective,2700,2640,36790,680104,15,0.977777778,13.9356061,16.0503941
+proportion,proportion,unfiltered,gaussian,0.95,all,available,Broadband VLGC (notebook),raw,2700,1980,36013,933919,15,0.733333333,18.1883838,21.7181091
+proportion,proportion,unfiltered,gaussian,0.95,all,available,Broadband VLGC (notebook),selected,2700,2583,53280,1721936,15,0.956666667,20.6271777,25.8194092
+proportion,proportion,unfiltered,gaussian,0.95,all,available,Global CCF,estimate,2700,2471,57320,1893352,15,0.915185185,23.1970862,27.6808428
+proportion,proportion,unfiltered,gaussian,0.95,all,available,MB-VLGC,effective,2700,2640,36790,680104,15,0.977777778,13.9356061,16.0503941
+proportion,proportion,unfiltered,gaussian,0.95,all,available,MB-VLGC,raw,2700,1980,36013,933919,15,0.733333333,18.1883838,21.7181091
+proportion,proportion,unfiltered,gaussian,0.95,all,available,MB-VLGC,selected,2700,2583,53280,1721936,15,0.956666667,20.6271777,25.8194092
+proportion,proportion,unfiltered,gaussian,0.95,all,available,Sliding CCF,estimate,2700,2700,55864,1661852,15,1,20.6903704,24.8092874
+proportion,proportion,unfiltered,gaussian,0.95,all,common,Broadband VLGC (native R),effective,1868,1868,41480,1706954,15,1,22.2055675,30.228909
+proportion,proportion,unfiltered,gaussian,0.95,all,common,Broadband VLGC (notebook),effective,1868,1868,25748,495554,15,1,13.7837259,16.2875986
+proportion,proportion,unfiltered,gaussian,0.95,all,common,Global CCF,estimate,1868,1868,31389,694371,15,1,16.8035332,19.2800143
+proportion,proportion,unfiltered,gaussian,0.95,all,common,MB-VLGC,effective,1868,1868,25748,495554,15,1,13.7837259,16.2875986
+proportion,proportion,unfiltered,gaussian,0.95,all,common,Sliding CCF,estimate,1868,1868,35890,1033256,15,1,19.2130621,23.5188202
+proportion,proportion,unfiltered,gaussian,0.95,held,available,Broadband VLGC (native R),effective,2700,1920,41697,1708419,15,0.711111111,21.7171875,29.8295418
+proportion,proportion,unfiltered,gaussian,0.95,held,available,Broadband VLGC (native R),selected,2700,1980,42342,1718856,15,0.733333333,21.3848485,29.4636911
+proportion,proportion,unfiltered,gaussian,0.95,held,available,Broadband VLGC (notebook),effective,2700,2640,36790,680104,15,0.977777778,13.9356061,16.0503941
+proportion,proportion,unfiltered,gaussian,0.95,held,available,Broadband VLGC (notebook),raw,2700,1980,36013,933919,15,0.733333333,18.1883838,21.7181091
+proportion,proportion,unfiltered,gaussian,0.95,held,available,Broadband VLGC (notebook),selected,2700,2583,53280,1721936,15,0.956666667,20.6271777,25.8194092
+proportion,proportion,unfiltered,gaussian,0.95,held,available,Global CCF,estimate,2700,2471,57320,1893352,15,0.915185185,23.1970862,27.6808428
+proportion,proportion,unfiltered,gaussian,0.95,held,available,MB-VLGC,effective,2700,2640,36790,680104,15,0.977777778,13.9356061,16.0503941
+proportion,proportion,unfiltered,gaussian,0.95,held,available,MB-VLGC,raw,2700,1980,36013,933919,15,0.733333333,18.1883838,21.7181091
+proportion,proportion,unfiltered,gaussian,0.95,held,available,MB-VLGC,selected,2700,2583,53280,1721936,15,0.956666667,20.6271777,25.8194092
+proportion,proportion,unfiltered,gaussian,0.95,held,available,Sliding CCF,estimate,2700,2700,55864,1661852,15,1,20.6903704,24.8092874
+proportion,proportion,unfiltered,gaussian,0.95,held,common,Broadband VLGC (native R),effective,1868,1868,41480,1706954,15,1,22.2055675,30.228909
+proportion,proportion,unfiltered,gaussian,0.95,held,common,Broadband VLGC (notebook),effective,1868,1868,25748,495554,15,1,13.7837259,16.2875986
+proportion,proportion,unfiltered,gaussian,0.95,held,common,Global CCF,estimate,1868,1868,31389,694371,15,1,16.8035332,19.2800143
+proportion,proportion,unfiltered,gaussian,0.95,held,common,MB-VLGC,effective,1868,1868,25748,495554,15,1,13.7837259,16.2875986
+proportion,proportion,unfiltered,gaussian,0.95,held,common,Sliding CCF,estimate,1868,1868,35890,1033256,15,1,19.2130621,23.5188202
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,Broadband VLGC (native R),effective,2565,1825,39462,1610496,15,0.711500975,21.6230137,29.7062883
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,Broadband VLGC (native R),selected,2565,1881,40087,1620807,15,0.733333333,21.3115364,29.3542679
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,Broadband VLGC (notebook),effective,2565,2509,35361,646063,15,0.978167641,14.0936628,16.0467507
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,Broadband VLGC (notebook),raw,2565,1881,34739,906199,15,0.733333333,18.4683679,21.9491341
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,Broadband VLGC (notebook),selected,2565,2452,50928,1649190,15,0.955945419,20.7699837,25.9343348
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,Global CCF,estimate,2565,2347,54321,1795853,15,0.915009747,23.1448658,27.6616988
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,MB-VLGC,effective,2565,2509,35361,646063,15,0.978167641,14.0936628,16.0467507
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,MB-VLGC,raw,2565,1881,34739,906199,15,0.733333333,18.4683679,21.9491341
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,MB-VLGC,selected,2565,2452,50928,1649190,15,0.955945419,20.7699837,25.9343348
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,available,Sliding CCF,estimate,2565,2565,53165,1590999,15,1,20.7270955,24.9052708
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,common,Broadband VLGC (native R),effective,1776,1776,39260,1609120,15,1,22.1058559,30.1004325
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,common,Broadband VLGC (notebook),effective,1776,1776,24513,462479,15,1,13.8023649,16.1370642
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,common,Global CCF,estimate,1776,1776,29464,636296,15,1,16.5900901,18.9281477
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,common,MB-VLGC,effective,1776,1776,24513,462479,15,1,13.8023649,16.1370642
+proportion,proportion,unfiltered,gaussian,0.95,nonbase,common,Sliding CCF,estimate,1776,1776,34050,984648,15,1,19.1722973,23.546102
+proportion,proportion,unfiltered,pooled,0,all,available,Broadband VLGC (native R),effective,5850,5850,1256,8716,30,1,0.214700855,1.22062055
+proportion,proportion,unfiltered,pooled,0,all,available,Broadband VLGC (native R),selected,5850,5850,1256,8716,30,1,0.214700855,1.22062055
+proportion,proportion,unfiltered,pooled,0,all,available,Broadband VLGC (notebook),effective,5850,5850,67,167,30,1,0.0114529915,0.1689586
+proportion,proportion,unfiltered,pooled,0,all,available,Broadband VLGC (notebook),raw,5850,5850,570,2322,30,1,0.0974358974,0.630018315
+proportion,proportion,unfiltered,pooled,0,all,available,Broadband VLGC (notebook),selected,5850,5850,67,167,30,1,0.0114529915,0.1689586
+proportion,proportion,unfiltered,pooled,0,all,available,Global CCF,estimate,5850,5850,0,0,30,1,0,0
+proportion,proportion,unfiltered,pooled,0,all,available,MB-VLGC,effective,5850,5850,67,167,30,1,0.0114529915,0.1689586
+proportion,proportion,unfiltered,pooled,0,all,available,MB-VLGC,raw,5850,5850,570,2322,30,1,0.0974358974,0.630018315
+proportion,proportion,unfiltered,pooled,0,all,available,MB-VLGC,selected,5850,5850,67,167,30,1,0.0114529915,0.1689586
+proportion,proportion,unfiltered,pooled,0,all,available,Sliding CCF,estimate,5850,5850,0,0,30,1,0,0
+proportion,proportion,unfiltered,pooled,0,all,common,Broadband VLGC (native R),effective,5850,5850,1256,8716,30,1,0.214700855,1.22062055
+proportion,proportion,unfiltered,pooled,0,all,common,Broadband VLGC (notebook),effective,5850,5850,67,167,30,1,0.0114529915,0.1689586
+proportion,proportion,unfiltered,pooled,0,all,common,Global CCF,estimate,5850,5850,0,0,30,1,0,0
+proportion,proportion,unfiltered,pooled,0,all,common,MB-VLGC,effective,5850,5850,67,167,30,1,0.0114529915,0.1689586
+proportion,proportion,unfiltered,pooled,0,all,common,Sliding CCF,estimate,5850,5850,0,0,30,1,0,0
+proportion,proportion,unfiltered,pooled,0.19,all,available,Broadband VLGC (native R),effective,5790,5790,12244,193950,30,1,2.11468048,5.78769465
+proportion,proportion,unfiltered,pooled,0.19,all,available,Broadband VLGC (native R),selected,5790,5790,12244,193950,30,1,2.11468048,5.78769465
+proportion,proportion,unfiltered,pooled,0.19,all,available,Broadband VLGC (notebook),effective,5790,5790,12994,188748,30,1,2.24421416,5.70955022
+proportion,proportion,unfiltered,pooled,0.19,all,available,Broadband VLGC (notebook),raw,5790,5790,17688,264126,30,1,3.05492228,6.75408148
+proportion,proportion,unfiltered,pooled,0.19,all,available,Broadband VLGC (notebook),selected,5790,5790,12994,188748,30,1,2.24421416,5.70955022
+proportion,proportion,unfiltered,pooled,0.19,all,available,Global CCF,estimate,5790,5790,10640,138320,30,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,pooled,0.19,all,available,MB-VLGC,effective,5790,5790,12994,188748,30,1,2.24421416,5.70955022
+proportion,proportion,unfiltered,pooled,0.19,all,available,MB-VLGC,raw,5790,5790,17688,264126,30,1,3.05492228,6.75408148
+proportion,proportion,unfiltered,pooled,0.19,all,available,MB-VLGC,selected,5790,5790,12994,188748,30,1,2.24421416,5.70955022
+proportion,proportion,unfiltered,pooled,0.19,all,available,Sliding CCF,estimate,5790,5790,10676,138752,30,1,1.84386874,4.89531163
+proportion,proportion,unfiltered,pooled,0.19,all,common,Broadband VLGC (native R),effective,5790,5790,12244,193950,30,1,2.11468048,5.78769465
+proportion,proportion,unfiltered,pooled,0.19,all,common,Broadband VLGC (notebook),effective,5790,5790,12994,188748,30,1,2.24421416,5.70955022
+proportion,proportion,unfiltered,pooled,0.19,all,common,Global CCF,estimate,5790,5790,10640,138320,30,1,1.83765112,4.88768499
+proportion,proportion,unfiltered,pooled,0.19,all,common,MB-VLGC,effective,5790,5790,12994,188748,30,1,2.24421416,5.70955022
+proportion,proportion,unfiltered,pooled,0.19,all,common,Sliding CCF,estimate,5790,5790,10676,138752,30,1,1.84386874,4.89531163
+proportion,proportion,unfiltered,pooled,0.19,held,available,Broadband VLGC (native R),effective,1120,1120,9155,109431,30,1,8.17410714,9.88464719
+proportion,proportion,unfiltered,pooled,0.19,held,available,Broadband VLGC (native R),selected,1120,1120,9155,109431,30,1,8.17410714,9.88464719
+proportion,proportion,unfiltered,pooled,0.19,held,available,Broadband VLGC (notebook),effective,1120,1120,12862,188264,30,1,11.4839286,12.9650629
+proportion,proportion,unfiltered,pooled,0.19,held,available,Broadband VLGC (notebook),raw,1120,1120,16004,253906,30,1,14.2892857,15.0566193
+proportion,proportion,unfiltered,pooled,0.19,held,available,Broadband VLGC (notebook),selected,1120,1120,12862,188264,30,1,11.4839286,12.9650629
+proportion,proportion,unfiltered,pooled,0.19,held,available,Global CCF,estimate,1120,1120,10640,138320,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.19,held,available,MB-VLGC,effective,1120,1120,12862,188264,30,1,11.4839286,12.9650629
+proportion,proportion,unfiltered,pooled,0.19,held,available,MB-VLGC,raw,1120,1120,16004,253906,30,1,14.2892857,15.0566193
+proportion,proportion,unfiltered,pooled,0.19,held,available,MB-VLGC,selected,1120,1120,12862,188264,30,1,11.4839286,12.9650629
+proportion,proportion,unfiltered,pooled,0.19,held,available,Sliding CCF,estimate,1120,1120,10640,138320,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.19,held,common,Broadband VLGC (native R),effective,1120,1120,9155,109431,30,1,8.17410714,9.88464719
+proportion,proportion,unfiltered,pooled,0.19,held,common,Broadband VLGC (notebook),effective,1120,1120,12862,188264,30,1,11.4839286,12.9650629
+proportion,proportion,unfiltered,pooled,0.19,held,common,Global CCF,estimate,1120,1120,10640,138320,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.19,held,common,MB-VLGC,effective,1120,1120,12862,188264,30,1,11.4839286,12.9650629
+proportion,proportion,unfiltered,pooled,0.19,held,common,Sliding CCF,estimate,1120,1120,10640,138320,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,Broadband VLGC (native R),effective,1064,1064,9121,108853,30,1,8.57236842,10.1146157
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,Broadband VLGC (native R),selected,1064,1064,9121,108853,30,1,8.57236842,10.1146157
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,Broadband VLGC (notebook),effective,1064,1064,12852,188214,30,1,12.0789474,13.3001074
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,Broadband VLGC (notebook),raw,1064,1064,15672,251026,30,1,14.7293233,15.3599053
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,Broadband VLGC (notebook),selected,1064,1064,12852,188214,30,1,12.0789474,13.3001074
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,Global CCF,estimate,1064,1064,10640,138320,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,MB-VLGC,effective,1064,1064,12852,188214,30,1,12.0789474,13.3001074
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,MB-VLGC,raw,1064,1064,15672,251026,30,1,14.7293233,15.3599053
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,MB-VLGC,selected,1064,1064,12852,188214,30,1,12.0789474,13.3001074
+proportion,proportion,unfiltered,pooled,0.19,nonbase,available,Sliding CCF,estimate,1064,1064,10640,138320,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.19,nonbase,common,Broadband VLGC (native R),effective,1064,1064,9121,108853,30,1,8.57236842,10.1146157
+proportion,proportion,unfiltered,pooled,0.19,nonbase,common,Broadband VLGC (notebook),effective,1064,1064,12852,188214,30,1,12.0789474,13.3001074
+proportion,proportion,unfiltered,pooled,0.19,nonbase,common,Global CCF,estimate,1064,1064,10640,138320,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.19,nonbase,common,MB-VLGC,effective,1064,1064,12852,188214,30,1,12.0789474,13.3001074
+proportion,proportion,unfiltered,pooled,0.19,nonbase,common,Sliding CCF,estimate,1064,1064,10640,138320,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.38,all,available,Broadband VLGC (native R),effective,5700,5700,30557,695751,30,1,5.36087719,11.0481482
+proportion,proportion,unfiltered,pooled,0.38,all,available,Broadband VLGC (native R),selected,5700,5700,30557,695751,30,1,5.36087719,11.0481482
+proportion,proportion,unfiltered,pooled,0.38,all,available,Broadband VLGC (notebook),effective,5700,5700,25508,374594,30,1,4.47508772,8.10667907
+proportion,proportion,unfiltered,pooled,0.38,all,available,Broadband VLGC (notebook),raw,5700,5700,33491,523153,30,1,5.87561404,9.58025198
+proportion,proportion,unfiltered,pooled,0.38,all,available,Broadband VLGC (notebook),selected,5700,5700,25508,374594,30,1,4.47508772,8.10667907
+proportion,proportion,unfiltered,pooled,0.38,all,available,Global CCF,estimate,5700,5700,20900,271700,30,1,3.66666667,6.90410506
+proportion,proportion,unfiltered,pooled,0.38,all,available,MB-VLGC,effective,5700,5700,25508,374594,30,1,4.47508772,8.10667907
+proportion,proportion,unfiltered,pooled,0.38,all,available,MB-VLGC,raw,5700,5700,33491,523153,30,1,5.87561404,9.58025198
+proportion,proportion,unfiltered,pooled,0.38,all,available,MB-VLGC,selected,5700,5700,25508,374594,30,1,4.47508772,8.10667907
+proportion,proportion,unfiltered,pooled,0.38,all,available,Sliding CCF,estimate,5700,5700,25537,474621,30,1,4.48017544,9.12506669
+proportion,proportion,unfiltered,pooled,0.38,all,common,Broadband VLGC (native R),effective,5700,5700,30557,695751,30,1,5.36087719,11.0481482
+proportion,proportion,unfiltered,pooled,0.38,all,common,Broadband VLGC (notebook),effective,5700,5700,25508,374594,30,1,4.47508772,8.10667907
+proportion,proportion,unfiltered,pooled,0.38,all,common,Global CCF,estimate,5700,5700,20900,271700,30,1,3.66666667,6.90410506
+proportion,proportion,unfiltered,pooled,0.38,all,common,MB-VLGC,effective,5700,5700,25508,374594,30,1,4.47508772,8.10667907
+proportion,proportion,unfiltered,pooled,0.38,all,common,Sliding CCF,estimate,5700,5700,25537,474621,30,1,4.48017544,9.12506669
+proportion,proportion,unfiltered,pooled,0.38,held,available,Broadband VLGC (native R),effective,2200,2200,26572,534532,30,1,12.0781818,15.5874658
+proportion,proportion,unfiltered,pooled,0.38,held,available,Broadband VLGC (native R),selected,2200,2200,26572,534532,30,1,12.0781818,15.5874658
+proportion,proportion,unfiltered,pooled,0.38,held,available,Broadband VLGC (notebook),effective,2200,2200,25386,374114,30,1,11.5390909,13.0403918
+proportion,proportion,unfiltered,pooled,0.38,held,available,Broadband VLGC (notebook),raw,2200,2200,31439,509549,30,1,14.2904545,15.218843
+proportion,proportion,unfiltered,pooled,0.38,held,available,Broadband VLGC (notebook),selected,2200,2200,25386,374114,30,1,11.5390909,13.0403918
+proportion,proportion,unfiltered,pooled,0.38,held,available,Global CCF,estimate,2200,2200,20900,271700,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.38,held,available,MB-VLGC,effective,2200,2200,25386,374114,30,1,11.5390909,13.0403918
+proportion,proportion,unfiltered,pooled,0.38,held,available,MB-VLGC,raw,2200,2200,31439,509549,30,1,14.2904545,15.218843
+proportion,proportion,unfiltered,pooled,0.38,held,available,MB-VLGC,selected,2200,2200,25386,374114,30,1,11.5390909,13.0403918
+proportion,proportion,unfiltered,pooled,0.38,held,available,Sliding CCF,estimate,2200,2200,24288,421686,30,1,11.04,13.8446905
+proportion,proportion,unfiltered,pooled,0.38,held,common,Broadband VLGC (native R),effective,2200,2200,26572,534532,30,1,12.0781818,15.5874658
+proportion,proportion,unfiltered,pooled,0.38,held,common,Broadband VLGC (notebook),effective,2200,2200,25386,374114,30,1,11.5390909,13.0403918
+proportion,proportion,unfiltered,pooled,0.38,held,common,Global CCF,estimate,2200,2200,20900,271700,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.38,held,common,MB-VLGC,effective,2200,2200,25386,374114,30,1,11.5390909,13.0403918
+proportion,proportion,unfiltered,pooled,0.38,held,common,Sliding CCF,estimate,2200,2200,24288,421686,30,1,11.04,13.8446905
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,Broadband VLGC (native R),effective,2090,2090,26454,529830,30,1,12.6574163,15.9219087
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,Broadband VLGC (native R),selected,2090,2090,26454,529830,30,1,12.6574163,15.9219087
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,Broadband VLGC (notebook),effective,2090,2090,25372,374048,30,1,12.1397129,13.3779795
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,Broadband VLGC (notebook),raw,2090,2090,30801,504395,30,1,14.7373206,15.5350353
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,Broadband VLGC (notebook),selected,2090,2090,25372,374048,30,1,12.1397129,13.3779795
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,Global CCF,estimate,2090,2090,20900,271700,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,MB-VLGC,effective,2090,2090,25372,374048,30,1,12.1397129,13.3779795
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,MB-VLGC,raw,2090,2090,30801,504395,30,1,14.7373206,15.5350353
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,MB-VLGC,selected,2090,2090,25372,374048,30,1,12.1397129,13.3779795
+proportion,proportion,unfiltered,pooled,0.38,nonbase,available,Sliding CCF,estimate,2090,2090,24038,413208,30,1,11.5014354,14.0608384
+proportion,proportion,unfiltered,pooled,0.38,nonbase,common,Broadband VLGC (native R),effective,2090,2090,26454,529830,30,1,12.6574163,15.9219087
+proportion,proportion,unfiltered,pooled,0.38,nonbase,common,Broadband VLGC (notebook),effective,2090,2090,25372,374048,30,1,12.1397129,13.3779795
+proportion,proportion,unfiltered,pooled,0.38,nonbase,common,Global CCF,estimate,2090,2090,20900,271700,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.38,nonbase,common,MB-VLGC,effective,2090,2090,25372,374048,30,1,12.1397129,13.3779795
+proportion,proportion,unfiltered,pooled,0.38,nonbase,common,Sliding CCF,estimate,2090,2090,24038,413208,30,1,11.5014354,14.0608384
+proportion,proportion,unfiltered,pooled,0.57,all,available,Broadband VLGC (native R),effective,5580,5580,53586,1597568,30,1,9.60322581,16.920476
+proportion,proportion,unfiltered,pooled,0.57,all,available,Broadband VLGC (native R),selected,5580,5580,53586,1597568,30,1,9.60322581,16.920476
+proportion,proportion,unfiltered,pooled,0.57,all,available,Broadband VLGC (notebook),effective,5580,5580,37542,554818,30,1,6.72795699,9.97144669
+proportion,proportion,unfiltered,pooled,0.57,all,available,Broadband VLGC (notebook),raw,5580,5580,49012,789766,30,1,8.78351254,11.8968536
+proportion,proportion,unfiltered,pooled,0.57,all,available,Broadband VLGC (notebook),selected,5580,5580,37542,554818,30,1,6.72795699,9.97144669
+proportion,proportion,unfiltered,pooled,0.57,all,available,Global CCF,estimate,5580,5580,30780,400140,30,1,5.51612903,8.46815667
+proportion,proportion,unfiltered,pooled,0.57,all,available,MB-VLGC,effective,5580,5580,37542,554818,30,1,6.72795699,9.97144669
+proportion,proportion,unfiltered,pooled,0.57,all,available,MB-VLGC,raw,5580,5580,49012,789766,30,1,8.78351254,11.8968536
+proportion,proportion,unfiltered,pooled,0.57,all,available,MB-VLGC,selected,5580,5580,37542,554818,30,1,6.72795699,9.97144669
+proportion,proportion,unfiltered,pooled,0.57,all,available,Sliding CCF,estimate,5580,5580,48436,1203642,30,1,8.68028674,14.6869483
+proportion,proportion,unfiltered,pooled,0.57,all,common,Broadband VLGC (native R),effective,5580,5580,53586,1597568,30,1,9.60322581,16.920476
+proportion,proportion,unfiltered,pooled,0.57,all,common,Broadband VLGC (notebook),effective,5580,5580,37542,554818,30,1,6.72795699,9.97144669
+proportion,proportion,unfiltered,pooled,0.57,all,common,Global CCF,estimate,5580,5580,30780,400140,30,1,5.51612903,8.46815667
+proportion,proportion,unfiltered,pooled,0.57,all,common,MB-VLGC,effective,5580,5580,37542,554818,30,1,6.72795699,9.97144669
+proportion,proportion,unfiltered,pooled,0.57,all,common,Sliding CCF,estimate,5580,5580,48436,1203642,30,1,8.68028674,14.6869483
+proportion,proportion,unfiltered,pooled,0.57,held,available,Broadband VLGC (native R),effective,3240,3240,50516,1466944,30,1,15.591358,21.2781694
+proportion,proportion,unfiltered,pooled,0.57,held,available,Broadband VLGC (native R),selected,3240,3240,50516,1466944,30,1,15.591358,21.2781694
+proportion,proportion,unfiltered,pooled,0.57,held,available,Broadband VLGC (notebook),effective,3240,3240,37431,554335,30,1,11.5527778,13.0801777
+proportion,proportion,unfiltered,pooled,0.57,held,available,Broadband VLGC (notebook),raw,3240,3240,46769,774103,30,1,14.4348765,15.4570592
+proportion,proportion,unfiltered,pooled,0.57,held,available,Broadband VLGC (notebook),selected,3240,3240,37431,554335,30,1,11.5527778,13.0801777
+proportion,proportion,unfiltered,pooled,0.57,held,available,Global CCF,estimate,3240,3240,30780,400140,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.57,held,available,MB-VLGC,effective,3240,3240,37431,554335,30,1,11.5527778,13.0801777
+proportion,proportion,unfiltered,pooled,0.57,held,available,MB-VLGC,raw,3240,3240,46769,774103,30,1,14.4348765,15.4570592
+proportion,proportion,unfiltered,pooled,0.57,held,available,MB-VLGC,selected,3240,3240,37431,554335,30,1,11.5527778,13.0801777
+proportion,proportion,unfiltered,pooled,0.57,held,available,Sliding CCF,estimate,3240,3240,45157,1094399,30,1,13.9373457,18.3787233
+proportion,proportion,unfiltered,pooled,0.57,held,common,Broadband VLGC (native R),effective,3240,3240,50516,1466944,30,1,15.591358,21.2781694
+proportion,proportion,unfiltered,pooled,0.57,held,common,Broadband VLGC (notebook),effective,3240,3240,37431,554335,30,1,11.5527778,13.0801777
+proportion,proportion,unfiltered,pooled,0.57,held,common,Global CCF,estimate,3240,3240,30780,400140,30,1,9.5,11.1130554
+proportion,proportion,unfiltered,pooled,0.57,held,common,MB-VLGC,effective,3240,3240,37431,554335,30,1,11.5527778,13.0801777
+proportion,proportion,unfiltered,pooled,0.57,held,common,Sliding CCF,estimate,3240,3240,45157,1094399,30,1,13.9373457,18.3787233
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,Broadband VLGC (native R),effective,3078,3078,50478,1466124,30,1,16.3996101,21.8248388
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,Broadband VLGC (native R),selected,3078,3078,50478,1466124,30,1,16.3996101,21.8248388
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,Broadband VLGC (notebook),effective,3078,3078,37412,554244,30,1,12.1546459,13.4188776
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,Broadband VLGC (notebook),raw,3078,3078,45785,766027,30,1,14.8749188,15.775667
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,Broadband VLGC (notebook),selected,3078,3078,37412,554244,30,1,12.1546459,13.4188776
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,Global CCF,estimate,3078,3078,30780,400140,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,MB-VLGC,effective,3078,3078,37412,554244,30,1,12.1546459,13.4188776
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,MB-VLGC,raw,3078,3078,45785,766027,30,1,14.8749188,15.775667
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,MB-VLGC,selected,3078,3078,37412,554244,30,1,12.1546459,13.4188776
+proportion,proportion,unfiltered,pooled,0.57,nonbase,available,Sliding CCF,estimate,3078,3078,44020,1059298,30,1,14.3014945,18.5513179
+proportion,proportion,unfiltered,pooled,0.57,nonbase,common,Broadband VLGC (native R),effective,3078,3078,50478,1466124,30,1,16.3996101,21.8248388
+proportion,proportion,unfiltered,pooled,0.57,nonbase,common,Broadband VLGC (notebook),effective,3078,3078,37412,554244,30,1,12.1546459,13.4188776
+proportion,proportion,unfiltered,pooled,0.57,nonbase,common,Global CCF,estimate,3078,3078,30780,400140,30,1,10,11.4017543
+proportion,proportion,unfiltered,pooled,0.57,nonbase,common,MB-VLGC,effective,3078,3078,37412,554244,30,1,12.1546459,13.4188776
+proportion,proportion,unfiltered,pooled,0.57,nonbase,common,Sliding CCF,estimate,3078,3078,44020,1059298,30,1,14.3014945,18.5513179
+proportion,proportion,unfiltered,pooled,0.76,all,available,Broadband VLGC (native R),effective,5430,5415,84883,3190969,30,0.997237569,15.6755309,24.2751578
+proportion,proportion,unfiltered,pooled,0.76,all,available,Broadband VLGC (native R),selected,5430,5430,84970,3191702,30,1,15.6482505,24.2443895
+proportion,proportion,unfiltered,pooled,0.76,all,available,Broadband VLGC (notebook),effective,5430,5415,50459,773147,30,0.997237569,9.31837488,11.9490068
+proportion,proportion,unfiltered,pooled,0.76,all,available,Broadband VLGC (notebook),raw,5430,5070,59228,1031586,30,0.933701657,11.6820513,14.2642434
+proportion,proportion,unfiltered,pooled,0.76,all,available,Broadband VLGC (notebook),selected,5430,5389,56047,1077437,30,0.992449355,10.4002598,14.1397539
+proportion,proportion,unfiltered,pooled,0.76,all,available,Global CCF,estimate,5430,5341,50982,962078,30,0.983609576,9.54540348,13.4212774
+proportion,proportion,unfiltered,pooled,0.76,all,available,MB-VLGC,effective,5430,5415,50459,773147,30,0.997237569,9.31837488,11.9490068
+proportion,proportion,unfiltered,pooled,0.76,all,available,MB-VLGC,raw,5430,5070,59228,1031586,30,0.933701657,11.6820513,14.2642434
+proportion,proportion,unfiltered,pooled,0.76,all,available,MB-VLGC,selected,5430,5389,56047,1077437,30,0.992449355,10.4002598,14.1397539
+proportion,proportion,unfiltered,pooled,0.76,all,available,Sliding CCF,estimate,5430,5430,76984,2075398,30,1,14.1775322,19.550181
+proportion,proportion,unfiltered,pooled,0.76,all,common,Broadband VLGC (native R),effective,5341,5341,82837,3072707,30,1,15.5096424,23.9855282
+proportion,proportion,unfiltered,pooled,0.76,all,common,Broadband VLGC (notebook),effective,5341,5341,49458,756382,30,1,9.26006366,11.9003382
+proportion,proportion,unfiltered,pooled,0.76,all,common,Global CCF,estimate,5341,5341,50982,962078,30,1,9.54540348,13.4212774
+proportion,proportion,unfiltered,pooled,0.76,all,common,MB-VLGC,effective,5341,5341,49458,756382,30,1,9.26006366,11.9003382
+proportion,proportion,unfiltered,pooled,0.76,all,common,Sliding CCF,estimate,5341,5341,75883,2059783,30,1,14.207639,19.638099
+proportion,proportion,unfiltered,pooled,0.76,held,available,Broadband VLGC (native R),effective,4240,4232,79916,2976994,30,0.998113208,18.8837429,26.5226033
+proportion,proportion,unfiltered,pooled,0.76,held,available,Broadband VLGC (native R),selected,4240,4240,79989,2977699,30,1,18.8653302,26.5007075
+proportion,proportion,unfiltered,pooled,0.76,held,available,Broadband VLGC (notebook),effective,4240,4232,48988,755702,30,0.998113208,11.5756144,13.3629535
+proportion,proportion,unfiltered,pooled,0.76,held,available,Broadband VLGC (notebook),raw,4240,3960,57156,1005410,30,0.933962264,14.4333333,15.9339704
+proportion,proportion,unfiltered,pooled,0.76,held,available,Broadband VLGC (notebook),selected,4240,4199,52901,997297,30,0.990330189,12.5984758,15.4113016
+proportion,proportion,unfiltered,pooled,0.76,held,available,Global CCF,estimate,4240,4173,46566,845526,30,0.984198113,11.1588785,14.2344041
+proportion,proportion,unfiltered,pooled,0.76,held,available,MB-VLGC,effective,4240,4232,48988,755702,30,0.998113208,11.5756144,13.3629535
+proportion,proportion,unfiltered,pooled,0.76,held,available,MB-VLGC,raw,4240,3960,57156,1005410,30,0.933962264,14.4333333,15.9339704
+proportion,proportion,unfiltered,pooled,0.76,held,available,MB-VLGC,selected,4240,4199,52901,997297,30,0.990330189,12.5984758,15.4113016
+proportion,proportion,unfiltered,pooled,0.76,held,available,Sliding CCF,estimate,4240,4240,72031,1956357,30,1,16.9884434,21.4803388
+proportion,proportion,unfiltered,pooled,0.76,held,common,Broadband VLGC (native R),effective,4173,4173,77901,2858899,30,1,18.6678648,26.1743083
+proportion,proportion,unfiltered,pooled,0.76,held,common,Broadband VLGC (notebook),effective,4173,4173,48057,739269,30,1,11.5161754,13.3099693
+proportion,proportion,unfiltered,pooled,0.76,held,common,Global CCF,estimate,4173,4173,46566,845526,30,1,11.1588785,14.2344041
+proportion,proportion,unfiltered,pooled,0.76,held,common,MB-VLGC,effective,4173,4173,48057,739269,30,1,11.5161754,13.3099693
+proportion,proportion,unfiltered,pooled,0.76,held,common,Sliding CCF,estimate,4173,4173,71255,1945753,30,1,17.0752456,21.593332
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,Broadband VLGC (native R),effective,4028,4022,79137,2941127,30,0.998510427,19.6760318,27.0418162
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,Broadband VLGC (native R),selected,4028,4028,79191,2941639,30,1,19.6601291,27.0240202
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,Broadband VLGC (notebook),effective,4028,4022,48517,746835,30,0.998510427,12.062904,13.6267189
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,Broadband VLGC (notebook),raw,4028,3762,55877,992843,30,0.933962264,14.8530037,16.2454181
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,Broadband VLGC (notebook),selected,4028,3988,52174,978908,30,0.990069513,13.0827482,15.6672713
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,Global CCF,estimate,4028,3965,45732,823332,30,0.984359484,11.5339218,14.4100637
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,MB-VLGC,effective,4028,4022,48517,746835,30,0.998510427,12.062904,13.6267189
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,MB-VLGC,raw,4028,3762,55877,992843,30,0.933962264,14.8530037,16.2454181
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,MB-VLGC,selected,4028,3988,52174,978908,30,0.990069513,13.0827482,15.6672713
+proportion,proportion,unfiltered,pooled,0.76,nonbase,available,Sliding CCF,estimate,4028,4028,69526,1890876,30,1,17.2606753,21.6664019
+proportion,proportion,unfiltered,pooled,0.76,nonbase,common,Broadband VLGC (native R),effective,3965,3965,77129,2823081,30,1,19.452459,26.6833329
+proportion,proportion,unfiltered,pooled,0.76,nonbase,common,Broadband VLGC (notebook),effective,3965,3965,47596,730452,30,1,12.0040353,13.5729499
+proportion,proportion,unfiltered,pooled,0.76,nonbase,common,Global CCF,estimate,3965,3965,45732,823332,30,1,11.5339218,14.4100637
+proportion,proportion,unfiltered,pooled,0.76,nonbase,common,MB-VLGC,effective,3965,3965,47596,730452,30,1,12.0040353,13.5729499
+proportion,proportion,unfiltered,pooled,0.76,nonbase,common,Sliding CCF,estimate,3965,3965,68769,1880533,30,1,17.3440101,21.7780446
+proportion,proportion,unfiltered,pooled,0.95,all,available,Broadband VLGC (native R),effective,5400,3841,83806,3499748,30,0.711296296,21.8187972,30.1853512
+proportion,proportion,unfiltered,pooled,0.95,all,available,Broadband VLGC (native R),selected,5400,3960,84849,3513911,30,0.733333333,21.4265152,29.7884418
+proportion,proportion,unfiltered,pooled,0.95,all,available,Broadband VLGC (notebook),effective,5400,5281,74301,1373279,30,0.977962963,14.0694944,16.1258014
+proportion,proportion,unfiltered,pooled,0.95,all,available,Broadband VLGC (notebook),raw,5400,3600,68472,1877262,30,0.666666667,19.02,22.8355352
+proportion,proportion,unfiltered,pooled,0.95,all,available,Broadband VLGC (notebook),selected,5400,5145,110843,3541747,30,0.952777778,21.543829,26.2371149
+proportion,proportion,unfiltered,pooled,0.95,all,available,Global CCF,estimate,5400,4934,117487,3848783,30,0.913703704,23.8117146,27.9294344
+proportion,proportion,unfiltered,pooled,0.95,all,available,MB-VLGC,effective,5400,5281,74301,1373279,30,0.977962963,14.0694944,16.1258014
+proportion,proportion,unfiltered,pooled,0.95,all,available,MB-VLGC,raw,5400,3600,68472,1877262,30,0.666666667,19.02,22.8355352
+proportion,proportion,unfiltered,pooled,0.95,all,available,MB-VLGC,selected,5400,5145,110843,3541747,30,0.952777778,21.543829,26.2371149
+proportion,proportion,unfiltered,pooled,0.95,all,available,Sliding CCF,estimate,5400,5400,112451,3371487,30,1,20.8242593,24.9869855
+proportion,proportion,unfiltered,pooled,0.95,all,common,Broadband VLGC (native R),effective,3711,3711,82262,3430176,30,1,22.1670709,30.40274
+proportion,proportion,unfiltered,pooled,0.95,all,common,Broadband VLGC (notebook),effective,3711,3711,51684,994604,30,1,13.9272433,16.3711664
+proportion,proportion,unfiltered,pooled,0.95,all,common,Global CCF,estimate,3711,3711,67410,1643788,30,1,18.1649151,21.0463809
+proportion,proportion,unfiltered,pooled,0.95,all,common,MB-VLGC,effective,3711,3711,51684,994604,30,1,13.9272433,16.3711664
+proportion,proportion,unfiltered,pooled,0.95,all,common,Sliding CCF,estimate,3711,3711,71445,2066523,30,1,19.2522231,23.59797
+proportion,proportion,unfiltered,pooled,0.95,held,available,Broadband VLGC (native R),effective,5400,3841,83806,3499748,30,0.711296296,21.8187972,30.1853512
+proportion,proportion,unfiltered,pooled,0.95,held,available,Broadband VLGC (native R),selected,5400,3960,84849,3513911,30,0.733333333,21.4265152,29.7884418
+proportion,proportion,unfiltered,pooled,0.95,held,available,Broadband VLGC (notebook),effective,5400,5281,74301,1373279,30,0.977962963,14.0694944,16.1258014
+proportion,proportion,unfiltered,pooled,0.95,held,available,Broadband VLGC (notebook),raw,5400,3600,68472,1877262,30,0.666666667,19.02,22.8355352
+proportion,proportion,unfiltered,pooled,0.95,held,available,Broadband VLGC (notebook),selected,5400,5145,110843,3541747,30,0.952777778,21.543829,26.2371149
+proportion,proportion,unfiltered,pooled,0.95,held,available,Global CCF,estimate,5400,4934,117487,3848783,30,0.913703704,23.8117146,27.9294344
+proportion,proportion,unfiltered,pooled,0.95,held,available,MB-VLGC,effective,5400,5281,74301,1373279,30,0.977962963,14.0694944,16.1258014
+proportion,proportion,unfiltered,pooled,0.95,held,available,MB-VLGC,raw,5400,3600,68472,1877262,30,0.666666667,19.02,22.8355352
+proportion,proportion,unfiltered,pooled,0.95,held,available,MB-VLGC,selected,5400,5145,110843,3541747,30,0.952777778,21.543829,26.2371149
+proportion,proportion,unfiltered,pooled,0.95,held,available,Sliding CCF,estimate,5400,5400,112451,3371487,30,1,20.8242593,24.9869855
+proportion,proportion,unfiltered,pooled,0.95,held,common,Broadband VLGC (native R),effective,3711,3711,82262,3430176,30,1,22.1670709,30.40274
+proportion,proportion,unfiltered,pooled,0.95,held,common,Broadband VLGC (notebook),effective,3711,3711,51684,994604,30,1,13.9272433,16.3711664
+proportion,proportion,unfiltered,pooled,0.95,held,common,Global CCF,estimate,3711,3711,67410,1643788,30,1,18.1649151,21.0463809
+proportion,proportion,unfiltered,pooled,0.95,held,common,MB-VLGC,effective,3711,3711,51684,994604,30,1,13.9272433,16.3711664
+proportion,proportion,unfiltered,pooled,0.95,held,common,Sliding CCF,estimate,3711,3711,71445,2066523,30,1,19.2522231,23.59797
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,Broadband VLGC (native R),effective,5130,3651,79140,3287506,30,0.711695906,21.6762531,30.0073304
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,Broadband VLGC (native R),selected,5130,3762,80153,3301491,30,0.733333333,21.3059543,29.624134
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,Broadband VLGC (notebook),effective,5130,5019,71571,1309637,30,0.978362573,14.260012,16.1535087
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,Broadband VLGC (notebook),raw,5130,3420,66034,1820072,30,0.666666667,19.3081871,23.0691308
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,Broadband VLGC (notebook),selected,5130,4883,106070,3400514,30,0.951851852,21.7223019,26.3893639
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,Global CCF,estimate,5130,4685,111516,3661146,30,0.913255361,23.8027748,27.9546286
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,MB-VLGC,effective,5130,5019,71571,1309637,30,0.978362573,14.260012,16.1535087
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,MB-VLGC,raw,5130,3420,66034,1820072,30,0.666666667,19.3081871,23.0691308
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,MB-VLGC,selected,5130,4883,106070,3400514,30,0.951851852,21.7223019,26.3893639
+proportion,proportion,unfiltered,pooled,0.95,nonbase,available,Sliding CCF,estimate,5130,5130,107164,3234260,30,1,20.8896686,25.1089633
+proportion,proportion,unfiltered,pooled,0.95,nonbase,common,Broadband VLGC (native R),effective,3526,3526,77624,3218108,30,1,22.0147476,30.2105863
+proportion,proportion,unfiltered,pooled,0.95,nonbase,common,Broadband VLGC (notebook),effective,3526,3526,49338,932878,30,1,13.9926262,16.2656443
+proportion,proportion,unfiltered,pooled,0.95,nonbase,common,Global CCF,estimate,3526,3526,63451,1525343,30,1,17.9951787,20.7990071
+proportion,proportion,unfiltered,pooled,0.95,nonbase,common,MB-VLGC,effective,3526,3526,49338,932878,30,1,13.9926262,16.2656443
+proportion,proportion,unfiltered,pooled,0.95,nonbase,common,Sliding CCF,estimate,3526,3526,67854,1972838,30,1,19.2439024,23.6539981

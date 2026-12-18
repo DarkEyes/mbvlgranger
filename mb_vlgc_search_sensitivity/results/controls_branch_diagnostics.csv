@@ -1,0 +1,6 @@
+signed_positive,restricted_positive,signed_negative_anchor,n,mean_bic_ratio_signed,mean_bic_ratio_restricted,median_order,signed_current_x_fits,restricted_current_x_fits
+False,False,False,12,0.1933833059279979,0.27482728685908653,1.0,7,12
+False,False,True,7,-0.005182354409493328,0.24931555747064715,1.0,7,7
+False,True,False,59,0.4140896443920146,0.6596991567923196,15.0,59,59
+False,True,True,62,-0.006374757706424591,0.6657424835807674,1.0,62,62
+True,True,False,10,0.5287123007615802,0.6720619786302369,16.5,10,10

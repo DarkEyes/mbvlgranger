@@ -1,0 +1,12 @@
+{
+  "lag/approved_table5.csv": "3ee4f8cdbf2dda74ad4af5a0e60e57eb040c0a90587a73ef9bccaf860787633a",
+  "lag/archived_characteristic_lags.csv": "7b8bceab83ee0e98f20425c4b252ab09eb37e75747d67e0307d43ad84927d8d7",
+  "lag/configuration.json": "fa3e2bcadbc9294d8ef51f8ba7f58d1e5023403c2ebd359821ca339e06a8dbc7",
+  "lag/input_hashes.csv": "26f6a62c12722bf6244a89f8e292e79d424b574f4760a3865e170d91a9b46ec8",
+  "multiband/band_pvalues.csv": "c8ba76bb6a0157154376ec07c29004ec277691b61463059a50645980a14b7fd4",
+  "multiband/case_decisions.csv": "4f6f743ad9e6b9917e47690500cab45abd8cd5f4fc2c573f561de7edb2df8f0c",
+  "multiband/configuration.json": "40238ffc85f03c78ccf77b2d9cb2b9fd4b8b86303a440302e792e578373787af",
+  "multiband/input_hashes.csv": "989e1d82419af7b5a6e959728df35640976b0790cddf321b146cea8fc4c491a9",
+  "multiband/metrics.csv": "94cdf9cf3ba894756f6dd4eb1f182739f59fe1739dd7a19ad8937bc429a9fa10",
+  "multiband/paired_disagreements.csv": "8220494744607d8829e94f7eefaa6400eeeaaf901b3f011c7829144415449bd0"
+}

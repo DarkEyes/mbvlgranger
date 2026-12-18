@@ -1,0 +1,6 @@
+{
+  "cell3_sha256": "aeb97baf1a977eb7a3e62373c8b28452d327a33091acccbcd9a550939a6c772e",
+  "cell5_sha256": "fd5ae98c55f106e807d0b4838cca06e6fb106dc7b5b65a2e0c80ff83b23577af",
+  "frozen_HC_expression": "max_lag = max(max_lag, min(abs(following_result['opt_delay']), T // 4))",
+  "A1_archive_sha256": "48199754333c4a45f3ede03a1d7f5e90b4ea0f458d5cfd114ee28bbf89e5c770"
+}

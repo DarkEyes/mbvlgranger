@@ -1,0 +1,18 @@
+{
+  "native_representative_mae": [
+    21.633333333333333,
+    11.433333333333334,
+    11.133333333333333
+  ],
+  "live_frozen_fit_probes": 15,
+  "archived_frozen_band_fits_reused": 90,
+  "notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "statsmodels": "0.14.4",
+    "dtaidistance": "2.3.13",
+    "matplotlib": "3.10.3"
+  }
+}

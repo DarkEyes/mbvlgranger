@@ -1,0 +1,7 @@
+frequency_hz,mode,n_significant,n_significant_positive,q1,median,q3,matches_printed_unrestricted
+10,june04,13,13,13.0,13.0,14.0,True
+10,current,17,17,13.0,13.0,14.0,True
+40,june04,21,21,4.0,7.0,7.0,True
+40,current,28,28,4.0,7.0,7.0,True
+80,june04,19,19,3.0,3.0,3.0,True
+80,current,30,30,3.0,3.0,3.0,True

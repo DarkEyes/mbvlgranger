@@ -1,0 +1,34 @@
+{
+  "policy": "AO",
+  "only_overridden_notebook_argument": "filter_method",
+  "reference_filter": "butter_zerophase",
+  "alternative_filters": ["fir_zerophase", "fir_minphase"],
+  "maximum_new_dataset_evaluations": 180,
+  "frozen_archive_sha256": "48199754333c4a45f3ede03a1d7f5e90b4ea0f458d5cfd114ee28bbf89e5c770",
+  "batch1_benchmark_helper_sha256": "4c71d1968854bfc14c9a4a6b91435d882ec70b76fba59da1c324c95ba45bd50a",
+  "batch1_config_sha256": "997f54908f468e439387ef064e31d10422f0b5b8a5fa78f193d6ba3985d012ff",
+  "sampling_hz": 250,
+  "alpha": 0.05,
+  "gamma": 0.5,
+  "signed_search": true,
+  "dtw_window": "inclusive anchor bound, DTAIDistance receives anchor + 1",
+  "automatic_regression_order": "max(1, signed lag at the first maximum absolute globally demeaned R-style CCF(Y, X), over +/- min(H, N-1))",
+  "adaptive_lag": false,
+  "noise_aware": false,
+  "banded_decision": "Fisher combined p-value <= alpha",
+  "unfiltered_decision": "BIC ratio >= gamma",
+  "regimes": {
+    "basic": {"n": 30, "H": 25, "requested_bands_hz": null, "effective_bands_hz": null},
+    "variable": {"n": 30, "H": "round(0.20*N)", "requested_bands_hz": null, "effective_bands_hz": null},
+    "broadband": {"n": 30, "H": 25, "requested_bands_hz": {"signal": [1, 80], "other": [81, 160]}, "effective_bands_hz": {"signal": [1.25, 80], "other": [81, 118.75]}},
+    "multifreq": {"n": 30, "H": 25, "requested_bands_hz": {"band_10hz": [1, 20], "band_40hz": [20, 60], "band_80hz": [60, 100]}, "effective_bands_hz": {"band_10hz": [1.25, 20], "band_40hz": [20, 60], "band_80hz": [60, 100]}},
+    "multifreq_variable": {"n": 30, "H": 25, "requested_bands_hz": {"band_10hz": [1, 20], "band_40hz": [20, 60], "band_80hz": [60, 100]}, "effective_bands_hz": {"band_10hz": [1.25, 20], "band_40hz": [20, 60], "band_80hz": [60, 100]}},
+    "random": {"n": 150, "H": 25, "requested_bands_hz": null, "effective_bands_hz": null}
+  },
+  "filter_parameters": {
+    "butter_zerophase": {"prototype_order": 4, "bandpass_order": 8, "sos_sections": 4, "application": "sosfiltfilt", "padding": "odd, 27 samples per end"},
+    "fir_zerophase": {"window": "Hamming", "design": "firwin, pass_zero=False", "taps_by_requested_low_hz": {"1": 101, "20": 31, "60": 31, "81": 31}, "application": "filtfilt", "padding": "odd, 3 times the number of taps per end"},
+    "fir_minphase": {"window": "Hamming", "design": "firwin, pass_zero=False", "prototype_taps_by_requested_low_hz": {"1": 303, "20": 93, "60": 93, "81": 93}, "output_taps_by_requested_low_hz": {"1": 152, "20": 47, "60": 47, "81": 47}, "conversion": "minimum_phase(method='homomorphic', n_fft=None, half=True)", "application": "lfilter with zero initial state", "padding": "none"}
+  },
+  "dependencies": {"dtaidistance": "2.3.13", "matplotlib": "3.10.3", "numpy": "2.2.6", "pandas": "2.2.3", "scikit-learn": "1.7.0", "scipy": "1.15.3", "statsmodels": "0.14.4", "tigramite": "5.2.8.1"}
+}

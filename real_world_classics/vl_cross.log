@@ -1,0 +1,43 @@
+<local-path>
+Matplotlib created a temporary cache directory at <local-temp-path> because there was an issue with the default path (<local-path>
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	<local-path>
+	<local-path>
+Matplotlib is building the font cache; this may take a moment.
+faithful cross eligibility True {'low': array([0.08157644, 0.08171202]), 'high': array([0.62306778, 0.56095918])} 10.84 7.592965991055735e-05
+faithful_completion_index_4_forward_cross_0_low_low ok  
+faithful_completion_index_4_forward_cross_0_low_high ok  
+faithful_completion_index_4_forward_cross_0_high_low ok  
+faithful_completion_index_4_forward_cross_0_high_high ok  
+faithful_completion_index_4_forward_cross_18_low_low ok  
+faithful_completion_index_4_forward_cross_18_low_high ok  
+faithful_completion_index_4_forward_cross_18_high_low ok  
+faithful_completion_index_4_forward_cross_18_high_high ok  
+faithful_completion_index_4_reverse_cross_0_low_low ok  
+faithful_completion_index_4_reverse_cross_0_low_high ok  
+faithful_completion_index_4_reverse_cross_0_high_low ok  
+faithful_completion_index_4_reverse_cross_0_high_high ok  
+faithful_completion_index_4_reverse_cross_18_low_low ok  
+faithful_completion_index_4_reverse_cross_18_low_high ok  
+faithful_completion_index_4_reverse_cross_18_high_low ok  
+faithful_completion_index_4_reverse_cross_18_high_high ok  
+faithful_completion_index_8_forward_cross_0_low_low ok  
+faithful_completion_index_8_forward_cross_0_low_high ok  
+faithful_completion_index_8_forward_cross_0_high_low ok  
+faithful_completion_index_8_forward_cross_0_high_high ok  
+faithful_completion_index_8_forward_cross_18_low_low ok  
+faithful_completion_index_8_forward_cross_18_low_high ok  
+faithful_completion_index_8_forward_cross_18_high_low ok  
+faithful_completion_index_8_forward_cross_18_high_high ok  
+faithful_completion_index_8_reverse_cross_0_low_low ok  
+faithful_completion_index_8_reverse_cross_0_low_high ok  
+faithful_completion_index_8_reverse_cross_0_high_low ok  
+faithful_completion_index_8_reverse_cross_0_high_high ok  
+faithful_completion_index_8_reverse_cross_18_low_low ok  
+faithful_completion_index_8_reverse_cross_18_low_high ok  
+faithful_completion_index_8_reverse_cross_18_high_low ok  
+faithful_completion_index_8_reverse_cross_18_high_high ok  
+furnace cross eligibility False {'low': array([0.46294977, 0.40829175]), 'high': array([0.08179711, 0.02920044])} 5.92 0.004551332807010851
+chickegg cross eligibility False {'low': array([0.05632735, 0.09257594]), 'high': array([0.01427564, 0.05732365])} 4.859999999999999 0.007438687306145525

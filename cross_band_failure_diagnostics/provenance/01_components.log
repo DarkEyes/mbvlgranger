@@ -1,0 +1,17 @@
+Component comparison: 15/90
+Component comparison: 30/90
+Component comparison: 45/90
+Component comparison: 60/90
+Component comparison: 75/90
+Component comparison: 90/90
+                                 sum  size
+representation      cohort                
+A_original          cross         30    30
+                    independent   17    30
+                    same          30    30
+B_filtered_isolated cross         17    30
+                    independent   18    30
+                    same          30    30
+C_filtered_observed cross         11    30
+                    independent   17    30
+                    same          30    30

@@ -1,0 +1,34 @@
+version,method,model,tp,fn,tn,fp,sensitivity,specificity,coverage,n_total,n_scored
+original_200,GG analytical,ar1,15,0,15,0,1.0,1.0,1.0,30,30
+original_200,GG analytical,gaussian,15,0,14,1,1.0,0.9333333333333333,1.0,30,30
+original_200,GG analytical,pooled,30,0,29,1,1.0,0.9666666666666667,1.0,60,60
+original_200,GG bootstrap,ar1,15,0,15,0,1.0,1.0,1.0,30,30
+original_200,GG bootstrap,gaussian,15,0,15,0,1.0,1.0,1.0,30,30
+original_200,GG bootstrap,pooled,30,0,30,0,1.0,1.0,1.0,60,60
+original_200,PCMCI+ (default alpha),ar1,15,0,11,4,1.0,0.7333333333333333,1.0,30,30
+original_200,PCMCI+ (default alpha),gaussian,15,0,12,3,1.0,0.8,1.0,30,30
+original_200,PCMCI+ (default alpha),pooled,30,0,23,7,1.0,0.7666666666666667,1.0,60,60
+original_200,PCMCI+ (notebook),ar1,15,0,11,4,1.0,0.7333333333333333,1.0,30,30
+original_200,PCMCI+ (notebook),gaussian,15,0,12,3,1.0,0.8,1.0,30,30
+original_200,PCMCI+ (notebook),pooled,30,0,23,7,1.0,0.7666666666666667,1.0,60,60
+original_200,TE,ar1,10,5,7,8,0.6666666666666666,0.4666666666666667,1.0,30,30
+original_200,TE,gaussian,11,4,9,6,0.7333333333333333,0.6,1.0,30,30
+original_200,TE,pooled,21,9,16,14,0.7,0.5333333333333333,1.0,60,60
+original_200,VLTE,ar1,15,0,9,6,1.0,0.6,1.0,30,30
+original_200,VLTE,gaussian,15,0,11,4,1.0,0.7333333333333333,1.0,30,30
+original_200,VLTE,pooled,30,0,20,10,1.0,0.6666666666666666,1.0,60,60
+scaled,GG analytical,ar1,15,0,15,0,1.0,1.0,1.0,30,30
+scaled,GG analytical,gaussian,15,0,15,0,1.0,1.0,1.0,30,30
+scaled,GG analytical,pooled,30,0,30,0,1.0,1.0,1.0,60,60
+scaled,PCMCI+ (default alpha),ar1,15,0,9,6,1.0,0.6,1.0,30,30
+scaled,PCMCI+ (default alpha),gaussian,15,0,2,13,1.0,0.13333333333333333,1.0,30,30
+scaled,PCMCI+ (default alpha),pooled,30,0,11,19,1.0,0.36666666666666664,1.0,60,60
+scaled,PCMCI+ (notebook),ar1,15,0,9,6,1.0,0.6,1.0,30,30
+scaled,PCMCI+ (notebook),gaussian,15,0,2,13,1.0,0.13333333333333333,1.0,30,30
+scaled,PCMCI+ (notebook),pooled,30,0,11,19,1.0,0.36666666666666664,1.0,60,60
+scaled,TE,ar1,12,3,4,11,0.8,0.26666666666666666,1.0,30,30
+scaled,TE,gaussian,8,7,6,9,0.5333333333333333,0.4,1.0,30,30
+scaled,TE,pooled,20,10,10,20,0.6666666666666666,0.3333333333333333,1.0,60,60
+scaled,VLTE,ar1,13,2,7,8,0.8666666666666667,0.4666666666666667,1.0,30,30
+scaled,VLTE,gaussian,15,0,8,7,1.0,0.5333333333333333,1.0,30,30
+scaled,VLTE,pooled,28,2,15,15,0.9333333333333333,0.5,1.0,60,60

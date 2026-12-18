@@ -1,0 +1,248 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C
+
+time zone: Asia/Bangkok
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] strucchange_1.5-4       gtable_0.3.6            jsonlite_2.0.0         
+ [4] compiler_4.5.1          Rcpp_1.1.0              parallel_4.5.1         
+ [7] RTransferEntropy_0.2.21 grangers_0.1.0          globals_0.18.0         
+[10] scales_1.4.0            lattice_0.22-7          ggplot2_3.5.2          
+[13] R6_2.6.1                dtw_1.23-1              curl_6.4.0             
+[16] lmtest_0.9-40           MASS_7.3-65             future_1.58.0          
+[19] tibble_3.3.0            VLTimeCausality_0.1.5   pillar_1.11.0          
+[22] RColorBrewer_1.1-3      R.utils_2.13.0          rlang_1.1.6            
+[25] quantmod_0.4.28         urca_1.3-4              vars_1.6-1             
+[28] quadprog_1.5-8          cli_3.6.5               R.matlab_3.7.0         
+[31] magrittr_2.0.3          xts_0.14.1              digest_0.6.37          
+[34] grid_4.5.1              sandwich_3.1-1          lifecycle_1.0.4        
+[37] nlme_3.1-168            R.oo_1.27.1             R.methodsS3_1.8.2      
+[40] vctrs_0.6.5             proxy_0.4-27            glue_1.8.0             
+[43] farver_2.1.2            listenv_0.9.1           tseries_0.10-58        
+[46] codetools_0.2-20        zoo_1.8-14              parallelly_1.45.0      
+[49] TTR_0.24.4              tools_4.5.1             pkgconfig_2.0.3        
+1 210 multifreq_sustained_001.mat 0 failures
+2 210 multifreq_variable_001.mat 0 failures
+5 210 multifreq_sustained_003.mat 0 failures
+6 210 multifreq_variable_003.mat 0 failures
+10 210 multifreq_variable_005.mat 0 failures
+9 210 multifreq_sustained_005.mat 0 failures
+4 210 multifreq_variable_002.mat 0 failures
+3 210 multifreq_sustained_002.mat 0 failures
+14 210 multifreq_variable_007.mat 0 failures
+13 210 multifreq_sustained_007.mat 0 failures
+8 210 multifreq_variable_004.mat 0 failures
+18 210 multifreq_variable_009.mat 0 failures
+7 210 multifreq_sustained_004.mat 0 failures
+17 210 multifreq_sustained_009.mat 0 failures
+22 210 multifreq_variable_011.mat 0 failures
+21 210 multifreq_sustained_011.mat 0 failures
+12 210 multifreq_variable_006.mat 0 failures
+11 210 multifreq_sustained_006.mat 0 failures
+26 210 multifreq_variable_013.mat 0 failures
+25 210 multifreq_sustained_013.mat 0 failures
+16 210 multifreq_variable_008.mat 0 failures
+15 210 multifreq_sustained_008.mat 0 failures
+20 210 multifreq_variable_010.mat 0 failures
+19 210 multifreq_sustained_010.mat 0 failures
+30 210 multifreq_variable_015.mat 0 failures
+29 210 multifreq_sustained_015.mat 0 failures
+23 210 multifreq_sustained_012.mat 0 failures
+34 210 multifreq_variable_017.mat 0 failures
+38 210 multifreq_variable_019.mat 0 failures
+33 210 multifreq_sustained_017.mat 0 failures
+37 210 multifreq_sustained_019.mat 0 failures
+27 210 multifreq_sustained_014.mat 0 failures
+31 210 multifreq_sustained_016.mat 0 failures
+35 210 multifreq_sustained_018.mat 0 failures
+42 210 multifreq_variable_021.mat 0 failures
+41 210 multifreq_sustained_021.mat 0 failures
+39 210 multifreq_sustained_020.mat 0 failures
+46 210 multifreq_variable_023.mat 0 failures
+45 210 multifreq_sustained_023.mat 0 failures
+50 210 multifreq_variable_025.mat 0 failures
+49 210 multifreq_sustained_025.mat 0 failures
+54 210 multifreq_variable_027.mat 0 failures
+43 210 multifreq_sustained_022.mat 0 failures
+47 210 multifreq_sustained_024.mat 0 failures
+53 210 multifreq_sustained_027.mat 0 failures
+24 210 multifreq_variable_012.mat 0 failures
+28 210 multifreq_variable_014.mat 0 failures
+32 210 multifreq_variable_016.mat 0 failures
+36 210 multifreq_variable_018.mat 0 failures
+51 210 multifreq_sustained_026.mat 0 failures
+58 210 multifreq_variable_029.mat 0 failures
+57 210 multifreq_sustained_029.mat 0 failures
+62 210 random_noise_002.mat 0 failures
+55 210 multifreq_sustained_028.mat 0 failures
+61 210 random_noise_001.mat 0 failures
+66 210 random_noise_006.mat 0 failures
+59 210 multifreq_sustained_030.mat 0 failures
+63 210 random_noise_003.mat 0 failures
+67 210 random_noise_007.mat 0 failures
+65 210 random_noise_005.mat 0 failures
+40 210 multifreq_variable_020.mat 0 failures
+71 210 random_noise_011.mat 0 failures
+44 210 multifreq_variable_022.mat 0 failures
+48 210 multifreq_variable_024.mat 0 failures
+69 210 random_noise_009.mat 0 failures
+73 210 random_noise_013.mat 0 failures
+77 210 random_noise_017.mat 0 failures
+81 210 random_noise_021.mat 0 failures
+75 210 random_noise_015.mat 0 failures
+85 210 random_noise_025.mat 0 failures
+89 210 random_noise_029.mat 0 failures
+52 210 multifreq_variable_026.mat 0 failures
+79 210 random_noise_019.mat 0 failures
+70 210 random_noise_010.mat 0 failures
+74 210 random_noise_014.mat 0 failures
+56 210 multifreq_variable_028.mat 0 failures
+60 210 multifreq_variable_030.mat 0 failures
+64 210 random_noise_004.mat 0 failures
+68 210 random_noise_008.mat 0 failures
+72 210 random_noise_012.mat 0 failures
+93 210 random_noise_033.mat 0 failures
+97 210 random_noise_037.mat 0 failures
+101 210 random_noise_041.mat 0 failures
+105 210 random_noise_045.mat 0 failures
+109 210 random_noise_049.mat 0 failures
+78 210 random_noise_018.mat 0 failures
+113 210 random_noise_053.mat 0 failures
+117 210 random_noise_057.mat 0 failures
+121 210 random_noise_061.mat 0 failures
+83 210 random_noise_023.mat 0 failures
+76 210 random_noise_016.mat 0 failures
+87 210 random_noise_027.mat 0 failures
+80 210 random_noise_020.mat 0 failures
+91 210 random_noise_031.mat 0 failures
+95 210 random_noise_035.mat 0 failures
+82 210 random_noise_022.mat 0 failures
+125 210 random_noise_065.mat 0 failures
+99 210 random_noise_039.mat 0 failures
+129 210 random_noise_069.mat 0 failures
+103 210 random_noise_043.mat 0 failures
+86 210 random_noise_026.mat 0 failures
+133 210 random_noise_073.mat 0 failures
+84 210 random_noise_024.mat 0 failures
+137 210 random_noise_077.mat 0 failures
+88 210 random_noise_028.mat 0 failures
+92 210 random_noise_032.mat 0 failures
+141 210 random_noise_081.mat 0 failures
+145 210 random_noise_085.mat 0 failures
+149 210 random_noise_089.mat 0 failures
+90 210 random_noise_030.mat 0 failures
+96 210 random_noise_036.mat 0 failures
+100 210 random_noise_040.mat 0 failures
+107 210 random_noise_047.mat 0 failures
+111 210 random_noise_051.mat 0 failures
+153 210 random_noise_093.mat 0 failures
+115 210 random_noise_055.mat 0 failures
+94 210 random_noise_034.mat 0 failures
+157 210 random_noise_097.mat 0 failures
+104 210 random_noise_044.mat 0 failures
+108 210 random_noise_048.mat 0 failures
+98 210 random_noise_038.mat 0 failures
+102 210 random_noise_042.mat 0 failures
+119 210 random_noise_059.mat 0 failures
+161 210 random_noise_101.mat 0 failures
+165 210 random_noise_105.mat 0 failures
+123 210 random_noise_063.mat 0 failures
+112 210 random_noise_052.mat 0 failures
+116 210 random_noise_056.mat 0 failures
+120 210 random_noise_060.mat 0 failures
+127 210 random_noise_067.mat 0 failures
+131 210 random_noise_071.mat 0 failures
+135 210 random_noise_075.mat 0 failures
+106 210 random_noise_046.mat 0 failures
+110 210 random_noise_050.mat 0 failures
+169 210 random_noise_109.mat 0 failures
+114 210 random_noise_054.mat 0 failures
+173 210 random_noise_113.mat 0 failures
+118 210 random_noise_058.mat 0 failures
+139 210 random_noise_079.mat 0 failures
+124 210 random_noise_064.mat 0 failures
+128 210 random_noise_068.mat 0 failures
+122 210 random_noise_062.mat 0 failures
+126 210 random_noise_066.mat 0 failures
+130 210 random_noise_070.mat 0 failures
+143 210 random_noise_083.mat 0 failures
+147 210 random_noise_087.mat 0 failures
+134 210 random_noise_074.mat 0 failures
+132 210 random_noise_072.mat 0 failures
+136 210 random_noise_076.mat 0 failures
+151 210 random_noise_091.mat 0 failures
+177 210 random_noise_117.mat 0 failures
+138 210 random_noise_078.mat 0 failures
+142 210 random_noise_082.mat 0 failures
+155 210 random_noise_095.mat 0 failures
+159 210 random_noise_099.mat 0 failures
+163 210 random_noise_103.mat 0 failures
+140 210 random_noise_080.mat 0 failures
+181 210 random_noise_121.mat 0 failures
+185 210 random_noise_125.mat 0 failures
+189 210 random_noise_129.mat 0 failures
+193 210 random_noise_133.mat 0 failures
+146 210 random_noise_086.mat 0 failures
+144 210 random_noise_084.mat 0 failures
+148 210 random_noise_088.mat 0 failures
+152 210 random_noise_092.mat 0 failures
+167 210 random_noise_107.mat 0 failures
+156 210 random_noise_096.mat 0 failures
+160 210 random_noise_100.mat 0 failures
+164 210 random_noise_104.mat 0 failures
+168 210 random_noise_108.mat 0 failures
+171 210 random_noise_111.mat 0 failures
+150 210 random_noise_090.mat 0 failures
+154 210 random_noise_094.mat 0 failures
+197 210 random_noise_137.mat 0 failures
+175 210 random_noise_115.mat 0 failures
+172 210 random_noise_112.mat 0 failures
+201 210 random_noise_141.mat 0 failures
+158 210 random_noise_098.mat 0 failures
+162 210 random_noise_102.mat 0 failures
+166 210 random_noise_106.mat 0 failures
+179 210 random_noise_119.mat 0 failures
+205 210 random_noise_145.mat 0 failures
+209 210 random_noise_149.mat 0 failures
+183 210 random_noise_123.mat 0 failures
+176 210 random_noise_116.mat 0 failures
+180 210 random_noise_120.mat 0 failures
+187 210 random_noise_127.mat 0 failures
+184 210 random_noise_124.mat 0 failures
+188 210 random_noise_128.mat 0 failures
+192 210 random_noise_132.mat 0 failures
+196 210 random_noise_136.mat 0 failures
+200 210 random_noise_140.mat 0 failures
+170 210 random_noise_110.mat 0 failures
+174 210 random_noise_114.mat 0 failures
+204 210 random_noise_144.mat 0 failures
+208 210 random_noise_148.mat 0 failures
+191 210 random_noise_131.mat 0 failures
+195 210 random_noise_135.mat 0 failures
+178 210 random_noise_118.mat 0 failures
+199 210 random_noise_139.mat 0 failures
+203 210 random_noise_143.mat 0 failures
+182 210 random_noise_122.mat 0 failures
+186 210 random_noise_126.mat 0 failures
+190 210 random_noise_130.mat 0 failures
+207 210 random_noise_147.mat 0 failures
+194 210 random_noise_134.mat 0 failures
+198 210 random_noise_138.mat 0 failures
+202 210 random_noise_142.mat 0 failures
+206 210 random_noise_146.mat 0 failures
+210 210 random_noise_150.mat 0 failures

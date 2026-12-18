@@ -1,0 +1,11 @@
+{
+  "n": 30,
+  "spearman_rho": 0.4331479421579533,
+  "asymptotic_two_sided_p": 0.016803445192878536,
+  "p_note": "New descriptive calculation on original P4 pairs, without spatial correction",
+  "ccf_ordered": 30,
+  "hybrid_ordered": 27,
+  "contrast_abs_diff_at_least_1_day": 17,
+  "hybrid_median_contrast_days": 1.9481320590790618,
+  "ccf_median_contrast_days": 3.0
+}

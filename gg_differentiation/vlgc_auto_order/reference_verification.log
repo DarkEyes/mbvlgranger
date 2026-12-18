@@ -1,0 +1,2 @@
+Verified 480 R CCF peaks and regression orders, 480 archived inclusive-DTW baselines, and four explicit fixed-order fits.
+All 120 original-length causal rows select p=5 and retain 195 observations.

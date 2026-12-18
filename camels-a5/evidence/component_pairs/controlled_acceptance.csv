@@ -1,0 +1,5 @@
+cohort,source_band,target_band,detected,n,matched_control_detections,matched_control_n,largest_unintended_rate,detection_acceptance
+cross,high,low,5,15,3,8,0.9333333333333333,False
+cross,low,high,6,15,0,7,0.8666666666666667,False
+same,high,high,15,15,7,7,0.7333333333333333,False
+same,low,low,15,15,7,8,0.7333333333333333,True

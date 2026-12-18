@@ -1,0 +1,33 @@
+[1] '0.1.5'
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+function (n = 200, lag = 5, YstFixInx = 110, YfnFixInx = 170, 
+    XpointFixInx = 100, arimaFlag = TRUE, seedVal = -1, expflag = FALSE, 
+    causalFlag = TRUE) 
+{
+    X <- rep(0, n + lag)
+    Y <- rep(0, n + lag)
+    if (seedVal != -1) 
+        set.seed(seedVal)
+    rmat <- rnorm(n * 2, 0, 1)
+    rmat <- matrix(rmat, n, 2, byrow = TRUE)
+    for (i in seq(n)) {
+        if (arimaFlag == FALSE) {
+            X[i + 1] <- rmat[i, 1]
+        }
+        else X[i + 1] <- 0.2 * X[i] + rmat[i, 1]
+        if (causalFlag == TRUE) 
+            Y[i + lag] <- X[i] * (!expflag) + 0.1 * rmat[i, 2] + 
+                exp(X[i]) * (expflag)
+        else if (arimaFlag == FALSE) 
+            Y[i + 1] <- rmat[i, 2]
+        else Y[i + 1] <- 0.2 * Y[i] + rmat[i, 2]
+    }
+    Y[YstFixInx:YfnFixInx] <- X[XpointFixInx]
+    X <- X[-(1:lag)]
+    Y <- Y[-(1:lag)]
+    return(list(X = X, Y = Y))
+}
+<bytecode: 0x12d59b388>
+<environment: namespace:VLTimeCausality>

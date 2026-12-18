@@ -1,0 +1,34 @@
+\begin{table}[htbp]
+\centering
+\caption{Filter sensitivity on the historical 240-case cohort.
+The first five rows show regime accuracies. Each causal regime has
+30 cases and there are 120 independent controls. Binary F1 is for the
+causal class. Macro-F1 averages the two class-specific F1 scores.
+The Butterworth scores use saved decisions. The FIR counts are
+reconstructed from archived regime accuracies.}
+\label{tab:filter-sensitivity}
+\mbtableformat
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Dataset or metric} & \textbf{Butterworth} &
+\textbf{Zero-phase FIR} & \textbf{Minimum-phase FIR} \\
+\hline
+Fixed-lag & 0.833 & 0.833 & 0.833 \\
+\hline
+Variable-lag & 0.733 & 0.733 & 0.733 \\
+\hline
+Spectrally rich & 0.933 & 0.700 & 0.967 \\
+\hline
+Multi-frequency & 0.967 & 0.967 & 1.000 \\
+\hline
+Independent controls & 0.958 & 0.958 & 0.958 \\
+\hline
+\hline
+Pooled accuracy & 0.9125 & 0.8833 & 0.9208 \\
+\hline
+Binary F1 & 0.908 & 0.874 & 0.918 \\
+\hline
+Macro-F1 & 0.912 & 0.883 & 0.921 \\
+\hline
+\end{tabular}
+\end{table}

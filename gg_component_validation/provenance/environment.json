@@ -1,0 +1,24 @@
+{
+  "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "statsmodels": "0.14.4",
+    "dtaidistance": "2.3.13",
+    "scikit-learn": "1.7.0",
+    "matplotlib": "3.10.3"
+  },
+  "R": "4.5.1",
+  "R_packages": {
+    "vars": "1.6-1",
+    "grangers": "0.1.0",
+    "tseries": "0.10-58",
+    "R.matlab": "3.7-0"
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "VECLIB_MAXIMUM_THREADS": 1
+  },
+  "workers": 4
+}

@@ -1,0 +1,13 @@
+case,regime,condition,dataset_seed,n,fs,source_file,source_md5,max_lag
+multifreq_variable_001,multifreq_variable,frozen,5001,560,250.0,synthetic_final/data/multifreq_variable_001.mat,bda8ed35bf2eed1dbe5baca5b9ee3088,25
+multifreq_variable_001,multifreq_variable,matched_abrupt,5001,560,250.0,synthetic_final/data/multifreq_variable_001.mat,bda8ed35bf2eed1dbe5baca5b9ee3088,25
+multifreq_variable_001,multifreq_variable,gradual,5001,560,250.0,synthetic_final/data/multifreq_variable_001.mat,bda8ed35bf2eed1dbe5baca5b9ee3088,25
+multifreq_variable_002,multifreq_variable,frozen,5002,693,250.0,synthetic_final/data/multifreq_variable_002.mat,34c76ebe8e52e6d12bfe6bf2048bf5d6,25
+multifreq_variable_002,multifreq_variable,matched_abrupt,5002,693,250.0,synthetic_final/data/multifreq_variable_002.mat,34c76ebe8e52e6d12bfe6bf2048bf5d6,25
+multifreq_variable_002,multifreq_variable,gradual,5002,693,250.0,synthetic_final/data/multifreq_variable_002.mat,34c76ebe8e52e6d12bfe6bf2048bf5d6,25
+multifreq_variable_003,multifreq_variable,frozen,5003,1448,250.0,synthetic_final/data/multifreq_variable_003.mat,8d0bc308db3fcb3ec61debf0b03c3392,25
+multifreq_variable_003,multifreq_variable,matched_abrupt,5003,1448,250.0,synthetic_final/data/multifreq_variable_003.mat,8d0bc308db3fcb3ec61debf0b03c3392,25
+multifreq_variable_003,multifreq_variable,gradual,5003,1448,250.0,synthetic_final/data/multifreq_variable_003.mat,8d0bc308db3fcb3ec61debf0b03c3392,25
+variable_lag_001,variable,frozen,162078,1480,250.0,synthetic_final/data/variable_lag_001.mat,0fee8991479ff6d172e0e28d8df505ff,296
+variable_lag_002,variable,frozen,99162,1696,250.0,synthetic_final/data/variable_lag_002.mat,ac4bbd95a0cd74ca382f2d8268fe9e53,339
+variable_lag_003,variable,frozen,155006,1956,250.0,synthetic_final/data/variable_lag_003.mat,c71fc968e85901c13bf752f71e10e56b,391

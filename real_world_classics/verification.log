@@ -1,0 +1,3 @@
+Verified signed and timing coverage, decisions and all 152 VLGC traces (32 component-pair fits).
+Verified 15 broadband fits, 30 directional spectra and BC grids, and 150 GC/GG rows.
+Clean replay verified 232 files, with 229 byte matches and only elapsed times differing.

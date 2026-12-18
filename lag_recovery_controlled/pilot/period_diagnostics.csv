@@ -1,0 +1,325 @@
+case,condition,band,method,stage,scope,n,large,whole_cycle,half_cycle,signed_cycle_counts
+multifreq_variable_001,frozen,band_10hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_001,frozen,band_10hz,mb,nominal_all,full,545,529,7,488,-1:7
+multifreq_variable_001,frozen,band_10hz,bb,anchor,full,545,156,0,495,
+multifreq_variable_001,frozen,band_10hz,bb,nominal_all,full,545,156,0,495,
+multifreq_variable_001,frozen,band_10hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_001,frozen,band_10hz,mb,nominal_all,hold,11,11,0,4,
+multifreq_variable_001,frozen,band_10hz,bb,anchor,hold,11,8,0,8,
+multifreq_variable_001,frozen,band_10hz,bb,nominal_all,hold,11,8,0,8,
+multifreq_variable_001,frozen,band_10hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_001,frozen,band_10hz,mb,nominal_all,transition,11,11,0,5,
+multifreq_variable_001,frozen,band_10hz,bb,anchor,transition,11,8,0,8,
+multifreq_variable_001,frozen,band_10hz,bb,nominal_all,transition,11,8,0,8,
+multifreq_variable_001,frozen,band_40hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_001,frozen,band_40hz,mb,nominal_all,full,552,212,208,2,-1:183 1:25
+multifreq_variable_001,frozen,band_40hz,bb,anchor,full,552,275,24,334,-2:5 -1:19
+multifreq_variable_001,frozen,band_40hz,bb,nominal_all,full,552,275,24,334,-2:5 -1:19
+multifreq_variable_001,frozen,band_40hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_001,frozen,band_40hz,mb,nominal_all,hold,13,6,4,2,-1:4
+multifreq_variable_001,frozen,band_40hz,bb,anchor,hold,13,8,1,6,-1:1
+multifreq_variable_001,frozen,band_40hz,bb,nominal_all,hold,13,8,1,6,-1:1
+multifreq_variable_001,frozen,band_40hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_001,frozen,band_40hz,mb,nominal_all,transition,13,7,5,2,-1:4 1:1
+multifreq_variable_001,frozen,band_40hz,bb,anchor,transition,13,8,1,7,-1:1
+multifreq_variable_001,frozen,band_40hz,bb,nominal_all,transition,13,8,1,7,-1:1
+multifreq_variable_001,frozen,band_80hz,mb,anchor,full,556,545,6,527,1:2 2:2 3:2
+multifreq_variable_001,frozen,band_80hz,mb,nominal_all,full,556,546,5,524,1:1 2:2 3:2
+multifreq_variable_001,frozen,band_80hz,bb,anchor,full,556,257,29,188,-3:3 -2:15 -1:7 1:4
+multifreq_variable_001,frozen,band_80hz,bb,nominal_all,full,556,257,29,188,-3:3 -2:15 -1:7 1:4
+multifreq_variable_001,frozen,band_80hz,mb,anchor,hold,11,9,3,3,1:1 2:1 3:1
+multifreq_variable_001,frozen,band_80hz,mb,nominal_all,hold,11,10,2,4,2:1 3:1
+multifreq_variable_001,frozen,band_80hz,bb,anchor,hold,11,8,3,2,-3:1 -2:1 -1:1
+multifreq_variable_001,frozen,band_80hz,bb,nominal_all,hold,11,8,3,2,-3:1 -2:1 -1:1
+multifreq_variable_001,frozen,band_80hz,mb,anchor,transition,11,9,3,4,1:1 2:1 3:1
+multifreq_variable_001,frozen,band_80hz,mb,nominal_all,transition,11,10,2,5,2:1 3:1
+multifreq_variable_001,frozen,band_80hz,bb,anchor,transition,11,9,3,3,-3:1 -2:1 -1:1
+multifreq_variable_001,frozen,band_80hz,bb,nominal_all,transition,11,9,3,3,-3:1 -2:1 -1:1
+multifreq_variable_001,matched_abrupt,band_10hz,mb,anchor,full,560,532,459,8,-1:459
+multifreq_variable_001,matched_abrupt,band_10hz,mb,nominal_all,full,560,532,459,8,-1:459
+multifreq_variable_001,matched_abrupt,band_10hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_10hz,bb,nominal_all,full,560,437,247,13,-1:247
+multifreq_variable_001,matched_abrupt,band_10hz,mb,anchor,hold,50,50,44,4,-1:44
+multifreq_variable_001,matched_abrupt,band_10hz,mb,nominal_all,hold,50,50,44,4,-1:44
+multifreq_variable_001,matched_abrupt,band_10hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_10hz,bb,nominal_all,hold,50,50,38,5,-1:38
+multifreq_variable_001,matched_abrupt,band_10hz,mb,anchor,transition,19,19,18,0,-1:18
+multifreq_variable_001,matched_abrupt,band_10hz,mb,nominal_all,transition,19,19,18,0,-1:18
+multifreq_variable_001,matched_abrupt,band_10hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_10hz,bb,nominal_all,transition,19,19,12,0,-1:12
+multifreq_variable_001,matched_abrupt,band_40hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_40hz,mb,nominal_all,full,560,332,2,539,-2:1 -1:1
+multifreq_variable_001,matched_abrupt,band_40hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_40hz,bb,nominal_all,full,560,525,302,44,-5:31 -4:8 -3:99 -2:90 -1:29 1:38 2:7
+multifreq_variable_001,matched_abrupt,band_40hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_40hz,mb,nominal_all,hold,50,50,0,49,
+multifreq_variable_001,matched_abrupt,band_40hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_40hz,bb,nominal_all,hold,50,50,29,7,-5:21 -4:8
+multifreq_variable_001,matched_abrupt,band_40hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_40hz,mb,nominal_all,transition,23,23,0,23,
+multifreq_variable_001,matched_abrupt,band_40hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_40hz,bb,nominal_all,transition,23,23,16,0,-5:10 -2:6
+multifreq_variable_001,matched_abrupt,band_80hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_80hz,mb,nominal_all,full,560,553,7,521,-1:2 1:1 2:1 3:2 5:1
+multifreq_variable_001,matched_abrupt,band_80hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_80hz,bb,nominal_all,full,560,552,235,63,-8:39 -7:1 -5:46 -3:84 -2:11 -1:20 1:6 2:6 3:15 5:7
+multifreq_variable_001,matched_abrupt,band_80hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_80hz,mb,nominal_all,hold,50,50,0,47,
+multifreq_variable_001,matched_abrupt,band_80hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_80hz,bb,nominal_all,hold,50,50,39,2,-8:39
+multifreq_variable_001,matched_abrupt,band_80hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_80hz,mb,nominal_all,transition,19,19,1,17,3:1
+multifreq_variable_001,matched_abrupt,band_80hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_001,matched_abrupt,band_80hz,bb,nominal_all,transition,19,19,4,2,-7:1 -5:3
+multifreq_variable_001,gradual,band_10hz,mb,anchor,full,560,532,434,6,-1:434
+multifreq_variable_001,gradual,band_10hz,mb,nominal_all,full,560,532,434,10,-1:434
+multifreq_variable_001,gradual,band_10hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_001,gradual,band_10hz,bb,nominal_all,full,560,437,227,35,-1:227
+multifreq_variable_001,gradual,band_10hz,mb,anchor,hold,50,50,37,2,-1:37
+multifreq_variable_001,gradual,band_10hz,mb,nominal_all,hold,50,50,37,2,-1:37
+multifreq_variable_001,gradual,band_10hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_001,gradual,band_10hz,bb,nominal_all,hold,50,50,37,0,-1:37
+multifreq_variable_001,gradual,band_10hz,mb,anchor,transition,19,19,8,0,-1:8
+multifreq_variable_001,gradual,band_10hz,mb,nominal_all,transition,19,19,8,0,-1:8
+multifreq_variable_001,gradual,band_10hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_001,gradual,band_10hz,bb,nominal_all,transition,19,19,16,0,-1:16
+multifreq_variable_001,gradual,band_40hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_001,gradual,band_40hz,mb,nominal_all,full,560,216,8,529,-3:4 -2:1 -1:3
+multifreq_variable_001,gradual,band_40hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_001,gradual,band_40hz,bb,nominal_all,full,560,525,299,50,-5:60 -4:7 -3:68 -2:93 -1:26 1:38 2:7
+multifreq_variable_001,gradual,band_40hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_001,gradual,band_40hz,mb,nominal_all,hold,50,50,0,50,
+multifreq_variable_001,gradual,band_40hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_001,gradual,band_40hz,bb,nominal_all,hold,50,50,45,2,-5:45
+multifreq_variable_001,gradual,band_40hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_001,gradual,band_40hz,mb,nominal_all,transition,23,23,8,11,-3:4 -2:1 -1:3
+multifreq_variable_001,gradual,band_40hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_001,gradual,band_40hz,bb,nominal_all,transition,23,23,4,8,-5:2 -4:1 -3:1
+multifreq_variable_001,gradual,band_80hz,mb,anchor,full,560,557,13,508,-6:4 -5:2 -3:2 -2:2 -1:3
+multifreq_variable_001,gradual,band_80hz,mb,nominal_all,full,560,553,11,501,-1:2 1:1 2:1 3:5 5:2
+multifreq_variable_001,gradual,band_80hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_001,gradual,band_80hz,bb,nominal_all,full,560,552,236,68,-10:7 -9:7 -8:28 -7:4 -6:14 -5:41 -3:69 -2:11 -1:21 1:6 2:6 3:15 5:7
+multifreq_variable_001,gradual,band_80hz,mb,anchor,hold,50,50,1,42,-6:1
+multifreq_variable_001,gradual,band_80hz,mb,nominal_all,hold,50,50,1,44,3:1
+multifreq_variable_001,gradual,band_80hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_001,gradual,band_80hz,bb,nominal_all,hold,50,50,39,4,-10:6 -8:24 -7:1 -6:8
+multifreq_variable_001,gradual,band_80hz,mb,anchor,transition,19,19,6,7,-6:3 -5:2 -3:1
+multifreq_variable_001,gradual,band_80hz,mb,nominal_all,transition,19,19,5,6,3:3 5:2
+multifreq_variable_001,gradual,band_80hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_001,gradual,band_80hz,bb,nominal_all,transition,19,19,5,5,-10:1 -9:1 -6:1 -5:1 -1:1
+multifreq_variable_002,frozen,band_10hz,mb,anchor,full,678,678,604,2,-1:604
+multifreq_variable_002,frozen,band_10hz,mb,nominal_all,full,678,678,604,2,-1:604
+multifreq_variable_002,frozen,band_10hz,bb,anchor,full,678,678,646,2,-1:646
+multifreq_variable_002,frozen,band_10hz,bb,nominal_all,full,678,2,0,7,
+multifreq_variable_002,frozen,band_10hz,mb,anchor,hold,3,3,2,0,-1:2
+multifreq_variable_002,frozen,band_10hz,mb,nominal_all,hold,3,3,2,0,-1:2
+multifreq_variable_002,frozen,band_10hz,bb,anchor,hold,3,3,3,0,-1:3
+multifreq_variable_002,frozen,band_10hz,bb,nominal_all,hold,3,0,0,0,
+multifreq_variable_002,frozen,band_10hz,mb,anchor,transition,3,3,2,0,-1:2
+multifreq_variable_002,frozen,band_10hz,mb,nominal_all,transition,3,3,2,0,-1:2
+multifreq_variable_002,frozen,band_10hz,bb,anchor,transition,3,3,3,0,-1:3
+multifreq_variable_002,frozen,band_10hz,bb,nominal_all,transition,3,0,0,0,
+multifreq_variable_002,frozen,band_40hz,mb,anchor,full,685,16,7,6,-1:7
+multifreq_variable_002,frozen,band_40hz,mb,nominal_all,full,685,43,38,9,-1:6 1:32
+multifreq_variable_002,frozen,band_40hz,bb,anchor,full,685,685,508,11,-3:486 -2:22
+multifreq_variable_002,frozen,band_40hz,bb,nominal_all,full,685,664,491,20,1:491
+multifreq_variable_002,frozen,band_40hz,mb,anchor,hold,12,9,1,6,-1:1
+multifreq_variable_002,frozen,band_40hz,mb,nominal_all,hold,12,4,0,9,
+multifreq_variable_002,frozen,band_40hz,bb,anchor,hold,12,12,1,4,-3:1
+multifreq_variable_002,frozen,band_40hz,bb,nominal_all,hold,12,8,0,11,
+multifreq_variable_002,frozen,band_40hz,mb,anchor,transition,12,9,1,6,-1:1
+multifreq_variable_002,frozen,band_40hz,mb,nominal_all,transition,12,5,1,9,1:1
+multifreq_variable_002,frozen,band_40hz,bb,anchor,transition,12,12,0,4,
+multifreq_variable_002,frozen,band_40hz,bb,nominal_all,transition,12,8,0,10,
+multifreq_variable_002,frozen,band_80hz,mb,anchor,full,689,590,123,284,-6:9 -5:8 -3:10 -2:10 -1:10 1:5 2:23 3:48
+multifreq_variable_002,frozen,band_80hz,mb,nominal_all,full,689,650,115,277,-9:1 -8:11 -7:12 -6:12 -5:17 -3:28 -2:16 -1:1 1:1 2:8 3:8
+multifreq_variable_002,frozen,band_80hz,bb,anchor,full,689,689,124,207,-10:1 -9:1 -8:3 -7:1 -6:1 -5:105 -3:9 -2:1 -1:2
+multifreq_variable_002,frozen,band_80hz,bb,nominal_all,full,689,680,128,204,-2:1 -1:1 1:6 2:3 3:117
+multifreq_variable_002,frozen,band_80hz,mb,anchor,hold,17,15,7,5,-2:1 -1:1 1:1 2:1 3:3
+multifreq_variable_002,frozen,band_80hz,mb,nominal_all,hold,17,17,5,5,-9:1 -8:1 -7:1 -6:1 -5:1
+multifreq_variable_002,frozen,band_80hz,bb,anchor,hold,17,17,8,6,-10:1 -9:1 -8:3 -7:1 -6:1 -5:1
+multifreq_variable_002,frozen,band_80hz,bb,nominal_all,hold,17,13,5,6,-2:1 -1:1 1:1 2:1 3:1
+multifreq_variable_002,frozen,band_80hz,mb,anchor,transition,17,15,6,5,-2:1 -1:1 1:1 2:1 3:2
+multifreq_variable_002,frozen,band_80hz,mb,nominal_all,transition,17,17,5,5,-9:1 -8:1 -7:1 -6:1 -5:1
+multifreq_variable_002,frozen,band_80hz,bb,anchor,transition,17,17,7,7,-10:1 -9:1 -8:3 -7:1 -6:1
+multifreq_variable_002,frozen,band_80hz,bb,nominal_all,transition,17,13,4,7,-2:1 -1:1 1:1 2:1
+multifreq_variable_002,matched_abrupt,band_10hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,mb,nominal_all,full,693,677,592,14,-1:592
+multifreq_variable_002,matched_abrupt,band_10hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,bb,nominal_all,full,693,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,mb,nominal_all,hold,50,50,43,0,-1:43
+multifreq_variable_002,matched_abrupt,band_10hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,bb,nominal_all,hold,50,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,mb,nominal_all,transition,3,3,3,0,-1:3
+multifreq_variable_002,matched_abrupt,band_10hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_10hz,bb,nominal_all,transition,3,0,0,0,
+multifreq_variable_002,matched_abrupt,band_40hz,mb,anchor,full,693,164,0,679,
+multifreq_variable_002,matched_abrupt,band_40hz,mb,nominal_all,full,693,164,0,679,
+multifreq_variable_002,matched_abrupt,band_40hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_40hz,bb,nominal_all,full,693,668,502,5,-1:47 1:455
+multifreq_variable_002,matched_abrupt,band_40hz,mb,anchor,hold,50,50,0,50,
+multifreq_variable_002,matched_abrupt,band_40hz,mb,nominal_all,hold,50,50,0,50,
+multifreq_variable_002,matched_abrupt,band_40hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_40hz,bb,nominal_all,hold,50,50,39,0,-1:39
+multifreq_variable_002,matched_abrupt,band_40hz,mb,anchor,transition,21,10,0,21,
+multifreq_variable_002,matched_abrupt,band_40hz,mb,nominal_all,transition,21,10,0,21,
+multifreq_variable_002,matched_abrupt,band_40hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_40hz,bb,nominal_all,transition,21,21,18,0,-1:8 1:10
+multifreq_variable_002,matched_abrupt,band_80hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_80hz,mb,nominal_all,full,693,677,266,188,-9:17 -8:16 -7:63 -6:18 -5:4 -3:23 -2:73 -1:44 1:6 2:1 3:1
+multifreq_variable_002,matched_abrupt,band_80hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_80hz,bb,nominal_all,full,693,680,157,208,-2:28 1:1 2:1 3:127
+multifreq_variable_002,matched_abrupt,band_80hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_80hz,mb,nominal_all,hold,50,50,6,28,-7:3 -6:3
+multifreq_variable_002,matched_abrupt,band_80hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_80hz,bb,nominal_all,hold,50,50,21,17,-2:21
+multifreq_variable_002,matched_abrupt,band_80hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_80hz,mb,nominal_all,transition,31,31,15,13,-7:8 -1:7
+multifreq_variable_002,matched_abrupt,band_80hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_002,matched_abrupt,band_80hz,bb,nominal_all,transition,31,31,10,11,-2:7 3:3
+multifreq_variable_002,gradual,band_10hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_002,gradual,band_10hz,mb,nominal_all,full,693,677,592,14,-1:592
+multifreq_variable_002,gradual,band_10hz,bb,anchor,full,693,668,634,7,-1:634
+multifreq_variable_002,gradual,band_10hz,bb,nominal_all,full,693,0,0,0,
+multifreq_variable_002,gradual,band_10hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_002,gradual,band_10hz,mb,nominal_all,hold,50,50,43,0,-1:43
+multifreq_variable_002,gradual,band_10hz,bb,anchor,hold,50,50,38,0,-1:38
+multifreq_variable_002,gradual,band_10hz,bb,nominal_all,hold,50,0,0,0,
+multifreq_variable_002,gradual,band_10hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_002,gradual,band_10hz,mb,nominal_all,transition,3,3,2,0,-1:2
+multifreq_variable_002,gradual,band_10hz,bb,anchor,transition,3,3,3,0,-1:3
+multifreq_variable_002,gradual,band_10hz,bb,nominal_all,transition,3,0,0,0,
+multifreq_variable_002,gradual,band_40hz,mb,anchor,full,693,170,10,663,-1:10
+multifreq_variable_002,gradual,band_40hz,mb,nominal_all,full,693,114,8,660,-1:8
+multifreq_variable_002,gradual,band_40hz,bb,anchor,full,693,675,492,14,-5:35 -4:3 -3:446 -2:5 -1:3
+multifreq_variable_002,gradual,band_40hz,bb,nominal_all,full,693,638,475,13,-1:26 1:449
+multifreq_variable_002,gradual,band_40hz,mb,anchor,hold,50,50,0,50,
+multifreq_variable_002,gradual,band_40hz,mb,nominal_all,hold,50,50,0,50,
+multifreq_variable_002,gradual,band_40hz,bb,anchor,hold,50,50,37,0,-5:35 -4:2
+multifreq_variable_002,gradual,band_40hz,bb,nominal_all,hold,50,34,26,0,-1:26
+multifreq_variable_002,gradual,band_40hz,mb,anchor,transition,21,19,10,5,-1:10
+multifreq_variable_002,gradual,band_40hz,mb,nominal_all,transition,21,14,8,4,-1:8
+multifreq_variable_002,gradual,band_40hz,bb,anchor,transition,21,21,4,6,-4:1 -3:3
+multifreq_variable_002,gradual,band_40hz,bb,nominal_all,transition,21,7,4,7,1:4
+multifreq_variable_002,gradual,band_80hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_002,gradual,band_80hz,mb,nominal_all,full,693,677,252,184,-9:17 -8:17 -7:56 -6:17 -5:5 -3:20 -2:82 -1:30 1:6 2:1 3:1
+multifreq_variable_002,gradual,band_80hz,bb,anchor,full,693,685,149,204,-10:20 -9:2 -8:4 -7:3 -6:2 -5:108 -3:6 -2:1 -1:2 1:1
+multifreq_variable_002,gradual,band_80hz,bb,nominal_all,full,693,673,147,209,-2:21 -1:2 1:4 2:3 3:114 5:3
+multifreq_variable_002,gradual,band_80hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_002,gradual,band_80hz,mb,nominal_all,hold,50,50,3,25,-8:1 -7:2
+multifreq_variable_002,gradual,band_80hz,bb,anchor,hold,50,50,20,18,-10:20
+multifreq_variable_002,gradual,band_80hz,bb,nominal_all,hold,50,50,21,17,-2:21
+multifreq_variable_002,gradual,band_80hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_002,gradual,band_80hz,mb,nominal_all,transition,31,31,7,12,-7:2 -6:2 -5:1 -3:2
+multifreq_variable_002,gradual,band_80hz,bb,anchor,transition,31,31,12,10,-9:2 -8:4 -7:3 -6:2 -5:1
+multifreq_variable_002,gradual,band_80hz,bb,nominal_all,transition,31,24,8,11,-1:2 1:3 2:2 3:1
+multifreq_variable_003,frozen,band_10hz,mb,anchor,full,1433,1433,0,1206,
+multifreq_variable_003,frozen,band_10hz,mb,nominal_all,full,1433,919,29,1129,-1:29
+multifreq_variable_003,frozen,band_10hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_003,frozen,band_10hz,bb,nominal_all,full,1433,1428,12,1062,-1:12
+multifreq_variable_003,frozen,band_10hz,mb,anchor,hold,2,2,0,2,
+multifreq_variable_003,frozen,band_10hz,mb,nominal_all,hold,2,2,0,2,
+multifreq_variable_003,frozen,band_10hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_003,frozen,band_10hz,bb,nominal_all,hold,2,2,0,0,
+multifreq_variable_003,frozen,band_10hz,mb,anchor,transition,2,2,0,2,
+multifreq_variable_003,frozen,band_10hz,mb,nominal_all,transition,2,2,0,2,
+multifreq_variable_003,frozen,band_10hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_003,frozen,band_10hz,bb,nominal_all,transition,2,2,0,1,
+multifreq_variable_003,frozen,band_40hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_003,frozen,band_40hz,mb,nominal_all,full,1440,5,2,2,-1:2
+multifreq_variable_003,frozen,band_40hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_003,frozen,band_40hz,bb,nominal_all,full,1440,1440,14,1048,-2:10 -1:4
+multifreq_variable_003,frozen,band_40hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_003,frozen,band_40hz,mb,nominal_all,hold,10,4,2,2,-1:2
+multifreq_variable_003,frozen,band_40hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_003,frozen,band_40hz,bb,nominal_all,hold,10,10,1,2,-2:1
+multifreq_variable_003,frozen,band_40hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_003,frozen,band_40hz,mb,nominal_all,transition,10,4,2,2,-1:2
+multifreq_variable_003,frozen,band_40hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_003,frozen,band_40hz,bb,nominal_all,transition,10,10,1,2,-2:1
+multifreq_variable_003,frozen,band_80hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_003,frozen,band_80hz,mb,nominal_all,full,1444,7,2,2,-2:1 -1:1
+multifreq_variable_003,frozen,band_80hz,bb,anchor,full,0,0,0,0,
+multifreq_variable_003,frozen,band_80hz,bb,nominal_all,full,1444,1437,158,906,-3:1 -2:155 -1:2
+multifreq_variable_003,frozen,band_80hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_003,frozen,band_80hz,mb,nominal_all,hold,8,6,2,2,-2:1 -1:1
+multifreq_variable_003,frozen,band_80hz,bb,anchor,hold,0,0,0,0,
+multifreq_variable_003,frozen,band_80hz,bb,nominal_all,hold,8,8,0,7,
+multifreq_variable_003,frozen,band_80hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_003,frozen,band_80hz,mb,nominal_all,transition,8,6,2,2,-2:1 -1:1
+multifreq_variable_003,frozen,band_80hz,bb,anchor,transition,0,0,0,0,
+multifreq_variable_003,frozen,band_80hz,bb,nominal_all,transition,8,8,0,7,
+multifreq_variable_003,matched_abrupt,band_10hz,mb,anchor,full,1448,1404,1007,25,-1:1007
+multifreq_variable_003,matched_abrupt,band_10hz,mb,nominal_all,full,1448,887,643,33,-1:642 1:1
+multifreq_variable_003,matched_abrupt,band_10hz,bb,anchor,full,1448,1304,12,1068,-1:12
+multifreq_variable_003,matched_abrupt,band_10hz,bb,nominal_all,full,1448,1304,12,1068,-1:12
+multifreq_variable_003,matched_abrupt,band_10hz,mb,anchor,hold,50,50,36,0,-1:36
+multifreq_variable_003,matched_abrupt,band_10hz,mb,nominal_all,hold,50,50,36,0,-1:36
+multifreq_variable_003,matched_abrupt,band_10hz,bb,anchor,hold,50,50,0,7,
+multifreq_variable_003,matched_abrupt,band_10hz,bb,nominal_all,hold,50,50,0,7,
+multifreq_variable_003,matched_abrupt,band_10hz,mb,anchor,transition,1,1,1,0,-1:1
+multifreq_variable_003,matched_abrupt,band_10hz,mb,nominal_all,transition,1,1,1,0,-1:1
+multifreq_variable_003,matched_abrupt,band_10hz,bb,anchor,transition,1,1,0,1,
+multifreq_variable_003,matched_abrupt,band_10hz,bb,nominal_all,transition,1,1,0,1,
+multifreq_variable_003,matched_abrupt,band_40hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_003,matched_abrupt,band_40hz,mb,nominal_all,full,1448,59,57,2,-1:57
+multifreq_variable_003,matched_abrupt,band_40hz,bb,anchor,full,1448,1357,22,1014,-3:3 -2:7 -1:12
+multifreq_variable_003,matched_abrupt,band_40hz,bb,nominal_all,full,1448,1357,22,1014,-3:3 -2:7 -1:12
+multifreq_variable_003,matched_abrupt,band_40hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_003,matched_abrupt,band_40hz,mb,nominal_all,hold,50,50,49,0,-1:49
+multifreq_variable_003,matched_abrupt,band_40hz,bb,anchor,hold,50,50,1,31,-3:1
+multifreq_variable_003,matched_abrupt,band_40hz,bb,nominal_all,hold,50,50,1,31,-3:1
+multifreq_variable_003,matched_abrupt,band_40hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_003,matched_abrupt,band_40hz,mb,nominal_all,transition,17,8,8,0,-1:8
+multifreq_variable_003,matched_abrupt,band_40hz,bb,anchor,transition,17,17,2,11,-3:2
+multifreq_variable_003,matched_abrupt,band_40hz,bb,nominal_all,transition,17,17,2,11,-3:2
+multifreq_variable_003,matched_abrupt,band_80hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_003,matched_abrupt,band_80hz,mb,nominal_all,full,1448,92,89,2,-2:1 -1:54 1:34
+multifreq_variable_003,matched_abrupt,band_80hz,bb,anchor,full,1448,1351,145,848,-3:2 -2:133 -1:9 1:1
+multifreq_variable_003,matched_abrupt,band_80hz,bb,nominal_all,full,1448,1351,145,848,-3:2 -2:133 -1:9 1:1
+multifreq_variable_003,matched_abrupt,band_80hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_003,matched_abrupt,band_80hz,mb,nominal_all,hold,50,50,49,0,-2:1 -1:48
+multifreq_variable_003,matched_abrupt,band_80hz,bb,anchor,hold,50,50,2,25,-3:1 -2:1
+multifreq_variable_003,matched_abrupt,band_80hz,bb,nominal_all,hold,50,50,2,25,-3:1 -2:1
+multifreq_variable_003,matched_abrupt,band_80hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_003,matched_abrupt,band_80hz,mb,nominal_all,transition,13,6,6,0,-1:6
+multifreq_variable_003,matched_abrupt,band_80hz,bb,anchor,transition,13,7,0,4,
+multifreq_variable_003,matched_abrupt,band_80hz,bb,nominal_all,transition,13,7,0,4,
+multifreq_variable_003,gradual,band_10hz,mb,anchor,full,1448,1415,1014,25,-1:1014
+multifreq_variable_003,gradual,band_10hz,mb,nominal_all,full,1448,884,632,38,-1:631 1:1
+multifreq_variable_003,gradual,band_10hz,bb,anchor,full,1448,1270,12,1077,-1:12
+multifreq_variable_003,gradual,band_10hz,bb,nominal_all,full,1448,1270,12,1077,-1:12
+multifreq_variable_003,gradual,band_10hz,mb,anchor,hold,50,50,37,0,-1:37
+multifreq_variable_003,gradual,band_10hz,mb,nominal_all,hold,50,50,37,0,-1:37
+multifreq_variable_003,gradual,band_10hz,bb,anchor,hold,50,50,0,7,
+multifreq_variable_003,gradual,band_10hz,bb,nominal_all,hold,50,50,0,7,
+multifreq_variable_003,gradual,band_10hz,mb,anchor,transition,1,1,1,0,-1:1
+multifreq_variable_003,gradual,band_10hz,mb,nominal_all,transition,1,1,1,0,-1:1
+multifreq_variable_003,gradual,band_10hz,bb,anchor,transition,1,1,0,1,
+multifreq_variable_003,gradual,band_10hz,bb,nominal_all,transition,1,1,0,1,
+multifreq_variable_003,gradual,band_40hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_003,gradual,band_40hz,mb,nominal_all,full,1448,59,52,6,-2:25 -1:27
+multifreq_variable_003,gradual,band_40hz,bb,anchor,full,1448,1344,27,1008,-2:13 -1:14
+multifreq_variable_003,gradual,band_40hz,bb,nominal_all,full,1448,1344,27,1008,-2:13 -1:14
+multifreq_variable_003,gradual,band_40hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_003,gradual,band_40hz,mb,nominal_all,hold,50,50,50,0,-2:24 -1:26
+multifreq_variable_003,gradual,band_40hz,bb,anchor,hold,50,50,3,30,-2:3
+multifreq_variable_003,gradual,band_40hz,bb,nominal_all,hold,50,50,3,30,-2:3
+multifreq_variable_003,gradual,band_40hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_003,gradual,band_40hz,mb,nominal_all,transition,17,8,2,4,-2:1 -1:1
+multifreq_variable_003,gradual,band_40hz,bb,anchor,transition,17,17,2,7,-2:1 -1:1
+multifreq_variable_003,gradual,band_40hz,bb,nominal_all,transition,17,17,2,7,-2:1 -1:1
+multifreq_variable_003,gradual,band_80hz,mb,anchor,full,0,0,0,0,
+multifreq_variable_003,gradual,band_80hz,mb,nominal_all,full,1448,95,92,3,-1:10 1:82
+multifreq_variable_003,gradual,band_80hz,bb,anchor,full,1448,1328,143,846,-3:2 -2:130 -1:9 1:2
+multifreq_variable_003,gradual,band_80hz,bb,nominal_all,full,1448,1328,143,846,-3:2 -2:130 -1:9 1:2
+multifreq_variable_003,gradual,band_80hz,mb,anchor,hold,0,0,0,0,
+multifreq_variable_003,gradual,band_80hz,mb,nominal_all,hold,50,10,10,0,-1:10
+multifreq_variable_003,gradual,band_80hz,bb,anchor,hold,50,50,2,25,-3:1 -2:1
+multifreq_variable_003,gradual,band_80hz,bb,nominal_all,hold,50,50,2,25,-3:1 -2:1
+multifreq_variable_003,gradual,band_80hz,mb,anchor,transition,0,0,0,0,
+multifreq_variable_003,gradual,band_80hz,mb,nominal_all,transition,13,4,2,2,1:2
+multifreq_variable_003,gradual,band_80hz,bb,anchor,transition,13,11,1,9,-2:1
+multifreq_variable_003,gradual,band_80hz,bb,nominal_all,transition,13,11,1,9,-2:1

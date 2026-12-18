@@ -1,0 +1,589 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+There were 50 or more warnings (use warnings() to see the first 50)
+[2026-12-05 22:08:21 +07] Starting original direction comparison on 240 verified MAT files
+[2026-12-05 22:08:21 +07] original basic_causation_005.mat elapsed=0.141s warnings=0 error: system is computationally singular: reciprocal condition number = 2.00636e-30
+[2026-12-05 22:08:21 +07] original basic_causation_007.mat elapsed=0.160s warnings=0 error: system is computationally singular: reciprocal condition number = 1.80213e-30
+[2026-12-05 22:08:21 +07] original basic_causation_002.mat elapsed=0.180s warnings=0 error: system is computationally singular: reciprocal condition number = 2.36407e-30
+[2026-12-05 22:08:21 +07] original basic_causation_001.mat elapsed=0.163s warnings=82 error: system is computationally singular: reciprocal condition number = 1.10619e-32
+[2026-12-05 22:08:21 +07] original basic_causation_001.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_006.mat elapsed=0.158s warnings=82 error: system is computationally singular: reciprocal condition number = 1.6776e-31
+[2026-12-05 22:08:21 +07] original basic_causation_006.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_008.mat elapsed=0.202s warnings=82 error: system is computationally singular: reciprocal condition number = 1.89947e-31
+[2026-12-05 22:08:21 +07] original basic_causation_008.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_004.mat elapsed=0.264s warnings=0 error: system is computationally singular: reciprocal condition number = 8.99151e-31
+[2026-12-05 22:08:21 +07] original basic_causation_003.mat elapsed=0.343s warnings=82 error: system is computationally singular: reciprocal condition number = 4.73085e-31
+[2026-12-05 22:08:21 +07] original basic_causation_003.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_009.mat elapsed=0.117s warnings=82 error: system is computationally singular: reciprocal condition number = 2.84593e-32
+[2026-12-05 22:08:21 +07] original basic_causation_009.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_015.mat elapsed=0.179s warnings=82 error: system is computationally singular: reciprocal condition number = 6.50179e-31
+[2026-12-05 22:08:21 +07] original basic_causation_015.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_010.mat elapsed=0.177s warnings=82 error: system is computationally singular: reciprocal condition number = 4.76872e-31
+[2026-12-05 22:08:21 +07] original basic_causation_010.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_013.mat elapsed=0.284s warnings=0 error: system is computationally singular: reciprocal condition number = 5.52071e-31
+[2026-12-05 22:08:21 +07] original basic_causation_016.mat elapsed=0.183s warnings=82 error: system is computationally singular: reciprocal condition number = 1.40722e-31
+[2026-12-05 22:08:21 +07] original basic_causation_016.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:21 +07] original basic_causation_017.mat elapsed=0.064s warnings=0 error: system is computationally singular: reciprocal condition number = 5.26354e-34
+[2026-12-05 22:08:21 +07] original basic_causation_012.mat elapsed=0.187s warnings=0 error: system is computationally singular: reciprocal condition number = 8.42833e-31
+[2026-12-05 22:08:21 +07] original basic_causation_011.mat elapsed=0.137s warnings=0 error: system is computationally singular: reciprocal condition number = 1.51682e-30
+[2026-12-05 22:08:21 +07] original basic_causation_014.mat elapsed=0.307s warnings=82 error: system is computationally singular: reciprocal condition number = 1.82951e-30
+[2026-12-05 22:08:21 +07] original basic_causation_014.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:22 +07] original basic_causation_023.mat elapsed=0.188s warnings=0 error: system is computationally singular: reciprocal condition number = 2.71879e-30
+[2026-12-05 22:08:22 +07] original basic_causation_024.mat elapsed=0.112s warnings=0 error: system is computationally singular: reciprocal condition number = 4.48181e-34
+[2026-12-05 22:08:22 +07] original basic_causation_018.mat elapsed=0.238s warnings=0 error: system is computationally singular: reciprocal condition number = 2.61835e-30
+[2026-12-05 22:08:22 +07] original basic_causation_021.mat elapsed=0.222s warnings=0 error: system is computationally singular: reciprocal condition number = 2.76886e-30
+[2026-12-05 22:08:22 +07] original basic_causation_025.mat elapsed=0.151s warnings=82 error: system is computationally singular: reciprocal condition number = 5.7915e-30
+[2026-12-05 22:08:22 +07] original basic_causation_025.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:22 +07] original broadband_001.mat elapsed=0.075s warnings=0 ok
+[2026-12-05 22:08:22 +07] original basic_causation_020.mat elapsed=0.187s warnings=0 error: system is computationally singular: reciprocal condition number = 4.21342e-30
+[2026-12-05 22:08:22 +07] original basic_causation_022.mat elapsed=0.204s warnings=0 error: system is computationally singular: reciprocal condition number = 8.71742e-32
+[2026-12-05 22:08:22 +07] original basic_causation_019.mat elapsed=0.217s warnings=0 error: system is computationally singular: reciprocal condition number = 4.37472e-29
+[2026-12-05 22:08:22 +07] original basic_causation_026.mat elapsed=0.116s warnings=82 error: system is computationally singular: reciprocal condition number = 1.59392e-30
+[2026-12-05 22:08:22 +07] original basic_causation_026.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:22 +07] original broadband_003.mat elapsed=0.111s warnings=0 ok
+[2026-12-05 22:08:22 +07] original basic_causation_029.mat elapsed=0.161s warnings=82 error: system is computationally singular: reciprocal condition number = 8.43965e-31
+[2026-12-05 22:08:22 +07] original basic_causation_029.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:22 +07] original broadband_002.mat elapsed=0.269s warnings=0 ok
+[2026-12-05 22:08:22 +07] original basic_causation_028.mat elapsed=0.121s warnings=82 error: system is computationally singular: reciprocal condition number = 5.37031e-32
+[2026-12-05 22:08:22 +07] original basic_causation_028.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:22 +07] original basic_causation_030.mat elapsed=0.196s warnings=0 error: system is computationally singular: reciprocal condition number = 1.52018e-30
+[2026-12-05 22:08:22 +07] original broadband_009.mat elapsed=0.202s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_004.mat elapsed=0.082s warnings=0 ok
+[2026-12-05 22:08:22 +07] original basic_causation_027.mat elapsed=0.187s warnings=82 error: system is computationally singular: reciprocal condition number = 4.14252e-31
+[2026-12-05 22:08:22 +07] original basic_causation_027.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:22 +07] original broadband_017.mat elapsed=0.072s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_012.mat elapsed=0.093s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_011.mat elapsed=0.255s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_008.mat elapsed=0.076s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_010.mat elapsed=0.194s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_006.mat elapsed=0.181s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_007.mat elapsed=0.244s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_005.mat elapsed=0.132s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_020.mat elapsed=0.057s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_018.mat elapsed=0.076s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_016.mat elapsed=0.114s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_025.mat elapsed=0.216s warnings=0 ok
+[2026-12-05 22:08:22 +07] original broadband_019.mat elapsed=0.143s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_015.mat elapsed=0.147s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_014.mat elapsed=0.190s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_026.mat elapsed=0.061s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_013.mat elapsed=0.258s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_023.mat elapsed=0.093s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_028.mat elapsed=0.351s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_024.mat elapsed=0.262s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_027.mat elapsed=0.254s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_021.mat elapsed=0.049s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_022.mat elapsed=0.131s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_003.mat elapsed=0.331s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_001.mat elapsed=0.083s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_004.mat elapsed=0.161s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_002.mat elapsed=0.103s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_029.mat elapsed=0.113s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_011.mat elapsed=0.065s warnings=0 ok
+[2026-12-05 22:08:23 +07] original broadband_030.mat elapsed=0.108s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_005.mat elapsed=0.193s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_006.mat elapsed=0.231s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_019.mat elapsed=0.080s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_012.mat elapsed=0.245s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_009.mat elapsed=0.289s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_007.mat elapsed=0.145s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_010.mat elapsed=0.200s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_014.mat elapsed=0.120s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_008.mat elapsed=0.260s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_027.mat elapsed=0.152s warnings=0 ok
+[2026-12-05 22:08:23 +07] original multifreq_015.mat elapsed=0.090s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_017.mat elapsed=0.120s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_013.mat elapsed=0.294s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_020.mat elapsed=0.216s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_016.mat elapsed=0.153s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_022.mat elapsed=0.259s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_028.mat elapsed=0.056s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_018.mat elapsed=0.290s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_005.mat elapsed=0.150s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_023.mat elapsed=0.181s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_021.mat elapsed=0.182s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_025.mat elapsed=0.222s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_024.mat elapsed=0.097s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_006.mat elapsed=0.041s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_002.mat elapsed=0.048s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_001.mat elapsed=0.122s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_013.mat elapsed=0.156s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_026.mat elapsed=0.198s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_030.mat elapsed=0.261s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_003.mat elapsed=0.145s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_010.mat elapsed=0.041s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_014.mat elapsed=0.157s warnings=0 ok
+[2026-12-05 22:08:24 +07] original multifreq_029.mat elapsed=0.265s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_009.mat elapsed=0.115s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_021.mat elapsed=0.148s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_018.mat elapsed=0.057s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_004.mat elapsed=0.135s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_011.mat elapsed=0.124s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_008.mat elapsed=0.144s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_017.mat elapsed=0.036s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_007.mat elapsed=0.094s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_026.mat elapsed=0.042s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_022.mat elapsed=0.160s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_029.mat elapsed=0.050s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_019.mat elapsed=0.036s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_016.mat elapsed=0.070s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_012.mat elapsed=0.123s warnings=0 ok
+[2026-12-05 22:08:24 +07] original random_noise_025.mat elapsed=0.064s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_034.mat elapsed=0.077s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_015.mat elapsed=0.085s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_027.mat elapsed=0.045s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_030.mat elapsed=0.099s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_033.mat elapsed=0.051s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_024.mat elapsed=0.102s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_037.mat elapsed=0.165s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_020.mat elapsed=0.139s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_035.mat elapsed=0.056s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_023.mat elapsed=0.095s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_038.mat elapsed=0.090s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_042.mat elapsed=0.178s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_041.mat elapsed=0.076s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_045.mat elapsed=0.082s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_043.mat elapsed=0.070s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_031.mat elapsed=0.048s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_032.mat elapsed=0.134s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_046.mat elapsed=0.079s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_028.mat elapsed=0.136s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_050.mat elapsed=0.096s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_053.mat elapsed=0.075s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_049.mat elapsed=0.106s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_051.mat elapsed=0.076s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_040.mat elapsed=0.146s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_058.mat elapsed=0.047s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_039.mat elapsed=0.117s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_054.mat elapsed=0.101s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_061.mat elapsed=0.043s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_036.mat elapsed=0.118s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_057.mat elapsed=0.062s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_047.mat elapsed=0.042s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_059.mat elapsed=0.141s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_069.mat elapsed=0.051s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_062.mat elapsed=0.078s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_048.mat elapsed=0.097s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_066.mat elapsed=0.106s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_044.mat elapsed=0.072s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_065.mat elapsed=0.066s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_077.mat elapsed=0.042s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_067.mat elapsed=0.083s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_055.mat elapsed=0.134s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_070.mat elapsed=0.070s warnings=0 ok
+[2026-12-05 22:08:25 +07] original random_noise_056.mat elapsed=0.128s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_052.mat elapsed=0.139s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_074.mat elapsed=0.161s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_075.mat elapsed=0.044s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_085.mat elapsed=0.090s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_073.mat elapsed=0.181s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_078.mat elapsed=0.138s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_082.mat elapsed=0.059s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_063.mat elapsed=0.167s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_064.mat elapsed=0.108s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_093.mat elapsed=0.031s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_083.mat elapsed=0.158s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_060.mat elapsed=0.152s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_086.mat elapsed=0.110s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_081.mat elapsed=0.179s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_072.mat elapsed=0.060s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_071.mat elapsed=0.096s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_091.mat elapsed=0.042s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_101.mat elapsed=0.115s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_090.mat elapsed=0.137s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_068.mat elapsed=0.109s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_080.mat elapsed=0.047s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_094.mat elapsed=0.090s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_089.mat elapsed=0.101s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_099.mat elapsed=0.060s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_109.mat elapsed=0.076s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_098.mat elapsed=0.101s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_079.mat elapsed=0.178s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_088.mat elapsed=0.115s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_102.mat elapsed=0.120s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_076.mat elapsed=0.171s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_097.mat elapsed=0.124s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_117.mat elapsed=0.116s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_107.mat elapsed=0.117s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_106.mat elapsed=0.146s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_105.mat elapsed=0.048s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_110.mat elapsed=0.091s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_084.mat elapsed=0.093s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_087.mat elapsed=0.155s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_115.mat elapsed=0.056s warnings=0 ok
+[2026-12-05 22:08:26 +07] original random_noise_096.mat elapsed=0.160s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_114.mat elapsed=0.146s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_113.mat elapsed=0.100s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_104.mat elapsed=0.059s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_092.mat elapsed=0.112s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_118.mat elapsed=0.143s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_095.mat elapsed=0.121s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_005.mat elapsed=0.295s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_002.mat elapsed=0.129s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_103.mat elapsed=0.060s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_112.mat elapsed=0.102s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_003.mat elapsed=0.299s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_006.mat elapsed=0.145s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_100.mat elapsed=0.176s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_001.mat elapsed=0.208s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_111.mat elapsed=0.074s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_010.mat elapsed=0.100s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_011.mat elapsed=0.057s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_013.mat elapsed=0.261s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_120.mat elapsed=0.146s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_119.mat elapsed=0.074s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_108.mat elapsed=0.157s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_018.mat elapsed=0.123s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_014.mat elapsed=0.246s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_019.mat elapsed=0.164s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_009.mat elapsed=0.232s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_007.mat elapsed=0.053s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_021.mat elapsed=0.181s warnings=0 ok
+[2026-12-05 22:08:27 +07] original random_noise_116.mat elapsed=0.052s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_026.mat elapsed=0.102s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_008.mat elapsed=0.269s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_017.mat elapsed=0.092s warnings=0 ok
+[2026-12-05 22:08:27 +07] original variable_lag_027.mat elapsed=0.092s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_015.mat elapsed=0.153s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_022.mat elapsed=0.225s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_004.mat elapsed=0.145s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_012.mat elapsed=0.036s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_029.mat elapsed=0.268s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_025.mat elapsed=0.190s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_016.mat elapsed=0.231s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_023.mat elapsed=0.128s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_030.mat elapsed=0.122s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_020.mat elapsed=0.032s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_024.mat elapsed=0.026s warnings=0 ok
+[2026-12-05 22:08:28 +07] original variable_lag_028.mat elapsed=0.157s warnings=0 ok
+[2026-12-05 22:08:28 +07] Starting native bootstrap on 240 MAT files (199 resamples each)
+[2026-12-05 22:08:45 +07] bootstrap basic_causation_006.mat elapsed=16.510s warnings=82 error: system is computationally singular: reciprocal condition number = 1.6776e-31
+[2026-12-05 22:08:45 +07] bootstrap basic_causation_006.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:50 +07] bootstrap basic_causation_007.mat elapsed=22.352s warnings=0 error: system is computationally singular: reciprocal condition number = 1.80213e-30
+[2026-12-05 22:08:51 +07] bootstrap basic_causation_001.mat elapsed=22.585s warnings=82 error: system is computationally singular: reciprocal condition number = 1.10619e-32
+[2026-12-05 22:08:51 +07] bootstrap basic_causation_001.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:08:51 +07] bootstrap basic_causation_005.mat elapsed=22.974s warnings=0 error: system is computationally singular: reciprocal condition number = 2.00636e-30
+[2026-12-05 22:08:51 +07] bootstrap basic_causation_002.mat elapsed=23.323s warnings=0 error: system is computationally singular: reciprocal condition number = 2.36407e-30
+[2026-12-05 22:08:59 +07] bootstrap basic_causation_008.mat elapsed=30.537s warnings=82 error: system is computationally singular: reciprocal condition number = 1.89947e-31
+[2026-12-05 22:08:59 +07] bootstrap basic_causation_008.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:09:09 +07] bootstrap basic_causation_009.mat elapsed=17.795s warnings=82 error: system is computationally singular: reciprocal condition number = 2.84593e-32
+[2026-12-05 22:09:09 +07] bootstrap basic_causation_009.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:09:12 +07] bootstrap basic_causation_004.mat elapsed=43.882s warnings=0 error: system is computationally singular: reciprocal condition number = 8.99151e-31
+[2026-12-05 22:09:25 +07] bootstrap basic_causation_010.mat elapsed=33.190s warnings=82 error: system is computationally singular: reciprocal condition number = 4.76872e-31
+[2026-12-05 22:09:25 +07] bootstrap basic_causation_010.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:09:26 +07] bootstrap basic_causation_003.mat elapsed=58.149s warnings=82 error: system is computationally singular: reciprocal condition number = 4.73085e-31
+[2026-12-05 22:09:26 +07] bootstrap basic_causation_003.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:09:27 +07] bootstrap basic_causation_015.mat elapsed=36.117s warnings=82 error: system is computationally singular: reciprocal condition number = 6.50179e-31
+[2026-12-05 22:09:27 +07] bootstrap basic_causation_015.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:09:28 +07] bootstrap basic_causation_017.mat elapsed=18.891s warnings=0 error: system is computationally singular: reciprocal condition number = 5.26354e-34
+[2026-12-05 22:09:42 +07] bootstrap basic_causation_016.mat elapsed=42.864s warnings=82 error: system is computationally singular: reciprocal condition number = 1.40722e-31
+[2026-12-05 22:09:42 +07] bootstrap basic_causation_016.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:09:46 +07] bootstrap basic_causation_013.mat elapsed=54.458s warnings=0 error: system is computationally singular: reciprocal condition number = 5.52071e-31
+[2026-12-05 22:09:46 +07] bootstrap basic_causation_014.mat elapsed=61.072s warnings=82 error: system is computationally singular: reciprocal condition number = 1.82951e-30
+[2026-12-05 22:09:46 +07] bootstrap basic_causation_014.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:09:48 +07] bootstrap basic_causation_011.mat elapsed=21.665s warnings=0 error: system is computationally singular: reciprocal condition number = 1.51682e-30
+[2026-12-05 22:09:53 +07] bootstrap basic_causation_012.mat elapsed=41.034s warnings=0 error: system is computationally singular: reciprocal condition number = 8.42833e-31
+[2026-12-05 22:09:55 +07] bootstrap basic_causation_025.mat elapsed=27.672s warnings=82 error: system is computationally singular: reciprocal condition number = 5.7915e-30
+[2026-12-05 22:09:55 +07] bootstrap basic_causation_025.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:10:01 +07] bootstrap basic_causation_023.mat elapsed=34.700s warnings=0 error: system is computationally singular: reciprocal condition number = 2.71879e-30
+[2026-12-05 22:10:10 +07] bootstrap basic_causation_024.mat elapsed=28.378s warnings=0 error: system is computationally singular: reciprocal condition number = 4.48181e-34
+[2026-12-05 22:10:11 +07] bootstrap basic_causation_018.mat elapsed=46.536s warnings=0 error: system is computationally singular: reciprocal condition number = 2.61835e-30
+[2026-12-05 22:10:21 +07] bootstrap basic_causation_022.mat elapsed=34.835s warnings=0 error: system is computationally singular: reciprocal condition number = 8.71742e-32
+[2026-12-05 22:10:24 +07] bootstrap broadband_001.mat elapsed=22.032s warnings=0 ok
+[2026-12-05 22:10:25 +07] bootstrap broadband_003.mat elapsed=29.497s warnings=0 ok
+[2026-12-05 22:10:28 +07] bootstrap basic_causation_021.mat elapsed=41.816s warnings=0 error: system is computationally singular: reciprocal condition number = 2.76886e-30
+[2026-12-05 22:10:30 +07] bootstrap basic_causation_020.mat elapsed=37.150s warnings=0 error: system is computationally singular: reciprocal condition number = 4.21342e-30
+[2026-12-05 22:10:31 +07] bootstrap basic_causation_019.mat elapsed=42.891s warnings=0 error: system is computationally singular: reciprocal condition number = 4.37472e-29
+[2026-12-05 22:10:36 +07] bootstrap basic_causation_026.mat elapsed=24.040s warnings=82 error: system is computationally singular: reciprocal condition number = 1.59392e-30
+[2026-12-05 22:10:36 +07] bootstrap basic_causation_026.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:10:48 +07] bootstrap basic_causation_028.mat elapsed=17.273s warnings=82 error: system is computationally singular: reciprocal condition number = 5.37031e-32
+[2026-12-05 22:10:48 +07] bootstrap basic_causation_028.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:10:50 +07] bootstrap basic_causation_029.mat elapsed=22.711s warnings=82 error: system is computationally singular: reciprocal condition number = 8.43965e-31
+[2026-12-05 22:10:50 +07] bootstrap basic_causation_029.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:10:51 +07] bootstrap basic_causation_030.mat elapsed=30.214s warnings=0 error: system is computationally singular: reciprocal condition number = 1.52018e-30
+[2026-12-05 22:11:04 +07] bootstrap broadband_004.mat elapsed=27.800s warnings=0 ok
+[2026-12-05 22:11:10 +07] bootstrap basic_causation_027.mat elapsed=38.751s warnings=82 error: system is computationally singular: reciprocal condition number = 4.14252e-31
+[2026-12-05 22:11:10 +07] bootstrap basic_causation_027.mat warning detail: essentially perfect fit: summary may be unreliable [82]
+[2026-12-05 22:11:11 +07] bootstrap broadband_002.mat elapsed=60.756s warnings=0 ok
+[2026-12-05 22:11:15 +07] bootstrap broadband_009.mat elapsed=51.139s warnings=0 ok
+[2026-12-05 22:11:25 +07] bootstrap broadband_008.mat elapsed=34.339s warnings=0 ok
+[2026-12-05 22:11:26 +07] bootstrap broadband_006.mat elapsed=38.257s warnings=0 ok
+[2026-12-05 22:11:31 +07] bootstrap broadband_011.mat elapsed=66.026s warnings=0 ok
+[2026-12-05 22:11:34 +07] bootstrap broadband_012.mat elapsed=30.495s warnings=0 ok
+[2026-12-05 22:11:40 +07] bootstrap broadband_017.mat elapsed=25.238s warnings=0 ok
+[2026-12-05 22:11:50 +07] bootstrap broadband_007.mat elapsed=59.926s warnings=0 ok
+[2026-12-05 22:11:54 +07] bootstrap broadband_020.mat elapsed=20.122s warnings=0 ok
+[2026-12-05 22:11:55 +07] bootstrap broadband_005.mat elapsed=44.678s warnings=0 ok
+[2026-12-05 22:12:00 +07] bootstrap broadband_016.mat elapsed=34.412s warnings=0 ok
+[2026-12-05 22:12:12 +07] bootstrap broadband_019.mat elapsed=40.818s warnings=0 ok
+[2026-12-05 22:12:18 +07] bootstrap broadband_010.mat elapsed=67.193s warnings=0 ok
+[2026-12-05 22:12:21 +07] bootstrap broadband_014.mat elapsed=54.554s warnings=0 ok
+[2026-12-05 22:12:34 +07] bootstrap broadband_013.mat elapsed=39.074s warnings=0 ok
+[2026-12-05 22:12:36 +07] bootstrap broadband_015.mat elapsed=45.146s warnings=0 ok
+[2026-12-05 22:12:39 +07] bootstrap broadband_024.mat elapsed=39.318s warnings=0 ok
+[2026-12-05 22:12:44 +07] bootstrap broadband_018.mat elapsed=25.820s warnings=0 ok
+[2026-12-05 22:12:46 +07] bootstrap broadband_025.mat elapsed=65.493s warnings=0 ok
+[2026-12-05 22:12:54 +07] bootstrap broadband_021.mat elapsed=20.469s warnings=0 ok
+[2026-12-05 22:12:56 +07] bootstrap broadband_028.mat elapsed=62.003s warnings=0 ok
+[2026-12-05 22:12:58 +07] bootstrap broadband_027.mat elapsed=45.679s warnings=0 ok
+[2026-12-05 22:13:01 +07] bootstrap broadband_022.mat elapsed=39.843s warnings=0 ok
+[2026-12-05 22:13:02 +07] bootstrap broadband_023.mat elapsed=26.545s warnings=0 ok
+[2026-12-05 22:13:05 +07] bootstrap broadband_026.mat elapsed=20.835s warnings=0 ok
+[2026-12-05 22:13:05 +07] bootstrap multifreq_002.mat elapsed=25.932s warnings=0 ok
+[2026-12-05 22:13:21 +07] bootstrap multifreq_001.mat elapsed=18.839s warnings=0 ok
+[2026-12-05 22:13:23 +07] bootstrap broadband_029.mat elapsed=28.594s warnings=0 ok
+[2026-12-05 22:13:25 +07] bootstrap broadband_030.mat elapsed=24.352s warnings=0 ok
+[2026-12-05 22:13:34 +07] bootstrap multifreq_003.mat elapsed=48.222s warnings=0 ok
+[2026-12-05 22:13:40 +07] bootstrap multifreq_005.mat elapsed=42.377s warnings=0 ok
+[2026-12-05 22:13:42 +07] bootstrap multifreq_004.mat elapsed=37.204s warnings=0 ok
+[2026-12-05 22:13:55 +07] bootstrap multifreq_006.mat elapsed=58.475s warnings=0 ok
+[2026-12-05 22:13:59 +07] bootstrap multifreq_009.mat elapsed=37.715s warnings=0 ok
+[2026-12-05 22:13:59 +07] bootstrap multifreq_007.mat elapsed=36.094s warnings=0 ok
+[2026-12-05 22:14:00 +07] bootstrap multifreq_010.mat elapsed=54.053s warnings=0 ok
+[2026-12-05 22:14:01 +07] bootstrap multifreq_011.mat elapsed=27.318s warnings=0 ok
+[2026-12-05 22:14:19 +07] bootstrap multifreq_015.mat elapsed=20.221s warnings=0 ok
+[2026-12-05 22:14:27 +07] bootstrap multifreq_014.mat elapsed=32.201s warnings=0 ok
+[2026-12-05 22:14:28 +07] bootstrap multifreq_019.mat elapsed=26.219s warnings=0 ok
+[2026-12-05 22:14:32 +07] bootstrap multifreq_008.mat elapsed=66.389s warnings=0 ok
+[2026-12-05 22:14:37 +07] bootstrap multifreq_017.mat elapsed=38.206s warnings=0 ok
+[2026-12-05 22:14:49 +07] bootstrap multifreq_013.mat elapsed=68.767s warnings=0 ok
+[2026-12-05 22:14:50 +07] bootstrap multifreq_012.mat elapsed=67.828s warnings=0 ok
+[2026-12-05 22:15:07 +07] bootstrap multifreq_023.mat elapsed=47.114s warnings=0 ok
+[2026-12-05 22:15:10 +07] bootstrap multifreq_016.mat elapsed=38.677s warnings=0 ok
+[2026-12-05 22:15:10 +07] bootstrap multifreq_027.mat elapsed=42.650s warnings=0 ok
+[2026-12-05 22:15:16 +07] bootstrap multifreq_018.mat elapsed=76.725s warnings=0 ok
+[2026-12-05 22:15:33 +07] bootstrap multifreq_025.mat elapsed=55.723s warnings=0 ok
+[2026-12-05 22:15:36 +07] bootstrap multifreq_021.mat elapsed=46.633s warnings=0 ok
+[2026-12-05 22:15:36 +07] bootstrap multifreq_022.mat elapsed=68.959s warnings=0 ok
+[2026-12-05 22:15:40 +07] bootstrap multifreq_024.mat elapsed=29.222s warnings=0 ok
+[2026-12-05 22:15:47 +07] bootstrap random_noise_001.mat elapsed=40.558s warnings=0 ok
+[2026-12-05 22:15:56 +07] bootstrap multifreq_020.mat elapsed=65.862s warnings=0 ok
+[2026-12-05 22:15:58 +07] bootstrap random_noise_002.mat elapsed=17.970s warnings=0 ok
+[2026-12-05 22:16:06 +07] bootstrap random_noise_005.mat elapsed=55.940s warnings=0 ok
+[2026-12-05 22:16:15 +07] bootstrap multifreq_026.mat elapsed=58.474s warnings=0 ok
+[2026-12-05 22:16:24 +07] bootstrap random_noise_010.mat elapsed=26.121s warnings=0 ok
+[2026-12-05 22:16:25 +07] bootstrap multifreq_028.mat elapsed=28.972s warnings=0 ok
+[2026-12-05 22:16:32 +07] bootstrap random_noise_003.mat elapsed=59.261s warnings=0 ok
+[2026-12-05 22:16:32 +07] bootstrap random_noise_009.mat elapsed=44.998s warnings=0 ok
+[2026-12-05 22:16:43 +07] bootstrap multifreq_029.mat elapsed=67.511s warnings=0 ok
+[2026-12-05 22:16:45 +07] bootstrap random_noise_006.mat elapsed=20.016s warnings=0 ok
+[2026-12-05 22:16:50 +07] bootstrap random_noise_017.mat elapsed=18.011s warnings=0 ok
+[2026-12-05 22:16:51 +07] bootstrap random_noise_018.mat elapsed=26.773s warnings=0 ok
+[2026-12-05 22:16:59 +07] bootstrap multifreq_030.mat elapsed=82.704s warnings=0 ok
+[2026-12-05 22:17:03 +07] bootstrap random_noise_013.mat elapsed=56.013s warnings=0 ok
+[2026-12-05 22:17:04 +07] bootstrap random_noise_004.mat elapsed=49.302s warnings=0 ok
+[2026-12-05 22:17:09 +07] bootstrap random_noise_026.mat elapsed=18.609s warnings=0 ok
+[2026-12-05 22:17:13 +07] bootstrap random_noise_025.mat elapsed=22.922s warnings=0 ok
+[2026-12-05 22:17:15 +07] bootstrap random_noise_011.mat elapsed=42.721s warnings=0 ok
+[2026-12-05 22:17:20 +07] bootstrap random_noise_007.mat elapsed=36.850s warnings=0 ok
+[2026-12-05 22:17:34 +07] bootstrap random_noise_019.mat elapsed=18.310s warnings=0 ok
+[2026-12-05 22:17:38 +07] bootstrap random_noise_033.mat elapsed=24.958s warnings=0 ok
+[2026-12-05 22:17:38 +07] bootstrap random_noise_034.mat elapsed=28.962s warnings=0 ok
+[2026-12-05 22:17:40 +07] bootstrap random_noise_014.mat elapsed=54.501s warnings=0 ok
+[2026-12-05 22:18:00 +07] bootstrap random_noise_027.mat elapsed=26.016s warnings=0 ok
+[2026-12-05 22:18:01 +07] bootstrap random_noise_012.mat elapsed=57.131s warnings=0 ok
+[2026-12-05 22:18:03 +07] bootstrap random_noise_008.mat elapsed=63.843s warnings=0 ok
+[2026-12-05 22:18:06 +07] bootstrap random_noise_021.mat elapsed=62.911s warnings=0 ok
+[2026-12-05 22:18:06 +07] bootstrap random_noise_015.mat elapsed=45.518s warnings=0 ok
+[2026-12-05 22:18:16 +07] bootstrap random_noise_041.mat elapsed=37.182s warnings=0 ok
+[2026-12-05 22:18:23 +07] bootstrap random_noise_035.mat elapsed=21.667s warnings=0 ok
+[2026-12-05 22:18:34 +07] bootstrap random_noise_029.mat elapsed=28.120s warnings=0 ok
+[2026-12-05 22:18:39 +07] bootstrap random_noise_016.mat elapsed=35.347s warnings=0 ok
+[2026-12-05 22:18:47 +07] bootstrap random_noise_023.mat elapsed=41.062s warnings=0 ok
+[2026-12-05 22:18:51 +07] bootstrap random_noise_042.mat elapsed=72.677s warnings=0 ok
+[2026-12-05 22:18:56 +07] bootstrap random_noise_022.mat elapsed=75.010s warnings=0 ok
+[2026-12-05 22:18:56 +07] bootstrap random_noise_043.mat elapsed=32.995s warnings=0 ok
+[2026-12-05 22:18:58 +07] bootstrap random_noise_049.mat elapsed=42.445s warnings=0 ok
+[2026-12-05 22:19:02 +07] bootstrap random_noise_020.mat elapsed=59.942s warnings=0 ok
+[2026-12-05 22:19:07 +07] bootstrap random_noise_031.mat elapsed=19.317s warnings=0 ok
+[2026-12-05 22:19:23 +07] bootstrap random_noise_024.mat elapsed=44.840s warnings=0 ok
+[2026-12-05 22:19:24 +07] bootstrap random_noise_057.mat elapsed=25.278s warnings=0 ok
+[2026-12-05 22:19:25 +07] bootstrap random_noise_050.mat elapsed=33.986s warnings=0 ok
+[2026-12-05 22:19:26 +07] bootstrap random_noise_051.mat elapsed=29.778s warnings=0 ok
+[2026-12-05 22:19:35 +07] bootstrap random_noise_037.mat elapsed=60.621s warnings=0 ok
+[2026-12-05 22:19:37 +07] bootstrap random_noise_030.mat elapsed=40.948s warnings=0 ok
+[2026-12-05 22:19:48 +07] bootstrap random_noise_065.mat elapsed=24.031s warnings=0 ok
+[2026-12-05 22:19:48 +07] bootstrap random_noise_058.mat elapsed=22.676s warnings=0 ok
+[2026-12-05 22:19:56 +07] bootstrap random_noise_039.mat elapsed=49.179s warnings=0 ok
+[2026-12-05 22:20:03 +07] bootstrap random_noise_028.mat elapsed=61.306s warnings=0 ok
+[2026-12-05 22:20:12 +07] bootstrap random_noise_045.mat elapsed=37.771s warnings=0 ok
+[2026-12-05 22:20:16 +07] bootstrap random_noise_047.mat elapsed=20.049s warnings=0 ok
+[2026-12-05 22:20:16 +07] bootstrap random_noise_038.mat elapsed=39.622s warnings=0 ok
+[2026-12-05 22:20:24 +07] bootstrap random_noise_032.mat elapsed=59.991s warnings=0 ok
+[2026-12-05 22:20:26 +07] bootstrap random_noise_059.mat elapsed=60.278s warnings=0 ok
+[2026-12-05 22:20:35 +07] bootstrap random_noise_066.mat elapsed=46.415s warnings=0 ok
+[2026-12-05 22:20:41 +07] bootstrap random_noise_053.mat elapsed=28.569s warnings=0 ok
+[2026-12-05 22:20:52 +07] bootstrap random_noise_046.mat elapsed=35.841s warnings=0 ok
+[2026-12-05 22:20:52 +07] bootstrap random_noise_073.mat elapsed=64.478s warnings=0 ok
+[2026-12-05 22:20:54 +07] bootstrap random_noise_036.mat elapsed=50.420s warnings=0 ok
+[2026-12-05 22:21:00 +07] bootstrap random_noise_061.mat elapsed=18.531s warnings=0 ok
+[2026-12-05 22:21:01 +07] bootstrap random_noise_067.mat elapsed=34.155s warnings=0 ok
+[2026-12-05 22:21:08 +07] bootstrap random_noise_055.mat elapsed=51.384s warnings=0 ok
+[2026-12-05 22:21:16 +07] bootstrap random_noise_075.mat elapsed=15.665s warnings=0 ok
+[2026-12-05 22:21:20 +07] bootstrap random_noise_040.mat elapsed=56.845s warnings=0 ok
+[2026-12-05 22:21:21 +07] bootstrap random_noise_069.mat elapsed=20.929s warnings=0 ok
+[2026-12-05 22:21:25 +07] bootstrap random_noise_054.mat elapsed=32.309s warnings=0 ok
+[2026-12-05 22:21:26 +07] bootstrap random_noise_044.mat elapsed=32.184s warnings=0 ok
+[2026-12-05 22:21:35 +07] bootstrap random_noise_074.mat elapsed=60.123s warnings=0 ok
+[2026-12-05 22:21:42 +07] bootstrap random_noise_077.mat elapsed=21.358s warnings=0 ok
+[2026-12-05 22:21:53 +07] bootstrap random_noise_081.mat elapsed=60.605s warnings=0 ok
+[2026-12-05 22:21:58 +07] bootstrap random_noise_082.mat elapsed=23.300s warnings=0 ok
+[2026-12-05 22:21:59 +07] bootstrap random_noise_062.mat elapsed=33.772s warnings=0 ok
+[2026-12-05 22:21:59 +07] bootstrap random_noise_063.mat elapsed=51.825s warnings=0 ok
+[2026-12-05 22:22:00 +07] bootstrap random_noise_083.mat elapsed=43.697s warnings=0 ok
+[2026-12-05 22:22:02 +07] bootstrap random_noise_048.mat elapsed=41.667s warnings=0 ok
+[2026-12-05 22:22:19 +07] bootstrap random_noise_085.mat elapsed=36.745s warnings=0 ok
+[2026-12-05 22:22:19 +07] bootstrap random_noise_091.mat elapsed=19.334s warnings=0 ok
+[2026-12-05 22:22:21 +07] bootstrap random_noise_052.mat elapsed=55.441s warnings=0 ok
+[2026-12-05 22:22:24 +07] bootstrap random_noise_070.mat elapsed=24.999s warnings=0 ok
+[2026-12-05 22:22:29 +07] bootstrap random_noise_071.mat elapsed=29.106s warnings=0 ok
+[2026-12-05 22:22:34 +07] bootstrap random_noise_089.mat elapsed=40.670s warnings=0 ok
+[2026-12-05 22:22:34 +07] bootstrap random_noise_093.mat elapsed=14.788s warnings=0 ok
+[2026-12-05 22:22:39 +07] bootstrap random_noise_099.mat elapsed=19.377s warnings=0 ok
+[2026-12-05 22:22:41 +07] bootstrap random_noise_090.mat elapsed=42.964s warnings=0 ok
+[2026-12-05 22:22:48 +07] bootstrap random_noise_056.mat elapsed=45.545s warnings=0 ok
+[2026-12-05 22:22:59 +07] bootstrap random_noise_060.mat elapsed=37.495s warnings=0 ok
+[2026-12-05 22:23:02 +07] bootstrap random_noise_078.mat elapsed=37.791s warnings=0 ok
+[2026-12-05 22:23:07 +07] bootstrap random_noise_097.mat elapsed=33.210s warnings=0 ok
+[2026-12-05 22:23:11 +07] bootstrap random_noise_098.mat elapsed=29.971s warnings=0 ok
+[2026-12-05 22:23:11 +07] bootstrap random_noise_101.mat elapsed=37.313s warnings=0 ok
+[2026-12-05 22:23:15 +07] bootstrap random_noise_079.mat elapsed=46.564s warnings=0 ok
+[2026-12-05 22:23:18 +07] bootstrap random_noise_107.mat elapsed=38.969s warnings=0 ok
+[2026-12-05 22:23:19 +07] bootstrap random_noise_064.mat elapsed=30.736s warnings=0 ok
+[2026-12-05 22:23:27 +07] bootstrap random_noise_068.mat elapsed=27.806s warnings=0 ok
+[2026-12-05 22:23:30 +07] bootstrap random_noise_086.mat elapsed=28.011s warnings=0 ok
+[2026-12-05 22:23:30 +07] bootstrap random_noise_105.mat elapsed=22.917s warnings=0 ok
+[2026-12-05 22:23:35 +07] bootstrap random_noise_109.mat elapsed=24.000s warnings=0 ok
+[2026-12-05 22:23:40 +07] bootstrap random_noise_072.mat elapsed=21.685s warnings=0 ok
+[2026-12-05 22:23:42 +07] bootstrap random_noise_115.mat elapsed=24.225s warnings=0 ok
+[2026-12-05 22:23:58 +07] bootstrap random_noise_080.mat elapsed=17.288s warnings=0 ok
+[2026-12-05 22:24:00 +07] bootstrap random_noise_094.mat elapsed=29.871s warnings=0 ok
+[2026-12-05 22:24:03 +07] bootstrap random_noise_106.mat elapsed=51.783s warnings=0 ok
+[2026-12-05 22:24:07 +07] bootstrap random_noise_087.mat elapsed=51.396s warnings=0 ok
+[2026-12-05 22:24:07 +07] bootstrap random_noise_113.mat elapsed=37.090s warnings=0 ok
+[2026-12-05 22:24:17 +07] bootstrap random_noise_076.mat elapsed=50.276s warnings=0 ok
+[2026-12-05 22:24:20 +07] bootstrap random_noise_117.mat elapsed=44.092s warnings=0 ok
+[2026-12-05 22:24:31 +07] bootstrap random_noise_102.mat elapsed=30.797s warnings=0 ok
+[2026-12-05 22:24:39 +07] bootstrap variable_lag_003.mat elapsed=56.310s warnings=0 ok
+[2026-12-05 22:24:39 +07] bootstrap random_noise_088.mat elapsed=41.659s warnings=0 ok
+[2026-12-05 22:24:48 +07] bootstrap random_noise_084.mat elapsed=30.425s warnings=0 ok
+[2026-12-05 22:24:50 +07] bootstrap variable_lag_001.mat elapsed=42.404s warnings=0 ok
+[2026-12-05 22:24:51 +07] bootstrap random_noise_095.mat elapsed=43.898s warnings=0 ok
+[2026-12-05 22:24:59 +07] bootstrap random_noise_114.mat elapsed=55.618s warnings=0 ok
+[2026-12-05 22:24:59 +07] bootstrap variable_lag_011.mat elapsed=20.324s warnings=0 ok
+[2026-12-05 22:25:08 +07] bootstrap random_noise_110.mat elapsed=37.516s warnings=0 ok
+[2026-12-05 22:25:10 +07] bootstrap variable_lag_005.mat elapsed=50.651s warnings=0 ok
+[2026-12-05 22:25:13 +07] bootstrap random_noise_103.mat elapsed=22.157s warnings=0 ok
+[2026-12-05 22:25:29 +07] bootstrap variable_lag_019.mat elapsed=29.567s warnings=0 ok
+[2026-12-05 22:25:29 +07] bootstrap random_noise_096.mat elapsed=49.912s warnings=0 ok
+[2026-12-05 22:25:30 +07] bootstrap random_noise_092.mat elapsed=41.825s warnings=0 ok
+[2026-12-05 22:25:31 +07] bootstrap variable_lag_009.mat elapsed=41.443s warnings=0 ok
+[2026-12-05 22:25:38 +07] bootstrap random_noise_111.mat elapsed=25.220s warnings=0 ok
+[2026-12-05 22:25:46 +07] bootstrap variable_lag_027.mat elapsed=17.048s warnings=0 ok
+[2026-12-05 22:25:46 +07] bootstrap variable_lag_002.mat elapsed=47.294s warnings=0 ok
+[2026-12-05 22:25:51 +07] bootstrap random_noise_118.mat elapsed=42.393s warnings=0 ok
+[2026-12-05 22:25:57 +07] bootstrap random_noise_104.mat elapsed=27.205s warnings=0 ok
+[2026-12-05 22:25:58 +07] bootstrap variable_lag_017.mat elapsed=27.128s warnings=0 ok
+[2026-12-05 22:26:01 +07] bootstrap random_noise_119.mat elapsed=22.415s warnings=0 ok
+[2026-12-05 22:26:01 +07] bootstrap variable_lag_010.mat elapsed=14.552s warnings=0 ok
+[2026-12-05 22:26:03 +07] bootstrap variable_lag_013.mat elapsed=52.333s warnings=0 ok
+[2026-12-05 22:26:15 +07] bootstrap variable_lag_007.mat elapsed=14.411s warnings=0 ok
+[2026-12-05 22:26:18 +07] bootstrap random_noise_100.mat elapsed=48.599s warnings=0 ok
+[2026-12-05 22:26:23 +07] bootstrap variable_lag_018.mat elapsed=22.032s warnings=0 ok
+[2026-12-05 22:26:27 +07] bootstrap variable_lag_006.mat elapsed=36.751s warnings=0 ok
+[2026-12-05 22:26:29 +07] bootstrap variable_lag_021.mat elapsed=26.621s warnings=0 ok
+[2026-12-05 22:26:34 +07] bootstrap random_noise_112.mat elapsed=37.044s warnings=0 ok
+[2026-12-05 22:26:42 +07] bootstrap variable_lag_025.mat elapsed=43.074s warnings=0 ok
+[2026-12-05 22:26:43 +07] bootstrap variable_lag_015.mat elapsed=27.756s warnings=0 ok
+[2026-12-05 22:26:57 +07] bootstrap variable_lag_026.mat elapsed=33.762s warnings=0 ok
+[2026-12-05 22:27:03 +07] bootstrap random_noise_108.mat elapsed=45.064s warnings=0 ok
+[2026-12-05 22:27:10 +07] bootstrap random_noise_120.mat elapsed=36.168s warnings=0 ok
+[2026-12-05 22:27:11 +07] bootstrap variable_lag_014.mat elapsed=43.691s warnings=0 ok
+[2026-12-05 22:27:14 +07] bootstrap variable_lag_029.mat elapsed=44.039s warnings=0 ok
+[2026-12-05 22:27:18 +07] bootstrap random_noise_116.mat elapsed=14.268s warnings=0 ok
+[2026-12-05 22:27:22 +07] bootstrap variable_lag_023.mat elapsed=39.245s warnings=0 ok
+[2026-12-05 22:27:38 +07] bootstrap variable_lag_022.mat elapsed=26.350s warnings=0 ok
+[2026-12-05 22:27:43 +07] bootstrap variable_lag_008.mat elapsed=32.756s warnings=0 ok
+[2026-12-05 22:27:45 +07] bootstrap variable_lag_004.mat elapsed=27.560s warnings=0 ok
+[2026-12-05 22:27:57 +07] bootstrap variable_lag_012.mat elapsed=11.165s warnings=0 ok
+[2026-12-05 22:27:58 +07] bootstrap variable_lag_030.mat elapsed=20.195s warnings=0 ok
+[2026-12-05 22:28:06 +07] bootstrap variable_lag_020.mat elapsed=9.478s warnings=0 ok
+[2026-12-05 22:28:14 +07] bootstrap variable_lag_016.mat elapsed=30.606s warnings=0 ok
+[2026-12-05 22:28:22 +07] bootstrap variable_lag_024.mat elapsed=8.065s warnings=0 ok
+[2026-12-05 22:28:34 +07] bootstrap variable_lag_028.mat elapsed=27.311s warnings=0 ok
+     scope    regime              method n_total n_scored n_missing tp fp  tn
+ available   overall            original     240      210        30 81 63  57
+ available   overall           bootstrap     240      210        30 80  1 119
+ available   overall bootstrap_pointwise     240      210        30 81 10 110
+ available     basic            original      30        0        30  0  0   0
+ available     basic           bootstrap      30        0        30  0  0   0
+ available     basic bootstrap_pointwise      30        0        30  0  0   0
+ available broadband            original      30       30         0 30  0   0
+ available broadband           bootstrap      30       30         0 30  0   0
+ available broadband bootstrap_pointwise      30       30         0 30  0   0
+ available multifreq            original      30       30         0 27  0   0
+ available multifreq           bootstrap      30       30         0 30  0   0
+ available multifreq bootstrap_pointwise      30       30         0 30  0   0
+ available    random            original     120      120         0  0 63  57
+ available    random           bootstrap     120      120         0  0  1 119
+ available    random bootstrap_pointwise     120      120         0  0 10 110
+ available  variable            original      30       30         0 24  0   0
+ available  variable           bootstrap      30       30         0 20  0   0
+ available  variable bootstrap_pointwise      30       30         0 21  0   0
+    paired   overall            original     240      210        30 81 63  57
+    paired   overall           bootstrap     240      210        30 80  1 119
+    paired   overall bootstrap_pointwise     240      210        30 81 10 110
+    paired     basic            original      30        0        30  0  0   0
+    paired     basic           bootstrap      30        0        30  0  0   0
+    paired     basic bootstrap_pointwise      30        0        30  0  0   0
+    paired broadband            original      30       30         0 30  0   0
+    paired broadband           bootstrap      30       30         0 30  0   0
+    paired broadband bootstrap_pointwise      30       30         0 30  0   0
+    paired multifreq            original      30       30         0 27  0   0
+    paired multifreq           bootstrap      30       30         0 30  0   0
+    paired multifreq bootstrap_pointwise      30       30         0 30  0   0
+    paired    random            original     120      120         0  0 63  57
+    paired    random           bootstrap     120      120         0  0  1 119
+    paired    random bootstrap_pointwise     120      120         0  0 10 110
+    paired  variable            original      30       30         0 24  0   0
+    paired  variable           bootstrap      30       30         0 20  0   0
+    paired  variable bootstrap_pointwise      30       30         0 21  0   0
+ fn  accuracy binary_f1  macro_f1 false_positive_rate
+  9 0.6571429 0.6923077 0.6526055         0.525000000
+ 10 0.9476190 0.9356725 0.9457479         0.008333333
+  9 0.9095238 0.8950276 0.9077649         0.083333333
+  0        NA        NA        NA                  NA
+  0        NA        NA        NA                  NA
+  0        NA        NA        NA                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  3 0.9000000 0.9473684 0.4736842                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 0.4750000 0.0000000 0.3220339         0.525000000
+  0 0.9916667 0.0000000 0.4979079         0.008333333
+  0 0.9166667 0.0000000 0.4782609         0.083333333
+  6 0.8000000 0.8888889 0.4444444                  NA
+ 10 0.6666667 0.8000000 0.4000000                  NA
+  9 0.7000000 0.8235294 0.4117647                  NA
+  9 0.6571429 0.6923077 0.6526055         0.525000000
+ 10 0.9476190 0.9356725 0.9457479         0.008333333
+  9 0.9095238 0.8950276 0.9077649         0.083333333
+  0        NA        NA        NA                  NA
+  0        NA        NA        NA                  NA
+  0        NA        NA        NA                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  3 0.9000000 0.9473684 0.4736842                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 1.0000000 1.0000000 0.5000000                  NA
+  0 0.4750000 0.0000000 0.3220339         0.525000000
+  0 0.9916667 0.0000000 0.4979079         0.008333333
+  0 0.9166667 0.0000000 0.4782609         0.083333333
+  6 0.8000000 0.8888889 0.4444444                  NA
+ 10 0.6666667 0.8000000 0.4000000                  NA
+  9 0.7000000 0.8235294 0.4117647                  NA
+[2026-12-05 22:28:34 +07] Finished. Original errors: 30. Bootstrap errors: 30. Paired predictions: 210/240.

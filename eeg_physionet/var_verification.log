@@ -1,0 +1,29 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+   8_forward    8_reverse   19_forward   19_reverse   32_forward   32_reverse 
+5.820766e-11 4.133938e-11 2.938805e-11 4.561684e-11 5.090328e-11 3.211653e-11 
+R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C
+
+time zone: Asia/Bangkok
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] xts_0.14.1        quantmod_0.4.28   lattice_0.22-7    TTR_0.24.4       
+ [5] urca_1.3-4        vars_1.6-1        zoo_1.8-14        grangers_0.1.0   
+ [9] grid_4.5.1        sandwich_3.1-1    tseries_0.10-58   compiler_4.5.1   
+[13] lmtest_0.9-40     nlme_3.1-168      curl_6.4.0        strucchange_1.5-4
+[17] quadprog_1.5-8    MASS_7.3-65      
+Six GC ratios, 1926 spectral strengths and 294 adjusted BC p-values agree with the R reference.

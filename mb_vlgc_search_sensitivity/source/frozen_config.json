@@ -1,0 +1,343 @@
+{
+  "datasets": 300,
+  "causal": 150,
+  "noncausal": 150,
+  "unchanged_from_revised": 270,
+  "variable_generator": {
+    "paper_doi": "10.1145/3441452",
+    "function": "VLTimeCausality::SimpleSimulationVLtimeseries",
+    "package_version": "0.1.5",
+    "gaussian": 15,
+    "ar1": 15,
+    "length_source": "previous matched variable-lag case length",
+    "seed_origin": 2020,
+    "linear_coupling": 1,
+    "target_noise_sd": 0.1,
+    "ar_coefficient": 0.2,
+    "base_lag_200": 5,
+    "hold_200": [
+      110,
+      170
+    ],
+    "held_source_200": 100,
+    "scaled": "round n/200 at raw point coordinates and half-open interval endpoints"
+  },
+  "regime_nominal_lag": {
+    "basic": 25,
+    "variable": "round(0.20*N)",
+    "broadband": 25,
+    "multifreq": 25,
+    "multifreq_variable": 25,
+    "random": 25
+  },
+  "lag_exceptions": {
+    "PCMCI+ retained cases": "fit tau_max=30, decision lags 1\u201320",
+    "PCMCI+ variable": "fit and decision horizon round(0.20*N)",
+    "TE": "no lag cap argument"
+  },
+  "methods": [
+    "MB-VLGC (inclusive DTW, R auto order)",
+    "MB-VLGC (original)",
+    "MB-VLGC (inclusive DTW)",
+    "PCMCI+ (notebook)",
+    "PCMCI+ (default alpha)",
+    "GC",
+    "VLGC (original)",
+    "VLGC (corrected)",
+    "TE",
+    "VLTE",
+    "GG (analytical BC)",
+    "GG (bootstrap)"
+  ],
+  "primary_mb": "MB-VLGC (inclusive DTW, R auto order)",
+  "alpha": 0.05,
+  "gamma": 0.5,
+  "frequency_bands_hz": {
+    "basic": null,
+    "broadband": {
+      "other": [
+        81,
+        160
+      ],
+      "signal": [
+        1,
+        80
+      ]
+    },
+    "multifreq": {
+      "band_10hz": [
+        1,
+        20
+      ],
+      "band_40hz": [
+        20,
+        60
+      ],
+      "band_80hz": [
+        60,
+        100
+      ]
+    },
+    "random": null,
+    "variable": null,
+    "multifreq_variable": {
+      "band_10hz": [
+        1,
+        20
+      ],
+      "band_40hz": [
+        20,
+        60
+      ],
+      "band_80hz": [
+        60,
+        100
+      ]
+    }
+  },
+  "inherited_settings": {
+    "original_pipeline": {
+      "MB-VLGC": {
+        "adaptive_lag": false,
+        "allow_neg_lag": true,
+        "alpha": 0.05,
+        "bands_hz": {
+          "basic": null,
+          "broadband": {
+            "other": [
+              81,
+              160
+            ],
+            "signal": [
+              1,
+              80
+            ]
+          },
+          "multifreq": {
+            "band_10hz": [
+              1,
+              20
+            ],
+            "band_40hz": [
+              20,
+              60
+            ],
+            "band_80hz": [
+              60,
+              100
+            ]
+          },
+          "random": null,
+          "variable": null
+        },
+        "combination_method": "fisher",
+        "filter": "butter_zerophase",
+        "gamma": 0.5,
+        "max_lag": 25,
+        "noise_aware": false,
+        "source": "cell 33 test_single_file, cell 7 vlf_granger, cells 3/5 estimators"
+      },
+      "PCMCI+": {
+        "ci_test": "ParCorr analytic",
+        "decision": "any nonempty graph[0, 1, lag] in decision lags",
+        "decision_lags": [
+          1,
+          20
+        ],
+        "identical_alpha_reuse": true,
+        "installed_default_pc_alpha": 0.01,
+        "installed_signature": "(self, selected_links=None, link_assumptions=None, tau_min=0, tau_max=1, pc_alpha=0.01, contemp_collider_rule='majority', conflict_resolution=True, reset_lagged_links=False, max_conds_dim=None, max_combinations=1, max_conds_py=None, max_conds_px=None, max_conds_px_lagged=None, fdr_method='none')",
+        "original_pc_alpha": 0.01,
+        "source": "cell 30 run_pcmci_analysis, run_comprehensive_test decision lag",
+        "tau_max": 30,
+        "tau_min": 0
+      },
+      "dependencies": {
+        "dtaidistance": "2.3.13",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.7.0",
+        "scipy": "1.15.3",
+        "statsmodels": "0.14.4",
+        "tigramite": "5.2.8.1"
+      },
+      "notebook_cell_indices_zero_based": {
+        "MB-VLGC": [
+          3,
+          5,
+          7,
+          33
+        ],
+        "PCMCI+": [
+          30
+        ]
+      },
+      "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+      "workers": 4
+    },
+    "r_methods": {
+      "GC": "GrangerFunc(Y=Y, X=X, maxLag=25), XgCsY; installed automatic lag default retained",
+      "TE": "transfer_entropy(x=X, y=Y, nboot=0, quiet=TRUE), non-NA forward/reverse ratio > 1",
+      "VLGC": "VLGrangerFunc(Y=Y, X=X, maxLag=25), XgCsY",
+      "VLTE": "VLTransferEntropy(Y=Y, X=X, maxLag=25), XgCsY_trns",
+      "rng": "Mersenne-Twister / Inversion / Rejection",
+      "seed": "20261206 + 2 * one-based sorted file index for TE; plus 1 for VLTE",
+      "session": "r_execution.log",
+      "source": "simulated_dataset.r lines 57\u201379, excluding Granger\u2013Geweke"
+    },
+    "gg": {
+      "estimator": "grangers::Granger.unconditional",
+      "ic_chosen": "SC",
+      "max_lag": 25,
+      "type_chosen": "const",
+      "p": 0,
+      "target": "X -> Y",
+      "alpha": 0.05,
+      "frequency_cycles_per_sample": [
+        0.01,
+        0.02,
+        0.03,
+        0.04,
+        0.05,
+        0.06,
+        0.07,
+        0.08,
+        0.09,
+        0.1,
+        0.11,
+        0.12,
+        0.13,
+        0.14,
+        0.15,
+        0.16,
+        0.17,
+        0.18,
+        0.19,
+        0.2,
+        0.21,
+        0.22,
+        0.23,
+        0.24,
+        0.25,
+        0.26,
+        0.27,
+        0.28,
+        0.29,
+        0.3,
+        0.31,
+        0.32,
+        0.33,
+        0.34,
+        0.35,
+        0.36,
+        0.37,
+        0.38,
+        0.39,
+        0.4,
+        0.41,
+        0.42,
+        0.43,
+        0.44,
+        0.45,
+        0.46,
+        0.47,
+        0.48,
+        0.49
+      ],
+      "inference": "Breitung-Candelon linear restrictions, OLS Wald F in the full Y equation",
+      "correction": "Bonferroni across distinct frequency hypotheses within each dataset",
+      "decision": "any adjusted p-value <= alpha",
+      "duplicate_restrictions": "All interior frequencies test the same null for VAR(1) and VAR(2); count once"
+    },
+    "bootstrap": {
+      "alpha": 0.05,
+      "bootstrap_prediction": "any native freq_max_x.to.y (package Bonferroni option)",
+      "bp": null,
+      "conf": 0.95,
+      "dataset_count": 240,
+      "dataset_dir": "vlgranger_test_data",
+      "dependencies": {
+        "R.matlab": "3.7.0",
+        "RTransferEntropy": "0.2.21",
+        "VLTimeCausality": "0.1.5",
+        "grangers": "0.1.0",
+        "jsonlite": "2.0.0",
+        "tseries": "0.10-58",
+        "vars": "1.6-1"
+      },
+      "f1_convention": "both fixed labels for macro F1; zero score for a zero F1 denominator",
+      "fpr_convention": "NA if no actual negatives",
+      "frequency_units": "cycles per sample",
+      "generator": "bandpass-granger.ipynb cell index 9",
+      "ic": "SC",
+      "inference": "grangers::Granger.inference.unconditional",
+      "input_order": "sorted by filename (radix)",
+      "manifest": "vlgranger_test_data/dataset_metadata.json",
+      "max_lag": 25,
+      "missing_prediction": "NA on package error or no usable inference; use available and paired scopes",
+      "nboots": 199,
+      "original_prediction": "sum of X->Y spectrum > sum of Y->X spectrum, na.rm=TRUE",
+      "original_script": "simulated_dataset.r",
+      "p": 0,
+      "platform": "aarch64-apple-darwin20",
+      "pointwise_prediction": "any native freq_x.to.y (unadjusted alternative)",
+      "positive_class": "X causes Y",
+      "r_version": "R version 4.5.1 (2025-06-13)",
+      "rng": [
+        "Mersenne-Twister",
+        "Inversion",
+        "Rejection"
+      ],
+      "seed_base": 20261207,
+      "seed_rule": "seed_base + one-based sorted file index",
+      "started_at": "2026-12-05 22:08:20 +07",
+      "ts_boot": 1,
+      "type_chosen": "const",
+      "workers": 8
+    }
+  },
+  "corrections": {
+    "inclusive": "DTAIDistance receives window_size+1; existing alignment horizon and path retained",
+    "order": "max(1, signed R CCF peak), selected separately at requested search horizon when auto_lag=True"
+  },
+  "cache": {
+    "reused": 3511,
+    "new": 89
+  },
+  "gc": "Existing BIC threshold; paper-length cases reuse the BIC decision from the previously fitted capped 0.20N regression",
+  "PCMCI": "Same two alpha=.01 rows; scaled paper cases retain their prior fit/decision cap of 0.20N",
+  "bootstrap": {
+    "nboots": 199,
+    "confidence": 0.95,
+    "per_scaled_fit_timeout_sec": 180,
+    "new_seed": "20261207 + 61 + canonical variable case number"
+  },
+  "scoring": "Confusion-based metrics conditional on successful estimation; coverage includes all attempted cases; reference unavailable rows explicitly marked not_run",
+  "source_sha256": {
+    "synthetic_final/dataset_hashes.csv": "4a0745810de949165bbca10875fc21f6586cd89ee3b77c56e764b8baef7d9f2a",
+    "bandpass-granger.ipynb": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+    "synthetic_final/notebook_before.ipynb": "0d05f6a365d8625e1f50ffbe135cdd45e5945721641694528565e64107998459",
+    "synthetic_revision/full_benchmark/predictions.csv": "4fa8ae229fe5c67639774941e877986f3893f43c74339a0a49cf86fa79b4dfe6",
+    "synthetic_revision/full_benchmark/config.json": "c2bec22c6216aefcf667f6f373f4c3149638a85bbccb7b4836a58e4d3b9ae0bc",
+    "gg_differentiation/vlgc_paper_replication/predictions.csv": "20bb60de4831a6c390f7074618a9983384c641ca7bbe6e1b56aaf23eb7e0f0ca",
+    "gg_differentiation/vlgc_paper_replication/additional_predictions.csv": "5e027c136e309edb3034cc591b568e3ca4961d672c583e7460a0d6253d408325",
+    "gg_differentiation/vlgc_paper_replication/config.json": "ccaff079901c29cecd635848ec38415e71538f695445810c717037e5ee53b751",
+    "gg_differentiation/vlgc_paper_replication/generate.R": "1543e041fb21a6bfb4972b004788581709d4680684c7a1bf820c5ba8355879c5",
+    "gg_differentiation/vlgc_paper_replication/evaluate.R": "259b9d074af637e03dfada5f7a76b13fa389cde1c452ec0281d48b07ae0fbd3c",
+    "gg_differentiation/vlgc_paper_replication/additional.R": "4eead29af2c54dedbb88040a192702d496fbd49aa0f671ba4189475a38bc303a",
+    "gg_differentiation/vlgc_paper_replication/additional_pcmci.py": "0274fd10dd2c4ce4bd242875e49a8489703f7d1e6a4502f6f8a2d86e1b197d90",
+    "gg_differentiation/vlgc_auto_order/variant.py": "e65c53697724027697600d9e6c9a0f8de1d01d4ee295888f58d66fac847b7a37",
+    "gg_differentiation/vlgc_auto_order/benchmark_predictions.csv": "637b9e2e303021dbb8bdbc2f5d5c1a58ed37971d412e89ce2f5c856c5795ccd3",
+    "gg_differentiation/vlgc_auto_order/reference_predictions.csv": "5f9a0830b7261061936a360e11b63016b25235325190869554860be7dfa2d5e9",
+    "gg_differentiation/vlgc_auto_order/benchmark_regressions.csv": "f205a30ce9e00b3807a40f87d47f7ac82a7e58171fc735ffa20ae8c8df6fcf46",
+    "gg_differentiation/vlgc_auto_order/reference_regressions.csv": "2206dd896830b16c38b6accd909a8feec110cc2e18011d6a5b0edbf68d68728d",
+    "synthetic_final/jobs.csv": "ceefe2e900f7b8e3667c8f9e071c75d82633f031e35b973e2f32450c2d7d9d8e",
+    "synthetic_final/reused_predictions.csv": "2bf13e378580725ef5a92221d48cdbf923f252ae5716eb8d92c3d23140b91a6c",
+    "synthetic_final/evaluate_notebook.py": "bb8beb4711b6fa6239ef5b4522495c75c70d26c0a489e86b66c50546ae2fd74c",
+    "synthetic_final/integrate_notebook.py": "69c855345d5efff8980bf19347c244c6a8bc6666471abb1eca1a38e16fab4292",
+    "synthetic_final/prepare.py": "d40252a95d097f19593dfa8316933f4d2c2548edd6d9ffd39353bbd000be912e",
+    "synthetic_final/report.py": "7dc138f709ca1c3af5dfbfdf4ca9b241fac924ed42ec590d2aaf5c7d1fb4aac0",
+    "synthetic_final/missing_r.R": "bd6bb8df4fd41855d97e959daefa7ec23bd995b28c5fbd87f6d0524aa0ff2e7a"
+  }
+}

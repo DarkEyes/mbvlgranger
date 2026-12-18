@@ -1,0 +1,13 @@
+{
+  "edf_identical_to_physionet_s001r01": true,
+  "edf_sha256": "4743b736131a7e147c150e8b37711029b6cda5e356c4b3e8261a03cdcaaf8b0c",
+  "csv_sha256": "b7c5cd19e1d05fcb9a6836758b0916df7c07b812f4349a1755733c06127fac3f",
+  "csv_n": 15250,
+  "csv_fs": 250.00000000002754,
+  "mne_resampled_n": 15250,
+  "max_abs_difference_v": 9.999054535747565e-17,
+  "column_correlations": [
+    0.9999999999999996,
+    0.9999999999999997
+  ]
+}

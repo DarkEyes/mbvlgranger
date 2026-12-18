@@ -1,0 +1,54 @@
+% Both MB-VLGC columns use inclusive DTW.
+\begin{table}[htbp]
+\centering
+\caption{Performance on the two multi-frequency regimes and independent controls (210 datasets). F1 is for the causal class. All methods score 210/210 cases.}
+\label{tab:overall_performance_comparison}
+\mbtableformat
+\begin{tabular}{|p{2.0cm}|c|c|c|c|c|c|c|c|}
+\hline
+\multicolumn{1}{|c|}{} & \multicolumn{8}{c|}{\textbf{Performance Metrics}} \\
+\hline
+\textbf{Metric} & \shortstack{\textbf{MB-VLGC}\\\textbf{(old order)}} & \shortstack{\textbf{MB-VLGC}\\\textbf{(auto order)}} & \textbf{VLGC} & \textbf{GC} & \textbf{TE} & \textbf{VLTE} & \textbf{PCMCI+} & \textbf{GG-BC} \\
+\hline
+Accuracy & 0.971 & 0.952 & 0.762 & 0.790 & 0.538 & 0.614 & 0.757 & 0.962 \\
+\hline
+Precision & 0.909 & 0.857 & 1.000 & 1.000 & 0.320 & 0.382 & 0.567 & 0.882 \\
+\hline
+Recall & 1.000 & 1.000 & 0.167 & 0.267 & 0.550 & 0.567 & 0.633 & 1.000 \\
+\hline
+F1-Score & 0.952 & 0.923 & 0.286 & 0.421 & 0.405 & 0.456 & 0.598 & 0.938 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic benchmark accuracy by regime and pooled scores. Macro-F1 averages the two class-specific F1 scores. Pooled scores use successful fits. GG-BC failed on all 30 basic fixed-lag cases.}
+\label{tab:performance_comparison}
+\mbtableformat
+\begin{tabular}{|L{2.0cm}|c|c|c|c|c|c|c|c|}
+\hline
+\multicolumn{1}{|c|}{} & \multicolumn{8}{c|}{\textbf{Accuracies of Each Method}} \\
+\hline
+\textbf{Datasets} & \shortstack{\textbf{MB-VLGC}\\\textbf{(old order)}} & \shortstack{\textbf{MB-VLGC}\\\textbf{(auto order)}} & \textbf{VLGC} & \textbf{GC} & \textbf{TE} & \textbf{VLTE} & \textbf{PCMCI+} & \textbf{GG-BC} \\
+\hline
+Fixed-lag & 1.000 & 1.000 & 0.733 & 1.000 & 0.367 & 0.933 & 1.000 & -- \\
+\hline
+Variable-lag (scaled paper) & 0.000 & 1.000 & 1.000 & 0.933 & 0.667 & 0.933 & 1.000 & 1.000 \\
+\hline
+Spectrally rich & 0.967 & 1.000 & 0.433 & 0.833 & 0.467 & 0.933 & 0.967 & 0.967 \\
+\hline
+Multi-frequency fixed & 1.000 & 1.000 & 0.167 & 0.267 & 0.567 & 0.533 & 0.633 & 1.000 \\
+\hline
+Multi-frequency variable & 1.000 & 1.000 & 0.167 & 0.267 & 0.533 & 0.600 & 0.633 & 1.000 \\
+\hline
+Random Noise & 0.960 & 0.933 & 1.000 & 1.000 & 0.533 & 0.633 & 0.807 & 0.947 \\
+\hline
+Pooled accuracy & 0.877 & 0.967 & 0.750 & 0.830 & 0.527 & 0.710 & 0.827 & 0.967 \\
+\hline
+Macro-F1 & 0.876 & 0.967 & 0.733 & 0.825 & 0.527 & 0.708 & 0.827 & 0.966 \\
+\hline
+Coverage & 300/300 & 300/300 & 300/300 & 300/300 & 300/300 & 300/300 & 300/300 & 270/300 \\
+\hline
+\end{tabular}
+\end{table}

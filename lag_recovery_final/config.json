@@ -1,0 +1,19 @@
+{
+  "frozen_regimes": ["basic", "broadband", "variable", "multifreq", "multifreq_variable"],
+  "notebook": "bandpass-granger.ipynb",
+  "notebook_cells": [3, 5, 7],
+  "filter": "notebook butter_zerophase, order 4, same bands as frozen MB-VLGC",
+  "ccf": {
+    "search": "all integer lags from -H to +H, where H is the archived max_lag, shared by both CCF baselines",
+    "objective": "largest absolute overlap Pearson correlation; ties select smallest absolute lag, then smaller signed lag",
+    "window_samples": 101,
+    "window_rationale": "Fixed at about 0.4 s at benchmark sampling rate for all bands and regimes, chosen as a generic local correlation window without access to ground-truth delays or hold boundaries.",
+    "minimum_pairs": 51,
+    "edge_policy": "Clip centered target windows at observation edges and exclude out-of-range source pairs; require minimum_pairs. Local candidates must also have a valid source at the evaluation time.",
+    "uses_future_target_observations": true
+  },
+  "examples": "Choose the lower median by (n, filename) in each frozen regime. In the proportion experiment choose the lowest trial ID per source model and show all six conditions.",
+  "scopes": ["all", "held", "nonbase"],
+  "coverage": "Finite estimate pointing to an observed X sample divided by eligible generator targets. Effective traces additionally require a fitted row. Eligible truth requires an observed source and a generated target.",
+  "metrics": "Pool valid point errors within each regime and band. Common-row metrics additionally intersect effective MB-VLGC, effective notebook broadband VLGC, effective native R VLGC, and both CCF baselines."
+}

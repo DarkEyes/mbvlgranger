@@ -1,0 +1,264 @@
+{
+  "GG_analytical": {
+    "alpha": 0.05,
+    "correction": "Bonferroni across distinct frequency hypotheses within each dataset",
+    "coverage": "Missing prediction on estimator or inference error; compare paired scores on common cases",
+    "dataset_dir": "vlgranger_test_data",
+    "decision": "any adjusted p-value <= alpha",
+    "denominator_df": "(n-p)-(2p+1)=n-3p-1 for full-rank bivariate VAR(p) with intercept",
+    "dependencies": {
+      "R.matlab": "3.7.0",
+      "grangers": "0.1.0",
+      "jsonlite": "2.0.0",
+      "vars": "1.6-1"
+    },
+    "duplicate_restrictions": "All interior frequencies test the same null for VAR(1) and VAR(2); count once",
+    "endpoints": "DC and Nyquist excluded",
+    "estimator": "grangers::Granger.unconditional",
+    "expected_dataset_count": 240,
+    "fpr": "undefined if no actual negatives",
+    "frequency_cycles_per_sample": [
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.09,
+      0.1,
+      0.11,
+      0.12,
+      0.13,
+      0.14,
+      0.15,
+      0.16,
+      0.17,
+      0.18,
+      0.19,
+      0.2,
+      0.21,
+      0.22,
+      0.23,
+      0.24,
+      0.25,
+      0.26,
+      0.27,
+      0.28,
+      0.29,
+      0.3,
+      0.31,
+      0.32,
+      0.33,
+      0.34,
+      0.35,
+      0.36,
+      0.37,
+      0.38,
+      0.39,
+      0.4,
+      0.41,
+      0.42,
+      0.43,
+      0.44,
+      0.45,
+      0.46,
+      0.47,
+      0.48,
+      0.49
+    ],
+    "ic_chosen": "SC",
+    "inference": "Breitung-Candelon linear restrictions, OLS Wald F in the full Y equation",
+    "macro_f1": "mean of both fixed-label F1 scores, zero for a zero class F1 denominator",
+    "max_lag": 25,
+    "numerator_df": "rank of restriction matrix; 1 for VAR(1), 2 otherwise on the interior grid",
+    "p": 0,
+    "platform": "aarch64-apple-darwin20",
+    "prior_audit": "granger_geweke_audit",
+    "r_version": "R version 4.5.1 (2025-06-13)",
+    "started_at": "2026-12-06 03:59:56 +07",
+    "target": "X -> Y",
+    "type_chosen": "const"
+  },
+  "GG_bootstrap": {
+    "alpha": 0.05,
+    "bootstrap_prediction": "any native freq_max_x.to.y (package Bonferroni option)",
+    "bp": null,
+    "conf": 0.95,
+    "dataset_count": 240,
+    "dataset_dir": "vlgranger_test_data",
+    "dependencies": {
+      "R.matlab": "3.7.0",
+      "RTransferEntropy": "0.2.21",
+      "VLTimeCausality": "0.1.5",
+      "grangers": "0.1.0",
+      "jsonlite": "2.0.0",
+      "tseries": "0.10-58",
+      "vars": "1.6-1"
+    },
+    "f1_convention": "both fixed labels for macro F1; zero score for a zero F1 denominator",
+    "fpr_convention": "NA if no actual negatives",
+    "frequency_units": "cycles per sample",
+    "generator": "bandpass-granger.ipynb cell index 9",
+    "ic": "SC",
+    "inference": "grangers::Granger.inference.unconditional",
+    "input_order": "sorted by filename (radix)",
+    "manifest": "vlgranger_test_data/dataset_metadata.json",
+    "max_lag": 25,
+    "missing_prediction": "NA on package error or no usable inference; use available and paired scopes",
+    "nboots": 199,
+    "original_prediction": "sum of X->Y spectrum > sum of Y->X spectrum, na.rm=TRUE",
+    "original_script": "simulated_dataset.r",
+    "p": 0,
+    "platform": "aarch64-apple-darwin20",
+    "pointwise_prediction": "any native freq_x.to.y (unadjusted alternative)",
+    "positive_class": "X causes Y",
+    "r_version": "R version 4.5.1 (2025-06-13)",
+    "rng": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "seed_base": 20261207,
+    "seed_rule": "seed_base + one-based sorted file index",
+    "started_at": "2026-12-05 22:08:20 +07",
+    "ts_boot": 1,
+    "type_chosen": "const",
+    "workers": 8
+  },
+  "R": {
+    "GC": "GrangerFunc(Y=Y, X=X, maxLag=25), XgCsY; installed automatic lag default retained",
+    "TE": "transfer_entropy(x=X, y=Y, nboot=0, quiet=TRUE), non-NA forward/reverse ratio > 1",
+    "VLGC": "VLGrangerFunc(Y=Y, X=X, maxLag=25), XgCsY",
+    "VLTE": "VLTransferEntropy(Y=Y, X=X, maxLag=25), XgCsY_trns",
+    "rng": "Mersenne-Twister / Inversion / Rejection",
+    "seed": "20261206 + 2 * one-based sorted file index for TE; plus 1 for VLTE",
+    "session": "r_execution.log",
+    "source": "simulated_dataset.r lines 57\u201379, excluding Granger\u2013Geweke"
+  },
+  "benchmark": {
+    "data_md5_manifest": "dataset_hashes.csv",
+    "metadata_md5": "a97c9370db82e0fdadcd543217d5acef",
+    "n": 240,
+    "regime_counts": {
+      "basic": 30,
+      "broadband": 30,
+      "multifreq": 30,
+      "random": 120,
+      "variable": 30
+    }
+  },
+  "methods": [
+    "MB-VLGC",
+    "PCMCI+ (notebook)",
+    "GC",
+    "VLGC",
+    "TE",
+    "VLTE",
+    "GG (analytical BC)",
+    "PCMCI+ (default alpha)",
+    "GG (bootstrap)"
+  ],
+  "notebook": {
+    "MB-VLGC": {
+      "adaptive_lag": false,
+      "allow_neg_lag": true,
+      "alpha": 0.05,
+      "bands_hz": {
+        "basic": null,
+        "broadband": {
+          "other": [
+            81,
+            160
+          ],
+          "signal": [
+            1,
+            80
+          ]
+        },
+        "multifreq": {
+          "band_10hz": [
+            1,
+            20
+          ],
+          "band_40hz": [
+            20,
+            60
+          ],
+          "band_80hz": [
+            60,
+            100
+          ]
+        },
+        "random": null,
+        "variable": null
+      },
+      "combination_method": "fisher",
+      "filter": "butter_zerophase",
+      "gamma": 0.5,
+      "max_lag": 25,
+      "noise_aware": false,
+      "source": "cell 33 test_single_file, cell 7 vlf_granger, cells 3/5 estimators"
+    },
+    "PCMCI+": {
+      "ci_test": "ParCorr analytic",
+      "decision": "any nonempty graph[0, 1, lag] in decision lags",
+      "decision_lags": [
+        1,
+        20
+      ],
+      "identical_alpha_reuse": true,
+      "installed_default_pc_alpha": 0.01,
+      "installed_signature": "(self, selected_links=None, link_assumptions=None, tau_min=0, tau_max=1, pc_alpha=0.01, contemp_collider_rule='majority', conflict_resolution=True, reset_lagged_links=False, max_conds_dim=None, max_combinations=1, max_conds_py=None, max_conds_px=None, max_conds_px_lagged=None, fdr_method='none')",
+      "original_pc_alpha": 0.01,
+      "source": "cell 30 run_pcmci_analysis, run_comprehensive_test decision lag",
+      "tau_max": 30,
+      "tau_min": 0
+    },
+    "dependencies": {
+      "dtaidistance": "2.3.13",
+      "matplotlib": "3.10.3",
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.7.0",
+      "scipy": "1.15.3",
+      "statsmodels": "0.14.4",
+      "tigramite": "5.2.8.1"
+    },
+    "notebook_cell_indices_zero_based": {
+      "MB-VLGC": [
+        3,
+        5,
+        7,
+        33
+      ],
+      "PCMCI+": [
+        30
+      ]
+    },
+    "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "workers": 4
+  },
+  "platform": "macOS-15.3.2-arm64-arm-64bit",
+  "scoring": {
+    "Table I": "multifreq and random pooled, 150 files",
+    "Table II": "all 240 files pooled, with regime accuracies",
+    "available": "per-method metrics conditional on scored predictions",
+    "macro_f1": "(positive-class F1 + negative-class F1) / 2",
+    "matched": "all listed methods succeeded on the same files; coverage denominator is matched N",
+    "positive": "X causes Y in MAT metadata",
+    "zero_denominators": "class precision/recall/F1 uses zero on a scored set; empty scored set is NA"
+  },
+  "source_and_prior_artifact_md5": {
+    "bandpass-granger.ipynb": "2cd03ae9903674267e04874142bbd959",
+    "domain_informed_results.csv": "08e551a844edf11cd7a3c1098f9316f3",
+    "granger_geweke_audit/config.json": "a2553f81b12cbfb07f8b96685dfb630a",
+    "granger_geweke_audit/input_md5.csv": "c0569dc27de4fd2b3aaba0f6ee7f8407",
+    "granger_geweke_audit/predictions.csv": "1b13cead8128c507d4303388a2fc3d9a",
+    "granger_geweke_bc_audit/config.json": "71c1714d91a719ca388fa76d489f8c1f",
+    "granger_geweke_bc_audit/input_md5.csv": "c9da8d9c0c8ed49253d09f4453df90b1",
+    "granger_geweke_bc_audit/predictions.csv": "3a88b9882fe31fdda0f84ba215af78c2",
+    "simulated_dataset.r": "8dc8a3fccba283f1bab347712204ade8"
+  }
+}

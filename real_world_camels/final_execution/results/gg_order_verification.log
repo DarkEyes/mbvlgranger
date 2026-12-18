@@ -1,0 +1,5 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+Audited the observed and bootstrap native p=0 calls. Effective VAR type is const.
+Verified and labeled native observed orders for 30 gauges. Discrepant 0 gauges. No spectral or significance outputs recalculated.

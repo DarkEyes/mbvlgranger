@@ -1,0 +1,129 @@
+{
+  "authoritative_notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "synthetic": {
+    "fixed_constants": {
+      "alpha": 0.05,
+      "gamma": 0.5,
+      "combination_method": "fisher",
+      "adaptive_lag": false,
+      "noise_aware": false,
+      "filter_method": "butter_zerophase"
+    },
+    "source_manifest": "source/inputs.csv",
+    "allow_neg_lag": {
+      "signed": true,
+      "restricted": false
+    },
+    "band_plans": {
+      "basic": null,
+      "broadband": {
+        "signal": [
+          1,
+          80
+        ],
+        "other": [
+          81,
+          160
+        ]
+      },
+      "multifreq": {
+        "band_10hz": [
+          1,
+          20
+        ],
+        "band_40hz": [
+          20,
+          60
+        ],
+        "band_80hz": [
+          60,
+          100
+        ]
+      },
+      "multifreq_variable": {
+        "band_10hz": [
+          1,
+          20
+        ],
+        "band_40hz": [
+          20,
+          60
+        ],
+        "band_80hz": [
+          60,
+          100
+        ]
+      },
+      "random": null,
+      "variable": null
+    },
+    "effective_filters": "broadband routes do not filter; band edges per band_fits_and_timing.csv",
+    "filter_prototype_order": 4,
+    "horizon": "25 except scaled variable regime per manifest (round(0.20*N)); alignment cap floor(N/4)",
+    "auto_lag": true,
+    "regression_order": "max(1, signed global R-style CCF peak)",
+    "decision": "banded Fisher p <= alpha; unfiltered BIC improvement ratio >= gamma",
+    "band_significance": "nominal F-test p <= alpha OR BIC improvement ratio >= gamma"
+  },
+  "june03": {
+    "requested_bands": {
+      "low": [
+        1,
+        30
+      ],
+      "medium": [
+        31,
+        70
+      ],
+      "high": [
+        61,
+        100
+      ]
+    },
+    "settings": {
+      "max_lag": 20,
+      "alpha": 0.01,
+      "gamma": 0.6,
+      "combination_method": "fisher",
+      "adaptive_lag": false,
+      "noise_aware": false
+    },
+    "allow_neg_lag": true,
+    "filter_method": "butter_zerophase",
+    "window_library_parameter": {
+      "legacy": "anchor",
+      "corrected": "anchor+1"
+    },
+    "regression_order": {
+      "legacy": 20,
+      "corrected": "max(1, signed global R-style CCF peak)"
+    },
+    "comparison_targets": "25 <= zero-based target < N-25, shared across June and frozen comparator"
+  },
+  "june04": {
+    "bands": {
+      "low": [
+        8,
+        12
+      ],
+      "medium": [
+        38,
+        42
+      ],
+      "high": [
+        74,
+        83
+      ]
+    },
+    "horizon": 20,
+    "allow_neg_lag": false,
+    "alpha": 0.05,
+    "gamma": 0.5,
+    "combination_method": "fisher",
+    "adaptive_lag": false,
+    "noise_aware": false,
+    "filter_method": "butter_zerophase",
+    "legacy_regression_order": 20
+  },
+  "real_cases": "results/real_case_provenance.csv contains verified local input hashes and literal settings"
+}

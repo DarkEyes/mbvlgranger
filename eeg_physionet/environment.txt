@@ -1,0 +1,9 @@
+macOS-15.3.2-arm64-arm-64bit 3.12.3
+mne 1.10.0
+numpy 2.2.6
+scipy 1.15.3
+pandas 2.2.3
+statsmodels 0.14.4
+dtaidistance 2.3.13
+matplotlib 3.10.3
+Apple clang version 17.0.0 (clang-1700.0.13.5)

@@ -1,0 +1,11 @@
+representation,orientation,basins
+broadband,P_to_Q,20
+broadband,Q_to_P,3
+broadband,conflict,6
+broadband,unoriented,1
+high,P_to_Q,12
+high,Q_to_P,11
+high,conflict,4
+high,unoriented,3
+low,P_to_Q,4
+low,conflict,26

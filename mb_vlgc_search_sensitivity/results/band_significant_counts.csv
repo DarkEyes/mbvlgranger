@@ -1,0 +1,12 @@
+regime,band,n,signed,restricted,gained,lost,paired_change,ci_low,ci_high,exact_mcnemar_p
+basic,unfiltered,30,30,30,0,0,0.0,0.0,0.0,1.0
+broadband,other,30,10,11,5,4,0.03333333333333333,-0.16666666666666666,0.23333333333333334,1.0
+broadband,signal,30,30,30,0,0,0.0,0.0,0.0,1.0
+multifreq,band_10hz,30,24,27,3,0,0.1,0.0,0.23333333333333334,0.25
+multifreq,band_40hz,30,29,29,0,0,0.0,0.0,0.0,1.0
+multifreq,band_80hz,30,28,28,0,0,0.0,0.0,0.0,1.0
+multifreq_variable,band_10hz,30,25,27,2,0,0.06666666666666667,0.0,0.16666666666666666,0.5
+multifreq_variable,band_40hz,30,30,30,0,0,0.0,0.0,0.0,1.0
+multifreq_variable,band_80hz,30,28,28,0,0,0.0,0.0,0.0,1.0
+random,unfiltered,150,78,150,72,0,0.48,0.4,0.56,4.235164736271502e-22
+variable,unfiltered,30,30,30,0,0,0.0,0.0,0.0,1.0

@@ -1,0 +1,7 @@
+case,n,signed,overall,p_value,n_significant,warnings
+Old Faithful,272,True,True,1.098434510016233e-08,3,
+Old Faithful,272,False,True,0.0,3,
+Gas Furnace,296,True,False,0.1642098182562528,1,
+Gas Furnace,296,False,False,0.22944125671437043,1,
+EEG FC5/FC3 CSV,15250,True,True,0.0,3,
+EEG FC5/FC3 CSV,15250,False,True,0.0,5,

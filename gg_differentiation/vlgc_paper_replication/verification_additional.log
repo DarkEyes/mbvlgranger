@@ -1,0 +1,15 @@
+     version                 method  model  tp  fn  tn  fp  sensitivity  specificity  coverage  n_total  n_scored
+original_200          GG analytical pooled  30   0  29   1     1.000000     0.966667       1.0       60        60
+original_200           GG bootstrap pooled  30   0  30   0     1.000000     1.000000       1.0       60        60
+original_200 PCMCI+ (default alpha) pooled  30   0  23   7     1.000000     0.766667       1.0       60        60
+original_200      PCMCI+ (notebook) pooled  30   0  23   7     1.000000     0.766667       1.0       60        60
+original_200                     TE pooled  21   9  16  14     0.700000     0.533333       1.0       60        60
+original_200                   VLTE pooled  30   0  20  10     1.000000     0.666667       1.0       60        60
+      scaled          GG analytical pooled  30   0  30   0     1.000000     1.000000       1.0       60        60
+      scaled PCMCI+ (default alpha) pooled  30   0  11  19     1.000000     0.366667       1.0       60        60
+      scaled      PCMCI+ (notebook) pooled  30   0  11  19     1.000000     0.366667       1.0       60        60
+      scaled                     TE pooled  20  10  10  20     0.666667     0.333333       1.0       60        60
+      scaled                   VLTE pooled  28   2  15  15     0.933333     0.500000       1.0       60        60
+Scaled bootstrap compute probe:
+          filename   n  max_lag predicted  runtime_sec                      error
+ar1_causal_009.mat 539      108       NaN      180.143 reached elapsed time limit

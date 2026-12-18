@@ -1,0 +1,10 @@
+filter,policy,truth,native_enhanced
+butter_zerophase,fixed,independent,29
+butter_zerophase,fixed,intended,9
+butter_zerophase,fixed,unintended,27
+fir_minphase,AO,independent,21
+fir_minphase,AO,intended,9
+fir_minphase,AO,unintended,14
+fir_minphase,HC,independent,7
+fir_minphase,HC,intended,8
+fir_minphase,HC,unintended,16

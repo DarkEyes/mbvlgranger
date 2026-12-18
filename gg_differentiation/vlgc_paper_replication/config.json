@@ -1,0 +1,65 @@
+{
+  "paper_doi": "10.1145/3441452",
+  "paper_sections": [
+    "8.1",
+    "8.2.1",
+    "9.1",
+    "Appendix B",
+    "Appendix C"
+  ],
+  "generator": "VLTimeCausality::SimpleSimulationVLtimeseries (0.1.5)",
+  "seed": 2020,
+  "causal_per_version": {
+    "gaussian": 15,
+    "ar1": 15
+  },
+  "controls_per_version": {
+    "gaussian": 15,
+    "ar1": 15
+  },
+  "package_default": {
+    "length": 200,
+    "lag": 5,
+    "hold_start_raw": 110,
+    "hold_end_inclusive_raw": 170,
+    "held_source_raw": 100,
+    "coupling": 1,
+    "causal_target_noise_sd": 0.1,
+    "ar_coefficient": 0.2
+  },
+  "independent_control": "causalFlag=FALSE with overwrite at raw index 1, which is trimmed by the function",
+  "scaling": "round n/200 times point coordinates and half-open hold endpoints, with original stochastic behavior unchanged",
+  "primary_lag_fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4
+  ],
+  "secondary_lag_fraction": 0.2,
+  "thresholds": {
+    "VLGC_bic_ratio": 0.5,
+    "MB_VLGC_bic_ratio": 0.5,
+    "GC_F_alpha": 0.05,
+    "GG_BC_alpha": 0.05,
+    "PCMCI_pc_alpha": 0.01,
+    "GG_bootstrap_confidence": 0.95,
+    "GG_bootstrap_resamples": 199
+  },
+  "mb_decomposition": "none, existing unfiltered benchmark route for variable lag",
+  "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "tigramite": "5.2.8.1",
+  "source_and_manifest_sha256": {
+    "bandpass-granger.ipynb": "0d05f6a365d8625e1f50ffbe135cdd45e5945721641694528565e64107998459",
+    "mb_vlgc_benchmark/dataset_hashes.csv": "5a2bde609026f7b2a2fa8557d044bec419678e07bc4171d75cf476f3211f40f6",
+    "gg_differentiation/vlgc_paper_replication/dataset_hashes.csv": "60c136c9d0cc9640eaa9cd4f3a15ac663cf16cad424e61fe3828dc7d7c85c26f",
+    "gg_differentiation/vlgc_paper_replication/pack.py": "226d51c36dc86aa357b86793dfde2a8572e61b07702d04f2c24d3224fcd31180",
+    "gg_differentiation/vlgc_paper_replication/additional_pcmci.py": "0274fd10dd2c4ce4bd242875e49a8489703f7d1e6a4502f6f8a2d86e1b197d90",
+    "gg_differentiation/vlgc_paper_replication/report_additional.py": "f36487fb2839a0f200a62dfdd248015c3c921f4f108196b80d368fe5fb3328a3",
+    "gg_differentiation/vlgc_paper_replication/evaluate_mb.py": "cfa160802be2ffda43cf5ad9761ab08433388aed210c88a405d45d5988a1859a",
+    "gg_differentiation/vlgc_paper_replication/report.py": "ab61f0254bcdd62b19642ee90e75e830dcc9f59f172b7a583ce172a8c48b9e9c",
+    "gg_differentiation/vlgc_paper_replication/generate.R": "1543e041fb21a6bfb4972b004788581709d4680684c7a1bf820c5ba8355879c5",
+    "gg_differentiation/vlgc_paper_replication/evaluate.R": "259b9d074af637e03dfada5f7a76b13fa389cde1c452ec0281d48b07ae0fbd3c",
+    "gg_differentiation/vlgc_paper_replication/additional.R": "4eead29af2c54dedbb88040a192702d496fbd49aa0f671ba4189475a38bc303a",
+    "gg_differentiation/vlgc_paper_replication/additional_bootstrap.R": "7468ee8c43d9fe3ef71779b2f522b0089e32194042460568d88b20096ab35784"
+  }
+}

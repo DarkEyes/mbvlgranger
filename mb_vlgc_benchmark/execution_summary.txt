@@ -1,0 +1,26 @@
+Verified 240 dataset hashes and both GG provenance manifests after execution.
+Saved 2160 individual predictions (60 missing).
+MB-VLGC prediction source: ['domain_informed_results.csv (verified by notebook rerun)']
+Common coverage: Table I 150/150; Table II 210/240.
+
+Missing predictions by regime and method:
+method              regime
+GG (analytical BC)  basic     30
+GG (bootstrap)      basic     30
+
+Table II conditional metrics and counts:
+table     scope                 method regime  n_benchmark  n_excluded_by_matching  n_total  n_scored  n_missing  tp  tn  fp  fn  accuracy  precision   recall  binary_f1  macro_f1  false_positive_rate  coverage
+   II available                MB-VLGC pooled          240                       0      240       240          0 104 115   5  16  0.912500   0.954128 0.866667   0.908297  0.912316             0.041667     1.000
+   II available      PCMCI+ (notebook) pooled          240                       0      240       240          0 108  93  27  12  0.837500   0.800000 0.900000   0.847059  0.836863             0.225000     1.000
+   II available                     GC pooled          240                       0      240       240          0  70 120   0  50  0.791667   1.000000 0.583333   0.736842  0.782214             0.000000     1.000
+   II available                   VLGC pooled          240                       0      240       240          0  58 120   0  62  0.741667   1.000000 0.483333   0.651685  0.723194             0.000000     1.000
+   II available                     TE pooled          240                       0      240       240          0  52  71  49  68  0.512500   0.514851 0.433333   0.470588  0.509425             0.408333     1.000
+   II available                   VLTE pooled          240                       0      240       240          0  98  69  51  22  0.695833   0.657718 0.816667   0.728625  0.691326             0.425000     1.000
+   II available     GG (analytical BC) pooled          240                       0      240       210         30  80 111   9  10  0.909524   0.898876 0.888889   0.893855  0.907508             0.075000     0.875
+   II available PCMCI+ (default alpha) pooled          240                       0      240       240          0 108  93  27  12  0.837500   0.800000 0.900000   0.847059  0.836863             0.225000     1.000
+   II available         GG (bootstrap) pooled          240                       0      240       210         30  80 119   1  10  0.947619   0.987654 0.888889   0.935673  0.945748             0.008333     0.875
+
+Distinct errors are recorded with affected filenames in failures.csv.
+The initial notebook launch failed to pickle a worker input and was retried with ordinary tuples.
+See notebook_initial.log for that resolved execution failure and changelog.txt for the changes.
+Source notebooks and baseline scripts were read only. Both GG audits were reused.

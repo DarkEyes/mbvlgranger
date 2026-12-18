@@ -1,0 +1,15 @@
+scope,n,agree,signed_correct_restricted_wrong,signed_wrong_restricted_correct,exact_mcnemar_p,negative_to_positive,positive_to_negative,new_false_positives,removed_false_positives
+comprehensive,300,179,121,0,7.52316384526264e-37,121,0,121,0
+multi_frequency_fixed,180,59,121,0,7.52316384526264e-37,121,0,121,0
+multi_frequency_variable,180,59,121,0,7.52316384526264e-37,121,0,121,0
+multi_frequency_pooled,210,89,121,0,7.52316384526264e-37,121,0,121,0
+regime:basic,30,30,0,0,1.0,0,0,0,0
+regime:broadband,30,30,0,0,1.0,0,0,0,0
+regime:multifreq,30,30,0,0,1.0,0,0,0,0
+regime:multifreq_variable,30,30,0,0,1.0,0,0,0,0
+regime:random,150,29,121,0,7.52316384526264e-37,121,0,121,0
+regime:variable,30,30,0,0,1.0,0,0,0,0
+comprehensive:manuscript_matched,240,119,121,0,7.52316384526264e-37,121,0,121,0
+multi_frequency_fixed:manuscript_matched,180,59,121,0,7.52316384526264e-37,121,0,121,0
+multi_frequency_variable:manuscript_matched,180,59,121,0,7.52316384526264e-37,121,0,121,0
+multi_frequency_pooled:manuscript_matched,210,89,121,0,7.52316384526264e-37,121,0,121,0

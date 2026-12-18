@@ -1,0 +1,50 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+2026-12-18 02:02:48 +07 faithful_completion_index_fixed3 ok  8.931 s
+2026-12-18 02:02:49 +07 faithful_completion_index_SC4 ok  9.444 s
+2026-12-18 02:02:50 +07 faithful_completion_index_SC8 ok  10.408 s
+2026-12-18 02:02:58 +07 faithful_archive_pairing_SC4 ok  9.404 s
+2026-12-18 02:02:59 +07 faithful_archive_pairing_fixed3 ok  8.898 s
+2026-12-18 02:02:59 +07 faithful_archive_pairing_SC8 ok  10.371 s
+2026-12-18 02:03:09 +07 furnace_levels_SC6 ok  11.401 s
+2026-12-18 02:03:10 +07 furnace_levels_fixed3 ok  11.232 s
+2026-12-18 02:03:12 +07 furnace_levels_SC12 ok  13.708 s
+2026-12-18 02:03:13 +07 chickegg_levels_SC3 ok  4.115 s
+2026-12-18 02:03:15 +07 chickegg_levels_SC6 ok  4.366 s
+2026-12-18 02:03:17 +07 chickegg_levels_fixed3 ok  4.432 s
+2026-12-18 02:03:17 +07 chickegg_first_differences_SC3 ok  4.13 s
+2026-12-18 02:03:19 +07 chickegg_first_differences_SC6 ok  4.239 s
+2026-12-18 02:03:20 +07 chickegg_first_differences_fixed3 ok  3.589 s
+Warning messages:
+1: In tseries::kpss.test(d[[v]], null = "Trend") :
+  p-value smaller than printed p-value
+2: In tseries::kpss.test(d[[v]], null = "Trend") :
+  p-value greater than printed p-value
+3: In tseries::kpss.test(d[[v]], null = "Trend") :
+  p-value greater than printed p-value
+4: In tseries::kpss.test(d[[v]], null = "Trend") :
+  p-value greater than printed p-value
+R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C
+
+time zone: Asia/Bangkok
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] xts_0.14.1        quantmod_0.4.28   lattice_0.22-7    TTR_0.24.4       
+ [5] urca_1.3-4        vars_1.6-1        zoo_1.8-14        parallel_4.5.1   
+ [9] grangers_0.1.0    grid_4.5.1        sandwich_3.1-1    tseries_0.10-58  
+[13] compiler_4.5.1    lmtest_0.9-40     nlme_3.1-168      curl_6.4.0       
+[17] strucchange_1.5-4 quadprog_1.5-8    jsonlite_2.0.0    MASS_7.3-65      

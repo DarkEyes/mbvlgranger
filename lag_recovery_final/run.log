@@ -1,0 +1,16 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+Exported native R alignments for 330 datasets
+Scored 30/330 datasets
+Scored 60/330 datasets
+Scored 90/330 datasets
+Scored 120/330 datasets
+Scored 150/330 datasets
+Scored 180/330 datasets
+Scored 210/330 datasets
+Scored 240/330 datasets
+Scored 270/330 datasets
+Scored 300/330 datasets
+Scored 330/330 datasets
+Verified 10 live frozen band traces and 180 archived supplementary regressions.

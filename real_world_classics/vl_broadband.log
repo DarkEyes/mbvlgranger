@@ -1,0 +1,32 @@
+<local-path>
+Matplotlib created a temporary cache directory at <local-temp-path> because there was an issue with the default path (<local-path>
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	<local-path>
+	<local-path>
+Matplotlib is building the font cache; this may take a moment.
+faithful_completion_index_4_forward_broadband_signed ok   0.030 s
+faithful_completion_index_4_reverse_broadband_signed ok   0.019 s
+faithful_completion_index_4_forward_broadband_nonnegative ok   0.019 s
+faithful_completion_index_8_forward_broadband_signed ok   0.020 s
+faithful_completion_index_8_reverse_broadband_signed ok   0.019 s
+faithful_completion_index_8_forward_broadband_nonnegative ok   0.019 s
+faithful_archive_pairing_4_forward_broadband_signed ok   0.019 s
+faithful_archive_pairing_4_reverse_broadband_signed ok   0.019 s
+faithful_archive_pairing_8_forward_broadband_signed ok   0.020 s
+faithful_archive_pairing_8_reverse_broadband_signed ok   0.019 s
+furnace_levels_6_forward_broadband_signed ok   0.023 s
+furnace_levels_6_reverse_broadband_signed ok   0.019 s
+furnace_levels_6_forward_broadband_nonnegative ok   0.020 s
+furnace_levels_12_forward_broadband_signed ok   0.022 s
+furnace_levels_12_reverse_broadband_signed ok   0.019 s
+furnace_levels_12_forward_broadband_nonnegative ok   0.020 s
+chickegg_levels_3_forward_broadband_signed ok   0.018 s
+chickegg_levels_3_reverse_broadband_signed ok   0.017 s
+chickegg_levels_6_forward_broadband_signed ok   0.018 s
+chickegg_levels_6_reverse_broadband_signed ok   0.019 s
+chickegg_first_differences_3_forward_broadband_signed ok   0.018 s
+chickegg_first_differences_3_reverse_broadband_signed ok   0.018 s
+chickegg_first_differences_6_forward_broadband_signed ok   0.018 s
+chickegg_first_differences_6_reverse_broadband_signed ok   0.018 s

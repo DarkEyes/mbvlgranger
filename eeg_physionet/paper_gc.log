@@ -1,0 +1,13 @@
+        preprocess                   window direction    n  rows  p  published_log_gc  gc_log_ratio  gc_log10_ratio       gc_F         gc_p     adf_p_F1    adf_p_FC1  max_root  portmanteau_p
+recorded_reference                 full_61s F1_to_FC1 9760  9741 19             0.920      0.918423        0.398866 768.671873 0.000000e+00 6.590071e-18 2.255664e-19  0.975669   6.882448e-09
+recorded_reference                 full_61s FC1_to_F1 9760  9741 19               NaN      0.174001        0.075568  97.049229 0.000000e+00 6.590071e-18 2.255664e-19  0.975669   6.882448e-09
+recorded_reference published_offset_windows F1_to_FC1 2304  2285 19             0.008      0.007838        0.003404   0.930216 5.444743e-01 1.118809e-05 6.785812e-09  0.970078   1.546227e-01
+recorded_reference published_offset_windows FC1_to_F1 2304  2285 19               NaN      0.019412        0.008430   2.317093 1.018198e-03 1.118809e-05 6.785812e-09  0.970078   1.546227e-01
+    common_average                 full_61s F1_to_FC1 9760  9741 19             0.920      0.569478        0.247321 391.830175 0.000000e+00 1.294204e-20 1.173894e-23  0.973222   4.129938e-15
+    common_average                 full_61s FC1_to_F1 9760  9741 19               NaN      0.018998        0.008251   9.793696 4.050055e-29 1.294204e-20 1.173894e-23  0.973222   4.129938e-15
+    common_average published_offset_windows F1_to_FC1 2304  2285 19             0.008      0.010167        0.004415   1.207939 2.408551e-01 5.405257e-07 1.598418e-10  0.957833   2.135252e-03
+    common_average published_offset_windows FC1_to_F1 2304  2285 19               NaN      0.014355        0.006234   1.709184 2.842974e-02 5.405257e-07 1.598418e-10  0.957833   2.135252e-03
+        notch_60hz                 full_61s F1_to_FC1 9760  9741 19             0.920      0.931208        0.404419 785.133592 0.000000e+00 1.011991e-17 3.591726e-19  0.975751   1.067774e-45
+        notch_60hz                 full_61s FC1_to_F1 9760  9741 19               NaN      0.168626        0.073233  93.791501 0.000000e+00 1.011991e-17 3.591726e-19  0.975751   1.067774e-45
+        notch_60hz published_offset_windows F1_to_FC1 2304  2285 19             0.008      0.008566        0.003720   1.016941 4.369953e-01 1.084346e-05 9.238667e-09  0.971922   3.229066e-06
+        notch_60hz published_offset_windows FC1_to_F1 2304  2285 19               NaN      0.015277        0.006635   1.819752 1.629218e-02 1.084346e-05 9.238667e-09  0.971922   3.229066e-06

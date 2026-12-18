@@ -1,0 +1,145 @@
+
+VLTimeCausality 0.1.5 :: followingRelation
+  1 function (Y, X, timeLagWindow, lagWindow = 0.2) 
+  2 {
+  3     Y <- as.numeric(Y)
+  4     X <- as.numeric(X)
+  5     T <- length(X)
+  6     follVal <- 0
+  7     Y <- TSNANNearestNeighborPropagation(Y)
+  8     X <- TSNANNearestNeighborPropagation(X)
+  9     if (missing(timeLagWindow)) {
+ 10         timeLagWindow <- ceiling(lagWindow * T)
+ 11     }
+ 12     ccfout <- ccf(Y, X, lag.max = timeLagWindow, plot = FALSE)
+ 13     optDelay <- which.max(abs(ccfout$acf)) - (timeLagWindow + 
+ 14         1)
+ 15     optCor <- ccfout$acf[which.max(abs(ccfout$acf))]
+ 16     optIndexVec <- matrix(0, T)
+ 17     nX <- matrix(0, T)
+ 18     if (is.nan(sum(ccfout$acf))) {
+ 19         optDelay <- 0
+ 20         optCor <- 0
+ 21     }
+ 22     if (optDelay < 0) {
+ 23         follVal <- -1
+ 24         VLval <- 0
+ 25     }
+ 26     else {
+ 27         if (optCor < 0) 
+ 28             X = -X
+ 29         alignment <- dtw(x = Y, y = X, keep.internals = TRUE, 
+ 30             window.type = "sakoechiba", window.size = optDelay)
+ 31         indexVec <- matrix(optDelay, T)
+ 32         dtwIndexVec <- 1:T - alignment$index2[1:T]
+ 33         X <- as.matrix(X)
+ 34         Y <- as.matrix(Y)
+ 35         for (t in 1:T) {
+ 36             if ((t - indexVec[t]) < 1 && (t - dtwIndexVec[t]) < 
+ 37                 1) 
+ 38                 nX[t, 1] <- X[t]
+ 39             else if (((t - indexVec[t]) >= 1) && ((t - dtwIndexVec[t]) >= 
+ 40                 1)) {
+ 41                 if (dist(c(Y[t], X[t - dtwIndexVec[t]])) < dist(c(Y[t], 
+ 42                   X[t - indexVec[t]]))) 
+ 43                   optIndexVec[t] <- dtwIndexVec[t]
+ 44                 else optIndexVec[t] <- indexVec[t]
+ 45                 nX[t, 1] <- X[t - optIndexVec[t]]
+ 46             }
+ 47             else if ((t - indexVec[t]) >= 1) {
+ 48                 optIndexVec[t] <- indexVec[t]
+ 49                 nX[t, 1] <- X[t - optIndexVec[t]]
+ 50             }
+ 51             else {
+ 52                 optIndexVec[t] <- dtwIndexVec[t]
+ 53                 nX[t, 1] <- X[t - optIndexVec[t]]
+ 54             }
+ 55         }
+ 56         VLval <- mean(sign(optIndexVec != optDelay))
+ 57         follVal <- mean(sign(optIndexVec))
+ 58     }
+ 59     nX <- as.numeric(nX)
+ 60     list(follVal = follVal, nX = nX, optDelay = optDelay, optCor = optCor, 
+ 61         optIndexVec = optIndexVec, VLval = VLval, ccfout = ccfout)
+ 62 }
+
+VLTimeCausality 0.1.5 :: VLGrangerFunc
+  1 function (Y, X, alpha = 0.05, maxLag, gamma = 0.5, autoLagflag = TRUE, 
+  2     family = gaussian) 
+  3 {
+  4     XgCsY_ftest <- FALSE
+  5     if (missing(maxLag)) 
+  6         maxLag <- 0.2 * length(Y)
+  7     if (autoLagflag == TRUE) {
+  8         follOut <- followingRelation(Y = Y, X = X, timeLagWindow = maxLag)
+  9         maxLag <- max(1, follOut$optDelay)
+ 10     }
+ 11     else {
+ 12         follOut <- followingRelation(Y = Y, X = X, timeLagWindow = maxLag)
+ 13     }
+ 14     if (follOut$optDelay == 0) 
+ 15         X <- follOut$nX
+ 16     else X <- c(follOut$nX[-1], 0)
+ 17     YX <- cbind(ts(Y), ts(X))
+ 18     D <- YX
+ 19     for (i in 1:maxLag) D <- ts.intersect(D, lag(YX, -i))
+ 20     y <- D[, 1]
+ 21     n <- length(Y)
+ 22     xyPast <- D[, -(1:2)]
+ 23     yPast <- xyPast[, ((1:maxLag) * 2) - 1]
+ 24     H1 <- glm(y ~ xyPast, family = family)
+ 25     H0 <- glm(y ~ yPast, family = family)
+ 26     S1 <- sum(H1$resid^2)
+ 27     S0 <- sum(H0$resid^2)
+ 28     ftest <- ((S0 - S1)/maxLag)/(S1/(n - 2 * maxLag - 1))
+ 29     pval <- 1 - pf(ftest, maxLag, n - 2 * maxLag - 1)
+ 30     BIC_H0 <- (S0/n) * n^((maxLag + 1)/n)
+ 31     BIC_H1 <- (S1/n) * n^((2 * maxLag + 1)/n)
+ 32     if ((pval <= alpha)) 
+ 33         XgCsY_ftest = TRUE
+ 34     XgCsY_BIC <- ((BIC_H1 < BIC_H0))
+ 35     BICDiffRatio <- (BIC_H0 - BIC_H1)/BIC_H0
+ 36     XgCsY <- ((BICDiffRatio >= gamma))
+ 37     res <- list(ftest = ftest, p.val = pval, BIC_H1 = BIC_H1, 
+ 38         BIC_H0 = BIC_H0, XgCsY_ftest = XgCsY_ftest, XgCsY_BIC = XgCsY_BIC, 
+ 39         follOut = follOut, maxLag = maxLag, H1 = H1, H0 = H0, 
+ 40         BICDiffRatio = BICDiffRatio, XgCsY = XgCsY)
+ 41     return(res)
+ 42 }
+
+VLTimeCausality 0.1.5 :: GrangerFunc
+  1 function (Y, X, maxLag = 1, alpha = 0.05, autoLagflag = TRUE, 
+  2     gamma = 0.5, family = gaussian) 
+  3 {
+  4     XgCsY_ftest <- FALSE
+  5     YX <- cbind(ts(Y), ts(X))
+  6     D <- YX
+  7     if (autoLagflag == TRUE) {
+  8         follOut <- followingRelation(Y = Y, X = X)
+  9         maxLag <- max(1, follOut$optDelay)
+ 10     }
+ 11     for (i in 1:maxLag) D <- ts.intersect(D, lag(YX, -i))
+ 12     y <- D[, 1]
+ 13     n <- length(Y)
+ 14     xyPast <- D[, -(1:2)]
+ 15     yPast <- xyPast[, ((1:maxLag) * 2) - 1]
+ 16     H1 <- glm(y ~ xyPast, family = family)
+ 17     H0 <- glm(y ~ yPast, family = family)
+ 18     S1 <- sum(H1$resid^2)
+ 19     S0 <- sum(H0$resid^2)
+ 20     ftest <- ((S0 - S1)/maxLag)/(S1/(n - 2 * maxLag - 1))
+ 21     pval <- 1 - pf(ftest, maxLag, n - 2 * maxLag - 1)
+ 22     R2 <- summary(H1)$r.squared
+ 23     BIC_H0 <- (S0/n) * n^((maxLag + 1)/n)
+ 24     BIC_H1 <- (S1/n) * n^((2 * maxLag + 1)/n)
+ 25     if (pval < alpha) 
+ 26         XgCsY_ftest = TRUE
+ 27     XgCsY_BIC <- (BIC_H1 < BIC_H0)
+ 28     BICDiffRatio <- (BIC_H0 - BIC_H1)/BIC_H0
+ 29     XgCsY <- ((BICDiffRatio >= gamma))
+ 30     res <- list(ftest = ftest, p.val = pval, BIC_H1 = BIC_H1, 
+ 31         BIC_H0 = BIC_H0, XgCsY = XgCsY, XgCsY_ftest = XgCsY_ftest, 
+ 32         XgCsY_BIC = XgCsY_BIC, maxLag = maxLag, H1 = H1, H0 = H0, 
+ 33         BICDiffRatio = BICDiffRatio)
+ 34     return(res)
+ 35 }

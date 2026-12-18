@@ -1,0 +1,30 @@
+{
+  "alpha": 0.05,
+  "gamma": 0.5,
+  "notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "notebook_cells": [3, 5, 7],
+  "standardization": "Per column, subtract sample mean and divide by population SD before filtering and fitting",
+  "vlgc": {"primary_search": "signed", "regression_order": "native R-CCF auto order", "filter": "butter_zerophase", "filter_order": 4, "combination": "fisher", "adaptive_lag": false, "noise_aware": false},
+  "gg": {"order_selection": "SC", "type": "const", "fixed_benchmark_order": 3, "bc_grid_denominator": 100, "bc_grid_indices": [1, 49], "bootstrap_reps": 1000, "bootstrap_conf": 0.95, "seed_base": 20261218, "rng": ["Mersenne-Twister", "Inversion", "Rejection"], "r_version": "4.5.1", "package_versions": {"grangers": "0.1.0", "vars": "1.6.1", "tseries": "0.10.58", "lmtest": "0.9.40", "jsonlite": "2.0.0"}},
+  "cross_band": {"partition": "separated", "minimum_band_power_share_per_series": 0.05, "minimum_cycles_at_low_edge": 5, "max_filter_response_overlap": 0.25, "endpoint_trim_samples": 18, "regression_order": 3, "role": "exploratory; eligible fits only"},
+  "cases": {
+    "faithful": {
+      "file": "OldFFGeyserData.mat", "sha256": "16b089aff3075216abb11779e3157418465d5a76a62b242f8fb419f0d649421b",
+      "raw_n": 272, "sampling_rate": 1, "calendar_unit": "eruption steps", "units_per_sample": 1,
+      "variants": ["completion_index", "archive_pairing"], "horizons": [4, 8], "nonnegative_variant": "completion_index",
+      "partitions": {"primary": {"low": [0.04, 0.20], "high": [0.20, 0.475]}, "separated": {"low": [0.04, 0.15], "high": [0.30, 0.475]}}
+    },
+    "furnace": {
+      "file": "gasfurnace.mat", "sha256": "34711878180a6e3be341168a6db0bab8ce574a4b1baed3017c0a65bab47cedfa",
+      "raw_n": 296, "sampling_rate": 0.1111111111111111, "calendar_unit": "seconds", "units_per_sample": 9,
+      "variants": ["levels"], "horizons": [6, 12], "nonnegative_variant": "levels",
+      "partitions": {"primary": {"low": [0.015, 0.07], "high": [0.07, 0.23]}, "separated": {"low": [0.02, 0.065], "high": [0.09, 0.23]}}
+    },
+    "chickegg": {
+      "file": "ChickEgg.csv", "sha256": "4e80370cb5b13ff3e542f53f5654446e2f2e426905f8407b0b9b1cb391eca9e9",
+      "raw_n": 54, "sampling_rate": 1, "calendar_unit": "years", "units_per_sample": 1,
+      "variants": ["levels", "first_differences"], "horizons": [3, 6], "nonnegative_variant": null,
+      "partitions": {"primary": {"low": [0.075, 0.20], "high": [0.20, 0.45]}, "separated": {"low": [0.09, 0.18], "high": [0.23, 0.45]}}
+    }
+  }
+}

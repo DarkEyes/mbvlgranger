@@ -1,0 +1,80 @@
+{
+  "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "tigramite": "5.2.8.1",
+    "dtaidistance": "2.3.13",
+    "statsmodels": "0.14.4",
+    "scikit-learn": "1.7.0",
+    "matplotlib": "3.10.3"
+  },
+  "workers": 4,
+  "notebook_cell_indices_zero_based": {
+    "MB-VLGC": [
+      3,
+      5,
+      7,
+      33
+    ],
+    "PCMCI+": [
+      30
+    ]
+  },
+  "MB-VLGC": {
+    "source": "cell 33 test_single_file, cell 7 vlf_granger, cells 3/5 estimators",
+    "max_lag": 25,
+    "alpha": 0.05,
+    "gamma": 0.5,
+    "adaptive_lag": false,
+    "noise_aware": false,
+    "allow_neg_lag": true,
+    "filter": "butter_zerophase",
+    "combination_method": "fisher",
+    "bands_hz": {
+      "basic": null,
+      "broadband": {
+        "signal": [
+          1,
+          80
+        ],
+        "other": [
+          81,
+          160
+        ]
+      },
+      "multifreq": {
+        "band_10hz": [
+          1,
+          20
+        ],
+        "band_40hz": [
+          20,
+          60
+        ],
+        "band_80hz": [
+          60,
+          100
+        ]
+      },
+      "random": null,
+      "variable": null
+    }
+  },
+  "PCMCI+": {
+    "source": "cell 30 run_pcmci_analysis, run_comprehensive_test decision lag",
+    "original_pc_alpha": 0.01,
+    "installed_default_pc_alpha": 0.01,
+    "identical_alpha_reuse": true,
+    "ci_test": "ParCorr analytic",
+    "tau_min": 0,
+    "tau_max": 30,
+    "decision_lags": [
+      1,
+      20
+    ],
+    "decision": "any nonempty graph[0, 1, lag] in decision lags",
+    "installed_signature": "(self, selected_links=None, link_assumptions=None, tau_min=0, tau_max=1, pc_alpha=0.01, contemp_collider_rule='majority', conflict_resolution=True, reset_lagged_links=False, max_conds_dim=None, max_combinations=1, max_conds_py=None, max_conds_px=None, max_conds_px_lagged=None, fdr_method='none')"
+  }
+}

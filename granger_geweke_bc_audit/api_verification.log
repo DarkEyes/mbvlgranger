@@ -1,0 +1,244 @@
+R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C
+
+time zone: Asia/Bangkok
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.1
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+
+Installed grangers version and implementation
+[1] "0.1.0"
+function (x, y, ic.chosen = "SC", max.lag = min(4, length(x) - 
+    1), plot = F, type.chosen = "none", p = 0, conf = 0.95) 
+{
+    if (length(x) == 1) {
+        return("The length of x is only 1")
+    }
+    if (length(x) != length(y)) {
+        return("x and y do not have the same length")
+    }
+    if (max.lag > length(x) - 1) {
+        return("The chosen number of lags is larger than or equal to the time length")
+    }
+    if (!requireNamespace("vars")) {
+        return("The packages 'vars' could not be found. Please install it to \nproceed.")
+    }
+    requireNamespace("vars")
+    if (p <= 0) {
+        mod = VAR(cbind(x, y), lag.max = max.lag, ic = ic.chosen, 
+            type.chosen)
+        if (mod$p > 1) {
+            p = mod$p
+        }
+        if (mod$p == 1) {
+            p = 2
+            mod = VAR(cbind(x, y), lag.max = max.lag, ic = ic.chosen, 
+                type.chosen)
+        }
+    }
+    if (p > 0) {
+        if (p > 1) {
+            mod = VAR(cbind(x, y), p = p, ic = ic.chosen, type.chosen)
+        }
+        if (p == 1) {
+            p = 2
+            mod = VAR(cbind(x, y), p = p, ic = ic.chosen, type.chosen)
+        }
+    }
+    r <- c(0, 0)
+    r <- matrix(0, 2, 1)
+    beta <- matrix(mod$p, 1)
+    for (k in 1:mod$p) {
+        beta[k] <- coef(mod)$x[2 + (k - 1) * mod$K, 1]
+    }
+    freq.good = spec.pgram(y, plot = F)$freq/frequency(x)
+    R <- matrix(0, 2, mod$p)
+    R_all <- array(0, dim = c(2, mod$p, length(freq.good)))
+    for (l in 1:length(freq.good)) {
+        for (k in 1:mod$p) {
+            R[1, k] <- cos(2 * freq.good[l] * pi * k)
+            R[2, k] <- sin(2 * freq.good[l] * pi * k)
+        }
+        R_all[, , l] <- R
+    }
+    X_design <- cbind(x, y)
+    n <- dim(X_design)[1]
+    X_all <- matrix(0, n - as.numeric(mod$p), mod$p)
+    X_past <- matrix(0, n - as.numeric(mod$p), 1)
+    for (k in 1:mod$p) {
+        X_past <- as.matrix(X_design[seq(1 + k, 1 + k + n - as.numeric(mod$p) - 
+            1) - 1, 2])
+        X_all[1:(n - as.numeric(mod$p)), k] <- X_past
+    }
+    X_all <- X_all[, dim(X_all)[2]:1]
+    res_yes <- residuals(mod)[, 1]
+    sse <- sum(t(res_yes) %*% res_yes)
+    F_test <- vector(mode = "numeric", length(freq.good))
+    F_test_pre <- vector(mode = "numeric", length(freq.good))
+    F_thr <- vector(mode = "numeric", length(freq.good))
+    for (l in 1:length(freq.good)) {
+        if (l < length(freq.good)) {
+            r_matrix <- r
+            R_matrix <- as.matrix(R_all[, , l])
+            F_test_pre[l] <- t(r_matrix - R_matrix %*% beta) %*% 
+                solve(R_matrix %*% solve(t(X_all) %*% (X_all)) %*% 
+                  t(R_matrix)) %*% (r_matrix - R_matrix %*% beta)
+            F_test[l] <- (F_test_pre[l]/2)/(sse/(n - 2 * mod$p))
+        }
+        if (l == length(freq.good)) {
+            r_matrix <- r[1]
+            R_matrix <- matrix(R_all[1, , l], 1, p)
+            F_test_pre[l] <- t(r_matrix - R_matrix %*% beta) %*% 
+                solve(R_matrix %*% solve(t(X_all) %*% (X_all)) %*% 
+                  t(R_matrix)) %*% (r_matrix - R_matrix %*% beta)
+            F_test[l] <- (F_test_pre[l]/1)/(sse/(n - 1 * mod$p))
+        }
+    }
+    quant_bc <- vector(mode = "numeric", length(freq.good))
+    for (l in 1:length(freq.good)) {
+        quant_bc[l] <- pf(F_test[l], 2, n - 2 * mod$p, lower.tail = F)
+        if (l == length(freq.good)) {
+            quant_bc[l] <- pf(F_test[l], 1, n - 1 * mod$p, lower.tail = F)
+        }
+    }
+    alpha <- 1 - conf
+    signif_bc <- which(quant_bc < alpha)
+    length(signif_bc)
+    F_thr[1:length(freq.good) - 1] <- qf(conf, 2, n - 2 * mod$p)
+    F_thr[length(freq.good)] <- qf(conf, 1, n - 1 * mod$p)
+    GG <- list(freq.good, length(x), freq.good[signif_bc], F_test, 
+        F_thr, roots(mod), as.numeric(mod$p))
+    names(GG) <- c("frequency", "n", "significant_frequencies", 
+        "F-test", "F-threshold", "roots", "delays")
+    if (plot == F) {
+        return(GG)
+    }
+    if (plot == T) {
+        plot(F_test, type = "l")
+        abline(F_thr, type = "l")
+    }
+}
+<bytecode: 0x115c2f160>
+<environment: namespace:grangers>
+Unconditional Granger-causality test of Breitung and Candelon (2006)
+
+Description:
+
+     Inference on the unconditional Granger-causality spectrum is
+     provided by the parametric test of Breitung and Candelon (2006).
+
+Usage:
+
+     bc_test_uncond(x, y, ic.chosen = "SC", max.lag = min(4, length(x) - 1),
+       plot = F, type.chosen = "none", p = 0, conf = 0.95)
+     
+Arguments:
+
+       x: univariate time series.
+
+       y: univariate time series (of the same length of x).
+
+ic.chosen: estimation method parameter ic to be passed to function VAR
+          of package vars. Defaults to ''SC'' (Schwarz criterion).
+          Alternatives are c(''AIC'',''HQ'',''SC'',''FPE'').
+
+ max.lag: maximum number of lags lag.max to be passed to function
+          'VAR'. Defaults to min(4, length(x) - 1).
+
+    plot: logical; if TRUE, it returns the plot of conditional
+          Granger-causality spectrum. Defaults to FALSE.
+
+type.chosen: parameter type to be passed to function 'VAR'.
+
+       p: parameter p to be passed to function VAR. It corresponds to
+          the number of lags of the second VAR model. Defaults to 0.
+
+    conf: prescribed confidence level. It defaults to 0.95.
+
+Details:
+
+     bc_test_uncond calculates the test of Breitung and Candelon (2006)
+     on the unconditional Granger-causality of a time series x (effect
+     variable) respect to a time series y (cause variable).  It
+     requireNamespaces package vars.
+
+Value:
+
+     frequency: frequencies used by Fast Fourier Transform.
+
+     n: time series length.
+
+     confidence_level: prescribed confidence level.
+
+     significant_frequencies: frequencies at which the test is
+     significant..
+
+     F-test: computed F-test at each frequency.
+
+     F-threshold: F-threshold at each frequency under prescribed
+     confidence level.
+
+     roots: roots of the estimated VAR model.
+
+     delays: delays of the estimated VAR model.
+
+     The result is returned invisibly if plot is TRUE.
+
+Author(s):
+
+     Matteo Farne', Angela Montanari, <mailto:matteo.farne2@unibo.it>
+
+References:
+
+     Breitung, J., Candelon, B., 2006. Testing for short- and long-run
+     causality: A frequency-domain approach.  _Journal of
+     Econometrics_. *132*, 2, 363-378.
+
+     Farne', M., Montanari, A., 2018. A bootstrap test to detect
+     prominent Granger-causalities across frequencies.
+     <arXiv:1803.00374>, _Submitted_.
+
+See Also:
+
+     'VAR'.
+
+Examples:
+
+     RealGdp.rate.ts<-euro_area_indicators[,1]
+     m3.rate.ts<-euro_area_indicators[,2]
+             uncond_bc<-bc_test_uncond(RealGdp.rate.ts,m3.rate.ts,ic.chosen="SC",max.lag=2)
+     
+
+Order-selection and rank probes on two audited MAT files
+random_noise_001.mat SC-selected order: 1 Y-equation residual df: 1373 
+Inside bc_test_uncond: VAR order 1 type const 
+Inside bc_test_uncond: VAR order 1 type const 
+Inside bc_test_uncond: VAR order 2 type const 
+Returned delays: 2 native first-bin dfs: 2 1373 native last-bin dfs: 1 1375 
+Explicit p=1 also returns delays: 2 
+True VAR(1) interior restriction rank: 1 for 2 rows
+[1] "system is computationally singular: reciprocal condition number = 2.32479e-17"
+broadband_001.mat SC-selected order: 7 Y-equation residual df: 742 
+Inside bc_test_uncond: VAR order 7 type const 
+Inside bc_test_uncond: VAR order 7 type const 
+Returned delays: 7 native first-bin dfs: 2 750 native last-bin dfs: 1 757 
+There were 50 or more warnings (use warnings() to see the first 50)
+
+The installed code uses the first equation and the second variable's lag coefficients.
+Its variance matrix inverts the lagged second variable's cross-product only.
+The last bin is given a one-restriction test by position. There is no rank check for the interior matrix.

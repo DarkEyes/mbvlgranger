@@ -1,0 +1,7 @@
+direction,band,selected,spectra_available,inference_available,pointwise_positive,bonferroni_positive
+P_to_Q,broadband,30,30,30,30,26
+P_to_Q,high,30,30,30,29,25
+P_to_Q,low,30,30,30,30,23
+Q_to_P,broadband,30,30,30,25,17
+Q_to_P,high,30,30,30,24,16
+Q_to_P,low,30,30,30,20,15

@@ -1,0 +1,5 @@
+Git HEAD matched before and after: b3f5797f25baf4f66b16e4aac4f37765fbd616cf
+All 324 pre-existing porcelain status entries matched, SHA-256 ff71d38c974b2c2ffea4f2e68ec07796a927e20e21ecccd0cf87c1cd2edeebfb
+Single additional status entry: ?? real_world_classics/
+worktree diff SHA-256 356e832604828f4fbb0b6f57e91d14e09330348fef1d3fcb9be194c98be3c18a
+index diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

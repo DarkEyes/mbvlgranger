@@ -1,0 +1,23 @@
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	<local-path>
+	<local-path>
+Matplotlib is building the font cache; this may take a moment.
+3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)] {'numpy': '2.2.6', 'scipy': '1.15.3', 'pandas': '2.2.3', 'tigramite': '5.2.8.1', 'dtaidistance': '2.3.13', 'statsmodels': '0.14.4', 'scikit-learn': '1.7.0', 'matplotlib': '3.10.3'}
+PCMCI+ installed signature: (self, selected_links=None, link_assumptions=None, tau_min=0, tau_max=1, pc_alpha=0.01, contemp_collider_rule='majority', conflict_resolution=True, reset_lagged_links=False, max_conds_dim=None, max_combinations=1, max_conds_py=None, max_conds_px=None, max_conds_px_lagged=None, fdr_method='none')
+Notebook pc_alpha=0.01, installed default pc_alpha=0.01
+Identical explicit-alpha and omitted-alpha probe results. Reusing paired results.
+Traceback (most recent call last):
+  File "<local-path>", line 146, in <module>
+    for index, rows in enumerate(pool.imap_unordered(evaluate, inventory.itertuples(index=False)), 1):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/pool.py", line 873, in next
+    raise value
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/pool.py", line 540, in _handle_tasks
+    put(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+_pickle.PicklingError: Can't pickle <class 'pandas.core.frame.Pandas'>: attribute lookup Pandas on pandas.core.frame failed

@@ -1,0 +1,32 @@
+{
+  "started_at": "2026-12-06 03:59:56 +07",
+  "r_version": "R version 4.5.1 (2025-06-13)",
+  "platform": "aarch64-apple-darwin20",
+  "dependencies": {
+    "grangers": "0.1.0",
+    "vars": "1.6-1",
+    "R.matlab": "3.7.0",
+    "jsonlite": "2.0.0"
+  },
+  "dataset_dir": "vlgranger_test_data",
+  "prior_audit": "granger_geweke_audit",
+  "expected_dataset_count": 240,
+  "estimator": "grangers::Granger.unconditional",
+  "ic_chosen": "SC",
+  "max_lag": 25,
+  "type_chosen": "const",
+  "p": 0,
+  "target": "X -> Y",
+  "alpha": 0.05,
+  "frequency_cycles_per_sample": [0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1, 0.11, 0.12, 0.13, 0.14, 0.15, 0.16, 0.17, 0.18, 0.19, 0.2, 0.21, 0.22, 0.23, 0.24, 0.25, 0.26, 0.27, 0.28, 0.29, 0.3, 0.31, 0.32, 0.33, 0.34, 0.35, 0.36, 0.37, 0.38, 0.39, 0.4, 0.41, 0.42, 0.43, 0.44, 0.45, 0.46, 0.47, 0.48, 0.49],
+  "endpoints": "DC and Nyquist excluded",
+  "inference": "Breitung-Candelon linear restrictions, OLS Wald F in the full Y equation",
+  "denominator_df": "(n-p)-(2p+1)=n-3p-1 for full-rank bivariate VAR(p) with intercept",
+  "numerator_df": "rank of restriction matrix; 1 for VAR(1), 2 otherwise on the interior grid",
+  "correction": "Bonferroni across distinct frequency hypotheses within each dataset",
+  "duplicate_restrictions": "All interior frequencies test the same null for VAR(1) and VAR(2); count once",
+  "decision": "any adjusted p-value <= alpha",
+  "coverage": "Missing prediction on estimator or inference error; compare paired scores on common cases",
+  "macro_f1": "mean of both fixed-label F1 scores, zero for a zero class F1 denominator",
+  "fpr": "undefined if no actual negatives"
+}

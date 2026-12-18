@@ -1,0 +1,70 @@
+{
+  "configuration_ids": [
+    "narrow_20_signed",
+    "narrow_20_nonnegative"
+  ],
+  "n_realizations": 30,
+  "sampling_rate_hz": 250,
+  "bands": {
+    "10": {
+      "requested_hz": [
+        8,
+        12
+      ],
+      "effective_hz": [
+        8,
+        12
+      ],
+      "true_lag_samples": 15
+    },
+    "40": {
+      "requested_hz": [
+        38,
+        42
+      ],
+      "effective_hz": [
+        38,
+        42
+      ],
+      "true_lag_samples": 8
+    },
+    "80": {
+      "requested_hz": [
+        74,
+        83
+      ],
+      "effective_hz": [
+        74,
+        83
+      ],
+      "true_lag_samples": 4
+    }
+  },
+  "nominal_horizon_samples": 20,
+  "common_support_zero_based": "25 <= target < N-25",
+  "characteristic_lag": "mean hybrid alignment lag on common support",
+  "absolute_error": "abs(characteristic lag - inserted lag)",
+  "aggregate": "mean and sample SD (ddof = 1) across all realizations",
+  "filter": "butter_zerophase",
+  "filter_prototype_order": 4,
+  "alpha": 0.05,
+  "gamma": 0.5,
+  "dtw_inclusive": true,
+  "regression_order": "max(1, signed R-style CCF peak scanned through +/- 20) in both search modes",
+  "search_modes": {
+    "signed": "signed CCF and inclusive signed DTW with DTW bypass on a negative CCF anchor",
+    "nonnegative": "nonnegative CCF and inclusive forward-only DTW"
+  },
+  "archive_path": "research/frozen/mb_vlgc_fixed_lag_review.zip",
+  "archive_sha256": "16ba5df51c78884e10f0aec4b4266bc620c8670ea3e9cef3d5b7168dbed410ec",
+  "notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "source_members_sha256": {
+    "results/per_realization.csv": "f4b19bcc4bfda0e4bfaa0d7c9057ee2904a9a163e3717d2d89799155bdf55bdb",
+    "results/diagnostics.csv": "c2dc25dee8ab797ce3c0d6350db36bac731e55e829ffcc845ac0dc53a1145229",
+    "source/inputs.csv": "26f6a62c12722bf6244a89f8e292e79d424b574f4760a3865e170d91a9b46ec8",
+    "source/notebook_definitions.json": "6d9314b5a93f81edb604f2c44cbb3d98afb156f332168afb933f8d3c88b52388",
+    "results/reference_check.json": "acceb2a45ff941ade62631680bb2fb1c557ab89d0e311edd3edee2da60b93c62",
+    "summarize.py": "ca776745fcd57a468a27785b6ee50f71357b5f1cc9a29a541c68fecfb9238820"
+  },
+  "approval": "Living Reviewer Response & Revision Tracker, v88 (17 December 2026)"
+}

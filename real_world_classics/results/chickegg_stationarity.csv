@@ -1,0 +1,5 @@
+"variant","series","adf_trend_lags","adf_p","kpss_trend_p"
+"levels","x",3,0.694560692757369,0.01
+"levels","y",3,0.355697861216553,0.1
+"first_differences","x",3,0.0207140724464455,0.1
+"first_differences","y",3,0.251812142271127,0.1

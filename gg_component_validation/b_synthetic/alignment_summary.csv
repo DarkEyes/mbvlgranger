@@ -1,0 +1,5 @@
+cohort,source_band,target_band,paired,median_hybrid_mae,median_ccf_mae,median_paired_difference,lower_hybrid_error,equal_error,lower_ccf_error,median_power_weighted_hybrid_error,median_power_weighted_ccf_error,median_effective_x1_error,median_true_lags_above_anchor_share,fallback
+cross,high,low,15,48.0,41.0,-2.3326626425218002,8,0,7,47.99992717035585,40.999940885360346,45.0,1.0,8
+cross,low,high,15,43.27329192546584,44.0,-14.0,8,0,7,43.534541607812976,43.99999135199521,43.27329192546584,1.0,7
+same,high,high,15,0.1366459627329192,0.0,0.1366459627329192,0,0,15,0.0027944821346515,0.0,0.1366459627329192,0.0,0
+same,low,low,15,0.9979879275653925,0.0,0.9979879275653925,0,0,15,0.1433592711352506,0.0,0.9979879275653925,0.0,0

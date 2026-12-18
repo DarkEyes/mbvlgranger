@@ -1,0 +1,139 @@
+{
+  "sampling_hz": 250,
+  "cutoff_design": {
+    "scale": "Nyquist",
+    "minimum_lower": 0.01,
+    "maximum_upper": 0.95,
+    "minimum_width_requested_by_code": 0.02,
+    "width_rule": "If narrower, expand about the midpoint and apply endpoint bounds again."
+  },
+  "bands": {
+    "fixed_60": {
+      "requested_hz": [[1, 60], [60, 200]],
+      "effective_hz": [[1.25, 60], [60, 118.75]]
+    },
+    "eeg_six": {
+      "requested_hz": [[1, 4], [4, 8], [8, 13], [13, 30], [30, 50], [50, 80]],
+      "effective_hz": [[1.25, 4], [4, 8], [8, 13], [13, 30], [30, 50], [50, 80]]
+    },
+    "banded_single": {
+      "requested_hz": [[1, 100]],
+      "effective_hz": [[1.25, 100]]
+    },
+    "rich": {
+      "requested_hz": [[1, 80], [81, 160]],
+      "effective_hz": [[1.25, 80], [81, 118.75]],
+      "zero_phase_taps": [101, 31],
+      "minimum_phase_prototype_taps": [303, 93],
+      "minimum_phase_output_taps": [152, 47],
+      "minimum_phase_default_n_fft_scipy_1_15_3": [65536, 32768]
+    },
+    "multifreq": {
+      "requested_hz": [[1, 20], [20, 60], [60, 100]],
+      "effective_hz": [[1.25, 20], [20, 60], [60, 100]],
+      "zero_phase_taps": [101, 31, 31],
+      "minimum_phase_prototype_taps": [303, 93, 93],
+      "minimum_phase_output_taps": [152, 47, 47],
+      "minimum_phase_default_n_fft_scipy_1_15_3": [65536, 32768, 32768]
+    }
+  },
+  "filters": {
+    "butter_zerophase": {
+      "design": "scipy.signal.butter(4, normalized_edges, btype='band', output='sos')",
+      "prototype_order": 4,
+      "single_pass_bandpass_order": 8,
+      "sos_sections": 4,
+      "application": "sosfiltfilt(sos, data)",
+      "default_padding": {"type": "odd", "samples_per_edge": 27}
+    },
+    "fir_zerophase": {
+      "design": "firwin(nt, normalized_edges, pass_zero=False, window='hamming')",
+      "nt_rule": "Clip int(2*fs/max(requested_low,1)) to [31,101], then increment if even.",
+      "application": "filtfilt(coeffs, [1.0], data)",
+      "default_padding": {"type": "odd", "method": "pad", "samples_per_edge": "3*nt"}
+    },
+    "fir_minphase": {
+      "prototype": "Use the same firwin arguments with the next odd length at or above 3*nt.",
+      "conversion_call": "minimum_phase(proto, method='homomorphic')",
+      "conversion_defaults_scipy_1_15_3": {"half": true, "n_fft": null},
+      "application": "lfilter(coeffs, [1.0], data)",
+      "initial_state": "zero (zi omitted)",
+      "padding_samples_per_edge": 0
+    }
+  },
+  "frozen_domain_informed": {
+    "reference": "../mb_vlgc_configs.json in the public checkout, plus the existing frozen Batch 1 archive",
+    "cohort_size": 300,
+    "regime_counts": {"basic": 30, "variable_scaled": 30, "broadband": 30, "multifreq": 30, "multifreq_variable": 30, "random": 150},
+    "route": {"basic": null, "variable_scaled": null, "broadband": "rich", "multifreq": "multifreq", "multifreq_variable": "multifreq", "random": null},
+    "filter": "butter_zerophase",
+    "max_lag": {"default": 25, "variable_scaled": "round(0.20*N)"},
+    "order_policies": ["HC", "AO"],
+    "alignment": "signed CCF, inclusive DTW window for nonnegative anchor",
+    "alpha": 0.05,
+    "gamma": 0.50
+  },
+  "historical_fixed_partition": {
+    "cohort": "June 3 saved stdout, c6eb9d85:bandpass-granger.ipynb cell 23. Uses vlgranger_test_data/*.mat.",
+    "regime_denominators": {"basic": 30, "variable": 30, "broadband": 30, "multifreq": 30, "random": 120},
+    "coverage": "240 implied by the five archived regime fractions and corroborating aggregate CSV, no case-level failure log.",
+    "source_cells": [3, 5, 7, 23],
+    "choices": {"2band_60": "fixed_60", "EEG_6band": "eeg_six", "broadband": "banded_single"},
+    "route": "Same requested bands for every case including controls.",
+    "filter": "butter_zerophase",
+    "max_lag": 25,
+    "order": "Historical horizon-coupled p=25. auto_lag=True cannot raise the order beyond the already searched horizon in this run.",
+    "alignment": "Signed overlap CCF, legacy DTW call with window=anchor (skip DTW for negative anchor).",
+    "alpha": 0.01,
+    "gamma": 0.60,
+    "adaptive_lag": false,
+    "noise_aware": false,
+    "decision": "Fisher p <= alpha, per-band flag is nominal F p <= alpha or BIC ratio >= gamma."
+  },
+  "historical_domain_informed": {
+    "cohort": "June 5 vlgranger_test_data; 240 filename-keyed decisions and later 240-case hash manifest.",
+    "regime_counts": {"basic": 30, "variable": 30, "broadband": 30, "multifreq": 30, "random": 120},
+    "coverage": {"scored": 240, "expected": 240},
+    "source_cells": [3, 5, 7, 33],
+    "source_revision": "b3f5797f cells 3,5,7,33 for the archived Butterworth route; filter-capable A02 and pre-integration snapshots retain the horizon-coupled analyzer.",
+    "route": {"basic": null, "variable": null, "broadband": "rich", "multifreq": "multifreq", "random": null},
+    "filter": "butter_zerophase",
+    "max_lag": 25,
+    "order": "Legacy horizon-coupled p=25",
+    "alignment": "Signed CCF, legacy DTW call with window=anchor (skip DTW for negative anchor).",
+    "alpha": 0.05,
+    "gamma": 0.50,
+    "adaptive_lag": false,
+    "noise_aware": false,
+    "decision": "Unfiltered BIC ratio >= gamma, banded Fisher p <= alpha. Per-band flag is nominal F p <= alpha or BIC ratio >= gamma."
+  },
+  "historical_filter_table": {
+    "cohort": "Historical 240-case cohort in the archived ECML Table 4. The Butterworth row is independently verified with cell 33 predictions.",
+    "route_reference": "historical_domain_informed",
+    "filter_source": "Cells 5 and 7 in the filter-capable pre-integration snapshot.",
+    "butterworth": "Full case-level coverage from historical_domain_informed.",
+    "fir": "Coverage and counts are reconstructed from published regime accuracies at denominators 30/30/30/30/120. The 240-case FIR runner, raw rows, executed settings and internal failure diagnostics were not recovered. The route and parameters described are the documented historical notebook implementation."
+  },
+  "historical_cell35_filtered_controls": {
+    "cohort": "150 filename-keyed predictions for each of the three methods, matching the multifreq and random subsets of historical_domain_informed by filename.",
+    "regime_counts": {"multifreq": 30, "random": 120},
+    "coverage": {"scored_per_filter": 150, "expected_per_filter": 150},
+    "source_cells": [3, 5, 7, 35],
+    "source_revision": "synthetic_final/notebook_before.ipynb and archive/research-documents/bandpass-granger-A02.ipynb; current cell 35 retains the same source and output.",
+    "all_cases_bands": "multifreq",
+    "max_lag": 25,
+    "order": "Legacy horizon-coupled p=25 from the matching pre-integration source. The current authoritative notebook instead uses AO and inclusive DTW.",
+    "alignment": "Signed CCF, legacy DTW call with window=anchor (skip DTW for negative anchor).",
+    "alpha": 0.05,
+    "gamma": 0.50,
+    "adaptive_lag": false,
+    "noise_aware": false,
+    "decision": "Fisher p <= alpha. Per-band flag is nominal F p <= alpha or BIC ratio >= gamma."
+  },
+  "unresolved": {
+    "tracker_fixed_macro_f1": 0.829,
+    "tracker_exploratory_calibrated_macro_f1": 0.844,
+    "source": "Living Reviewer Response & Revision Tracker, B01",
+    "missing": "Run-linked boundaries, case-level predictions or confusion counts, input fingerprint, estimator settings and calibrated selection procedure."
+  }
+}

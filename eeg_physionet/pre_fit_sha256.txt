@@ -1,0 +1,2 @@
+e35fdcfc6bb64eb2cf45c256d12dff228bb9de9f9602953a71e12f4b1c5f367e  eeg_physionet/config.json
+3abbb315ab204500b024c96285147eaad93a8bc3586656737ebbcfa4ed129793  eeg_physionet/protocol.md

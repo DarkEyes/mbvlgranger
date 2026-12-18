@@ -1,0 +1,9 @@
+true_lag,source_polarity,signed,ccf_anchor,signed_correlation
+7,1,False,7,1.0
+7,1,True,7,1.0
+-7,1,False,14,-0.13598550571202953
+-7,1,True,-7,1.0
+7,-1,False,7,-1.0
+7,-1,True,7,-1.0
+-7,-1,False,14,0.13598550571202953
+-7,-1,True,-7,-1.0

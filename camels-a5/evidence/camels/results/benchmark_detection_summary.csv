@@ -1,0 +1,7 @@
+setting,direction,method,selected,positive,negative_successful,failures,rate_all,failure_lower,failure_upper,P2_outcome,primary_and_benchmark_available,agree,disagree
+primary,P_to_Q,MB_VLGC,30,30,0,0,1.0,1.0,1.0,,30,30,0
+primary,P_to_Q,broadband_VLGC,30,1,29,0,0.03333333333333333,0.03333333333333333,0.03333333333333333,,30,3,27
+primary,Q_to_P,MB_VLGC,30,30,0,0,1.0,1.0,1.0,missed,30,30,0
+primary,Q_to_P,broadband_VLGC,30,0,30,0,0.0,0.0,0.0,,30,3,27
+shared,P_to_Q,MB_VLGC,30,30,0,0,1.0,1.0,1.0,,30,30,0
+shared,Q_to_P,MB_VLGC,30,30,0,0,1.0,1.0,1.0,missed,30,30,0

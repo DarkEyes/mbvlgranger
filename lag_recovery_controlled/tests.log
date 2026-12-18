@@ -1,0 +1,11 @@
+test_backend_orientation_and_decreasing_lag (test_extraction.LatestSourceTests.test_backend_orientation_and_decreasing_lag) ... ok
+test_many_sources_to_one_target (test_extraction.LatestSourceTests.test_many_sources_to_one_target) ... ok
+test_one_source_to_many_and_asymmetry (test_extraction.LatestSourceTests.test_one_source_to_many_and_asymmetry) ... ok
+test_one_to_one_signed_and_uncovered (test_extraction.LatestSourceTests.test_one_to_one_signed_and_uncovered) ... ok
+test_rebased_partial_path (test_extraction.LatestSourceTests.test_rebased_partial_path) ... ok
+test_rejects_invalid_indices (test_extraction.LatestSourceTests.test_rejects_invalid_indices) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.014s
+
+OK

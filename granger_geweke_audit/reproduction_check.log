@@ -1,0 +1,40 @@
+Executed original R source expressions:
+70: geweke_result <- Granger.unconditional(x = X, y = Y, plot = FALSE, max.lag=25, type.chosen = "const")
+77: geweke_xy <- sum(geweke_result$Unconditional_causality_x.to.y, na.rm = TRUE)
+78: geweke_yx <- sum(geweke_result$Unconditional_causality_y.to.x, na.rm = TRUE)
+79: geweke_predicted <- !is.na(geweke_xy) && !is.na(geweke_yx) && geweke_xy > geweke_yx
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+Predictions, errors, and both spectral sums agree on all 240 files.
+, , original_predicted = FALSE
+
+           actual
+regime      FALSE TRUE
+  basic         0    0
+  broadband     0    0
+  multifreq     0    3
+  random       57    0
+  variable      0    6
+
+, , original_predicted = TRUE
+
+           actual
+regime      FALSE TRUE
+  basic         0    0
+  broadband     0   30
+  multifreq     0   27
+  random       63    0
+  variable      0   24
+
+, , original_predicted = NA
+
+           actual
+regime      FALSE TRUE
+  basic         0   30
+  broadband     0    0
+  multifreq     0    0
+  random        0    0
+  variable      0    0
+
+Largest absolute basic-regime deviation from metadata c1 * X[t-true_lag]: 0 

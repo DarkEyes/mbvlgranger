@@ -1,0 +1,573 @@
+import numpy as np
+import pandas as pd
+from scipy import signal
+from scipy.stats import f as f_dist
+from dtaidistance import dtw
+from statsmodels.regression.linear_model import OLS
+from statsmodels.tools import add_constant
+import warnings
+from typing import Dict, Tuple, Optional, Union
+
+def r_ccf_peak(y,x,horizon):
+    """R stats::ccf(y,x) uses global centering and a lag-independent scale."""
+    y=pd.Series(y).ffill().bfill().to_numpy()
+    x=pd.Series(x).ffill().bfill().to_numpy()
+    yc=y-np.mean(y)
+    xc=x-np.mean(x)
+    if not np.isfinite(yc).all() or not np.isfinite(xc).all() or not np.any(yc) or not np.any(xc):
+        return 0
+    bound=max(0,min(int(horizon),len(y)-1))
+    center=len(y)-1
+    ccf_numerators=np.correlate(yc,xc,mode="full")[center-bound:center+bound+1]
+    return int(np.argmax(np.abs(ccf_numerators)))-bound
+
+def r_regression_order(y,x,horizon):
+    return max(1,r_ccf_peak(y,x,horizon))
+
+
+class VLGrangerCausality:
+    """
+    Final corrected Variable-Lag Granger Causality implementation
+    """
+    
+    def __init__(self):
+        self.last_result = None
+    
+    def cross_correlation_analysis(self, Y: np.ndarray, X: np.ndarray, max_lag: int, allow_neg_lag: bool = True) -> Tuple[int, float, np.ndarray]:
+        """
+        FIXED: Cross-correlation analysis without numpy.correlate bugs
+        """
+        Y = np.array(Y, dtype=float)
+        X = np.array(X, dtype=float)
+        
+        # Center the signals
+        Y_centered = Y - np.mean(Y)
+        X_centered = X - np.mean(X)
+        
+        # FIXED: Manual correlation computation instead of np.correlate
+        correlations = []
+        lags = []
+        lag_lo = -max_lag if allow_neg_lag else 0
+        
+        for lag in range(lag_lo, max_lag + 1):
+            if lag == 0:
+                corr = np.corrcoef(Y_centered, X_centered)[0, 1]
+            elif lag > 0:
+                # Positive lag: X leads Y by 'lag' samples
+                if len(Y_centered) > lag:
+                    Y_chunk = Y_centered[lag:]
+                    X_chunk = X_centered[:len(Y_chunk)]
+                    if len(Y_chunk) > 10:  # Minimum overlap
+                        corr = np.corrcoef(Y_chunk, X_chunk)[0, 1]
+                    else:
+                        corr = 0
+                else:
+                    corr = 0
+            else:  # lag < 0
+                # Negative lag: Y leads X
+                abs_lag = abs(lag)
+                if len(X_centered) > abs_lag:
+                    X_chunk = X_centered[abs_lag:]
+                    Y_chunk = Y_centered[:len(X_chunk)]
+                    if len(X_chunk) > 10:
+                        corr = np.corrcoef(Y_chunk, X_chunk)[0, 1]
+                    else:
+                        corr = 0
+                else:
+                    corr = 0
+            
+            correlations.append(corr)
+            lags.append(lag)
+        
+        # Find optimal lag
+        correlations = np.array(correlations)
+        lags = np.array(lags)
+        
+        opt_idx = np.argmax(np.abs(correlations))
+        opt_lag = lags[opt_idx]
+        opt_corr = correlations[opt_idx]
+        
+        return int(opt_lag), float(opt_corr), correlations
+    
+    def _enhanced_causality_decision(self, vl_result):
+        """
+        Enhanced causality decision using dual BIC/F-test criteria
+        """
+        bic_causality = vl_result.get('XgCsY', False)
+        ftest_causality = vl_result.get('XgCsY_ftest', False)
+        
+        # Dual criteria decision
+        if bic_causality and ftest_causality:
+            final_causality = True
+            confidence = 'high'
+            method = 'both_criteria'
+        elif bic_causality:
+            final_causality = True
+            confidence = 'medium'
+            method = 'bic_only'
+        elif ftest_causality:
+            final_causality = True
+            confidence = 'medium'
+            method = 'ftest_only'
+        else:
+            final_causality = False
+            confidence = 'none'
+            method = 'neither'
+        
+        return final_causality, confidence, method
+    
+    def dtw_variable_alignment(self, Y: np.ndarray, X: np.ndarray, window_size: int) -> np.ndarray:
+        """
+        DTW alignment with correct lag calculation
+        Lag represents: "how many steps back in X to look for Y[t]"
+        """
+        try:
+            # DTAIDistance excludes the endpoint of its window for equal lengths.
+            distance, paths = dtw.warping_paths(Y, X, window=window_size + 1, use_pruning=True)
+            if paths is None:
+                return np.zeros(len(Y), dtype=int)
+                
+            path = dtw.best_path(paths)
+            if not path:
+                return np.zeros(len(Y), dtype=int)
+            
+            T = len(Y)
+            dtw_lags = np.zeros(T, dtype=int)
+            
+            # Create mapping from path
+            path_dict = {}
+            for y_idx, x_idx in path:
+                if 0 <= y_idx < T:
+                    path_dict[y_idx] = x_idx
+            
+            # Fill lag sequence
+            for t in range(T):
+                if t in path_dict:
+                    # Lag = how far back in X we look to match Y[t]
+                    # If Y[5] matches X[2], lag = 5-2 = 3 (look 3 steps back)
+                    dtw_lags[t] = t - path_dict[t]
+                else:
+                    # Interpolate missing values
+                    if t > 0:
+                        dtw_lags[t] = dtw_lags[t-1]
+                    else:
+                        dtw_lags[t] = 0
+                        
+            return dtw_lags
+            
+        except Exception as e:
+            warnings.warn(f"DTW failed: {e}")
+            return np.zeros(len(Y), dtype=int)
+        
+    def dtw_variable_alignment_forward(self, Y: np.ndarray, X: np.ndarray, 
+                                    window_size: int) -> np.ndarray:
+        """
+        Forward-only DTW with asymmetric Sakoe-Chiba band: 0 <= i - j <= window_size.
+        Per-timestep lag dtw_lags[t] = t - path[t] is non-negative by construction.
+        """
+        try:
+            T, n = len(Y), len(X)
+            INF = np.inf
+            w = max(1, int(window_size))
+
+            # Cost matrix; D[i+1, j+1] aligns Y[i] with X[j]
+            D = np.full((T + 1, n + 1), INF, dtype=float)
+            D[0, 0] = 0.0
+            # Backtrack: 0=diag (i-1,j-1), 1=up (i-1,j), 2=left (i,j-1)
+            bt = np.zeros((T + 1, n + 1), dtype=np.int8)
+
+            for i in range(1, T + 1):
+                j_lo = max(1, i - w)
+                j_hi = min(n, i)  # forward-only: j cannot exceed i
+                for j in range(j_lo, j_hi + 1):
+                    cost = (Y[i - 1] - X[j - 1]) ** 2
+                    diag = D[i - 1, j - 1]
+                    up   = D[i - 1, j]
+                    left = D[i, j - 1]
+                    m, k = diag, 0
+                    if up   < m: m, k = up,   1
+                    if left < m: m, k = left, 2
+                    if m == INF:
+                        continue
+                    D[i, j] = cost + m
+                    bt[i, j] = k
+
+            # Endpoint must satisfy j <= i = T
+            end_j = min(n, T)
+            if not np.isfinite(D[T, end_j]):
+                row = D[T, 1:end_j + 1]
+                if not np.isfinite(row).any():
+                    return np.zeros(T, dtype=int)
+                end_j = int(np.argmin(row)) + 1
+
+            # Backtrack
+            path = []
+            i, j = T, end_j
+            while i > 0 and j > 0:
+                path.append((i - 1, j - 1))
+                k = bt[i, j]
+                if   k == 0: i, j = i - 1, j - 1
+                elif k == 1: i, j = i - 1, j
+                else:        i, j = i, j - 1
+            path.reverse()
+
+            # Per-timestep lag (same convention as dtw_variable_alignment)
+            path_dict = {}
+            for y_idx, x_idx in path:
+                if 0 <= y_idx < T:
+                    path_dict[y_idx] = x_idx
+
+            dtw_lags = np.zeros(T, dtype=int)
+            for t in range(T):
+                if t in path_dict:
+                    dtw_lags[t] = t - path_dict[t]  # >= 0 by construction
+                elif t > 0:
+                    dtw_lags[t] = dtw_lags[t - 1]
+            return dtw_lags
+
+        except Exception as e:
+            warnings.warn(f"Forward-only DTW failed: {e}")
+            return np.zeros(len(Y), dtype=int)
+    
+    def following_relation_analysis(self, Y: np.ndarray, X: np.ndarray, 
+                                  time_lag_window: Optional[int] = None, 
+                                  lag_window: float = 0.2, allow_neg_lag: bool = True) -> Dict:
+        """
+        Following relation analysis matching R implementation exactly
+        """
+        Y = np.array(Y, dtype=float)
+        X = np.array(X, dtype=float)
+        T = len(Y)
+        
+        # Handle missing values
+        Y = pd.Series(Y).ffill().bfill().values
+        X = pd.Series(X).ffill().bfill().values
+        
+        if time_lag_window is None:
+            time_lag_window = int(np.ceil(lag_window * T))
+        
+        # Cross-correlation analysis
+        opt_delay, opt_corr, ccf_out = self.cross_correlation_analysis(Y, X, time_lag_window,allow_neg_lag=allow_neg_lag)
+        
+        # Initialize outputs
+        nX = np.zeros(T)
+        opt_index_vec = np.full(T, opt_delay, dtype=int)
+        foll_val = 0.0
+        VL_val = 0.0
+        tmp_opt_delay = opt_delay
+        
+        # Handle edge cases
+        if np.isnan(opt_corr):
+            opt_delay = 0
+            opt_corr = 0.0
+            foll_val = 0.0
+            VL_val = 0.0
+            nX = X.copy()
+            tmp_opt_delay = 0
+        elif opt_delay < 0:
+            foll_val = -1.0
+            VL_val = 0.0
+            nX = X.copy()
+        else:
+            # Handle negative correlation by flipping X
+            X_work = -X if opt_corr < 0 else X.copy()
+                
+            # DTW analysis for variable lags
+            if allow_neg_lag:
+                dtw_index_vec = self.dtw_variable_alignment(Y, X_work, opt_delay)
+            else:
+                dtw_index_vec = self.dtw_variable_alignment_forward(Y, X_work, opt_delay)
+            
+            # Hybrid approach: choose best lag at each time point
+            index_vec = np.full(T, opt_delay)  # CC lags
+            
+            for t in range(T):
+                cc_lag = index_vec[t]
+                dtw_lag = dtw_index_vec[t]
+                
+                # Ensure non-negative lags
+                cc_lag = max(0, cc_lag)
+                dtw_lag = max(0, dtw_lag)
+                
+                # Check bounds and choose best lag
+                if t - cc_lag < 0 and t - dtw_lag < 0:
+                    nX[t] = X_work[t] if t < len(X_work) else 0
+                    opt_index_vec[t] = 0
+                elif t - cc_lag >= 0 and t - dtw_lag >= 0:
+                    # Choose lag with smaller error
+                    cc_val = X_work[t - cc_lag]
+                    dtw_val = X_work[t - dtw_lag]
+                    
+                    cc_dist = abs(Y[t] - cc_val)
+                    dtw_dist = abs(Y[t] - dtw_val)
+                    
+                    if dtw_dist < cc_dist:
+                        opt_index_vec[t] = dtw_lag
+                        nX[t] = dtw_val
+                    else:
+                        opt_index_vec[t] = cc_lag
+                        nX[t] = cc_val
+                elif t - cc_lag >= 0:
+                    opt_index_vec[t] = cc_lag
+                    nX[t] = X_work[t - cc_lag]
+                else:  # t - dtw_lag >= 0
+                    opt_index_vec[t] = dtw_lag
+                    nX[t] = X_work[t - dtw_lag] if t - dtw_lag < len(X_work) else 0
+            
+            # Calculate metrics
+            VL_val = float(np.mean(opt_index_vec != opt_delay))
+            foll_val = float(np.mean(np.sign(opt_index_vec)))
+
+            tmp_opt_delay = np.mean(opt_index_vec)
+        
+        return {
+            'foll_val': foll_val,
+            'nX': nX,
+            'opt_delay': float(tmp_opt_delay),
+            'opt_corr': float(abs(opt_corr)),
+            'opt_index_vec': opt_index_vec,
+            'VL_val': VL_val,
+            'ccf_out': ccf_out
+        }
+    
+    def create_regression_matrices(self, Y: np.ndarray, X_warped: np.ndarray, max_lag: int) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
+        """
+        Create regression matrices matching R's ts.intersect exactly
+        """
+        T = len(Y)
+        if T <= max_lag:
+            raise ValueError(f"Time series too short: {T} <= max_lag {max_lag}")
+        
+        n_obs = T - max_lag
+        
+        # Current Y values (what we're predicting)
+        y_current = Y[max_lag:]
+        
+        # H0: Y(t) ~ Y(t-1) + Y(t-2) + ... + Y(t-maxLag)
+        X_h0 = np.zeros((n_obs, max_lag))
+        for lag in range(1, max_lag + 1):
+            # Correct indexing for lagged values
+            X_h0[:, lag-1] = Y[max_lag-lag:T-lag]
+        
+        # H1: Y(t) ~ Y(t-1) + X(t-1) + Y(t-2) + X(t-2) + ... (interleaved)
+        X_h1 = np.zeros((n_obs, 2 * max_lag))
+        for lag in range(1, max_lag + 1):
+            # Interleaved Y and X as specified in paper
+            X_h1[:, 2*(lag-1)] = Y[max_lag-lag:T-lag]       # Y(t-lag)
+            X_h1[:, 2*(lag-1)+1] = X_warped[max_lag-lag:T-lag]  # X(t-lag)
+        
+        return y_current, X_h0, X_h1
+    
+    def analyze_causality(self, Y: Union[list, np.ndarray], X: Union[list, np.ndarray], 
+                         alpha: float = 0.05, max_lag: Optional[int] = None, 
+                         gamma: float = 0.5, auto_lag: bool = True, allow_neg_lag: bool = True) -> Dict:
+        """
+        Main VL-Granger causality analysis with corrected signal handling
+        """
+        Y = np.array(Y, dtype=float)
+        X = np.array(X, dtype=float)
+        
+        if len(Y) != len(X):
+            raise ValueError("Y and X must have the same length")
+        
+        T = len(Y)
+        if T < 10:
+            raise ValueError("Time series too short")
+        
+        if max_lag is None:
+            max_lag = max(1, int(0.2 * T))
+        regression_search_horizon = max_lag
+        max_lag = max(1, min(max_lag, T // 4))
+        
+        # Step 1: Following relation analysis
+        following_result = self.following_relation_analysis(Y, X, max_lag,allow_neg_lag=allow_neg_lag)
+        
+        # Step 2: Select the regression order using the original R CCF rule.
+        # The alignment above retains its existing search horizon.
+        if auto_lag:
+            max_lag = r_regression_order(Y, X, regression_search_horizon)
+        
+        # Step 3: Check sufficient data
+        min_required = 2 * max_lag + 5
+        if T <= min_required:
+            warnings.warn(f"Insufficient data: T={T}, need ≥{min_required}")
+            return self._create_insufficient_data_result(max_lag, following_result)
+        
+        # Step 4: CRITICAL: Signal preparation matching R code exactly
+        if following_result['opt_delay'] == 0:
+            X_warped = following_result['nX']
+        else:
+            # Apply the signal shift as in R code: c(nX[-1], 0)
+            nX = following_result['nX']
+            X_warped = np.concatenate([nX[1:], [0]])
+        
+        try:
+            # Step 5: Create regression matrices
+            y_current, X_h0, X_h1 = self.create_regression_matrices(Y, X_warped, max_lag)
+            
+            # Step 6: Fit models with intercepts
+            X_h0_const = add_constant(X_h0)
+            X_h1_const = add_constant(X_h1)
+            
+            model_h0 = OLS(y_current, X_h0_const).fit()
+            model_h1 = OLS(y_current, X_h1_const).fit()
+            
+            # Step 7: Calculate test statistics
+            n = len(y_current)
+            S0 = np.sum(model_h0.resid**2)  # RSS for H0
+            S1 = np.sum(model_h1.resid**2)  # RSS for H1
+            
+            # F-test for H0 vs H1
+            df_num = max_lag  # Additional X parameters in H1
+            df_den = n - 2 * max_lag - 1  # Residual df for H1
+            
+            if df_den > 0 and S1 > 0 and S0 >= S1:
+                ftest = ((S0 - S1) / df_num) / (S1 / df_den)
+                p_val = 1 - f_dist.cdf(ftest, df_num, df_den)
+            else:
+                ftest = 0.0
+                p_val = 1.0
+            
+            # BIC calculation using exact paper formula
+            BIC_H0 = (S0/n) * (n**((max_lag + 1)/n))
+            BIC_H1 = (S1/n) * (n**((2*max_lag + 1)/n))
+            
+            # Decision criteria
+            XgCsY_ftest = p_val <= alpha
+            XgCsY_BIC = BIC_H1 < BIC_H0
+            
+            # BIC difference ratio
+            BIC_diff_ratio = (BIC_H0 - BIC_H1) / BIC_H0 if BIC_H0 > 0 else 0.0
+            XgCsY = BIC_diff_ratio >= gamma
+            
+            result = {
+                # Main causality decisions
+                'XgCsY': XgCsY,
+                'XgCsY_ftest': XgCsY_ftest,
+                'XgCsY_BIC': XgCsY_BIC,
+                
+                # Test statistics
+                'ftest': ftest,
+                'p_val': p_val,
+                'BIC_H0': BIC_H0,
+                'BIC_H1': BIC_H1,
+                'BIC_diff_ratio': BIC_diff_ratio,
+                
+                # Parameters
+                'max_lag': max_lag,
+                'alpha': alpha,
+                'gamma': gamma,
+                'n_obs': n,
+                
+                # Following relation results
+                'following_result': following_result,
+                
+                # Model objects
+                'model_H0': model_h0,
+                'model_H1': model_h1
+            }
+            
+            self.last_result = result
+            return result
+            
+        except Exception as e:
+            warnings.warn(f"Analysis failed: {e}")
+            return self._create_failed_analysis_result(max_lag, following_result, str(e))
+    
+    def _create_insufficient_data_result(self, max_lag: int, following_result: Dict) -> Dict:
+        return {
+            'XgCsY': False, 'XgCsY_ftest': False, 'XgCsY_BIC': False,
+            'ftest': np.nan, 'p_val': 1.0, 'BIC_H0': np.inf, 'BIC_H1': np.inf,
+            'BIC_diff_ratio': 0.0, 'max_lag': max_lag,
+            'following_result': following_result, 'error': 'Insufficient data'
+        }
+    
+    def _create_failed_analysis_result(self, max_lag: int, following_result: Dict, error_msg: str) -> Dict:
+        return {
+            'XgCsY': False, 'XgCsY_ftest': False, 'XgCsY_BIC': False,
+            'ftest': np.nan, 'p_val': 1.0, 'BIC_H0': np.inf, 'BIC_H1': np.inf,
+            'BIC_diff_ratio': 0.0, 'max_lag': max_lag,
+            'following_result': following_result, 'error': error_msg
+        }
+
+# Convenience function
+def vl_granger_causality(Y, X, alpha=0.05, max_lag=None, gamma=0.5, auto_lag=True, allow_neg_lag: bool = True):
+    """Convenience function for VL-Granger causality analysis"""
+    analyzer = VLGrangerCausality()
+    return analyzer.analyze_causality(Y, X, alpha, max_lag, gamma, auto_lag, allow_neg_lag=allow_neg_lag)
+
+# Comprehensive test function
+def comprehensive_test():
+    """Test the final corrected implementation"""
+    print("Final Corrected VL-Granger Causality Test")
+    print("=" * 50)
+    
+    np.random.seed(42)
+    
+    # Test 1: Known fixed delay
+    print("\n1. Fixed Delay Test (delay=5):")
+    T = 200
+    delay = 5
+    X1 = np.cumsum(np.random.randn(T) * 0.3)
+    Y1 = np.zeros(T)
+    
+    for t in range(T):
+        source_idx = max(0, t - delay)
+        Y1[t] = 0.8 * X1[source_idx] + 0.2 * np.random.randn()
+    
+    analyzer = VLGrangerCausality()
+    result1 = analyzer.analyze_causality(Y1, X1, gamma=0.3)
+    
+    print(f"   Known delay: {delay}")
+    print(f"   Detected delay: {result1['following_result']['opt_delay']}")
+    print(f"   Causality (BIC): {result1['XgCsY']}")
+    print(f"   Causality (F-test): {result1['XgCsY_ftest']}")
+    print(f"   BIC ratio: {result1['BIC_diff_ratio']:.4f}")
+    print(f"   p-value: {result1['p_val']:.6f}")
+    
+    # Test 2: Variable delay
+    print("\n2. Variable Delay Test:")
+    X2 = np.cumsum(np.random.randn(T) * 0.3)
+    Y2 = np.zeros(T)
+    
+    for t in range(T):
+        if t < 70:
+            delay = 5
+        elif t < 140:
+            delay = 3 + int(2 * np.sin(t/15))  # Variable delay 1-5
+        else:
+            delay = 4
+        
+        source_idx = max(0, t - delay)
+        Y2[t] = 0.8 * X2[source_idx] + 0.2 * np.random.randn()
+    
+    result2 = analyzer.analyze_causality(Y2, X2, gamma=0.3)
+    
+    print(f"   Detected delay: {result2['following_result']['opt_delay']}")
+    print(f"   Causality (BIC): {result2['XgCsY']}")
+    print(f"   Causality (F-test): {result2['XgCsY_ftest']}")
+    print(f"   BIC ratio: {result2['BIC_diff_ratio']:.4f}")
+    print(f"   VL percentage: {result2['following_result']['VL_val']:.4f}")
+    
+    # Test 3: No causality
+    print("\n3. No Causality Test:")
+    X3 = np.cumsum(np.random.randn(T) * 0.3)
+    Y3 = np.cumsum(np.random.randn(T) * 0.3)
+    
+    result3 = analyzer.analyze_causality(Y3, X3, gamma=0.3)
+    
+    print(f"   Causality (BIC): {result3['XgCsY']}")
+    print(f"   Causality (F-test): {result3['XgCsY_ftest']}")
+    print(f"   BIC ratio: {result3['BIC_diff_ratio']:.4f}")
+    print(f"   p-value: {result3['p_val']:.6f}")
+    
+    print(f"\n" + "=" * 50)
+    print("Summary:")
+    print(f"Fixed delay detection: {'✓' if result1['XgCsY'] else '✗'}")
+    print(f"Variable delay detection: {'✓' if result2['XgCsY'] else '✗'}")
+    print(f"No causality correctly rejected: {'✓' if not result3['XgCsY'] else '✗'}")
+    
+    return result1, result2, result3
+
+if __name__ == "__main__":
+    comprehensive_test()

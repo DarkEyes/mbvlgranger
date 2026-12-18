@@ -1,0 +1,12 @@
+Local sources inspected for November Table 5, Section 5.4
+PDF: Downloads/Multi_Band_Variable_Lag_Granger_Causality__A_Unified_Framework_for_Causal_Time_Series_Inference_Across_Frequencies (1).pdf
+PDF page: 15, verified visually. PDF metadata: 2026-11-03 17:36 +07.
+PDF SHA-256: 8cbc01ea9e74e7324c51dd8116b7871dad2d1a5eb2d4a3f100670f6e3871b9e6
+LaTeX source archive: Downloads/Multi_Band_Variable_Lag_Granger_Causality__A_Unified_Framework_for_Causal_Time_Series_Inference_Across_Frequencies.zip
+Archive SHA-256: ee0e3882a90afce6c8b60bc1270f4d315006b79666daf509376bcb536b11b67c
+Archive member and label: 05-result.tex, tab:lag-estimation
+Standalone source: Downloads/05-result.tex
+Standalone source SHA-256: 4b52a2e5ac5b8505925633b5d98e71324c737a6cfcfa966fde5c0638bb92e6c4
+Additional notebook: Downloads/bandpass-granger-A02.ipynb
+Additional notebook SHA-256: dffbf4b7360b068b3df1240d820dfdb3d75c1915ebe7259885fd195fbf7bc35b
+Historical commits: c6eb9d85 (June 3) and b3f5797f (June 4 saved results, June 5 commit)

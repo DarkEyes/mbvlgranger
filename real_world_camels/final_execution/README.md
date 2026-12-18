@@ -1,0 +1,3 @@
+# CAMELS final execution record
+
+[Protocol](protocol.md), [addendum](protocol_addendum.md), [configuration](config.json), [cohort](cohort.csv), [result records](results/) and original estimator scripts document the 30-basin frozen investigation. The [CAMELS A5 replay](../../camels-a5/README.md) recreates the approved timing figures and tables from derived evidence. The [PCMCI+ supplement](../../camels_pcmciplus/README.md) adds the closed 90-fit native graph analysis. Full estimator replay requires the original authorized sealed CAMELS archive, prepared input arrays and original notebook. The release excludes the private receipt and raw input matrix data. See [review reproduction](../../docs/reproduction.md).

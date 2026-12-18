@@ -1,0 +1,922 @@
+{
+  "table3": [
+    {
+      "configuration": "2band_60",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 23,
+        "random": 116,
+        "variable": 15,
+        "basic": 22,
+        "multifreq": 28
+      },
+      "multifreq_accuracy": 0.9333333333333333,
+      "tp": 88,
+      "fn": 32,
+      "tn": 116,
+      "fp": 4,
+      "n_scored": 240,
+      "accuracy": 0.85,
+      "sensitivity": 0.7333333333333333,
+      "specificity": 0.9666666666666667,
+      "fpr": 0.03333333333333333,
+      "binary_f1": 0.8301886792452831,
+      "negative_f1": 0.8656716417910447,
+      "macro_f1": 0.847930160518164
+    },
+    {
+      "configuration": "EEG_6band",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 20,
+        "random": 59,
+        "variable": 15,
+        "basic": 16,
+        "multifreq": 30
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 81,
+      "fn": 39,
+      "tn": 59,
+      "fp": 61,
+      "n_scored": 240,
+      "accuracy": 0.5833333333333334,
+      "sensitivity": 0.675,
+      "specificity": 0.49166666666666664,
+      "fpr": 0.5083333333333333,
+      "binary_f1": 0.6183206106870229,
+      "negative_f1": 0.5412844036697247,
+      "macro_f1": 0.5798025071783739
+    },
+    {
+      "configuration": "domain_informed",
+      "basis": "domain_informed_results.csv",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120,
+        "variable": 30
+      },
+      "regime_correct": {
+        "broadband": 28,
+        "random": 115,
+        "variable": 22,
+        "basic": 25,
+        "multifreq": 29
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 104,
+      "fn": 16,
+      "tn": 115,
+      "fp": 5,
+      "n_scored": 240,
+      "accuracy": 0.9125,
+      "sensitivity": 0.8666666666666667,
+      "specificity": 0.9583333333333334,
+      "fpr": 0.041666666666666664,
+      "binary_f1": 0.9082969432314411,
+      "negative_f1": 0.9163346613545816,
+      "macro_f1": 0.9123158022930113
+    }
+  ],
+  "table4": [
+    {
+      "configuration": "butter_zerophase",
+      "basis": "domain_informed_results.csv",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120,
+        "variable": 30
+      },
+      "regime_correct": {
+        "broadband": 28,
+        "random": 115,
+        "variable": 22,
+        "basic": 25,
+        "multifreq": 29
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 104,
+      "fn": 16,
+      "tn": 115,
+      "fp": 5,
+      "n_scored": 240,
+      "accuracy": 0.9125,
+      "sensitivity": 0.8666666666666667,
+      "specificity": 0.9583333333333334,
+      "fpr": 0.041666666666666664,
+      "binary_f1": 0.9082969432314411,
+      "negative_f1": 0.9163346613545816,
+      "macro_f1": 0.9123158022930113
+    },
+    {
+      "configuration": "fir_zerophase",
+      "basis": "Reconstructed from archived ECML Table 4 regime rates and stated denominators",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 25,
+        "variable": 22,
+        "broadband": 21,
+        "multifreq": 29,
+        "random": 115
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 97,
+      "fn": 23,
+      "tn": 115,
+      "fp": 5,
+      "n_scored": 240,
+      "accuracy": 0.8833333333333333,
+      "sensitivity": 0.8083333333333333,
+      "specificity": 0.9583333333333334,
+      "fpr": 0.041666666666666664,
+      "binary_f1": 0.8738738738738738,
+      "negative_f1": 0.8914728682170543,
+      "macro_f1": 0.8826733710454641
+    },
+    {
+      "configuration": "fir_minphase",
+      "basis": "Reconstructed from archived ECML Table 4 regime rates and stated denominators",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 25,
+        "variable": 22,
+        "broadband": 29,
+        "multifreq": 30,
+        "random": 115
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 106,
+      "fn": 14,
+      "tn": 115,
+      "fp": 5,
+      "n_scored": 240,
+      "accuracy": 0.9208333333333333,
+      "sensitivity": 0.8833333333333333,
+      "specificity": 0.9583333333333334,
+      "fpr": 0.041666666666666664,
+      "binary_f1": 0.9177489177489178,
+      "negative_f1": 0.9236947791164659,
+      "macro_f1": 0.9207218484326918
+    }
+  ],
+  "cell35_filtered_controls": [
+    {
+      "configuration": "butter_zerophase",
+      "basis": "filter_sensitivity_butter_zerophase.csv",
+      "n_expected": 150,
+      "regime_totals": {
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "multifreq": 29,
+        "random": 95
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 29,
+      "fn": 1,
+      "tn": 95,
+      "fp": 25,
+      "n_scored": 150,
+      "accuracy": 0.8266666666666667,
+      "sensitivity": 0.9666666666666667,
+      "specificity": 0.7916666666666666,
+      "fpr": 0.20833333333333334,
+      "binary_f1": 0.6904761904761905,
+      "negative_f1": 0.8796296296296297,
+      "macro_f1": 0.78505291005291
+    },
+    {
+      "configuration": "fir_zerophase",
+      "basis": "filter_sensitivity_fir_zerophase.csv",
+      "n_expected": 150,
+      "regime_totals": {
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "multifreq": 29,
+        "random": 58
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 29,
+      "fn": 1,
+      "tn": 58,
+      "fp": 62,
+      "n_scored": 150,
+      "accuracy": 0.58,
+      "sensitivity": 0.9666666666666667,
+      "specificity": 0.48333333333333334,
+      "fpr": 0.5166666666666667,
+      "binary_f1": 0.4793388429752066,
+      "negative_f1": 0.6480446927374302,
+      "macro_f1": 0.5636917678563184
+    },
+    {
+      "configuration": "fir_minphase",
+      "basis": "filter_sensitivity_fir_minphase.csv",
+      "n_expected": 150,
+      "regime_totals": {
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "multifreq": 30,
+        "random": 31
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 30,
+      "fn": 0,
+      "tn": 31,
+      "fp": 89,
+      "n_scored": 150,
+      "accuracy": 0.4066666666666667,
+      "sensitivity": 1.0,
+      "specificity": 0.25833333333333336,
+      "fpr": 0.7416666666666667,
+      "binary_f1": 0.40268456375838924,
+      "negative_f1": 0.4105960264900662,
+      "macro_f1": 0.4066402951242277
+    }
+  ],
+  "june03_fixed_sweep": [
+    {
+      "configuration": "2band_30",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 29,
+        "random": 55,
+        "variable": 30,
+        "basic": 30,
+        "multifreq": 30
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 119,
+      "fn": 1,
+      "tn": 55,
+      "fp": 65,
+      "n_scored": 240,
+      "accuracy": 0.725,
+      "sensitivity": 0.9916666666666667,
+      "specificity": 0.4583333333333333,
+      "fpr": 0.5416666666666666,
+      "binary_f1": 0.7828947368421053,
+      "negative_f1": 0.625,
+      "macro_f1": 0.7039473684210527
+    },
+    {
+      "configuration": "2band_40",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 27,
+        "random": 73,
+        "variable": 26,
+        "basic": 29,
+        "multifreq": 30
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 112,
+      "fn": 8,
+      "tn": 73,
+      "fp": 47,
+      "n_scored": 240,
+      "accuracy": 0.7708333333333334,
+      "sensitivity": 0.9333333333333333,
+      "specificity": 0.6083333333333333,
+      "fpr": 0.39166666666666666,
+      "binary_f1": 0.8028673835125448,
+      "negative_f1": 0.7263681592039801,
+      "macro_f1": 0.7646177713582625
+    },
+    {
+      "configuration": "2band_50",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 25,
+        "random": 111,
+        "variable": 21,
+        "basic": 26,
+        "multifreq": 29
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 101,
+      "fn": 19,
+      "tn": 111,
+      "fp": 9,
+      "n_scored": 240,
+      "accuracy": 0.8833333333333333,
+      "sensitivity": 0.8416666666666667,
+      "specificity": 0.925,
+      "fpr": 0.075,
+      "binary_f1": 0.8782608695652174,
+      "negative_f1": 0.888,
+      "macro_f1": 0.8831304347826088
+    },
+    {
+      "configuration": "2band_60",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 23,
+        "random": 116,
+        "variable": 15,
+        "basic": 22,
+        "multifreq": 28
+      },
+      "multifreq_accuracy": 0.9333333333333333,
+      "tp": 88,
+      "fn": 32,
+      "tn": 116,
+      "fp": 4,
+      "n_scored": 240,
+      "accuracy": 0.85,
+      "sensitivity": 0.7333333333333333,
+      "specificity": 0.9666666666666667,
+      "fpr": 0.03333333333333333,
+      "binary_f1": 0.8301886792452831,
+      "negative_f1": 0.8656716417910447,
+      "macro_f1": 0.847930160518164
+    },
+    {
+      "configuration": "2band_70",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 21,
+        "random": 108,
+        "variable": 18,
+        "basic": 22,
+        "multifreq": 29
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 90,
+      "fn": 30,
+      "tn": 108,
+      "fp": 12,
+      "n_scored": 240,
+      "accuracy": 0.825,
+      "sensitivity": 0.75,
+      "specificity": 0.9,
+      "fpr": 0.1,
+      "binary_f1": 0.8108108108108109,
+      "negative_f1": 0.8372093023255814,
+      "macro_f1": 0.8240100565681961
+    },
+    {
+      "configuration": "2band_80",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 27,
+        "random": 89,
+        "variable": 22,
+        "basic": 25,
+        "multifreq": 28
+      },
+      "multifreq_accuracy": 0.9333333333333333,
+      "tp": 102,
+      "fn": 18,
+      "tn": 89,
+      "fp": 31,
+      "n_scored": 240,
+      "accuracy": 0.7958333333333333,
+      "sensitivity": 0.85,
+      "specificity": 0.7416666666666667,
+      "fpr": 0.25833333333333336,
+      "binary_f1": 0.8063241106719368,
+      "negative_f1": 0.7841409691629956,
+      "macro_f1": 0.7952325399174662
+    },
+    {
+      "configuration": "2band_90",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 29,
+        "random": 64,
+        "variable": 28,
+        "basic": 27,
+        "multifreq": 28
+      },
+      "multifreq_accuracy": 0.9333333333333333,
+      "tp": 112,
+      "fn": 8,
+      "tn": 64,
+      "fp": 56,
+      "n_scored": 240,
+      "accuracy": 0.7333333333333333,
+      "sensitivity": 0.9333333333333333,
+      "specificity": 0.5333333333333333,
+      "fpr": 0.4666666666666667,
+      "binary_f1": 0.7777777777777778,
+      "negative_f1": 0.6666666666666666,
+      "macro_f1": 0.7222222222222222
+    },
+    {
+      "configuration": "EEG_6band",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 20,
+        "random": 59,
+        "variable": 15,
+        "basic": 16,
+        "multifreq": 30
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 81,
+      "fn": 39,
+      "tn": 59,
+      "fp": 61,
+      "n_scored": 240,
+      "accuracy": 0.5833333333333334,
+      "sensitivity": 0.675,
+      "specificity": 0.49166666666666664,
+      "fpr": 0.5083333333333333,
+      "binary_f1": 0.6183206106870229,
+      "negative_f1": 0.5412844036697247,
+      "macro_f1": 0.5798025071783739
+    },
+    {
+      "configuration": "3band_multifreq",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 20,
+        "random": 106,
+        "variable": 7,
+        "basic": 10,
+        "multifreq": 29
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 66,
+      "fn": 54,
+      "tn": 106,
+      "fp": 14,
+      "n_scored": 240,
+      "accuracy": 0.7166666666666667,
+      "sensitivity": 0.55,
+      "specificity": 0.8833333333333333,
+      "fpr": 0.11666666666666667,
+      "binary_f1": 0.66,
+      "negative_f1": 0.7571428571428571,
+      "macro_f1": 0.7085714285714286
+    },
+    {
+      "configuration": "broadband",
+      "basis": "June 3 cell 23 stdout",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "broadband": 29,
+        "random": 58,
+        "variable": 29,
+        "basic": 30,
+        "multifreq": 29
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 117,
+      "fn": 3,
+      "tn": 58,
+      "fp": 62,
+      "n_scored": 240,
+      "accuracy": 0.7291666666666666,
+      "sensitivity": 0.975,
+      "specificity": 0.48333333333333334,
+      "fpr": 0.5166666666666667,
+      "binary_f1": 0.782608695652174,
+      "negative_f1": 0.6408839779005525,
+      "macro_f1": 0.7117463367763632
+    }
+  ],
+  "unmatched_fixed_sweep_export": [
+    {
+      "configuration": "2band_30",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 29,
+        "multifreq": 29,
+        "random": 53
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 118,
+      "fn": 2,
+      "tn": 53,
+      "fp": 67,
+      "n_scored": 240,
+      "accuracy": 0.7125,
+      "sensitivity": 0.9833333333333333,
+      "specificity": 0.44166666666666665,
+      "fpr": 0.5583333333333333,
+      "binary_f1": 0.7737704918032787,
+      "negative_f1": 0.6057142857142858,
+      "macro_f1": 0.6897423887587822
+    },
+    {
+      "configuration": "2band_40",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 28,
+        "broadband": 26,
+        "multifreq": 30,
+        "random": 58
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 114,
+      "fn": 6,
+      "tn": 58,
+      "fp": 62,
+      "n_scored": 240,
+      "accuracy": 0.7166666666666667,
+      "sensitivity": 0.95,
+      "specificity": 0.48333333333333334,
+      "fpr": 0.5166666666666667,
+      "binary_f1": 0.7702702702702703,
+      "negative_f1": 0.6304347826086957,
+      "macro_f1": 0.700352526439483
+    },
+    {
+      "configuration": "2band_50",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 22,
+        "broadband": 20,
+        "multifreq": 30,
+        "random": 106
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 102,
+      "fn": 18,
+      "tn": 106,
+      "fp": 14,
+      "n_scored": 240,
+      "accuracy": 0.8666666666666667,
+      "sensitivity": 0.85,
+      "specificity": 0.8833333333333333,
+      "fpr": 0.11666666666666667,
+      "binary_f1": 0.864406779661017,
+      "negative_f1": 0.8688524590163934,
+      "macro_f1": 0.8666296193387052
+    },
+    {
+      "configuration": "2band_60",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 16,
+        "broadband": 23,
+        "multifreq": 29,
+        "random": 104
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 98,
+      "fn": 22,
+      "tn": 104,
+      "fp": 16,
+      "n_scored": 240,
+      "accuracy": 0.8416666666666667,
+      "sensitivity": 0.8166666666666667,
+      "specificity": 0.8666666666666667,
+      "fpr": 0.13333333333333333,
+      "binary_f1": 0.8376068376068376,
+      "negative_f1": 0.8455284552845529,
+      "macro_f1": 0.8415676464456953
+    },
+    {
+      "configuration": "2band_70",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 21,
+        "broadband": 25,
+        "multifreq": 29,
+        "random": 91
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 105,
+      "fn": 15,
+      "tn": 91,
+      "fp": 29,
+      "n_scored": 240,
+      "accuracy": 0.8166666666666667,
+      "sensitivity": 0.875,
+      "specificity": 0.7583333333333333,
+      "fpr": 0.24166666666666667,
+      "binary_f1": 0.8267716535433071,
+      "negative_f1": 0.8053097345132744,
+      "macro_f1": 0.8160406940282907
+    },
+    {
+      "configuration": "2band_80",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 22,
+        "broadband": 29,
+        "multifreq": 30,
+        "random": 68
+      },
+      "multifreq_accuracy": 1.0,
+      "tp": 111,
+      "fn": 9,
+      "tn": 68,
+      "fp": 52,
+      "n_scored": 240,
+      "accuracy": 0.7458333333333333,
+      "sensitivity": 0.925,
+      "specificity": 0.5666666666666667,
+      "fpr": 0.43333333333333335,
+      "binary_f1": 0.784452296819788,
+      "negative_f1": 0.6903553299492385,
+      "macro_f1": 0.7374038133845133
+    },
+    {
+      "configuration": "2band_90",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 29,
+        "broadband": 30,
+        "multifreq": 28,
+        "random": 61
+      },
+      "multifreq_accuracy": 0.9333333333333333,
+      "tp": 117,
+      "fn": 3,
+      "tn": 61,
+      "fp": 59,
+      "n_scored": 240,
+      "accuracy": 0.7416666666666667,
+      "sensitivity": 0.975,
+      "specificity": 0.5083333333333333,
+      "fpr": 0.49166666666666664,
+      "binary_f1": 0.7905405405405406,
+      "negative_f1": 0.6630434782608695,
+      "macro_f1": 0.726792009400705
+    },
+    {
+      "configuration": "EEG_6band",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 16,
+        "variable": 14,
+        "broadband": 19,
+        "multifreq": 29,
+        "random": 55
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 78,
+      "fn": 42,
+      "tn": 55,
+      "fp": 65,
+      "n_scored": 240,
+      "accuracy": 0.5541666666666667,
+      "sensitivity": 0.65,
+      "specificity": 0.4583333333333333,
+      "fpr": 0.5416666666666666,
+      "binary_f1": 0.5931558935361216,
+      "negative_f1": 0.5069124423963134,
+      "macro_f1": 0.5500341679662175
+    },
+    {
+      "configuration": "3band_multifreq",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 22,
+        "variable": 1,
+        "broadband": 25,
+        "multifreq": 29,
+        "random": 109
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 77,
+      "fn": 43,
+      "tn": 109,
+      "fp": 11,
+      "n_scored": 240,
+      "accuracy": 0.775,
+      "sensitivity": 0.6416666666666667,
+      "specificity": 0.9083333333333333,
+      "fpr": 0.09166666666666666,
+      "binary_f1": 0.7403846153846154,
+      "negative_f1": 0.8014705882352942,
+      "macro_f1": 0.7709276018099548
+    },
+    {
+      "configuration": "broadband",
+      "basis": "Different best_per_dataset_results.csv export",
+      "n_expected": 240,
+      "regime_totals": {
+        "basic": 30,
+        "variable": 30,
+        "broadband": 30,
+        "multifreq": 30,
+        "random": 120
+      },
+      "regime_correct": {
+        "basic": 30,
+        "variable": 29,
+        "broadband": 30,
+        "multifreq": 29,
+        "random": 55
+      },
+      "multifreq_accuracy": 0.9666666666666667,
+      "tp": 118,
+      "fn": 2,
+      "tn": 55,
+      "fp": 65,
+      "n_scored": 240,
+      "accuracy": 0.7208333333333333,
+      "sensitivity": 0.9833333333333333,
+      "specificity": 0.4583333333333333,
+      "fpr": 0.5416666666666666,
+      "binary_f1": 0.7788778877887789,
+      "negative_f1": 0.6214689265536724,
+      "macro_f1": 0.7001734071712256
+    }
+  ]
+}

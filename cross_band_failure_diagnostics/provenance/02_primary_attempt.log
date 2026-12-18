@@ -1,0 +1,281 @@
+Filter/order comparison: 15/90
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+Filter/order comparison: 30/90
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+Filter/order comparison: 45/90
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+Filter/order comparison: 60/90
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+Filter/order comparison: 75/90
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<local-path>:3045: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<local-path>:3046: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+Filter/order comparison: 90/90
+Traceback (most recent call last):
+  File "<local-path>", line 193, in <module>
+    main()
+  File "<local-path>", line 171, in main
+    assert len(subset) == 25
+           ^^^^^^^^^^^^^^^^^
+AssertionError

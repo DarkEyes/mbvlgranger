@@ -1,0 +1,841 @@
+dataset_id,method,bands,significant,n_shared_targets,median_correct,median_ties,mean_correct,mean_ties
+multifreq_001,MB hybrid,10 > 40,True,522,0.0,0.0,0.0,0.0
+multifreq_001,MB raw DTW,10 > 40,True,0,,,,
+multifreq_001,MB first predictor,10 > 40,True,545,0.0,0.0,0.0,0.0
+multifreq_001,Broadband hybrid,10 > 40,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Broadband raw DTW,10 > 40,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Broadband first predictor,10 > 40,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Band CCF anchor,10 > 40,True,522,0.0,0.0,0.0,0.0
+multifreq_001,MB hybrid,10 > 80,True,522,0.0,0.0,0.0,0.0
+multifreq_001,MB raw DTW,10 > 80,True,0,,,,
+multifreq_001,MB first predictor,10 > 80,True,545,0.0,0.0,0.0,0.0
+multifreq_001,Broadband hybrid,10 > 80,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Broadband raw DTW,10 > 80,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Broadband first predictor,10 > 80,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Band CCF anchor,10 > 80,True,522,0.0,0.0,0.0,0.0
+multifreq_001,MB hybrid,40 > 80,True,552,0.0,0.0,0.0,0.0
+multifreq_001,MB raw DTW,40 > 80,True,552,0.0,0.0,0.0,0.0
+multifreq_001,MB first predictor,40 > 80,True,552,0.0,0.0,0.0,0.0
+multifreq_001,Broadband hybrid,40 > 80,True,552,0.0,1.0,0.0,1.0
+multifreq_001,Broadband raw DTW,40 > 80,True,552,0.0,1.0,0.0,1.0
+multifreq_001,Broadband first predictor,40 > 80,True,552,0.0,1.0,0.0,1.0
+multifreq_001,Band CCF anchor,40 > 80,True,545,0.0,0.0,0.0,0.0
+multifreq_001,MB hybrid,10 > 40 > 80,True,522,0.0,0.0,0.0,0.0
+multifreq_001,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_001,MB first predictor,10 > 40 > 80,True,545,0.0,0.0,0.0,0.0
+multifreq_001,Broadband hybrid,10 > 40 > 80,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Broadband raw DTW,10 > 40 > 80,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Broadband first predictor,10 > 40 > 80,True,545,0.0,1.0,0.0,1.0
+multifreq_001,Band CCF anchor,10 > 40 > 80,True,522,0.0,0.0,0.0,0.0
+multifreq_002,MB hybrid,10 > 40,True,678,1.0,0.0,1.0,0.0
+multifreq_002,MB raw DTW,10 > 40,True,678,0.0,0.0,0.0,0.0
+multifreq_002,MB first predictor,10 > 40,True,678,1.0,0.0,1.0,0.0
+multifreq_002,Broadband hybrid,10 > 40,True,678,0.0,1.0,0.0,1.0
+multifreq_002,Broadband raw DTW,10 > 40,True,678,0.0,1.0,0.0,1.0
+multifreq_002,Broadband first predictor,10 > 40,True,678,0.0,1.0,0.0,1.0
+multifreq_002,Band CCF anchor,10 > 40,True,678,1.0,0.0,1.0,0.0
+multifreq_002,MB hybrid,10 > 80,False,678,1.0,0.0,1.0,0.0
+multifreq_002,MB raw DTW,10 > 80,False,678,0.0,0.0,0.0,0.0
+multifreq_002,MB first predictor,10 > 80,False,678,1.0,0.0,1.0,0.0
+multifreq_002,Broadband hybrid,10 > 80,False,678,0.0,1.0,0.0,1.0
+multifreq_002,Broadband raw DTW,10 > 80,False,678,0.0,1.0,0.0,1.0
+multifreq_002,Broadband first predictor,10 > 80,False,678,0.0,1.0,0.0,1.0
+multifreq_002,Band CCF anchor,10 > 80,False,678,0.0,1.0,0.0,1.0
+multifreq_002,MB hybrid,40 > 80,False,685,0.0,0.0,0.0,0.0
+multifreq_002,MB raw DTW,40 > 80,False,685,1.0,0.0,1.0,0.0
+multifreq_002,MB first predictor,40 > 80,False,681,0.0,0.0,0.0,0.0
+multifreq_002,Broadband hybrid,40 > 80,False,685,0.0,1.0,0.0,1.0
+multifreq_002,Broadband raw DTW,40 > 80,False,685,0.0,1.0,0.0,1.0
+multifreq_002,Broadband first predictor,40 > 80,False,679,0.0,1.0,0.0,1.0
+multifreq_002,Band CCF anchor,40 > 80,False,678,0.0,0.0,0.0,0.0
+multifreq_002,MB hybrid,10 > 40 > 80,False,678,0.0,0.0,0.0,0.0
+multifreq_002,MB raw DTW,10 > 40 > 80,False,678,0.0,0.0,0.0,0.0
+multifreq_002,MB first predictor,10 > 40 > 80,False,678,0.0,0.0,0.0,0.0
+multifreq_002,Broadband hybrid,10 > 40 > 80,False,678,0.0,1.0,0.0,1.0
+multifreq_002,Broadband raw DTW,10 > 40 > 80,False,678,0.0,1.0,0.0,1.0
+multifreq_002,Broadband first predictor,10 > 40 > 80,False,678,0.0,1.0,0.0,1.0
+multifreq_002,Band CCF anchor,10 > 40 > 80,False,678,0.0,0.0,0.0,0.0
+multifreq_003,MB hybrid,10 > 40,True,1410,0.0,0.0,0.0,0.0
+multifreq_003,MB raw DTW,10 > 40,True,0,,,,
+multifreq_003,MB first predictor,10 > 40,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband hybrid,10 > 40,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband raw DTW,10 > 40,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband first predictor,10 > 40,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Band CCF anchor,10 > 40,True,1410,0.0,0.0,0.0,0.0
+multifreq_003,MB hybrid,10 > 80,True,1410,0.0,0.0,0.0,0.0
+multifreq_003,MB raw DTW,10 > 80,True,0,,,,
+multifreq_003,MB first predictor,10 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband hybrid,10 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband raw DTW,10 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband first predictor,10 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Band CCF anchor,10 > 80,True,1410,0.0,0.0,0.0,0.0
+multifreq_003,MB hybrid,40 > 80,True,1419,1.0,0.0,1.0,0.0
+multifreq_003,MB raw DTW,40 > 80,True,0,,,,
+multifreq_003,MB first predictor,40 > 80,True,1440,0.0,1.0,0.0,1.0
+multifreq_003,Broadband hybrid,40 > 80,True,1440,0.0,1.0,0.0,1.0
+multifreq_003,Broadband raw DTW,40 > 80,True,1440,0.0,1.0,0.0,1.0
+multifreq_003,Broadband first predictor,40 > 80,True,1440,0.0,1.0,0.0,1.0
+multifreq_003,Band CCF anchor,40 > 80,True,1419,1.0,0.0,1.0,0.0
+multifreq_003,MB hybrid,10 > 40 > 80,True,1410,0.0,0.0,0.0,0.0
+multifreq_003,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_003,MB first predictor,10 > 40 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband hybrid,10 > 40 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband raw DTW,10 > 40 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Broadband first predictor,10 > 40 > 80,True,1433,0.0,1.0,0.0,1.0
+multifreq_003,Band CCF anchor,10 > 40 > 80,True,1410,0.0,0.0,0.0,0.0
+multifreq_004,MB hybrid,10 > 40,False,1102,0.0,0.0,0.0,0.0
+multifreq_004,MB raw DTW,10 > 40,False,0,,,,
+multifreq_004,MB first predictor,10 > 40,False,1124,0.0,0.0,0.0,0.0
+multifreq_004,Broadband hybrid,10 > 40,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Broadband raw DTW,10 > 40,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Broadband first predictor,10 > 40,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Band CCF anchor,10 > 40,False,1102,0.0,0.0,0.0,0.0
+multifreq_004,MB hybrid,10 > 80,False,1102,0.0,0.0,0.0,0.0
+multifreq_004,MB raw DTW,10 > 80,False,0,,,,
+multifreq_004,MB first predictor,10 > 80,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Broadband hybrid,10 > 80,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Broadband raw DTW,10 > 80,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Broadband first predictor,10 > 80,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Band CCF anchor,10 > 80,False,1102,0.0,0.0,0.0,0.0
+multifreq_004,MB hybrid,40 > 80,True,1110,1.0,0.0,1.0,0.0
+multifreq_004,MB raw DTW,40 > 80,True,0,,,,
+multifreq_004,MB first predictor,40 > 80,True,1131,1.0,0.0,1.0,0.0
+multifreq_004,Broadband hybrid,40 > 80,True,1131,0.0,1.0,0.0,1.0
+multifreq_004,Broadband raw DTW,40 > 80,True,1131,0.0,1.0,0.0,1.0
+multifreq_004,Broadband first predictor,40 > 80,True,1131,0.0,1.0,0.0,1.0
+multifreq_004,Band CCF anchor,40 > 80,True,1110,1.0,0.0,1.0,0.0
+multifreq_004,MB hybrid,10 > 40 > 80,False,1102,0.0,0.0,0.0,0.0
+multifreq_004,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_004,MB first predictor,10 > 40 > 80,False,1124,0.0,0.0,0.0,0.0
+multifreq_004,Broadband hybrid,10 > 40 > 80,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Broadband raw DTW,10 > 40 > 80,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Broadband first predictor,10 > 40 > 80,False,1124,0.0,1.0,0.0,1.0
+multifreq_004,Band CCF anchor,10 > 40 > 80,False,1102,0.0,0.0,0.0,0.0
+multifreq_005,MB hybrid,10 > 40,True,1272,1.0,0.0,1.0,0.0
+multifreq_005,MB raw DTW,10 > 40,True,0,,,,
+multifreq_005,MB first predictor,10 > 40,True,1289,1.0,0.0,1.0,0.0
+multifreq_005,Broadband hybrid,10 > 40,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Broadband raw DTW,10 > 40,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Broadband first predictor,10 > 40,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Band CCF anchor,10 > 40,True,1272,1.0,0.0,1.0,0.0
+multifreq_005,MB hybrid,10 > 80,True,1268,1.0,0.0,1.0,0.0
+multifreq_005,MB raw DTW,10 > 80,True,0,,,,
+multifreq_005,MB first predictor,10 > 80,True,1289,1.0,0.0,1.0,0.0
+multifreq_005,Broadband hybrid,10 > 80,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Broadband raw DTW,10 > 80,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Broadband first predictor,10 > 80,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Band CCF anchor,10 > 80,True,1268,1.0,0.0,1.0,0.0
+multifreq_005,MB hybrid,40 > 80,True,1275,1.0,0.0,1.0,0.0
+multifreq_005,MB raw DTW,40 > 80,True,0,,,,
+multifreq_005,MB first predictor,40 > 80,True,1296,0.0,1.0,0.0,1.0
+multifreq_005,Broadband hybrid,40 > 80,True,1296,0.0,1.0,0.0,1.0
+multifreq_005,Broadband raw DTW,40 > 80,True,1296,0.0,1.0,0.0,1.0
+multifreq_005,Broadband first predictor,40 > 80,True,1296,0.0,1.0,0.0,1.0
+multifreq_005,Band CCF anchor,40 > 80,True,1275,1.0,0.0,1.0,0.0
+multifreq_005,MB hybrid,10 > 40 > 80,True,1268,1.0,0.0,1.0,0.0
+multifreq_005,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_005,MB first predictor,10 > 40 > 80,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Broadband hybrid,10 > 40 > 80,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Broadband raw DTW,10 > 40 > 80,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Broadband first predictor,10 > 40 > 80,True,1289,0.0,1.0,0.0,1.0
+multifreq_005,Band CCF anchor,10 > 40 > 80,True,1268,1.0,0.0,1.0,0.0
+multifreq_006,MB hybrid,10 > 40,True,1719,1.0,0.0,1.0,0.0
+multifreq_006,MB raw DTW,10 > 40,True,1719,0.0,0.0,0.0,0.0
+multifreq_006,MB first predictor,10 > 40,True,1719,1.0,0.0,1.0,0.0
+multifreq_006,Broadband hybrid,10 > 40,True,1695,0.0,1.0,0.0,1.0
+multifreq_006,Broadband raw DTW,10 > 40,True,0,,,,
+multifreq_006,Broadband first predictor,10 > 40,True,1719,0.0,1.0,0.0,1.0
+multifreq_006,Band CCF anchor,10 > 40,True,1719,1.0,0.0,1.0,0.0
+multifreq_006,MB hybrid,10 > 80,True,1698,1.0,0.0,1.0,0.0
+multifreq_006,MB raw DTW,10 > 80,True,0,,,,
+multifreq_006,MB first predictor,10 > 80,True,1719,1.0,0.0,1.0,0.0
+multifreq_006,Broadband hybrid,10 > 80,True,1695,0.0,1.0,0.0,1.0
+multifreq_006,Broadband raw DTW,10 > 80,True,0,,,,
+multifreq_006,Broadband first predictor,10 > 80,True,1719,0.0,1.0,0.0,1.0
+multifreq_006,Band CCF anchor,10 > 80,True,1698,1.0,0.0,1.0,0.0
+multifreq_006,MB hybrid,40 > 80,True,1705,1.0,0.0,1.0,0.0
+multifreq_006,MB raw DTW,40 > 80,True,0,,,,
+multifreq_006,MB first predictor,40 > 80,True,1726,1.0,0.0,1.0,0.0
+multifreq_006,Broadband hybrid,40 > 80,True,1702,0.0,1.0,0.0,1.0
+multifreq_006,Broadband raw DTW,40 > 80,True,0,,,,
+multifreq_006,Broadband first predictor,40 > 80,True,1726,0.0,1.0,0.0,1.0
+multifreq_006,Band CCF anchor,40 > 80,True,1705,1.0,0.0,1.0,0.0
+multifreq_006,MB hybrid,10 > 40 > 80,True,1698,1.0,0.0,1.0,0.0
+multifreq_006,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_006,MB first predictor,10 > 40 > 80,True,1719,1.0,0.0,1.0,0.0
+multifreq_006,Broadband hybrid,10 > 40 > 80,True,1695,0.0,1.0,0.0,1.0
+multifreq_006,Broadband raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_006,Broadband first predictor,10 > 40 > 80,True,1719,0.0,1.0,0.0,1.0
+multifreq_006,Band CCF anchor,10 > 40 > 80,True,1698,1.0,0.0,1.0,0.0
+multifreq_007,MB hybrid,10 > 40,True,1043,0.0,1.0,0.0,1.0
+multifreq_007,MB raw DTW,10 > 40,True,0,,,,
+multifreq_007,MB first predictor,10 > 40,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband hybrid,10 > 40,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband raw DTW,10 > 40,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband first predictor,10 > 40,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Band CCF anchor,10 > 40,True,1043,0.0,1.0,0.0,1.0
+multifreq_007,MB hybrid,10 > 80,True,1043,0.0,0.0,0.0,0.0
+multifreq_007,MB raw DTW,10 > 80,True,0,,,,
+multifreq_007,MB first predictor,10 > 80,True,1066,0.0,0.0,0.0,0.0
+multifreq_007,Broadband hybrid,10 > 80,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband raw DTW,10 > 80,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband first predictor,10 > 80,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Band CCF anchor,10 > 80,True,1043,0.0,0.0,0.0,0.0
+multifreq_007,MB hybrid,40 > 80,True,1050,0.0,0.0,0.0,0.0
+multifreq_007,MB raw DTW,40 > 80,True,0,,,,
+multifreq_007,MB first predictor,40 > 80,True,1073,0.0,0.0,0.0,0.0
+multifreq_007,Broadband hybrid,40 > 80,True,1073,0.0,1.0,0.0,1.0
+multifreq_007,Broadband raw DTW,40 > 80,True,1073,0.0,1.0,0.0,1.0
+multifreq_007,Broadband first predictor,40 > 80,True,1073,0.0,1.0,0.0,1.0
+multifreq_007,Band CCF anchor,40 > 80,True,1050,0.0,0.0,0.0,0.0
+multifreq_007,MB hybrid,10 > 40 > 80,True,1043,0.0,1.0,0.0,1.0
+multifreq_007,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_007,MB first predictor,10 > 40 > 80,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband hybrid,10 > 40 > 80,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband raw DTW,10 > 40 > 80,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Broadband first predictor,10 > 40 > 80,True,1066,0.0,1.0,0.0,1.0
+multifreq_007,Band CCF anchor,10 > 40 > 80,True,1043,0.0,1.0,0.0,1.0
+multifreq_008,MB hybrid,10 > 40,True,1829,0.0,0.0,0.0,0.0
+multifreq_008,MB raw DTW,10 > 40,True,0,,,,
+multifreq_008,MB first predictor,10 > 40,True,1839,0.0,0.0,0.0,0.0
+multifreq_008,Broadband hybrid,10 > 40,True,1816,0.0,1.0,0.0,1.0
+multifreq_008,Broadband raw DTW,10 > 40,True,0,,,,
+multifreq_008,Broadband first predictor,10 > 40,True,1839,0.0,1.0,0.0,1.0
+multifreq_008,Band CCF anchor,10 > 40,True,1829,0.0,0.0,0.0,0.0
+multifreq_008,MB hybrid,10 > 80,True,1829,0.0,0.0,0.0,0.0
+multifreq_008,MB raw DTW,10 > 80,True,0,,,,
+multifreq_008,MB first predictor,10 > 80,True,1839,0.0,0.0,0.0,0.0
+multifreq_008,Broadband hybrid,10 > 80,True,1816,0.0,1.0,0.0,1.0
+multifreq_008,Broadband raw DTW,10 > 80,True,0,,,,
+multifreq_008,Broadband first predictor,10 > 80,True,1839,0.0,1.0,0.0,1.0
+multifreq_008,Band CCF anchor,10 > 80,True,1829,0.0,0.0,0.0,0.0
+multifreq_008,MB hybrid,40 > 80,True,1846,1.0,0.0,1.0,0.0
+multifreq_008,MB raw DTW,40 > 80,True,1846,1.0,0.0,1.0,0.0
+multifreq_008,MB first predictor,40 > 80,True,1846,1.0,0.0,1.0,0.0
+multifreq_008,Broadband hybrid,40 > 80,True,1823,0.0,1.0,0.0,1.0
+multifreq_008,Broadband raw DTW,40 > 80,True,0,,,,
+multifreq_008,Broadband first predictor,40 > 80,True,1846,0.0,1.0,0.0,1.0
+multifreq_008,Band CCF anchor,40 > 80,True,1846,1.0,0.0,1.0,0.0
+multifreq_008,MB hybrid,10 > 40 > 80,True,1829,0.0,0.0,0.0,0.0
+multifreq_008,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_008,MB first predictor,10 > 40 > 80,True,1839,0.0,0.0,0.0,0.0
+multifreq_008,Broadband hybrid,10 > 40 > 80,True,1816,0.0,1.0,0.0,1.0
+multifreq_008,Broadband raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_008,Broadband first predictor,10 > 40 > 80,True,1839,0.0,1.0,0.0,1.0
+multifreq_008,Band CCF anchor,10 > 40 > 80,True,1829,0.0,0.0,0.0,0.0
+multifreq_009,MB hybrid,10 > 40,False,1098,0.0,0.0,0.0,0.0
+multifreq_009,MB raw DTW,10 > 40,False,0,,,,
+multifreq_009,MB first predictor,10 > 40,False,1101,0.0,0.0,0.0,0.0
+multifreq_009,Broadband hybrid,10 > 40,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Broadband raw DTW,10 > 40,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Broadband first predictor,10 > 40,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Band CCF anchor,10 > 40,False,1098,0.0,0.0,0.0,0.0
+multifreq_009,MB hybrid,10 > 80,False,1080,1.0,0.0,1.0,0.0
+multifreq_009,MB raw DTW,10 > 80,False,0,,,,
+multifreq_009,MB first predictor,10 > 80,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Broadband hybrid,10 > 80,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Broadband raw DTW,10 > 80,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Broadband first predictor,10 > 80,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Band CCF anchor,10 > 80,False,1080,1.0,0.0,1.0,0.0
+multifreq_009,MB hybrid,40 > 80,True,1087,1.0,0.0,1.0,0.0
+multifreq_009,MB raw DTW,40 > 80,True,0,,,,
+multifreq_009,MB first predictor,40 > 80,True,1108,1.0,0.0,1.0,0.0
+multifreq_009,Broadband hybrid,40 > 80,True,1108,0.0,1.0,0.0,1.0
+multifreq_009,Broadband raw DTW,40 > 80,True,1108,0.0,1.0,0.0,1.0
+multifreq_009,Broadband first predictor,40 > 80,True,1108,0.0,1.0,0.0,1.0
+multifreq_009,Band CCF anchor,40 > 80,True,1087,1.0,0.0,1.0,0.0
+multifreq_009,MB hybrid,10 > 40 > 80,False,1080,0.0,0.0,0.0,0.0
+multifreq_009,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_009,MB first predictor,10 > 40 > 80,False,1101,0.0,0.0,0.0,0.0
+multifreq_009,Broadband hybrid,10 > 40 > 80,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Broadband raw DTW,10 > 40 > 80,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Broadband first predictor,10 > 40 > 80,False,1101,0.0,1.0,0.0,1.0
+multifreq_009,Band CCF anchor,10 > 40 > 80,False,1080,0.0,0.0,0.0,0.0
+multifreq_010,MB hybrid,10 > 40,True,1582,1.0,0.0,1.0,0.0
+multifreq_010,MB raw DTW,10 > 40,True,0,,,,
+multifreq_010,MB first predictor,10 > 40,True,1599,1.0,0.0,1.0,0.0
+multifreq_010,Broadband hybrid,10 > 40,True,1589,0.0,1.0,0.0,1.0
+multifreq_010,Broadband raw DTW,10 > 40,True,0,,,,
+multifreq_010,Broadband first predictor,10 > 40,True,1599,0.0,1.0,0.0,1.0
+multifreq_010,Band CCF anchor,10 > 40,True,1582,1.0,0.0,1.0,0.0
+multifreq_010,MB hybrid,10 > 80,True,1599,0.0,0.0,0.0,0.0
+multifreq_010,MB raw DTW,10 > 80,True,1599,0.0,0.0,0.0,0.0
+multifreq_010,MB first predictor,10 > 80,True,1599,0.0,0.0,0.0,0.0
+multifreq_010,Broadband hybrid,10 > 80,True,1589,0.0,1.0,0.0,1.0
+multifreq_010,Broadband raw DTW,10 > 80,True,0,,,,
+multifreq_010,Broadband first predictor,10 > 80,True,1599,0.0,1.0,0.0,1.0
+multifreq_010,Band CCF anchor,10 > 80,True,1599,0.0,0.0,0.0,0.0
+multifreq_010,MB hybrid,40 > 80,True,1589,0.0,0.0,0.0,0.0
+multifreq_010,MB raw DTW,40 > 80,True,0,,,,
+multifreq_010,MB first predictor,40 > 80,True,1606,0.0,0.0,0.0,0.0
+multifreq_010,Broadband hybrid,40 > 80,True,1596,0.0,1.0,0.0,1.0
+multifreq_010,Broadband raw DTW,40 > 80,True,0,,,,
+multifreq_010,Broadband first predictor,40 > 80,True,1606,0.0,1.0,0.0,1.0
+multifreq_010,Band CCF anchor,40 > 80,True,1589,0.0,0.0,0.0,0.0
+multifreq_010,MB hybrid,10 > 40 > 80,True,1582,0.0,0.0,0.0,0.0
+multifreq_010,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_010,MB first predictor,10 > 40 > 80,True,1599,0.0,0.0,0.0,0.0
+multifreq_010,Broadband hybrid,10 > 40 > 80,True,1589,0.0,1.0,0.0,1.0
+multifreq_010,Broadband raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_010,Broadband first predictor,10 > 40 > 80,True,1599,0.0,1.0,0.0,1.0
+multifreq_010,Band CCF anchor,10 > 40 > 80,True,1582,0.0,0.0,0.0,0.0
+multifreq_011,MB hybrid,10 > 40,True,749,0.0,0.0,0.0,0.0
+multifreq_011,MB raw DTW,10 > 40,True,0,,,,
+multifreq_011,MB first predictor,10 > 40,True,771,0.0,0.0,0.0,0.0
+multifreq_011,Broadband hybrid,10 > 40,True,748,0.0,1.0,0.0,1.0
+multifreq_011,Broadband raw DTW,10 > 40,True,0,,,,
+multifreq_011,Broadband first predictor,10 > 40,True,771,0.0,1.0,0.0,1.0
+multifreq_011,Band CCF anchor,10 > 40,True,749,0.0,0.0,0.0,0.0
+multifreq_011,MB hybrid,10 > 80,True,749,0.0,0.0,0.0,0.0
+multifreq_011,MB raw DTW,10 > 80,True,0,,,,
+multifreq_011,MB first predictor,10 > 80,True,771,0.0,1.0,0.0,1.0
+multifreq_011,Broadband hybrid,10 > 80,True,748,0.0,1.0,0.0,1.0
+multifreq_011,Broadband raw DTW,10 > 80,True,0,,,,
+multifreq_011,Broadband first predictor,10 > 80,True,771,0.0,1.0,0.0,1.0
+multifreq_011,Band CCF anchor,10 > 80,True,749,0.0,0.0,0.0,0.0
+multifreq_011,MB hybrid,40 > 80,True,768,1.0,0.0,1.0,0.0
+multifreq_011,MB raw DTW,40 > 80,True,0,,,,
+multifreq_011,MB first predictor,40 > 80,True,778,1.0,0.0,1.0,0.0
+multifreq_011,Broadband hybrid,40 > 80,True,755,0.0,1.0,0.0,1.0
+multifreq_011,Broadband raw DTW,40 > 80,True,0,,,,
+multifreq_011,Broadband first predictor,40 > 80,True,778,0.0,1.0,0.0,1.0
+multifreq_011,Band CCF anchor,40 > 80,True,768,1.0,0.0,1.0,0.0
+multifreq_011,MB hybrid,10 > 40 > 80,True,749,0.0,0.0,0.0,0.0
+multifreq_011,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_011,MB first predictor,10 > 40 > 80,True,771,0.0,0.0,0.0,0.0
+multifreq_011,Broadband hybrid,10 > 40 > 80,True,748,0.0,1.0,0.0,1.0
+multifreq_011,Broadband raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_011,Broadband first predictor,10 > 40 > 80,True,771,0.0,1.0,0.0,1.0
+multifreq_011,Band CCF anchor,10 > 40 > 80,True,749,0.0,0.0,0.0,0.0
+multifreq_012,MB hybrid,10 > 40,True,1817,1.0,0.0,1.0,0.0
+multifreq_012,MB raw DTW,10 > 40,True,0,,,,
+multifreq_012,MB first predictor,10 > 40,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband hybrid,10 > 40,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband raw DTW,10 > 40,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband first predictor,10 > 40,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Band CCF anchor,10 > 40,True,1817,1.0,0.0,1.0,0.0
+multifreq_012,MB hybrid,10 > 80,True,1824,0.0,0.0,0.0,0.0
+multifreq_012,MB raw DTW,10 > 80,True,0,,,,
+multifreq_012,MB first predictor,10 > 80,True,1834,0.0,0.0,0.0,0.0
+multifreq_012,Broadband hybrid,10 > 80,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband raw DTW,10 > 80,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband first predictor,10 > 80,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Band CCF anchor,10 > 80,True,1824,0.0,0.0,0.0,0.0
+multifreq_012,MB hybrid,40 > 80,True,1824,0.0,0.0,0.0,0.0
+multifreq_012,MB raw DTW,40 > 80,True,0,,,,
+multifreq_012,MB first predictor,40 > 80,True,1838,0.0,0.0,0.0,0.0
+multifreq_012,Broadband hybrid,40 > 80,True,1841,0.0,1.0,0.0,1.0
+multifreq_012,Broadband raw DTW,40 > 80,True,1841,0.0,1.0,0.0,1.0
+multifreq_012,Broadband first predictor,40 > 80,True,1841,0.0,1.0,0.0,1.0
+multifreq_012,Band CCF anchor,40 > 80,True,1824,0.0,0.0,0.0,0.0
+multifreq_012,MB hybrid,10 > 40 > 80,True,1817,0.0,0.0,0.0,0.0
+multifreq_012,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_012,MB first predictor,10 > 40 > 80,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband hybrid,10 > 40 > 80,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband raw DTW,10 > 40 > 80,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Broadband first predictor,10 > 40 > 80,True,1834,0.0,1.0,0.0,1.0
+multifreq_012,Band CCF anchor,10 > 40 > 80,True,1817,0.0,0.0,0.0,0.0
+multifreq_013,MB hybrid,10 > 40,False,1844,1.0,0.0,1.0,0.0
+multifreq_013,MB raw DTW,10 > 40,False,0,,,,
+multifreq_013,MB first predictor,10 > 40,False,1849,1.0,0.0,1.0,0.0
+multifreq_013,Broadband hybrid,10 > 40,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Broadband raw DTW,10 > 40,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Broadband first predictor,10 > 40,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Band CCF anchor,10 > 40,False,1844,1.0,0.0,1.0,0.0
+multifreq_013,MB hybrid,10 > 80,False,1849,1.0,0.0,1.0,0.0
+multifreq_013,MB raw DTW,10 > 80,False,1849,0.0,0.0,0.0,0.0
+multifreq_013,MB first predictor,10 > 80,False,1849,1.0,0.0,1.0,0.0
+multifreq_013,Broadband hybrid,10 > 80,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Broadband raw DTW,10 > 80,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Broadband first predictor,10 > 80,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Band CCF anchor,10 > 80,False,1849,1.0,0.0,1.0,0.0
+multifreq_013,MB hybrid,40 > 80,True,1851,0.0,0.0,0.0,0.0
+multifreq_013,MB raw DTW,40 > 80,True,0,,,,
+multifreq_013,MB first predictor,40 > 80,True,1856,0.0,0.0,0.0,0.0
+multifreq_013,Broadband hybrid,40 > 80,True,1856,0.0,1.0,0.0,1.0
+multifreq_013,Broadband raw DTW,40 > 80,True,1856,0.0,1.0,0.0,1.0
+multifreq_013,Broadband first predictor,40 > 80,True,1856,0.0,1.0,0.0,1.0
+multifreq_013,Band CCF anchor,40 > 80,True,1851,0.0,0.0,0.0,0.0
+multifreq_013,MB hybrid,10 > 40 > 80,False,1844,0.0,0.0,0.0,0.0
+multifreq_013,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_013,MB first predictor,10 > 40 > 80,False,1849,0.0,0.0,0.0,0.0
+multifreq_013,Broadband hybrid,10 > 40 > 80,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Broadband raw DTW,10 > 40 > 80,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Broadband first predictor,10 > 40 > 80,False,1849,0.0,1.0,0.0,1.0
+multifreq_013,Band CCF anchor,10 > 40 > 80,False,1844,0.0,0.0,0.0,0.0
+multifreq_014,MB hybrid,10 > 40,True,850,0.0,0.0,0.0,0.0
+multifreq_014,MB raw DTW,10 > 40,True,0,,,,
+multifreq_014,MB first predictor,10 > 40,True,872,0.0,0.0,0.0,0.0
+multifreq_014,Broadband hybrid,10 > 40,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Broadband raw DTW,10 > 40,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Broadband first predictor,10 > 40,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Band CCF anchor,10 > 40,True,850,0.0,0.0,0.0,0.0
+multifreq_014,MB hybrid,10 > 80,True,850,0.0,0.0,0.0,0.0
+multifreq_014,MB raw DTW,10 > 80,True,0,,,,
+multifreq_014,MB first predictor,10 > 80,True,872,0.0,0.0,0.0,0.0
+multifreq_014,Broadband hybrid,10 > 80,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Broadband raw DTW,10 > 80,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Broadband first predictor,10 > 80,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Band CCF anchor,10 > 80,True,850,0.0,0.0,0.0,0.0
+multifreq_014,MB hybrid,40 > 80,True,879,1.0,0.0,1.0,0.0
+multifreq_014,MB raw DTW,40 > 80,True,879,0.0,0.0,0.0,0.0
+multifreq_014,MB first predictor,40 > 80,True,876,1.0,0.0,1.0,0.0
+multifreq_014,Broadband hybrid,40 > 80,True,879,0.0,1.0,0.0,1.0
+multifreq_014,Broadband raw DTW,40 > 80,True,879,0.0,1.0,0.0,1.0
+multifreq_014,Broadband first predictor,40 > 80,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Band CCF anchor,40 > 80,True,876,1.0,0.0,1.0,0.0
+multifreq_014,MB hybrid,10 > 40 > 80,True,850,0.0,0.0,0.0,0.0
+multifreq_014,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_014,MB first predictor,10 > 40 > 80,True,872,0.0,0.0,0.0,0.0
+multifreq_014,Broadband hybrid,10 > 40 > 80,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Broadband raw DTW,10 > 40 > 80,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Broadband first predictor,10 > 40 > 80,True,872,0.0,1.0,0.0,1.0
+multifreq_014,Band CCF anchor,10 > 40 > 80,True,850,0.0,0.0,0.0,0.0
+multifreq_015,MB hybrid,10 > 40,True,480,0.0,0.0,0.0,0.0
+multifreq_015,MB raw DTW,10 > 40,True,0,,,,
+multifreq_015,MB first predictor,10 > 40,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband hybrid,10 > 40,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband raw DTW,10 > 40,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband first predictor,10 > 40,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Band CCF anchor,10 > 40,True,480,0.0,0.0,0.0,0.0
+multifreq_015,MB hybrid,10 > 80,True,480,0.0,0.0,0.0,0.0
+multifreq_015,MB raw DTW,10 > 80,True,0,,,,
+multifreq_015,MB first predictor,10 > 80,True,502,0.0,0.0,0.0,0.0
+multifreq_015,Broadband hybrid,10 > 80,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband raw DTW,10 > 80,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband first predictor,10 > 80,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Band CCF anchor,10 > 80,True,480,0.0,0.0,0.0,0.0
+multifreq_015,MB hybrid,40 > 80,True,492,0.0,0.0,0.0,0.0
+multifreq_015,MB raw DTW,40 > 80,True,0,,,,
+multifreq_015,MB first predictor,40 > 80,True,509,0.0,0.0,0.0,0.0
+multifreq_015,Broadband hybrid,40 > 80,True,509,0.0,1.0,0.0,1.0
+multifreq_015,Broadband raw DTW,40 > 80,True,509,0.0,1.0,0.0,1.0
+multifreq_015,Broadband first predictor,40 > 80,True,503,0.0,1.0,0.0,1.0
+multifreq_015,Band CCF anchor,40 > 80,True,492,0.0,0.0,0.0,0.0
+multifreq_015,MB hybrid,10 > 40 > 80,True,480,0.0,0.0,0.0,0.0
+multifreq_015,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_015,MB first predictor,10 > 40 > 80,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband hybrid,10 > 40 > 80,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband raw DTW,10 > 40 > 80,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Broadband first predictor,10 > 40 > 80,True,502,0.0,1.0,0.0,1.0
+multifreq_015,Band CCF anchor,10 > 40 > 80,True,480,0.0,0.0,0.0,0.0
+multifreq_016,MB hybrid,10 > 40,True,940,1.0,0.0,1.0,0.0
+multifreq_016,MB raw DTW,10 > 40,True,0,,,,
+multifreq_016,MB first predictor,10 > 40,True,960,1.0,0.0,1.0,0.0
+multifreq_016,Broadband hybrid,10 > 40,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Broadband raw DTW,10 > 40,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Broadband first predictor,10 > 40,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Band CCF anchor,10 > 40,True,940,1.0,0.0,1.0,0.0
+multifreq_016,MB hybrid,10 > 80,True,960,1.0,0.0,1.0,0.0
+multifreq_016,MB raw DTW,10 > 80,True,960,0.0,0.0,0.0,0.0
+multifreq_016,MB first predictor,10 > 80,True,960,1.0,0.0,1.0,0.0
+multifreq_016,Broadband hybrid,10 > 80,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Broadband raw DTW,10 > 80,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Broadband first predictor,10 > 80,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Band CCF anchor,10 > 80,True,960,1.0,0.0,1.0,0.0
+multifreq_016,MB hybrid,40 > 80,True,947,0.0,0.0,0.0,0.0
+multifreq_016,MB raw DTW,40 > 80,True,0,,,,
+multifreq_016,MB first predictor,40 > 80,True,967,0.0,0.0,0.0,0.0
+multifreq_016,Broadband hybrid,40 > 80,True,967,0.0,1.0,0.0,1.0
+multifreq_016,Broadband raw DTW,40 > 80,True,967,0.0,1.0,0.0,1.0
+multifreq_016,Broadband first predictor,40 > 80,True,967,0.0,1.0,0.0,1.0
+multifreq_016,Band CCF anchor,40 > 80,True,947,0.0,0.0,0.0,0.0
+multifreq_016,MB hybrid,10 > 40 > 80,True,940,0.0,0.0,0.0,0.0
+multifreq_016,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_016,MB first predictor,10 > 40 > 80,True,960,0.0,0.0,0.0,0.0
+multifreq_016,Broadband hybrid,10 > 40 > 80,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Broadband raw DTW,10 > 40 > 80,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Broadband first predictor,10 > 40 > 80,True,960,0.0,1.0,0.0,1.0
+multifreq_016,Band CCF anchor,10 > 40 > 80,True,940,0.0,0.0,0.0,0.0
+multifreq_017,MB hybrid,10 > 40,False,973,0.0,0.0,0.0,0.0
+multifreq_017,MB raw DTW,10 > 40,False,0,,,,
+multifreq_017,MB first predictor,10 > 40,False,983,0.0,0.0,0.0,0.0
+multifreq_017,Broadband hybrid,10 > 40,False,960,0.0,1.0,0.0,1.0
+multifreq_017,Broadband raw DTW,10 > 40,False,0,,,,
+multifreq_017,Broadband first predictor,10 > 40,False,983,0.0,1.0,0.0,1.0
+multifreq_017,Band CCF anchor,10 > 40,False,973,0.0,0.0,0.0,0.0
+multifreq_017,MB hybrid,10 > 80,True,973,0.0,0.0,0.0,0.0
+multifreq_017,MB raw DTW,10 > 80,True,0,,,,
+multifreq_017,MB first predictor,10 > 80,True,983,0.0,1.0,0.0,1.0
+multifreq_017,Broadband hybrid,10 > 80,True,960,0.0,1.0,0.0,1.0
+multifreq_017,Broadband raw DTW,10 > 80,True,0,,,,
+multifreq_017,Broadband first predictor,10 > 80,True,983,0.0,1.0,0.0,1.0
+multifreq_017,Band CCF anchor,10 > 80,True,973,0.0,0.0,0.0,0.0
+multifreq_017,MB hybrid,40 > 80,False,983,1.0,0.0,1.0,0.0
+multifreq_017,MB raw DTW,40 > 80,False,0,,,,
+multifreq_017,MB first predictor,40 > 80,False,990,1.0,0.0,1.0,0.0
+multifreq_017,Broadband hybrid,40 > 80,False,967,0.0,1.0,0.0,1.0
+multifreq_017,Broadband raw DTW,40 > 80,False,0,,,,
+multifreq_017,Broadband first predictor,40 > 80,False,990,0.0,1.0,0.0,1.0
+multifreq_017,Band CCF anchor,40 > 80,False,983,1.0,0.0,1.0,0.0
+multifreq_017,MB hybrid,10 > 40 > 80,False,973,0.0,0.0,0.0,0.0
+multifreq_017,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_017,MB first predictor,10 > 40 > 80,False,983,0.0,0.0,0.0,0.0
+multifreq_017,Broadband hybrid,10 > 40 > 80,False,960,0.0,1.0,0.0,1.0
+multifreq_017,Broadband raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_017,Broadband first predictor,10 > 40 > 80,False,983,0.0,1.0,0.0,1.0
+multifreq_017,Band CCF anchor,10 > 40 > 80,False,973,0.0,0.0,0.0,0.0
+multifreq_018,MB hybrid,10 > 40,False,1952,1.0,0.0,1.0,0.0
+multifreq_018,MB raw DTW,10 > 40,False,0,,,,
+multifreq_018,MB first predictor,10 > 40,False,1969,1.0,0.0,1.0,0.0
+multifreq_018,Broadband hybrid,10 > 40,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Broadband raw DTW,10 > 40,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Broadband first predictor,10 > 40,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Band CCF anchor,10 > 40,False,1952,1.0,0.0,1.0,0.0
+multifreq_018,MB hybrid,10 > 80,False,1969,1.0,0.0,1.0,0.0
+multifreq_018,MB raw DTW,10 > 80,False,1969,0.0,0.0,0.0,0.0
+multifreq_018,MB first predictor,10 > 80,False,1969,1.0,0.0,1.0,0.0
+multifreq_018,Broadband hybrid,10 > 80,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Broadband raw DTW,10 > 80,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Broadband first predictor,10 > 80,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Band CCF anchor,10 > 80,False,1969,1.0,0.0,1.0,0.0
+multifreq_018,MB hybrid,40 > 80,True,1959,0.0,0.0,0.0,0.0
+multifreq_018,MB raw DTW,40 > 80,True,0,,,,
+multifreq_018,MB first predictor,40 > 80,True,1976,0.0,0.0,0.0,0.0
+multifreq_018,Broadband hybrid,40 > 80,True,1976,0.0,1.0,0.0,1.0
+multifreq_018,Broadband raw DTW,40 > 80,True,1976,0.0,1.0,0.0,1.0
+multifreq_018,Broadband first predictor,40 > 80,True,1976,0.0,1.0,0.0,1.0
+multifreq_018,Band CCF anchor,40 > 80,True,1959,0.0,0.0,0.0,0.0
+multifreq_018,MB hybrid,10 > 40 > 80,False,1952,0.0,0.0,0.0,0.0
+multifreq_018,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_018,MB first predictor,10 > 40 > 80,False,1969,0.0,0.0,0.0,0.0
+multifreq_018,Broadband hybrid,10 > 40 > 80,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Broadband raw DTW,10 > 40 > 80,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Broadband first predictor,10 > 40 > 80,False,1969,0.0,1.0,0.0,1.0
+multifreq_018,Band CCF anchor,10 > 40 > 80,False,1952,0.0,0.0,0.0,0.0
+multifreq_019,MB hybrid,10 > 40,True,663,1.0,0.0,1.0,0.0
+multifreq_019,MB raw DTW,10 > 40,True,0,,,,
+multifreq_019,MB first predictor,10 > 40,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband hybrid,10 > 40,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband raw DTW,10 > 40,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband first predictor,10 > 40,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Band CCF anchor,10 > 40,True,663,1.0,0.0,1.0,0.0
+multifreq_019,MB hybrid,10 > 80,True,659,1.0,0.0,1.0,0.0
+multifreq_019,MB raw DTW,10 > 80,True,0,,,,
+multifreq_019,MB first predictor,10 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband hybrid,10 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband raw DTW,10 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband first predictor,10 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Band CCF anchor,10 > 80,True,659,1.0,0.0,1.0,0.0
+multifreq_019,MB hybrid,40 > 80,True,666,1.0,0.0,1.0,0.0
+multifreq_019,MB raw DTW,40 > 80,True,0,,,,
+multifreq_019,MB first predictor,40 > 80,True,687,0.0,1.0,0.0,1.0
+multifreq_019,Broadband hybrid,40 > 80,True,687,0.0,1.0,0.0,1.0
+multifreq_019,Broadband raw DTW,40 > 80,True,687,0.0,1.0,0.0,1.0
+multifreq_019,Broadband first predictor,40 > 80,True,687,0.0,1.0,0.0,1.0
+multifreq_019,Band CCF anchor,40 > 80,True,666,1.0,0.0,1.0,0.0
+multifreq_019,MB hybrid,10 > 40 > 80,True,659,1.0,0.0,1.0,0.0
+multifreq_019,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_019,MB first predictor,10 > 40 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband hybrid,10 > 40 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband raw DTW,10 > 40 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Broadband first predictor,10 > 40 > 80,True,680,0.0,1.0,0.0,1.0
+multifreq_019,Band CCF anchor,10 > 40 > 80,True,659,1.0,0.0,1.0,0.0
+multifreq_020,MB hybrid,10 > 40,True,1652,0.0,0.0,0.0,0.0
+multifreq_020,MB raw DTW,10 > 40,True,0,,,,
+multifreq_020,MB first predictor,10 > 40,True,1662,0.0,0.0,0.0,0.0
+multifreq_020,Broadband hybrid,10 > 40,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Broadband raw DTW,10 > 40,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Broadband first predictor,10 > 40,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Band CCF anchor,10 > 40,True,1652,0.0,0.0,0.0,0.0
+multifreq_020,MB hybrid,10 > 80,True,1641,1.0,0.0,1.0,0.0
+multifreq_020,MB raw DTW,10 > 80,True,0,,,,
+multifreq_020,MB first predictor,10 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Broadband hybrid,10 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Broadband raw DTW,10 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Broadband first predictor,10 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Band CCF anchor,10 > 80,True,1641,1.0,0.0,1.0,0.0
+multifreq_020,MB hybrid,40 > 80,True,1648,1.0,0.0,1.0,0.0
+multifreq_020,MB raw DTW,40 > 80,True,0,,,,
+multifreq_020,MB first predictor,40 > 80,True,1669,1.0,0.0,1.0,0.0
+multifreq_020,Broadband hybrid,40 > 80,True,1669,0.0,1.0,0.0,1.0
+multifreq_020,Broadband raw DTW,40 > 80,True,1669,0.0,1.0,0.0,1.0
+multifreq_020,Broadband first predictor,40 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Band CCF anchor,40 > 80,True,1648,1.0,0.0,1.0,0.0
+multifreq_020,MB hybrid,10 > 40 > 80,True,1641,0.0,0.0,0.0,0.0
+multifreq_020,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_020,MB first predictor,10 > 40 > 80,True,1662,0.0,0.0,0.0,0.0
+multifreq_020,Broadband hybrid,10 > 40 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Broadband raw DTW,10 > 40 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Broadband first predictor,10 > 40 > 80,True,1662,0.0,1.0,0.0,1.0
+multifreq_020,Band CCF anchor,10 > 40 > 80,True,1641,0.0,0.0,0.0,0.0
+multifreq_021,MB hybrid,10 > 40,True,1159,0.0,0.0,0.0,0.0
+multifreq_021,MB raw DTW,10 > 40,True,0,,,,
+multifreq_021,MB first predictor,10 > 40,True,1182,0.0,1.0,0.0,1.0
+multifreq_021,Broadband hybrid,10 > 40,True,1182,0.0,1.0,0.0,1.0
+multifreq_021,Broadband raw DTW,10 > 40,True,1182,0.0,1.0,0.0,1.0
+multifreq_021,Broadband first predictor,10 > 40,True,1182,0.0,1.0,0.0,1.0
+multifreq_021,Band CCF anchor,10 > 40,True,1159,0.0,0.0,0.0,0.0
+multifreq_021,MB hybrid,10 > 80,False,1159,0.0,0.0,0.0,0.0
+multifreq_021,MB raw DTW,10 > 80,False,0,,,,
+multifreq_021,MB first predictor,10 > 80,False,1179,0.0,0.0,0.0,0.0
+multifreq_021,Broadband hybrid,10 > 80,False,1182,0.0,1.0,0.0,1.0
+multifreq_021,Broadband raw DTW,10 > 80,False,1182,0.0,1.0,0.0,1.0
+multifreq_021,Broadband first predictor,10 > 80,False,1182,0.0,1.0,0.0,1.0
+multifreq_021,Band CCF anchor,10 > 80,False,1156,0.0,0.0,0.0,0.0
+multifreq_021,MB hybrid,40 > 80,False,1172,0.0,0.0,0.0,0.0
+multifreq_021,MB raw DTW,40 > 80,False,0,,,,
+multifreq_021,MB first predictor,40 > 80,False,1179,0.0,0.0,0.0,0.0
+multifreq_021,Broadband hybrid,40 > 80,False,1189,0.0,1.0,0.0,1.0
+multifreq_021,Broadband raw DTW,40 > 80,False,1189,0.0,1.0,0.0,1.0
+multifreq_021,Broadband first predictor,40 > 80,False,1183,0.0,1.0,0.0,1.0
+multifreq_021,Band CCF anchor,40 > 80,False,1162,0.0,0.0,0.0,0.0
+multifreq_021,MB hybrid,10 > 40 > 80,False,1159,0.0,0.0,0.0,0.0
+multifreq_021,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_021,MB first predictor,10 > 40 > 80,False,1179,0.0,1.0,0.0,1.0
+multifreq_021,Broadband hybrid,10 > 40 > 80,False,1182,0.0,1.0,0.0,1.0
+multifreq_021,Broadband raw DTW,10 > 40 > 80,False,1182,0.0,1.0,0.0,1.0
+multifreq_021,Broadband first predictor,10 > 40 > 80,False,1182,0.0,1.0,0.0,1.0
+multifreq_021,Band CCF anchor,10 > 40 > 80,False,1156,0.0,0.0,0.0,0.0
+multifreq_022,MB hybrid,10 > 40,True,1723,0.0,0.0,0.0,0.0
+multifreq_022,MB raw DTW,10 > 40,True,1723,0.0,0.0,0.0,0.0
+multifreq_022,MB first predictor,10 > 40,True,1723,0.0,0.0,0.0,0.0
+multifreq_022,Broadband hybrid,10 > 40,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Broadband raw DTW,10 > 40,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Broadband first predictor,10 > 40,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Band CCF anchor,10 > 40,True,1723,0.0,0.0,0.0,0.0
+multifreq_022,MB hybrid,10 > 80,True,1702,1.0,0.0,1.0,0.0
+multifreq_022,MB raw DTW,10 > 80,True,0,,,,
+multifreq_022,MB first predictor,10 > 80,True,1723,1.0,0.0,1.0,0.0
+multifreq_022,Broadband hybrid,10 > 80,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Broadband raw DTW,10 > 80,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Broadband first predictor,10 > 80,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Band CCF anchor,10 > 80,True,1702,1.0,0.0,1.0,0.0
+multifreq_022,MB hybrid,40 > 80,True,1709,1.0,0.0,1.0,0.0
+multifreq_022,MB raw DTW,40 > 80,True,0,,,,
+multifreq_022,MB first predictor,40 > 80,True,1730,1.0,0.0,1.0,0.0
+multifreq_022,Broadband hybrid,40 > 80,True,1730,0.0,1.0,0.0,1.0
+multifreq_022,Broadband raw DTW,40 > 80,True,1730,0.0,1.0,0.0,1.0
+multifreq_022,Broadband first predictor,40 > 80,True,1730,0.0,1.0,0.0,1.0
+multifreq_022,Band CCF anchor,40 > 80,True,1709,1.0,0.0,1.0,0.0
+multifreq_022,MB hybrid,10 > 40 > 80,True,1702,0.0,0.0,0.0,0.0
+multifreq_022,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_022,MB first predictor,10 > 40 > 80,True,1723,0.0,0.0,0.0,0.0
+multifreq_022,Broadband hybrid,10 > 40 > 80,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Broadband raw DTW,10 > 40 > 80,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Broadband first predictor,10 > 40 > 80,True,1723,0.0,1.0,0.0,1.0
+multifreq_022,Band CCF anchor,10 > 40 > 80,True,1702,0.0,0.0,0.0,0.0
+multifreq_023,MB hybrid,10 > 40,True,1210,0.0,0.0,0.0,0.0
+multifreq_023,MB raw DTW,10 > 40,True,0,,,,
+multifreq_023,MB first predictor,10 > 40,True,1221,0.0,0.0,0.0,0.0
+multifreq_023,Broadband hybrid,10 > 40,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Broadband raw DTW,10 > 40,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Broadband first predictor,10 > 40,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Band CCF anchor,10 > 40,True,1210,0.0,0.0,0.0,0.0
+multifreq_023,MB hybrid,10 > 80,True,1210,0.0,0.0,0.0,0.0
+multifreq_023,MB raw DTW,10 > 80,True,0,,,,
+multifreq_023,MB first predictor,10 > 80,True,1221,0.0,0.0,0.0,0.0
+multifreq_023,Broadband hybrid,10 > 80,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Broadband raw DTW,10 > 80,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Broadband first predictor,10 > 80,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Band CCF anchor,10 > 80,True,1210,0.0,0.0,0.0,0.0
+multifreq_023,MB hybrid,40 > 80,True,1228,1.0,0.0,0.0,0.0
+multifreq_023,MB raw DTW,40 > 80,True,1228,0.0,0.0,0.0,0.0
+multifreq_023,MB first predictor,40 > 80,True,1228,1.0,0.0,0.0,0.0
+multifreq_023,Broadband hybrid,40 > 80,True,1228,0.0,1.0,0.0,1.0
+multifreq_023,Broadband raw DTW,40 > 80,True,1228,0.0,1.0,0.0,1.0
+multifreq_023,Broadband first predictor,40 > 80,True,1228,0.0,1.0,0.0,1.0
+multifreq_023,Band CCF anchor,40 > 80,True,1228,1.0,0.0,1.0,0.0
+multifreq_023,MB hybrid,10 > 40 > 80,True,1210,0.0,0.0,0.0,0.0
+multifreq_023,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_023,MB first predictor,10 > 40 > 80,True,1221,0.0,0.0,0.0,0.0
+multifreq_023,Broadband hybrid,10 > 40 > 80,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Broadband raw DTW,10 > 40 > 80,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Broadband first predictor,10 > 40 > 80,True,1221,0.0,1.0,0.0,1.0
+multifreq_023,Band CCF anchor,10 > 40 > 80,True,1210,0.0,0.0,0.0,0.0
+multifreq_024,MB hybrid,10 > 40,False,687,1.0,0.0,1.0,0.0
+multifreq_024,MB raw DTW,10 > 40,False,0,,,,
+multifreq_024,MB first predictor,10 > 40,False,707,1.0,0.0,1.0,0.0
+multifreq_024,Broadband hybrid,10 > 40,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Broadband raw DTW,10 > 40,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Broadband first predictor,10 > 40,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Band CCF anchor,10 > 40,False,687,1.0,0.0,1.0,0.0
+multifreq_024,MB hybrid,10 > 80,False,707,1.0,0.0,1.0,0.0
+multifreq_024,MB raw DTW,10 > 80,False,707,0.0,0.0,0.0,0.0
+multifreq_024,MB first predictor,10 > 80,False,707,1.0,0.0,1.0,0.0
+multifreq_024,Broadband hybrid,10 > 80,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Broadband raw DTW,10 > 80,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Broadband first predictor,10 > 80,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Band CCF anchor,10 > 80,False,707,1.0,0.0,1.0,0.0
+multifreq_024,MB hybrid,40 > 80,True,694,0.0,0.0,0.0,0.0
+multifreq_024,MB raw DTW,40 > 80,True,0,,,,
+multifreq_024,MB first predictor,40 > 80,True,714,0.0,0.0,0.0,0.0
+multifreq_024,Broadband hybrid,40 > 80,True,714,0.0,1.0,0.0,1.0
+multifreq_024,Broadband raw DTW,40 > 80,True,714,0.0,1.0,0.0,1.0
+multifreq_024,Broadband first predictor,40 > 80,True,714,0.0,1.0,0.0,1.0
+multifreq_024,Band CCF anchor,40 > 80,True,694,0.0,0.0,0.0,0.0
+multifreq_024,MB hybrid,10 > 40 > 80,False,687,0.0,0.0,0.0,0.0
+multifreq_024,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_024,MB first predictor,10 > 40 > 80,False,707,0.0,0.0,0.0,0.0
+multifreq_024,Broadband hybrid,10 > 40 > 80,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Broadband raw DTW,10 > 40 > 80,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Broadband first predictor,10 > 40 > 80,False,707,0.0,1.0,0.0,1.0
+multifreq_024,Band CCF anchor,10 > 40 > 80,False,687,0.0,0.0,0.0,0.0
+multifreq_025,MB hybrid,10 > 40,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB raw DTW,10 > 40,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB first predictor,10 > 40,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,Broadband hybrid,10 > 40,True,1366,0.0,1.0,0.0,1.0
+multifreq_025,Broadband raw DTW,10 > 40,True,0,,,,
+multifreq_025,Broadband first predictor,10 > 40,True,1373,0.0,1.0,0.0,1.0
+multifreq_025,Band CCF anchor,10 > 40,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB hybrid,10 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB raw DTW,10 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB first predictor,10 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,Broadband hybrid,10 > 80,True,1366,0.0,1.0,0.0,1.0
+multifreq_025,Broadband raw DTW,10 > 80,True,0,,,,
+multifreq_025,Broadband first predictor,10 > 80,True,1373,0.0,1.0,0.0,1.0
+multifreq_025,Band CCF anchor,10 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB hybrid,40 > 80,True,1380,1.0,0.0,1.0,0.0
+multifreq_025,MB raw DTW,40 > 80,True,1380,1.0,0.0,1.0,0.0
+multifreq_025,MB first predictor,40 > 80,True,1380,1.0,0.0,1.0,0.0
+multifreq_025,Broadband hybrid,40 > 80,True,1373,0.0,1.0,0.0,1.0
+multifreq_025,Broadband raw DTW,40 > 80,True,0,,,,
+multifreq_025,Broadband first predictor,40 > 80,True,1380,0.0,1.0,0.0,1.0
+multifreq_025,Band CCF anchor,40 > 80,True,1380,1.0,0.0,1.0,0.0
+multifreq_025,MB hybrid,10 > 40 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB raw DTW,10 > 40 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,MB first predictor,10 > 40 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_025,Broadband hybrid,10 > 40 > 80,True,1366,0.0,1.0,0.0,1.0
+multifreq_025,Broadband raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_025,Broadband first predictor,10 > 40 > 80,True,1373,0.0,1.0,0.0,1.0
+multifreq_025,Band CCF anchor,10 > 40 > 80,True,1373,0.0,0.0,0.0,0.0
+multifreq_026,MB hybrid,10 > 40,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB raw DTW,10 > 40,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB first predictor,10 > 40,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,Broadband hybrid,10 > 40,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Broadband raw DTW,10 > 40,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Broadband first predictor,10 > 40,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Band CCF anchor,10 > 40,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB hybrid,10 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB raw DTW,10 > 80,True,1424,1.0,0.0,1.0,0.0
+multifreq_026,MB first predictor,10 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,Broadband hybrid,10 > 80,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Broadband raw DTW,10 > 80,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Broadband first predictor,10 > 80,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Band CCF anchor,10 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB hybrid,40 > 80,True,1431,0.0,0.0,0.0,0.0
+multifreq_026,MB raw DTW,40 > 80,True,1431,1.0,0.0,1.0,0.0
+multifreq_026,MB first predictor,40 > 80,True,1431,0.0,0.0,0.0,0.0
+multifreq_026,Broadband hybrid,40 > 80,True,1431,0.0,1.0,0.0,1.0
+multifreq_026,Broadband raw DTW,40 > 80,True,1431,0.0,1.0,0.0,1.0
+multifreq_026,Broadband first predictor,40 > 80,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Band CCF anchor,40 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB hybrid,10 > 40 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB raw DTW,10 > 40 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,MB first predictor,10 > 40 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_026,Broadband hybrid,10 > 40 > 80,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Broadband raw DTW,10 > 40 > 80,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Broadband first predictor,10 > 40 > 80,True,1424,0.0,1.0,0.0,1.0
+multifreq_026,Band CCF anchor,10 > 40 > 80,True,1424,0.0,0.0,0.0,0.0
+multifreq_027,MB hybrid,10 > 40,False,1067,1.0,0.0,1.0,0.0
+multifreq_027,MB raw DTW,10 > 40,False,0,,,,
+multifreq_027,MB first predictor,10 > 40,False,1084,1.0,0.0,1.0,0.0
+multifreq_027,Broadband hybrid,10 > 40,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Broadband raw DTW,10 > 40,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Broadband first predictor,10 > 40,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Band CCF anchor,10 > 40,False,1067,1.0,0.0,1.0,0.0
+multifreq_027,MB hybrid,10 > 80,False,1063,1.0,0.0,1.0,0.0
+multifreq_027,MB raw DTW,10 > 80,False,0,,,,
+multifreq_027,MB first predictor,10 > 80,False,1084,1.0,0.0,1.0,0.0
+multifreq_027,Broadband hybrid,10 > 80,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Broadband raw DTW,10 > 80,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Broadband first predictor,10 > 80,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Band CCF anchor,10 > 80,False,1063,1.0,0.0,1.0,0.0
+multifreq_027,MB hybrid,40 > 80,True,1070,1.0,0.0,1.0,0.0
+multifreq_027,MB raw DTW,40 > 80,True,0,,,,
+multifreq_027,MB first predictor,40 > 80,True,1091,0.0,1.0,0.0,1.0
+multifreq_027,Broadband hybrid,40 > 80,True,1091,0.0,1.0,0.0,1.0
+multifreq_027,Broadband raw DTW,40 > 80,True,1091,0.0,1.0,0.0,1.0
+multifreq_027,Broadband first predictor,40 > 80,True,1091,0.0,1.0,0.0,1.0
+multifreq_027,Band CCF anchor,40 > 80,True,1070,1.0,0.0,1.0,0.0
+multifreq_027,MB hybrid,10 > 40 > 80,False,1063,1.0,0.0,1.0,0.0
+multifreq_027,MB raw DTW,10 > 40 > 80,False,0,,,,
+multifreq_027,MB first predictor,10 > 40 > 80,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Broadband hybrid,10 > 40 > 80,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Broadband raw DTW,10 > 40 > 80,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Broadband first predictor,10 > 40 > 80,False,1084,0.0,1.0,0.0,1.0
+multifreq_027,Band CCF anchor,10 > 40 > 80,False,1063,1.0,0.0,1.0,0.0
+multifreq_028,MB hybrid,10 > 40,True,546,0.0,0.0,0.0,0.0
+multifreq_028,MB raw DTW,10 > 40,True,0,,,,
+multifreq_028,MB first predictor,10 > 40,True,569,0.0,0.0,0.0,0.0
+multifreq_028,Broadband hybrid,10 > 40,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Broadband raw DTW,10 > 40,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Broadband first predictor,10 > 40,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Band CCF anchor,10 > 40,True,546,0.0,0.0,0.0,0.0
+multifreq_028,MB hybrid,10 > 80,True,546,0.0,0.0,0.0,0.0
+multifreq_028,MB raw DTW,10 > 80,True,0,,,,
+multifreq_028,MB first predictor,10 > 80,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Broadband hybrid,10 > 80,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Broadband raw DTW,10 > 80,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Broadband first predictor,10 > 80,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Band CCF anchor,10 > 80,True,546,0.0,0.0,0.0,0.0
+multifreq_028,MB hybrid,40 > 80,True,566,1.0,0.0,1.0,0.0
+multifreq_028,MB raw DTW,40 > 80,True,0,,,,
+multifreq_028,MB first predictor,40 > 80,True,576,1.0,0.0,1.0,0.0
+multifreq_028,Broadband hybrid,40 > 80,True,576,0.0,1.0,0.0,1.0
+multifreq_028,Broadband raw DTW,40 > 80,True,576,0.0,1.0,0.0,1.0
+multifreq_028,Broadband first predictor,40 > 80,True,576,0.0,1.0,0.0,1.0
+multifreq_028,Band CCF anchor,40 > 80,True,566,1.0,0.0,1.0,0.0
+multifreq_028,MB hybrid,10 > 40 > 80,True,546,0.0,0.0,0.0,0.0
+multifreq_028,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_028,MB first predictor,10 > 40 > 80,True,569,0.0,0.0,0.0,0.0
+multifreq_028,Broadband hybrid,10 > 40 > 80,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Broadband raw DTW,10 > 40 > 80,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Broadband first predictor,10 > 40 > 80,True,569,0.0,1.0,0.0,1.0
+multifreq_028,Band CCF anchor,10 > 40 > 80,True,546,0.0,0.0,0.0,0.0
+multifreq_029,MB hybrid,10 > 40,True,1535,0.0,0.0,0.0,0.0
+multifreq_029,MB raw DTW,10 > 40,True,0,,,,
+multifreq_029,MB first predictor,10 > 40,True,1558,0.0,0.0,0.0,0.0
+multifreq_029,Broadband hybrid,10 > 40,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Broadband raw DTW,10 > 40,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Broadband first predictor,10 > 40,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Band CCF anchor,10 > 40,True,1535,0.0,0.0,0.0,0.0
+multifreq_029,MB hybrid,10 > 80,True,1535,0.0,0.0,0.0,0.0
+multifreq_029,MB raw DTW,10 > 80,True,0,,,,
+multifreq_029,MB first predictor,10 > 80,True,1558,0.0,0.0,0.0,0.0
+multifreq_029,Broadband hybrid,10 > 80,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Broadband raw DTW,10 > 80,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Broadband first predictor,10 > 80,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Band CCF anchor,10 > 80,True,1535,0.0,0.0,0.0,0.0
+multifreq_029,MB hybrid,40 > 80,True,1565,1.0,0.0,1.0,0.0
+multifreq_029,MB raw DTW,40 > 80,True,1565,1.0,0.0,1.0,0.0
+multifreq_029,MB first predictor,40 > 80,True,1562,1.0,0.0,1.0,0.0
+multifreq_029,Broadband hybrid,40 > 80,True,1565,0.0,1.0,0.0,1.0
+multifreq_029,Broadband raw DTW,40 > 80,True,1565,0.0,1.0,0.0,1.0
+multifreq_029,Broadband first predictor,40 > 80,True,1559,0.0,1.0,0.0,1.0
+multifreq_029,Band CCF anchor,40 > 80,True,1562,1.0,0.0,1.0,0.0
+multifreq_029,MB hybrid,10 > 40 > 80,True,1535,0.0,0.0,0.0,0.0
+multifreq_029,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_029,MB first predictor,10 > 40 > 80,True,1558,0.0,0.0,0.0,0.0
+multifreq_029,Broadband hybrid,10 > 40 > 80,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Broadband raw DTW,10 > 40 > 80,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Broadband first predictor,10 > 40 > 80,True,1558,0.0,1.0,0.0,1.0
+multifreq_029,Band CCF anchor,10 > 40 > 80,True,1535,0.0,0.0,0.0,0.0
+multifreq_030,MB hybrid,10 > 40,True,1889,0.0,0.0,0.0,0.0
+multifreq_030,MB raw DTW,10 > 40,True,0,,,,
+multifreq_030,MB first predictor,10 > 40,True,1912,0.0,0.0,0.0,0.0
+multifreq_030,Broadband hybrid,10 > 40,True,1888,0.0,1.0,0.0,1.0
+multifreq_030,Broadband raw DTW,10 > 40,True,0,,,,
+multifreq_030,Broadband first predictor,10 > 40,True,1912,0.0,1.0,0.0,1.0
+multifreq_030,Band CCF anchor,10 > 40,True,1889,0.0,0.0,0.0,0.0
+multifreq_030,MB hybrid,10 > 80,True,1889,0.0,0.0,0.0,0.0
+multifreq_030,MB raw DTW,10 > 80,True,0,,,,
+multifreq_030,MB first predictor,10 > 80,True,1912,0.0,1.0,0.0,1.0
+multifreq_030,Broadband hybrid,10 > 80,True,1888,0.0,1.0,0.0,1.0
+multifreq_030,Broadband raw DTW,10 > 80,True,0,,,,
+multifreq_030,Broadband first predictor,10 > 80,True,1912,0.0,1.0,0.0,1.0
+multifreq_030,Band CCF anchor,10 > 80,True,1889,0.0,0.0,0.0,0.0
+multifreq_030,MB hybrid,40 > 80,True,1898,1.0,0.0,1.0,0.0
+multifreq_030,MB raw DTW,40 > 80,True,0,,,,
+multifreq_030,MB first predictor,40 > 80,True,1919,1.0,0.0,1.0,0.0
+multifreq_030,Broadband hybrid,40 > 80,True,1895,0.0,1.0,0.0,1.0
+multifreq_030,Broadband raw DTW,40 > 80,True,0,,,,
+multifreq_030,Broadband first predictor,40 > 80,True,1919,0.0,1.0,0.0,1.0
+multifreq_030,Band CCF anchor,40 > 80,True,1898,1.0,0.0,1.0,0.0
+multifreq_030,MB hybrid,10 > 40 > 80,True,1889,0.0,0.0,0.0,0.0
+multifreq_030,MB raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_030,MB first predictor,10 > 40 > 80,True,1912,0.0,0.0,0.0,0.0
+multifreq_030,Broadband hybrid,10 > 40 > 80,True,1888,0.0,1.0,0.0,1.0
+multifreq_030,Broadband raw DTW,10 > 40 > 80,True,0,,,,
+multifreq_030,Broadband first predictor,10 > 40 > 80,True,1912,0.0,1.0,0.0,1.0
+multifreq_030,Band CCF anchor,10 > 40 > 80,True,1889,0.0,0.0,0.0,0.0

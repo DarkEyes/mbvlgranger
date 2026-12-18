@@ -1,0 +1,57 @@
+{
+  "staged_gauges": 442,
+  "staged_bytes": 149934433,
+  "planned_pilot_ids": [
+    "06903400",
+    "02096846",
+    "02297155",
+    "08196000",
+    "01667500",
+    "01586610"
+  ],
+  "six_gauge_preprocessing_reproducibility": "bitwise equal for three primary representations",
+  "monthly_variance_ratios": [
+    {
+      "representation": "broadband",
+      "variable": "discharge",
+      "median": 56.082900583161624,
+      "q25": 20.328579686255004,
+      "q75": 319.96822837240387
+    },
+    {
+      "representation": "broadband",
+      "variable": "precipitation",
+      "median": 3.8887460299937473,
+      "q25": 2.879885207802256,
+      "q75": 6.734664507252999
+    },
+    {
+      "representation": "high",
+      "variable": "discharge",
+      "median": 67.66114149367758,
+      "q25": 27.295788067805105,
+      "q75": 618.9111604651613
+    },
+    {
+      "representation": "high",
+      "variable": "precipitation",
+      "median": 3.6370343320885596,
+      "q25": 2.7948354763480303,
+      "q75": 6.314522559105738
+    },
+    {
+      "representation": "low",
+      "variable": "discharge",
+      "median": 18.125029158683752,
+      "q25": 8.984468243335265,
+      "q75": 41.3571045082863
+    },
+    {
+      "representation": "low",
+      "variable": "precipitation",
+      "median": 4.2712025838795125,
+      "q25": 2.766139090453664,
+      "q75": 8.212816150971534
+    }
+  ]
+}

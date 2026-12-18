@@ -1,0 +1,57 @@
+
+DOMAIN-INFORMED BAND SELECTION TEST
+Band selection based on dataset generation (Paper Section 4.2.1)
+
+Found 240 files
+Testing with domain-informed band selection...
+================================================================================
+Progress: 50/240
+Progress: 100/240
+Progress: 150/240
+Progress: 200/240
+Completed: 240/240 files
+
+predicted
+False    131
+True     109
+Name: count, dtype: int64
+dataset_type
+basic        0.833333
+broadband    0.933333
+multifreq    0.966667
+random       0.958333
+variable     0.733333
+Name: correct, dtype: float64
+================================================================================
+MB-VLGC WITH DOMAIN-INFORMED BAND SELECTION
+================================================================================
+
+OVERALL PERFORMANCE:
+  Accuracy:  0.912
+  Precision: 0.954
+  Recall:    0.867
+  F1 Score:  0.908
+
+PERFORMANCE BY DATASET TYPE:
+  Type            Acc     N Bands                               Justification                           
+  ---------------------------------------------------------------------------------------------------------
+  random        0.958   120 None                                Control (no causality)                  
+  basic         0.833    30 None                                No frequency structure (fixed lag)      
+  variable      0.733    30 None                                No frequency structure (time-varying lag)
+  broadband     0.933    30 {'signal': (1, 80), 'other': (81, 160)} Signal generated in 1-50 Hz             
+  multifreq     0.967    30 {'band_10hz': (1, 20), 'band_40hz': (20, 60), 'band_80hz': (60, 100)} Isolates 10, 40, 80 Hz components       
+
+FALSE POSITIVE RATE:
+  0.042 (4.2%)
+
+CONFUSION MATRIX:
+               Predicted
+              No   Yes
+  Actual No   115     5
+         Yes   16   104
+
+================================================================================
+
+Results saved:
+  - domain_informed_results.csv
+  - domain_informed_metrics.csv

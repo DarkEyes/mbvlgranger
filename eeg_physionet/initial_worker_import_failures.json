@@ -1,0 +1,322 @@
+[
+  [
+    [
+      "S001",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S001",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S001",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S001",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S002",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S002",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S002",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S002",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S003",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S003",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S003",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S003",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S004",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S004",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S004",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S004",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S005",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S005",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S005",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S005",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S006",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S006",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S006",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S006",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S007",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S007",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S007",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S007",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S008",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S008",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S008",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S008",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S009",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S009",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S009",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S009",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S010",
+      "R01",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S010",
+      "R01",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S010",
+      "R02",
+      "published"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ],
+  [
+    [
+      "S010",
+      "R02",
+      "legacy"
+    ],
+    "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')"
+  ]
+]

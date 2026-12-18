@@ -1,0 +1,721 @@
+filename,cohort,case,band,method,scope,truth_n,effective_n,raw_n,fraction_within_dtw_bound,hybrid_mae,raw_mae,effective_mae
+multifreq_variable_001.mat,near_matched,1,band_10hz,MB-VLGC automatic,all_valid,545,545,0,,62.10091743119266,,15.100917431192661
+multifreq_variable_001.mat,near_matched,1,band_10hz,MB-VLGC automatic,nonbase,10,10,0,,67.5,,20.5
+multifreq_variable_001.mat,near_matched,1,band_40hz,MB-VLGC automatic,all_valid,552,552,552,1.0,37.14855072463768,5.407608695652174,37.14855072463768
+multifreq_variable_001.mat,near_matched,1,band_40hz,MB-VLGC automatic,nonbase,12,12,12,1.0,30.75,16.0,30.75
+multifreq_variable_001.mat,near_matched,1,band_80hz,MB-VLGC automatic,all_valid,556,556,556,1.0,10.588129496402878,10.309352517985612,10.588129496402878
+multifreq_variable_001.mat,near_matched,1,band_80hz,MB-VLGC automatic,nonbase,10,10,10,1.0,4.8,4.6,4.8
+multifreq_variable_001.mat,near_matched,1,band_10hz,MB-VLGC old order,all_valid,545,445,0,,62.10091743119266,,15.123595505617978
+multifreq_variable_001.mat,near_matched,1,band_10hz,MB-VLGC old order,nonbase,10,10,0,,67.5,,20.5
+multifreq_variable_001.mat,near_matched,1,band_40hz,MB-VLGC old order,all_valid,552,445,552,1.0,37.14855072463768,5.407608695652174,41.94157303370787
+multifreq_variable_001.mat,near_matched,1,band_40hz,MB-VLGC old order,nonbase,12,12,12,1.0,30.75,16.0,30.75
+multifreq_variable_001.mat,near_matched,1,band_80hz,MB-VLGC old order,all_valid,556,445,556,1.0,10.588129496402878,10.309352517985612,10.77752808988764
+multifreq_variable_001.mat,near_matched,1,band_80hz,MB-VLGC old order,nonbase,10,10,10,1.0,4.8,4.6,4.8
+multifreq_variable_002.mat,near_matched,2,band_10hz,MB-VLGC automatic,all_valid,678,678,678,0.9970501474926253,0.8451327433628318,25.190265486725664,0.8451327433628318
+multifreq_variable_002.mat,near_matched,2,band_10hz,MB-VLGC automatic,nonbase,2,2,2,0.0,1.5,29.0,1.5
+multifreq_variable_002.mat,near_matched,2,band_40hz,MB-VLGC automatic,all_valid,685,685,685,0.983941605839416,0.2029197080291971,0.2510948905109489,0.2029197080291971
+multifreq_variable_002.mat,near_matched,2,band_40hz,MB-VLGC automatic,nonbase,11,11,11,0.0,7.2727272727272725,7.545454545454546,7.2727272727272725
+multifreq_variable_002.mat,near_matched,2,band_80hz,MB-VLGC automatic,all_valid,689,689,0,,100.19738751814224,,4.197387518142235
+multifreq_variable_002.mat,near_matched,2,band_80hz,MB-VLGC automatic,nonbase,16,16,0,,108.5,,12.5
+multifreq_variable_002.mat,near_matched,2,band_10hz,MB-VLGC old order,all_valid,678,550,678,0.9970501474926253,0.8451327433628318,25.190265486725664,0.8236363636363636
+multifreq_variable_002.mat,near_matched,2,band_10hz,MB-VLGC old order,nonbase,2,2,2,0.0,1.5,29.0,1.5
+multifreq_variable_002.mat,near_matched,2,band_40hz,MB-VLGC old order,all_valid,685,550,685,0.983941605839416,0.2029197080291971,0.2510948905109489,0.2381818181818182
+multifreq_variable_002.mat,near_matched,2,band_40hz,MB-VLGC old order,nonbase,11,11,11,0.0,7.2727272727272725,7.545454545454546,7.2727272727272725
+multifreq_variable_002.mat,near_matched,2,band_80hz,MB-VLGC old order,all_valid,689,550,0,,100.19738751814224,,4.247272727272727
+multifreq_variable_002.mat,near_matched,2,band_80hz,MB-VLGC old order,nonbase,16,16,0,,108.5,,12.5
+multifreq_variable_003.mat,near_matched,3,band_10hz,MB-VLGC automatic,all_valid,1433,1433,1433,0.0,13.702721563154222,14.181437543614795,13.702721563154222
+multifreq_variable_003.mat,near_matched,3,band_10hz,MB-VLGC automatic,nonbase,1,1,1,0.0,15.0,15.0,15.0
+multifreq_variable_003.mat,near_matched,3,band_40hz,MB-VLGC automatic,all_valid,1440,1440,0,,25.03125,,8.03125
+multifreq_variable_003.mat,near_matched,3,band_40hz,MB-VLGC automatic,nonbase,9,9,0,,30.0,,13.0
+multifreq_variable_003.mat,near_matched,3,band_80hz,MB-VLGC automatic,all_valid,1444,1444,1444,1.0,46.24376731301939,0.0221606648199446,46.24376731301939
+multifreq_variable_003.mat,near_matched,3,band_80hz,MB-VLGC automatic,nonbase,7,7,7,1.0,96.0,4.0,96.0
+multifreq_variable_003.mat,near_matched,3,band_10hz,MB-VLGC old order,all_valid,1433,1151,1433,0.0,13.702721563154222,14.181437543614795,13.679409209383145
+multifreq_variable_003.mat,near_matched,3,band_10hz,MB-VLGC old order,nonbase,1,1,1,0.0,15.0,15.0,15.0
+multifreq_variable_003.mat,near_matched,3,band_40hz,MB-VLGC old order,all_valid,1440,1151,0,,25.03125,,8.039096437880104
+multifreq_variable_003.mat,near_matched,3,band_40hz,MB-VLGC old order,nonbase,9,9,0,,30.0,,13.0
+multifreq_variable_003.mat,near_matched,3,band_80hz,MB-VLGC old order,all_valid,1444,1151,1444,1.0,46.24376731301939,0.0221606648199446,48.545612510860124
+multifreq_variable_003.mat,near_matched,3,band_80hz,MB-VLGC old order,nonbase,7,7,7,1.0,96.0,4.0,96.0
+multifreq_variable_004.mat,near_matched,4,band_10hz,MB-VLGC automatic,all_valid,1124,1124,0,,100.00266903914591,,15.002669039145907
+multifreq_variable_004.mat,near_matched,4,band_10hz,MB-VLGC automatic,nonbase,2,2,0,,101.5,,16.5
+multifreq_variable_004.mat,near_matched,4,band_40hz,MB-VLGC automatic,all_valid,1131,1131,0,,75.04862953138816,,8.048629531388151
+multifreq_variable_004.mat,near_matched,4,band_40hz,MB-VLGC automatic,nonbase,10,10,0,,80.5,,13.5
+multifreq_variable_004.mat,near_matched,4,band_80hz,MB-VLGC automatic,all_valid,1135,1135,1135,1.0,91.83612334801762,0.2431718061674009,91.83612334801762
+multifreq_variable_004.mat,near_matched,4,band_80hz,MB-VLGC automatic,nonbase,21,21,21,1.0,75.61904761904762,8.523809523809524,75.61904761904762
+multifreq_variable_004.mat,near_matched,4,band_10hz,MB-VLGC old order,all_valid,1124,905,0,,100.00266903914591,,15.003314917127073
+multifreq_variable_004.mat,near_matched,4,band_10hz,MB-VLGC old order,nonbase,2,2,0,,101.5,,16.5
+multifreq_variable_004.mat,near_matched,4,band_40hz,MB-VLGC old order,all_valid,1131,905,0,,75.04862953138816,,8.060773480662984
+multifreq_variable_004.mat,near_matched,4,band_40hz,MB-VLGC old order,nonbase,10,10,0,,80.5,,13.5
+multifreq_variable_004.mat,near_matched,4,band_80hz,MB-VLGC old order,all_valid,1135,905,1135,1.0,91.83612334801762,0.2431718061674009,115.17237569060774
+multifreq_variable_004.mat,near_matched,4,band_80hz,MB-VLGC old order,nonbase,21,21,21,1.0,75.61904761904762,8.523809523809524,75.61904761904762
+multifreq_variable_005.mat,near_matched,5,band_10hz,MB-VLGC automatic,all_valid,1289,1289,1289,0.0,12.911559348332041,12.977501939487976,12.911559348332041
+multifreq_variable_005.mat,near_matched,5,band_10hz,MB-VLGC automatic,nonbase,2,2,2,0.0,14.0,14.0,14.0
+multifreq_variable_005.mat,near_matched,5,band_40hz,MB-VLGC automatic,all_valid,1296,1271,1296,1.0,102.95293209876543,15.500771604938272,104.82061369000787
+multifreq_variable_005.mat,near_matched,5,band_40hz,MB-VLGC automatic,nonbase,4,4,4,1.0,129.0,22.25,129.0
+multifreq_variable_005.mat,near_matched,5,band_80hz,MB-VLGC automatic,all_valid,1300,1300,1300,1.0,90.42692307692307,14.238461538461538,90.42692307692307
+multifreq_variable_005.mat,near_matched,5,band_80hz,MB-VLGC automatic,nonbase,5,5,5,1.0,26.0,26.0,26.0
+multifreq_variable_005.mat,near_matched,5,band_10hz,MB-VLGC old order,all_valid,1289,1036,1289,0.0,12.911559348332041,12.977501939487976,12.872586872586872
+multifreq_variable_005.mat,near_matched,5,band_10hz,MB-VLGC old order,nonbase,2,2,2,0.0,14.0,14.0,14.0
+multifreq_variable_005.mat,near_matched,5,band_40hz,MB-VLGC old order,all_valid,1296,1036,1296,1.0,102.95293209876543,15.500771604938272,125.8484555984556
+multifreq_variable_005.mat,near_matched,5,band_40hz,MB-VLGC old order,nonbase,4,4,4,1.0,129.0,22.25,129.0
+multifreq_variable_005.mat,near_matched,5,band_80hz,MB-VLGC old order,all_valid,1300,1036,1300,1.0,90.42692307692307,14.238461538461538,109.83397683397683
+multifreq_variable_005.mat,near_matched,5,band_80hz,MB-VLGC old order,nonbase,5,5,5,1.0,26.0,26.0,26.0
+multifreq_variable_006.mat,near_matched,6,band_10hz,MB-VLGC automatic,all_valid,1719,1719,1719,1.0,217.51250727166956,25.16870273414776,217.51250727166956
+multifreq_variable_006.mat,near_matched,6,band_10hz,MB-VLGC automatic,nonbase,6,6,6,1.0,271.5,25.833333333333332,271.5
+multifreq_variable_006.mat,near_matched,6,band_40hz,MB-VLGC automatic,all_valid,1726,1726,0,,200.05272305909617,,8.052723059096175
+multifreq_variable_006.mat,near_matched,6,band_40hz,MB-VLGC automatic,nonbase,13,13,0,,207.0,,15.0
+multifreq_variable_006.mat,near_matched,6,band_80hz,MB-VLGC automatic,all_valid,1730,1730,0,,25.008670520231213,,4.008670520231214
+multifreq_variable_006.mat,near_matched,6,band_80hz,MB-VLGC automatic,nonbase,5,5,0,,28.0,,7.0
+multifreq_variable_006.mat,near_matched,6,band_10hz,MB-VLGC old order,all_valid,1719,1378,1719,1.0,217.51250727166956,25.16870273414776,259.1357039187228
+multifreq_variable_006.mat,near_matched,6,band_10hz,MB-VLGC old order,nonbase,6,6,6,1.0,271.5,25.833333333333332,271.5
+multifreq_variable_006.mat,near_matched,6,band_40hz,MB-VLGC old order,all_valid,1726,1378,0,,200.05272305909617,,8.066037735849056
+multifreq_variable_006.mat,near_matched,6,band_40hz,MB-VLGC old order,nonbase,13,13,0,,207.0,,15.0
+multifreq_variable_006.mat,near_matched,6,band_80hz,MB-VLGC old order,all_valid,1730,1378,0,,25.008670520231213,,4.010885341074021
+multifreq_variable_006.mat,near_matched,6,band_80hz,MB-VLGC old order,nonbase,5,5,0,,28.0,,7.0
+multifreq_variable_007.mat,near_matched,7,band_10hz,MB-VLGC automatic,all_valid,1066,1066,0,,188.03377110694183,,15.033771106941838
+multifreq_variable_007.mat,near_matched,7,band_10hz,MB-VLGC automatic,nonbase,8,8,0,,192.5,,19.5
+multifreq_variable_007.mat,near_matched,7,band_40hz,MB-VLGC automatic,all_valid,1073,998,1073,1.0,32.753028890959925,9.717614165890028,34.61823647294589
+multifreq_variable_007.mat,near_matched,7,band_40hz,MB-VLGC automatic,nonbase,13,13,13,1.0,45.23076923076923,21.46153846153846,45.23076923076923
+multifreq_variable_007.mat,near_matched,7,band_80hz,MB-VLGC automatic,all_valid,1077,1077,1077,1.0,12.154131847725163,0.2181987000928505,12.154131847725163
+multifreq_variable_007.mat,near_matched,7,band_80hz,MB-VLGC automatic,nonbase,6,6,6,1.0,16.666666666666668,5.5,16.666666666666668
+multifreq_variable_007.mat,near_matched,7,band_10hz,MB-VLGC old order,all_valid,1066,859,0,,188.03377110694183,,15.041909196740395
+multifreq_variable_007.mat,near_matched,7,band_10hz,MB-VLGC old order,nonbase,8,8,0,,192.5,,19.5
+multifreq_variable_007.mat,near_matched,7,band_40hz,MB-VLGC old order,all_valid,1073,859,1073,1.0,32.753028890959925,9.717614165890028,34.657741559953436
+multifreq_variable_007.mat,near_matched,7,band_40hz,MB-VLGC old order,nonbase,13,13,13,1.0,45.23076923076923,21.46153846153846,45.23076923076923
+multifreq_variable_007.mat,near_matched,7,band_80hz,MB-VLGC old order,all_valid,1077,859,1077,1.0,12.154131847725163,0.2181987000928505,12.29918509895227
+multifreq_variable_007.mat,near_matched,7,band_80hz,MB-VLGC old order,nonbase,6,6,6,1.0,16.666666666666668,5.5,16.666666666666668
+multifreq_variable_008.mat,near_matched,8,band_10hz,MB-VLGC automatic,all_valid,1839,1839,0,,175.0016313213703,,15.00163132137031
+multifreq_variable_008.mat,near_matched,8,band_10hz,MB-VLGC automatic,nonbase,2,2,0,,176.5,,16.5
+multifreq_variable_008.mat,near_matched,8,band_40hz,MB-VLGC automatic,all_valid,1846,1846,1846,1.0,24.295232936078005,0.13705308775731312,24.295232936078005
+multifreq_variable_008.mat,near_matched,8,band_40hz,MB-VLGC automatic,nonbase,17,17,17,1.0,18.529411764705884,10.882352941176471,18.529411764705884
+multifreq_variable_008.mat,near_matched,8,band_80hz,MB-VLGC automatic,all_valid,1850,1850,1850,1.0,189.89729729729729,18.649729729729728,189.89729729729729
+multifreq_variable_008.mat,near_matched,8,band_80hz,MB-VLGC automatic,nonbase,20,20,20,1.0,153.5,16.55,153.5
+multifreq_variable_008.mat,near_matched,8,band_10hz,MB-VLGC old order,all_valid,1839,1473,0,,175.0016313213703,,15.0020366598778
+multifreq_variable_008.mat,near_matched,8,band_10hz,MB-VLGC old order,nonbase,2,2,0,,176.5,,16.5
+multifreq_variable_008.mat,near_matched,8,band_40hz,MB-VLGC old order,all_valid,1846,1473,1846,1.0,24.295232936078005,0.13705308775731312,25.38900203665988
+multifreq_variable_008.mat,near_matched,8,band_40hz,MB-VLGC old order,nonbase,17,17,17,1.0,18.529411764705884,10.882352941176471,18.529411764705884
+multifreq_variable_008.mat,near_matched,8,band_80hz,MB-VLGC old order,all_valid,1850,1473,1850,1.0,189.89729729729729,18.649729729729728,234.78750848608283
+multifreq_variable_008.mat,near_matched,8,band_80hz,MB-VLGC old order,nonbase,20,20,20,1.0,153.5,16.55,153.5
+multifreq_variable_009.mat,near_matched,9,band_10hz,MB-VLGC automatic,all_valid,1101,1101,0,,16.040871934604905,,15.040871934604905
+multifreq_variable_009.mat,near_matched,9,band_10hz,MB-VLGC automatic,nonbase,9,9,0,,21.0,,20.0
+multifreq_variable_009.mat,near_matched,9,band_40hz,MB-VLGC automatic,all_valid,1108,1108,1108,1.0,70.93501805054152,4.3014440433212995,70.93501805054152
+multifreq_variable_009.mat,near_matched,9,band_40hz,MB-VLGC automatic,nonbase,4,4,4,1.0,8.0,8.0,8.0
+multifreq_variable_009.mat,near_matched,9,band_80hz,MB-VLGC automatic,all_valid,1112,1112,0,,25.107913669064747,,4.107913669064748
+multifreq_variable_009.mat,near_matched,9,band_80hz,MB-VLGC automatic,nonbase,15,15,0,,33.0,,12.0
+multifreq_variable_009.mat,near_matched,9,band_10hz,MB-VLGC old order,all_valid,1101,887,0,,16.040871934604905,,15.050732807215333
+multifreq_variable_009.mat,near_matched,9,band_10hz,MB-VLGC old order,nonbase,9,9,0,,21.0,,20.0
+multifreq_variable_009.mat,near_matched,9,band_40hz,MB-VLGC old order,all_valid,1108,887,1108,1.0,70.93501805054152,4.3014440433212995,86.28072153325817
+multifreq_variable_009.mat,near_matched,9,band_40hz,MB-VLGC old order,nonbase,4,4,4,1.0,8.0,8.0,8.0
+multifreq_variable_009.mat,near_matched,9,band_80hz,MB-VLGC old order,all_valid,1112,887,0,,25.107913669064747,,4.135287485907553
+multifreq_variable_009.mat,near_matched,9,band_80hz,MB-VLGC old order,nonbase,15,15,0,,33.0,,12.0
+multifreq_variable_010.mat,near_matched,10,band_10hz,MB-VLGC automatic,all_valid,1599,1599,1599,1.0,17.102564102564102,7.991244527829894,17.102564102564102
+multifreq_variable_010.mat,near_matched,10,band_10hz,MB-VLGC automatic,nonbase,1,1,1,1.0,4.0,4.0,4.0
+multifreq_variable_010.mat,near_matched,10,band_40hz,MB-VLGC automatic,all_valid,1606,1581,1606,1.0,16.971980074719802,20.181818181818183,17.113851992409867
+multifreq_variable_010.mat,near_matched,10,band_40hz,MB-VLGC automatic,nonbase,1,1,1,1.0,24.0,19.0,24.0
+multifreq_variable_010.mat,near_matched,10,band_80hz,MB-VLGC automatic,all_valid,1610,1610,1610,1.0,68.9192546583851,0.1782608695652174,68.9192546583851
+multifreq_variable_010.mat,near_matched,10,band_80hz,MB-VLGC automatic,nonbase,10,10,10,1.0,103.8,5.7,103.8
+multifreq_variable_010.mat,near_matched,10,band_10hz,MB-VLGC old order,all_valid,1599,1283,1599,1.0,17.102564102564102,7.991244527829894,11.127825409197195
+multifreq_variable_010.mat,near_matched,10,band_10hz,MB-VLGC old order,nonbase,1,1,1,1.0,4.0,4.0,4.0
+multifreq_variable_010.mat,near_matched,10,band_40hz,MB-VLGC old order,all_valid,1606,1283,1606,1.0,16.971980074719802,20.181818181818183,16.898674980514418
+multifreq_variable_010.mat,near_matched,10,band_40hz,MB-VLGC old order,nonbase,1,1,1,1.0,24.0,19.0,24.0
+multifreq_variable_010.mat,near_matched,10,band_80hz,MB-VLGC old order,all_valid,1610,1283,1610,1.0,68.9192546583851,0.1782608695652174,77.48168355416992
+multifreq_variable_010.mat,near_matched,10,band_80hz,MB-VLGC old order,nonbase,10,10,10,1.0,103.8,5.7,103.8
+multifreq_variable_011.mat,near_matched,11,band_10hz,MB-VLGC automatic,all_valid,771,771,0,,100.00778210116732,,15.007782101167315
+multifreq_variable_011.mat,near_matched,11,band_10hz,MB-VLGC automatic,nonbase,3,3,0,,102.0,,17.0
+multifreq_variable_011.mat,near_matched,11,band_40hz,MB-VLGC automatic,all_valid,778,778,0,,150.1349614395887,,8.13496143958869
+multifreq_variable_011.mat,near_matched,11,band_40hz,MB-VLGC automatic,nonbase,14,14,0,,157.5,,15.5
+multifreq_variable_011.mat,near_matched,11,band_80hz,MB-VLGC automatic,all_valid,782,743,782,1.0,51.4386189258312,6.39769820971867,53.92866756393001
+multifreq_variable_011.mat,near_matched,11,band_80hz,MB-VLGC automatic,nonbase,3,3,3,1.0,3.0,3.0,3.0
+multifreq_variable_011.mat,near_matched,11,band_10hz,MB-VLGC old order,all_valid,771,624,0,,100.00778210116732,,15.009615384615385
+multifreq_variable_011.mat,near_matched,11,band_10hz,MB-VLGC old order,nonbase,3,3,0,,102.0,,17.0
+multifreq_variable_011.mat,near_matched,11,band_40hz,MB-VLGC old order,all_valid,778,624,0,,150.1349614395887,,8.16826923076923
+multifreq_variable_011.mat,near_matched,11,band_40hz,MB-VLGC old order,nonbase,14,14,0,,157.5,,15.5
+multifreq_variable_011.mat,near_matched,11,band_80hz,MB-VLGC old order,all_valid,782,624,782,1.0,51.4386189258312,6.39769820971867,60.28685897435897
+multifreq_variable_011.mat,near_matched,11,band_80hz,MB-VLGC old order,nonbase,3,3,3,1.0,3.0,3.0,3.0
+multifreq_variable_012.mat,near_matched,12,band_10hz,MB-VLGC automatic,all_valid,1834,1834,0,,25.00163576881134,,15.001635768811342
+multifreq_variable_012.mat,near_matched,12,band_10hz,MB-VLGC automatic,nonbase,2,2,0,,26.5,,16.5
+multifreq_variable_012.mat,near_matched,12,band_40hz,MB-VLGC automatic,all_valid,1841,1816,1841,1.0,15.51982618142314,10.535578489951114,15.623348017621145
+multifreq_variable_012.mat,near_matched,12,band_40hz,MB-VLGC automatic,nonbase,16,16,16,1.0,5.9375,4.875,5.9375
+multifreq_variable_012.mat,near_matched,12,band_80hz,MB-VLGC automatic,all_valid,1845,1845,0,,275.0005420054201,,4.000542005420054
+multifreq_variable_012.mat,near_matched,12,band_80hz,MB-VLGC automatic,nonbase,1,1,0,,276.0,,5.0
+multifreq_variable_012.mat,near_matched,12,band_10hz,MB-VLGC old order,all_valid,1834,1469,0,,25.00163576881134,,15.002042205582029
+multifreq_variable_012.mat,near_matched,12,band_10hz,MB-VLGC old order,nonbase,2,2,0,,26.5,,16.5
+multifreq_variable_012.mat,near_matched,12,band_40hz,MB-VLGC old order,all_valid,1841,1469,1841,1.0,15.51982618142314,10.535578489951114,14.936010891763104
+multifreq_variable_012.mat,near_matched,12,band_40hz,MB-VLGC old order,nonbase,16,16,16,1.0,5.9375,4.875,5.9375
+multifreq_variable_012.mat,near_matched,12,band_80hz,MB-VLGC old order,all_valid,1845,1469,0,,275.0005420054201,,4.00068073519401
+multifreq_variable_012.mat,near_matched,12,band_80hz,MB-VLGC old order,nonbase,1,1,0,,276.0,,5.0
+multifreq_variable_013.mat,near_matched,13,band_10hz,MB-VLGC automatic,all_valid,1849,1849,1849,1.0,14.842076798269336,11.473228772309357,14.842076798269336
+multifreq_variable_013.mat,near_matched,13,band_10hz,MB-VLGC automatic,nonbase,7,7,7,1.0,0.5714285714285714,0.5714285714285714,0.5714285714285714
+multifreq_variable_013.mat,near_matched,13,band_40hz,MB-VLGC automatic,all_valid,1856,1856,1856,1.0,117.35021551724138,14.397629310344827,117.35021551724138
+multifreq_variable_013.mat,near_matched,13,band_40hz,MB-VLGC automatic,nonbase,5,5,5,1.0,137.0,23.0,137.0
+multifreq_variable_013.mat,near_matched,13,band_80hz,MB-VLGC automatic,all_valid,1860,1860,0,,175.01505376344085,,4.01505376344086
+multifreq_variable_013.mat,near_matched,13,band_80hz,MB-VLGC automatic,nonbase,7,7,0,,179.0,,8.0
+multifreq_variable_013.mat,near_matched,13,band_10hz,MB-VLGC old order,all_valid,1849,1481,1849,1.0,14.842076798269336,11.473228772309357,17.213369345037137
+multifreq_variable_013.mat,near_matched,13,band_10hz,MB-VLGC old order,nonbase,7,7,7,1.0,0.5714285714285714,0.5714285714285714,0.5714285714285714
+multifreq_variable_013.mat,near_matched,13,band_40hz,MB-VLGC old order,all_valid,1856,1481,1856,1.0,117.35021551724138,14.397629310344827,140.4449696151249
+multifreq_variable_013.mat,near_matched,13,band_40hz,MB-VLGC old order,nonbase,5,5,5,1.0,137.0,23.0,137.0
+multifreq_variable_013.mat,near_matched,13,band_80hz,MB-VLGC old order,all_valid,1860,1481,0,,175.01505376344085,,4.018906144496961
+multifreq_variable_013.mat,near_matched,13,band_80hz,MB-VLGC old order,nonbase,7,7,0,,179.0,,8.0
+multifreq_variable_014.mat,near_matched,14,band_10hz,MB-VLGC automatic,all_valid,872,872,872,1.0,13.1651376146789,1.311926605504587,13.1651376146789
+multifreq_variable_014.mat,near_matched,14,band_10hz,MB-VLGC automatic,nonbase,3,3,3,1.0,32.666666666666664,1.0,32.666666666666664
+multifreq_variable_014.mat,near_matched,14,band_40hz,MB-VLGC automatic,all_valid,879,876,0,,153.1547212741752,,8.155251141552512
+multifreq_variable_014.mat,near_matched,14,band_40hz,MB-VLGC automatic,nonbase,16,16,0,,161.5,,16.5
+multifreq_variable_014.mat,near_matched,14,band_80hz,MB-VLGC automatic,all_valid,883,883,883,0.9932049830124575,0.11778029445073612,0.20271800679501698,0.11778029445073612
+multifreq_variable_014.mat,near_matched,14,band_80hz,MB-VLGC automatic,nonbase,6,6,6,0.0,3.5,3.5,3.5
+multifreq_variable_014.mat,near_matched,14,band_10hz,MB-VLGC old order,all_valid,872,705,872,1.0,13.1651376146789,1.311926605504587,14.55177304964539
+multifreq_variable_014.mat,near_matched,14,band_10hz,MB-VLGC old order,nonbase,3,3,3,1.0,32.666666666666664,1.0,32.666666666666664
+multifreq_variable_014.mat,near_matched,14,band_40hz,MB-VLGC old order,all_valid,879,705,0,,153.1547212741752,,8.192907801418439
+multifreq_variable_014.mat,near_matched,14,band_40hz,MB-VLGC old order,nonbase,16,16,0,,161.5,,16.5
+multifreq_variable_014.mat,near_matched,14,band_80hz,MB-VLGC old order,all_valid,883,705,883,0.9932049830124575,0.11778029445073612,0.20271800679501698,0.14609929078014183
+multifreq_variable_014.mat,near_matched,14,band_80hz,MB-VLGC old order,nonbase,6,6,6,0.0,3.5,3.5,3.5
+multifreq_variable_015.mat,near_matched,15,band_10hz,MB-VLGC automatic,all_valid,502,502,0,,100.0199203187251,,15.0199203187251
+multifreq_variable_015.mat,near_matched,15,band_10hz,MB-VLGC automatic,nonbase,4,4,0,,102.5,,17.5
+multifreq_variable_015.mat,near_matched,15,band_40hz,MB-VLGC automatic,all_valid,509,509,509,0.9666011787819253,0.6738703339882122,0.7897838899803536,0.6738703339882122
+multifreq_variable_015.mat,near_matched,15,band_40hz,MB-VLGC automatic,nonbase,17,17,17,0.0,12.294117647058824,13.470588235294118,12.294117647058824
+multifreq_variable_015.mat,near_matched,15,band_80hz,MB-VLGC automatic,all_valid,513,513,513,0.9590643274853801,0.5828460038986355,0.672514619883041,0.5828460038986355
+multifreq_variable_015.mat,near_matched,15,band_80hz,MB-VLGC automatic,nonbase,21,21,21,0.0,11.714285714285714,12.19047619047619,11.714285714285714
+multifreq_variable_015.mat,near_matched,15,band_10hz,MB-VLGC old order,all_valid,502,411,0,,100.0199203187251,,15.024330900243308
+multifreq_variable_015.mat,near_matched,15,band_10hz,MB-VLGC old order,nonbase,4,4,0,,102.5,,17.5
+multifreq_variable_015.mat,near_matched,15,band_40hz,MB-VLGC old order,all_valid,509,411,509,0.9666011787819253,0.6738703339882122,0.7897838899803536,0.8150851581508516
+multifreq_variable_015.mat,near_matched,15,band_40hz,MB-VLGC old order,nonbase,17,17,17,0.0,12.294117647058824,13.470588235294118,12.294117647058824
+multifreq_variable_015.mat,near_matched,15,band_80hz,MB-VLGC old order,all_valid,513,411,513,0.9590643274853801,0.5828460038986355,0.672514619883041,0.7274939172749392
+multifreq_variable_015.mat,near_matched,15,band_80hz,MB-VLGC old order,nonbase,21,21,21,0.0,11.714285714285714,12.19047619047619,11.714285714285714
+multifreq_variable_016.mat,near_matched,16,band_10hz,MB-VLGC automatic,all_valid,960,960,960,0.9927083333333333,1.2947916666666666,25.169791666666665,1.2947916666666666
+multifreq_variable_016.mat,near_matched,16,band_10hz,MB-VLGC automatic,nonbase,7,7,7,0.0,4.0,26.0,4.0
+multifreq_variable_016.mat,near_matched,16,band_40hz,MB-VLGC automatic,all_valid,967,967,967,1.0,36.073422957600826,15.309203722854189,36.073422957600826
+multifreq_variable_016.mat,near_matched,16,band_40hz,MB-VLGC automatic,nonbase,13,13,13,1.0,28.384615384615383,25.0,28.384615384615383
+multifreq_variable_016.mat,near_matched,16,band_80hz,MB-VLGC automatic,all_valid,971,971,971,1.0,45.81153450051493,0.16683831101956745,45.81153450051493
+multifreq_variable_016.mat,near_matched,16,band_80hz,MB-VLGC automatic,nonbase,8,8,8,1.0,61.25,3.0,61.25
+multifreq_variable_016.mat,near_matched,16,band_10hz,MB-VLGC old order,all_valid,960,775,960,0.9927083333333333,1.2947916666666666,25.169791666666665,1.352258064516129
+multifreq_variable_016.mat,near_matched,16,band_10hz,MB-VLGC old order,nonbase,7,7,7,0.0,4.0,26.0,4.0
+multifreq_variable_016.mat,near_matched,16,band_40hz,MB-VLGC old order,all_valid,967,775,967,1.0,36.073422957600826,15.309203722854189,39.030967741935484
+multifreq_variable_016.mat,near_matched,16,band_40hz,MB-VLGC old order,nonbase,13,13,13,1.0,28.384615384615383,25.0,28.384615384615383
+multifreq_variable_016.mat,near_matched,16,band_80hz,MB-VLGC old order,all_valid,971,775,971,1.0,45.81153450051493,0.16683831101956745,50.814193548387095
+multifreq_variable_016.mat,near_matched,16,band_80hz,MB-VLGC old order,nonbase,8,8,8,1.0,61.25,3.0,61.25
+multifreq_variable_017.mat,near_matched,17,band_10hz,MB-VLGC automatic,all_valid,983,983,0,,175.02848423194303,,15.02848423194303
+multifreq_variable_017.mat,near_matched,17,band_10hz,MB-VLGC automatic,nonbase,7,7,0,,179.0,,19.0
+multifreq_variable_017.mat,near_matched,17,band_40hz,MB-VLGC automatic,all_valid,990,990,990,1.0,52.55252525252525,0.05353535353535353,52.55252525252525
+multifreq_variable_017.mat,near_matched,17,band_40hz,MB-VLGC automatic,nonbase,2,2,2,1.0,61.5,0.5,61.5
+multifreq_variable_017.mat,near_matched,17,band_80hz,MB-VLGC automatic,all_valid,994,994,994,1.0,44.765593561368206,16.204225352112676,44.765593561368206
+multifreq_variable_017.mat,near_matched,17,band_80hz,MB-VLGC automatic,nonbase,2,2,2,1.0,73.5,26.5,73.5
+multifreq_variable_017.mat,near_matched,17,band_10hz,MB-VLGC old order,all_valid,983,793,0,,175.02848423194303,,15.03530895334174
+multifreq_variable_017.mat,near_matched,17,band_10hz,MB-VLGC old order,nonbase,7,7,0,,179.0,,19.0
+multifreq_variable_017.mat,near_matched,17,band_40hz,MB-VLGC old order,all_valid,990,793,990,1.0,52.55252525252525,0.05353535353535353,59.61286254728878
+multifreq_variable_017.mat,near_matched,17,band_40hz,MB-VLGC old order,nonbase,2,2,2,1.0,61.5,0.5,61.5
+multifreq_variable_017.mat,near_matched,17,band_80hz,MB-VLGC old order,all_valid,994,793,994,1.0,44.765593561368206,16.204225352112676,50.84741488020177
+multifreq_variable_017.mat,near_matched,17,band_80hz,MB-VLGC old order,nonbase,2,2,2,1.0,73.5,26.5,73.5
+multifreq_variable_018.mat,near_matched,18,band_10hz,MB-VLGC automatic,all_valid,1969,1969,1969,1.0,36.22651091924835,23.921787709497206,36.22651091924835
+multifreq_variable_018.mat,near_matched,18,band_10hz,MB-VLGC automatic,nonbase,9,9,9,1.0,42.111111111111114,42.111111111111114,42.111111111111114
+multifreq_variable_018.mat,near_matched,18,band_40hz,MB-VLGC automatic,all_valid,1976,1976,0,,325.003036437247,,8.003036437246964
+multifreq_variable_018.mat,near_matched,18,band_40hz,MB-VLGC automatic,nonbase,3,3,0,,327.0,,10.0
+multifreq_variable_018.mat,near_matched,18,band_80hz,MB-VLGC automatic,all_valid,1980,1980,0,,339.0459595959596,,4.045959595959596
+multifreq_variable_018.mat,near_matched,18,band_80hz,MB-VLGC automatic,nonbase,13,13,0,,346.0,,11.0
+multifreq_variable_018.mat,near_matched,18,band_10hz,MB-VLGC old order,all_valid,1969,1577,1969,1.0,36.22651091924835,23.921787709497206,41.74952441344325
+multifreq_variable_018.mat,near_matched,18,band_10hz,MB-VLGC old order,nonbase,9,9,9,1.0,42.111111111111114,42.111111111111114,42.111111111111114
+multifreq_variable_018.mat,near_matched,18,band_40hz,MB-VLGC old order,all_valid,1976,1577,0,,325.003036437247,,8.003804692454027
+multifreq_variable_018.mat,near_matched,18,band_40hz,MB-VLGC old order,nonbase,3,3,0,,327.0,,10.0
+multifreq_variable_018.mat,near_matched,18,band_80hz,MB-VLGC old order,all_valid,1980,1577,0,,339.0459595959596,,4.057704502219404
+multifreq_variable_018.mat,near_matched,18,band_80hz,MB-VLGC old order,nonbase,13,13,0,,346.0,,11.0
+multifreq_variable_019.mat,near_matched,19,band_10hz,MB-VLGC automatic,all_valid,680,680,0,,150.0808823529412,,15.080882352941176
+multifreq_variable_019.mat,near_matched,19,band_10hz,MB-VLGC automatic,nonbase,10,10,0,,155.5,,20.5
+multifreq_variable_019.mat,near_matched,19,band_40hz,MB-VLGC automatic,all_valid,687,668,687,1.0,13.211062590975255,9.394468704512372,13.360778443113773
+multifreq_variable_019.mat,near_matched,19,band_40hz,MB-VLGC automatic,nonbase,5,5,5,1.0,16.2,14.0,16.2
+multifreq_variable_019.mat,near_matched,19,band_80hz,MB-VLGC automatic,all_valid,691,691,0,,100.07959479015919,,4.07959479015919
+multifreq_variable_019.mat,near_matched,19,band_80hz,MB-VLGC automatic,nonbase,10,10,0,,105.5,,9.5
+multifreq_variable_019.mat,near_matched,19,band_10hz,MB-VLGC old order,all_valid,680,552,0,,150.0808823529412,,15.09963768115942
+multifreq_variable_019.mat,near_matched,19,band_10hz,MB-VLGC old order,nonbase,10,10,0,,155.5,,20.5
+multifreq_variable_019.mat,near_matched,19,band_40hz,MB-VLGC old order,all_valid,687,552,687,1.0,13.211062590975255,9.394468704512372,12.990942028985508
+multifreq_variable_019.mat,near_matched,19,band_40hz,MB-VLGC old order,nonbase,5,5,5,1.0,16.2,14.0,16.2
+multifreq_variable_019.mat,near_matched,19,band_80hz,MB-VLGC old order,all_valid,691,552,0,,100.07959479015919,,4.09963768115942
+multifreq_variable_019.mat,near_matched,19,band_80hz,MB-VLGC old order,nonbase,10,10,0,,105.5,,9.5
+multifreq_variable_020.mat,near_matched,20,band_10hz,MB-VLGC automatic,all_valid,1662,1662,0,,325.0090252707581,,15.009025270758123
+multifreq_variable_020.mat,near_matched,20,band_10hz,MB-VLGC automatic,nonbase,5,5,0,,328.0,,18.0
+multifreq_variable_020.mat,near_matched,20,band_40hz,MB-VLGC automatic,all_valid,1669,1669,1669,1.0,46.83343319352906,0.06470940683043738,46.83343319352906
+multifreq_variable_020.mat,near_matched,20,band_40hz,MB-VLGC automatic,nonbase,2,2,2,1.0,1.5,1.5,1.5
+multifreq_variable_020.mat,near_matched,20,band_80hz,MB-VLGC automatic,all_valid,1673,1673,0,,250.07172743574418,,4.071727435744172
+multifreq_variable_020.mat,near_matched,20,band_80hz,MB-VLGC automatic,nonbase,15,15,0,,258.0,,12.0
+multifreq_variable_020.mat,near_matched,20,band_10hz,MB-VLGC old order,all_valid,1662,1333,0,,325.0090252707581,,15.011252813203301
+multifreq_variable_020.mat,near_matched,20,band_10hz,MB-VLGC old order,nonbase,5,5,0,,328.0,,18.0
+multifreq_variable_020.mat,near_matched,20,band_40hz,MB-VLGC old order,all_valid,1669,1333,1669,1.0,46.83343319352906,0.06470940683043738,49.47336834208552
+multifreq_variable_020.mat,near_matched,20,band_40hz,MB-VLGC old order,nonbase,2,2,2,1.0,1.5,1.5,1.5
+multifreq_variable_020.mat,near_matched,20,band_80hz,MB-VLGC old order,all_valid,1673,1333,0,,250.07172743574418,,4.090022505626407
+multifreq_variable_020.mat,near_matched,20,band_80hz,MB-VLGC old order,nonbase,15,15,0,,258.0,,12.0
+multifreq_variable_021.mat,near_matched,21,band_10hz,MB-VLGC automatic,all_valid,1182,1182,0,,125.01269035532995,,15.01269035532995
+multifreq_variable_021.mat,near_matched,21,band_10hz,MB-VLGC automatic,nonbase,5,5,0,,128.0,,18.0
+multifreq_variable_021.mat,near_matched,21,band_40hz,MB-VLGC automatic,all_valid,1189,1189,0,,250.05550883095037,,8.055508830950378
+multifreq_variable_021.mat,near_matched,21,band_40hz,MB-VLGC automatic,nonbase,11,11,0,,256.0,,14.0
+multifreq_variable_021.mat,near_matched,21,band_80hz,MB-VLGC automatic,all_valid,1193,1179,1193,1.0,40.810561609388095,24.948030176026823,41.218829516539444
+multifreq_variable_021.mat,near_matched,21,band_80hz,MB-VLGC automatic,nonbase,15,15,15,1.0,34.266666666666666,23.4,34.266666666666666
+multifreq_variable_021.mat,near_matched,21,band_10hz,MB-VLGC old order,all_valid,1182,951,0,,125.01269035532995,,15.015772870662461
+multifreq_variable_021.mat,near_matched,21,band_10hz,MB-VLGC old order,nonbase,5,5,0,,128.0,,18.0
+multifreq_variable_021.mat,near_matched,21,band_40hz,MB-VLGC old order,all_valid,1189,951,0,,250.05550883095037,,8.069400630914826
+multifreq_variable_021.mat,near_matched,21,band_40hz,MB-VLGC old order,nonbase,11,11,0,,256.0,,14.0
+multifreq_variable_021.mat,near_matched,21,band_80hz,MB-VLGC old order,all_valid,1193,951,1193,1.0,40.810561609388095,24.948030176026823,44.14405888538381
+multifreq_variable_021.mat,near_matched,21,band_80hz,MB-VLGC old order,nonbase,15,15,15,1.0,34.266666666666666,23.4,34.266666666666666
+multifreq_variable_022.mat,near_matched,22,band_10hz,MB-VLGC automatic,all_valid,1723,1723,1723,0.0,12.695879280325014,12.748113755078352,12.695879280325014
+multifreq_variable_022.mat,near_matched,22,band_10hz,MB-VLGC automatic,nonbase,5,5,5,0.0,15.0,15.0,15.0
+multifreq_variable_022.mat,near_matched,22,band_40hz,MB-VLGC automatic,all_valid,1730,1730,1730,1.0,126.49942196531792,0.11734104046242774,126.49942196531792
+multifreq_variable_022.mat,near_matched,22,band_40hz,MB-VLGC automatic,nonbase,8,8,8,1.0,83.875,3.75,83.875
+multifreq_variable_022.mat,near_matched,22,band_80hz,MB-VLGC automatic,all_valid,1734,1734,1734,1.0,130.54267589388698,18.741637831603228,130.54267589388698
+multifreq_variable_022.mat,near_matched,22,band_80hz,MB-VLGC automatic,nonbase,2,2,2,1.0,23.5,23.5,23.5
+multifreq_variable_022.mat,near_matched,22,band_10hz,MB-VLGC old order,all_valid,1723,1381,1723,0.0,12.695879280325014,12.748113755078352,12.663287472845765
+multifreq_variable_022.mat,near_matched,22,band_10hz,MB-VLGC old order,nonbase,5,5,5,0.0,15.0,15.0,15.0
+multifreq_variable_022.mat,near_matched,22,band_40hz,MB-VLGC old order,all_valid,1730,1381,1730,1.0,126.49942196531792,0.11734104046242774,157.04779145546706
+multifreq_variable_022.mat,near_matched,22,band_40hz,MB-VLGC old order,nonbase,8,8,8,1.0,83.875,3.75,83.875
+multifreq_variable_022.mat,near_matched,22,band_80hz,MB-VLGC old order,all_valid,1734,1381,1734,1.0,130.54267589388698,18.741637831603228,155.42360608254887
+multifreq_variable_022.mat,near_matched,22,band_80hz,MB-VLGC old order,nonbase,2,2,2,1.0,23.5,23.5,23.5
+multifreq_variable_023.mat,near_matched,23,band_10hz,MB-VLGC automatic,all_valid,1221,1221,0,,64.04504504504504,,15.045045045045045
+multifreq_variable_023.mat,near_matched,23,band_10hz,MB-VLGC automatic,nonbase,10,10,0,,69.5,,20.5
+multifreq_variable_023.mat,near_matched,23,band_40hz,MB-VLGC automatic,all_valid,1228,1228,0,,125.00081433224756,,8.000814332247558
+multifreq_variable_023.mat,near_matched,23,band_40hz,MB-VLGC automatic,nonbase,1,1,0,,126.0,,9.0
+multifreq_variable_023.mat,near_matched,23,band_80hz,MB-VLGC automatic,all_valid,1232,1232,1232,1.0,48.47483766233766,0.6842532467532467,48.47483766233766
+multifreq_variable_023.mat,near_matched,23,band_80hz,MB-VLGC automatic,nonbase,15,15,15,1.0,52.93333333333333,9.133333333333333,52.93333333333333
+multifreq_variable_023.mat,near_matched,23,band_10hz,MB-VLGC old order,all_valid,1221,982,0,,64.04504504504504,,15.056008146639511
+multifreq_variable_023.mat,near_matched,23,band_10hz,MB-VLGC old order,nonbase,10,10,0,,69.5,,20.5
+multifreq_variable_023.mat,near_matched,23,band_40hz,MB-VLGC old order,all_valid,1228,982,0,,125.00081433224756,,8.0010183299389
+multifreq_variable_023.mat,near_matched,23,band_40hz,MB-VLGC old order,nonbase,1,1,0,,126.0,,9.0
+multifreq_variable_023.mat,near_matched,23,band_80hz,MB-VLGC old order,all_valid,1232,982,1232,1.0,48.47483766233766,0.6842532467532467,51.92769857433809
+multifreq_variable_023.mat,near_matched,23,band_80hz,MB-VLGC old order,nonbase,15,15,15,1.0,52.93333333333333,9.133333333333333,52.93333333333333
+multifreq_variable_024.mat,near_matched,24,band_10hz,MB-VLGC automatic,all_valid,707,707,707,1.0,19.00990099009901,20.336633663366335,19.00990099009901
+multifreq_variable_024.mat,near_matched,24,band_10hz,MB-VLGC automatic,nonbase,5,5,5,1.0,21.6,29.6,21.6
+multifreq_variable_024.mat,near_matched,24,band_40hz,MB-VLGC automatic,all_valid,714,714,714,1.0,30.87955182072829,5.259103641456583,30.87955182072829
+multifreq_variable_024.mat,near_matched,24,band_40hz,MB-VLGC automatic,nonbase,4,4,4,1.0,18.0,0.75,18.0
+multifreq_variable_024.mat,near_matched,24,band_80hz,MB-VLGC automatic,all_valid,718,718,0,,100.07660167130919,,4.076601671309192
+multifreq_variable_024.mat,near_matched,24,band_80hz,MB-VLGC automatic,nonbase,10,10,0,,105.5,,9.5
+multifreq_variable_024.mat,near_matched,24,band_10hz,MB-VLGC old order,all_valid,707,573,707,1.0,19.00990099009901,20.336633663366335,18.44677137870855
+multifreq_variable_024.mat,near_matched,24,band_10hz,MB-VLGC old order,nonbase,5,5,5,1.0,21.6,29.6,21.6
+multifreq_variable_024.mat,near_matched,24,band_40hz,MB-VLGC old order,all_valid,714,573,714,1.0,30.87955182072829,5.259103641456583,33.910994764397905
+multifreq_variable_024.mat,near_matched,24,band_40hz,MB-VLGC old order,nonbase,4,4,4,1.0,18.0,0.75,18.0
+multifreq_variable_024.mat,near_matched,24,band_80hz,MB-VLGC old order,all_valid,718,573,0,,100.07660167130919,,4.0959860383944156
+multifreq_variable_024.mat,near_matched,24,band_80hz,MB-VLGC old order,nonbase,10,10,0,,105.5,,9.5
+multifreq_variable_025.mat,near_matched,25,band_10hz,MB-VLGC automatic,all_valid,1373,1373,0,,150.01529497450838,,15.015294974508375
+multifreq_variable_025.mat,near_matched,25,band_10hz,MB-VLGC automatic,nonbase,6,6,0,,153.5,,18.5
+multifreq_variable_025.mat,near_matched,25,band_40hz,MB-VLGC automatic,all_valid,1380,1380,1380,1.0,93.37463768115941,0.22753623188405797,93.37463768115941
+multifreq_variable_025.mat,near_matched,25,band_40hz,MB-VLGC automatic,nonbase,1,1,1,1.0,1.0,1.0,1.0
+multifreq_variable_025.mat,near_matched,25,band_80hz,MB-VLGC automatic,all_valid,1384,1384,1384,1.0,107.77745664739885,12.109104046242775,107.77745664739885
+multifreq_variable_025.mat,near_matched,25,band_80hz,MB-VLGC automatic,nonbase,8,8,8,1.0,86.875,16.375,86.875
+multifreq_variable_025.mat,near_matched,25,band_10hz,MB-VLGC old order,all_valid,1373,1103,0,,150.01529497450838,,15.019038984587489
+multifreq_variable_025.mat,near_matched,25,band_10hz,MB-VLGC old order,nonbase,6,6,0,,153.5,,18.5
+multifreq_variable_025.mat,near_matched,25,band_40hz,MB-VLGC old order,all_valid,1380,1103,1380,1.0,93.37463768115941,0.22753623188405797,110.48957388939256
+multifreq_variable_025.mat,near_matched,25,band_40hz,MB-VLGC old order,nonbase,1,1,1,1.0,1.0,1.0,1.0
+multifreq_variable_025.mat,near_matched,25,band_80hz,MB-VLGC old order,all_valid,1384,1103,1384,1.0,107.77745664739885,12.109104046242775,119.89573889392565
+multifreq_variable_025.mat,near_matched,25,band_80hz,MB-VLGC old order,nonbase,8,8,8,1.0,86.875,16.375,86.875
+multifreq_variable_026.mat,near_matched,26,band_10hz,MB-VLGC automatic,all_valid,1424,1424,1424,0.0,13.089185393258427,13.747191011235955,13.089185393258427
+multifreq_variable_026.mat,near_matched,26,band_10hz,MB-VLGC automatic,nonbase,3,3,3,0.0,14.0,14.0,14.0
+multifreq_variable_026.mat,near_matched,26,band_40hz,MB-VLGC automatic,all_valid,1431,1431,1431,0.9916142557651991,0.38155136268343814,0.6009783368273934,0.38155136268343814
+multifreq_variable_026.mat,near_matched,26,band_40hz,MB-VLGC automatic,nonbase,12,12,12,0.0,8.916666666666666,10.5,8.916666666666666
+multifreq_variable_026.mat,near_matched,26,band_80hz,MB-VLGC automatic,all_valid,1435,1435,1435,1.0,57.31219512195122,1.4529616724738676,57.31219512195122
+multifreq_variable_026.mat,near_matched,26,band_80hz,MB-VLGC automatic,nonbase,14,14,14,1.0,47.42857142857143,7.571428571428571,47.42857142857143
+multifreq_variable_026.mat,near_matched,26,band_10hz,MB-VLGC old order,all_valid,1424,1144,1424,0.0,13.089185393258427,13.747191011235955,13.101398601398602
+multifreq_variable_026.mat,near_matched,26,band_10hz,MB-VLGC old order,nonbase,3,3,3,0.0,14.0,14.0,14.0
+multifreq_variable_026.mat,near_matched,26,band_40hz,MB-VLGC old order,all_valid,1431,1144,1431,0.9916142557651991,0.38155136268343814,0.6009783368273934,0.4763986013986014
+multifreq_variable_026.mat,near_matched,26,band_40hz,MB-VLGC old order,nonbase,12,12,12,0.0,8.916666666666666,10.5,8.916666666666666
+multifreq_variable_026.mat,near_matched,26,band_80hz,MB-VLGC old order,all_valid,1435,1144,1435,1.0,57.31219512195122,1.4529616724738676,61.44143356643357
+multifreq_variable_026.mat,near_matched,26,band_80hz,MB-VLGC old order,nonbase,14,14,14,1.0,47.42857142857143,7.571428571428571,47.42857142857143
+multifreq_variable_027.mat,near_matched,27,band_10hz,MB-VLGC automatic,all_valid,1084,1084,1084,0.0,7.174354243542435,17.678044280442805,7.174354243542435
+multifreq_variable_027.mat,near_matched,27,band_10hz,MB-VLGC automatic,nonbase,7,7,7,0.0,18.0,18.428571428571427,18.0
+multifreq_variable_027.mat,near_matched,27,band_40hz,MB-VLGC automatic,all_valid,1091,1091,1091,1.0,45.62236480293309,0.2520623281393217,45.62236480293309
+multifreq_variable_027.mat,near_matched,27,band_40hz,MB-VLGC automatic,nonbase,10,10,10,1.0,16.8,8.8,16.8
+multifreq_variable_027.mat,near_matched,27,band_80hz,MB-VLGC automatic,all_valid,1095,1095,0,,25.013698630136986,,4.013698630136986
+multifreq_variable_027.mat,near_matched,27,band_80hz,MB-VLGC automatic,nonbase,5,5,0,,28.0,,7.0
+multifreq_variable_027.mat,near_matched,27,band_10hz,MB-VLGC old order,all_valid,1084,873,1084,0.0,7.174354243542435,17.678044280442805,6.893470790378007
+multifreq_variable_027.mat,near_matched,27,band_10hz,MB-VLGC old order,nonbase,7,7,7,0.0,18.0,18.428571428571427,18.0
+multifreq_variable_027.mat,near_matched,27,band_40hz,MB-VLGC old order,all_valid,1091,873,1091,1.0,45.62236480293309,0.2520623281393217,51.741122565864835
+multifreq_variable_027.mat,near_matched,27,band_40hz,MB-VLGC old order,nonbase,10,10,10,1.0,16.8,8.8,16.8
+multifreq_variable_027.mat,near_matched,27,band_80hz,MB-VLGC old order,all_valid,1095,873,0,,25.013698630136986,,4.017182130584192
+multifreq_variable_027.mat,near_matched,27,band_80hz,MB-VLGC old order,nonbase,5,5,0,,28.0,,7.0
+multifreq_variable_028.mat,near_matched,28,band_10hz,MB-VLGC automatic,all_valid,569,569,0,,38.09666080843585,,15.096660808435852
+multifreq_variable_028.mat,near_matched,28,band_10hz,MB-VLGC automatic,nonbase,10,10,0,,43.5,,20.5
+multifreq_variable_028.mat,near_matched,28,band_40hz,MB-VLGC automatic,all_valid,576,576,576,0.9895833333333334,0.4288194444444444,0.5833333333333334,0.4288194444444444
+multifreq_variable_028.mat,near_matched,28,band_40hz,MB-VLGC automatic,nonbase,6,6,6,0.0,6.666666666666667,7.5,6.666666666666667
+multifreq_variable_028.mat,near_matched,28,band_80hz,MB-VLGC automatic,all_valid,580,580,580,1.0,23.139655172413793,12.187931034482759,23.139655172413793
+multifreq_variable_028.mat,near_matched,28,band_80hz,MB-VLGC automatic,nonbase,9,9,9,1.0,21.444444444444443,21.333333333333332,21.444444444444443
+multifreq_variable_028.mat,near_matched,28,band_10hz,MB-VLGC old order,all_valid,569,464,0,,38.09666080843585,,15.118534482758621
+multifreq_variable_028.mat,near_matched,28,band_10hz,MB-VLGC old order,nonbase,10,10,0,,43.5,,20.5
+multifreq_variable_028.mat,near_matched,28,band_40hz,MB-VLGC old order,all_valid,576,464,576,0.9895833333333334,0.4288194444444444,0.5833333333333334,0.5193965517241379
+multifreq_variable_028.mat,near_matched,28,band_40hz,MB-VLGC old order,nonbase,6,6,6,0.0,6.666666666666667,7.5,6.666666666666667
+multifreq_variable_028.mat,near_matched,28,band_80hz,MB-VLGC old order,all_valid,580,464,580,1.0,23.139655172413793,12.187931034482759,24.407327586206897
+multifreq_variable_028.mat,near_matched,28,band_80hz,MB-VLGC old order,nonbase,9,9,9,1.0,21.444444444444443,21.333333333333332,21.444444444444443
+multifreq_variable_029.mat,near_matched,29,band_10hz,MB-VLGC automatic,all_valid,1558,1558,0,,100.02888318356868,,15.028883183568677
+multifreq_variable_029.mat,near_matched,29,band_10hz,MB-VLGC automatic,nonbase,9,9,0,,105.0,,20.0
+multifreq_variable_029.mat,near_matched,29,band_40hz,MB-VLGC automatic,all_valid,1565,1562,1565,1.0,107.5814696485623,6.2345047923322685,107.77784891165173
+multifreq_variable_029.mat,near_matched,29,band_40hz,MB-VLGC automatic,nonbase,5,5,5,1.0,64.0,11.8,64.0
+multifreq_variable_029.mat,near_matched,29,band_80hz,MB-VLGC automatic,all_valid,1569,1569,0,,150.02868068833652,,4.02868068833652
+multifreq_variable_029.mat,near_matched,29,band_80hz,MB-VLGC automatic,nonbase,9,9,0,,155.0,,9.0
+multifreq_variable_029.mat,near_matched,29,band_10hz,MB-VLGC old order,all_valid,1558,1250,0,,100.02888318356868,,15.036
+multifreq_variable_029.mat,near_matched,29,band_10hz,MB-VLGC old order,nonbase,9,9,0,,105.0,,20.0
+multifreq_variable_029.mat,near_matched,29,band_40hz,MB-VLGC old order,all_valid,1565,1250,1565,1.0,107.5814696485623,6.2345047923322685,130.1048
+multifreq_variable_029.mat,near_matched,29,band_40hz,MB-VLGC old order,nonbase,5,5,5,1.0,64.0,11.8,64.0
+multifreq_variable_029.mat,near_matched,29,band_80hz,MB-VLGC old order,all_valid,1569,1250,0,,150.02868068833652,,4.036
+multifreq_variable_029.mat,near_matched,29,band_80hz,MB-VLGC old order,nonbase,9,9,0,,155.0,,9.0
+multifreq_variable_030.mat,near_matched,30,band_10hz,MB-VLGC automatic,all_valid,1912,1912,0,,350.0287656903766,,15.028765690376568
+multifreq_variable_030.mat,near_matched,30,band_10hz,MB-VLGC automatic,nonbase,10,10,0,,355.5,,20.5
+multifreq_variable_030.mat,near_matched,30,band_40hz,MB-VLGC automatic,all_valid,1919,1919,1919,1.0,132.45179781136008,11.569046378322042,132.45179781136008
+multifreq_variable_030.mat,near_matched,30,band_40hz,MB-VLGC automatic,nonbase,15,15,15,1.0,141.93333333333334,10.2,141.93333333333334
+multifreq_variable_030.mat,near_matched,30,band_80hz,MB-VLGC automatic,all_valid,1923,1923,0,,275.0988039521581,,4.098803952158086
+multifreq_variable_030.mat,near_matched,30,band_80hz,MB-VLGC automatic,nonbase,19,19,0,,285.0,,14.0
+multifreq_variable_030.mat,near_matched,30,band_10hz,MB-VLGC old order,all_valid,1912,1531,0,,350.0287656903766,,15.03592423252776
+multifreq_variable_030.mat,near_matched,30,band_10hz,MB-VLGC old order,nonbase,10,10,0,,355.5,,20.5
+multifreq_variable_030.mat,near_matched,30,band_40hz,MB-VLGC old order,all_valid,1919,1531,1919,1.0,132.45179781136008,11.569046378322042,151.4036577400392
+multifreq_variable_030.mat,near_matched,30,band_40hz,MB-VLGC old order,nonbase,15,15,15,1.0,141.93333333333334,10.2,141.93333333333334
+multifreq_variable_030.mat,near_matched,30,band_80hz,MB-VLGC old order,all_valid,1923,1531,0,,275.0988039521581,,4.124101894186806
+multifreq_variable_030.mat,near_matched,30,band_80hz,MB-VLGC old order,nonbase,19,19,0,,285.0,,14.0
+multifreq_sustained_001.mat,sustained,1,band_10hz,MB-VLGC automatic,all_valid,545,545,0,,92.33577981651376,,32.335779816513764
+multifreq_sustained_001.mat,sustained,1,band_10hz,MB-VLGC automatic,nonbase,171,171,0,,130.2514619883041,,70.25146198830409
+multifreq_sustained_001.mat,sustained,1,band_40hz,MB-VLGC automatic,all_valid,552,552,0,,69.28442028985508,,27.284420289855074
+multifreq_sustained_001.mat,sustained,1,band_40hz,MB-VLGC automatic,nonbase,171,171,0,,112.25146198830409,,70.25146198830409
+multifreq_sustained_001.mat,sustained,1,band_80hz,MB-VLGC automatic,all_valid,556,556,0,,34.37589928057554,,24.37589928057554
+multifreq_sustained_001.mat,sustained,1,band_80hz,MB-VLGC automatic,nonbase,171,171,0,,80.25146198830409,,70.25146198830409
+multifreq_sustained_001.mat,sustained,1,band_10hz,MB-VLGC old order,all_valid,545,445,0,,92.33577981651376,,34.99101123595506
+multifreq_sustained_001.mat,sustained,1,band_10hz,MB-VLGC old order,nonbase,171,148,0,,130.2514619883041,,75.10810810810811
+multifreq_sustained_001.mat,sustained,1,band_40hz,MB-VLGC old order,all_valid,552,445,0,,69.28442028985508,,31.921348314606742
+multifreq_sustained_001.mat,sustained,1,band_40hz,MB-VLGC old order,nonbase,171,171,0,,112.25146198830409,,70.25146198830409
+multifreq_sustained_001.mat,sustained,1,band_80hz,MB-VLGC old order,all_valid,556,445,0,,34.37589928057554,,29.458426966292134
+multifreq_sustained_001.mat,sustained,1,band_80hz,MB-VLGC old order,nonbase,171,171,0,,80.25146198830409,,70.25146198830409
+multifreq_sustained_002.mat,sustained,2,band_10hz,MB-VLGC automatic,all_valid,678,678,0,,97.48525073746313,,37.485250737463126
+multifreq_sustained_002.mat,sustained,2,band_10hz,MB-VLGC automatic,nonbase,211,211,0,,147.25118483412322,,87.25118483412322
+multifreq_sustained_002.mat,sustained,2,band_40hz,MB-VLGC automatic,all_valid,685,685,685,0.981021897810219,55.128467153284674,33.54160583941606,55.128467153284674
+multifreq_sustained_002.mat,sustained,2,band_40hz,MB-VLGC automatic,nonbase,211,211,211,0.9383886255924171,62.6303317535545,70.87677725118483,62.6303317535545
+multifreq_sustained_002.mat,sustained,2,band_80hz,MB-VLGC automatic,all_valid,689,681,0,,161.49492017416546,,29.794419970631424
+multifreq_sustained_002.mat,sustained,2,band_80hz,MB-VLGC automatic,nonbase,211,211,0,,219.25118483412322,,87.25118483412322
+multifreq_sustained_002.mat,sustained,2,band_10hz,MB-VLGC old order,all_valid,678,550,0,,97.48525073746313,,42.71818181818182
+multifreq_sustained_002.mat,sustained,2,band_10hz,MB-VLGC old order,nonbase,211,211,0,,147.25118483412322,,87.25118483412322
+multifreq_sustained_002.mat,sustained,2,band_40hz,MB-VLGC old order,all_valid,685,550,685,0.981021897810219,55.128467153284674,33.54160583941606,63.14181818181818
+multifreq_sustained_002.mat,sustained,2,band_40hz,MB-VLGC old order,nonbase,211,169,211,0.9383886255924171,62.6303317535545,70.87677725118483,64.63905325443787
+multifreq_sustained_002.mat,sustained,2,band_80hz,MB-VLGC old order,all_valid,689,550,0,,161.49492017416546,,35.93818181818182
+multifreq_sustained_002.mat,sustained,2,band_80hz,MB-VLGC old order,nonbase,211,211,0,,219.25118483412322,,87.25118483412322
+multifreq_sustained_003.mat,sustained,3,band_10hz,MB-VLGC automatic,all_valid,1433,1433,1433,0.0,65.2533147243545,66.06559665038381,65.2533147243545
+multifreq_sustained_003.mat,sustained,3,band_10hz,MB-VLGC automatic,nonbase,442,442,442,0.0,180.84389140271495,182.39819004524887,180.84389140271495
+multifreq_sustained_003.mat,sustained,3,band_40hz,MB-VLGC automatic,all_valid,1440,1440,1440,0.6930555555555555,54.57361111111111,55.5875,54.57361111111111
+multifreq_sustained_003.mat,sustained,3,band_40hz,MB-VLGC automatic,nonbase,442,442,442,0.0,177.37556561085972,180.20135746606334,177.37556561085972
+multifreq_sustained_003.mat,sustained,3,band_80hz,MB-VLGC automatic,all_valid,1444,1444,1444,0.6939058171745153,54.91343490304709,55.371883656509695,54.91343490304709
+multifreq_sustained_003.mat,sustained,3,band_80hz,MB-VLGC automatic,nonbase,442,442,442,0.0,179.36425339366517,180.78506787330318,179.36425339366517
+multifreq_sustained_003.mat,sustained,3,band_10hz,MB-VLGC old order,all_valid,1433,1151,1433,0.0,65.2533147243545,66.06559665038381,77.37445699391833
+multifreq_sustained_003.mat,sustained,3,band_10hz,MB-VLGC old order,nonbase,442,433,442,0.0,180.84389140271495,182.39819004524887,183.05080831408776
+multifreq_sustained_003.mat,sustained,3,band_40hz,MB-VLGC old order,all_valid,1440,1151,1440,0.6930555555555555,54.57361111111111,55.5875,68.27106863596872
+multifreq_sustained_003.mat,sustained,3,band_40hz,MB-VLGC old order,nonbase,442,442,442,0.0,177.37556561085972,180.20135746606334,177.37556561085972
+multifreq_sustained_003.mat,sustained,3,band_80hz,MB-VLGC old order,all_valid,1444,1151,1444,0.6939058171745153,54.91343490304709,55.371883656509695,55.602085143353605
+multifreq_sustained_003.mat,sustained,3,band_80hz,MB-VLGC old order,nonbase,442,323,442,0.0,179.36425339366517,180.78506787330318,198.08668730650155
+multifreq_sustained_004.mat,sustained,4,band_10hz,MB-VLGC automatic,all_valid,1124,1124,0,,114.59341637010677,,54.59341637010676
+multifreq_sustained_004.mat,sustained,4,band_10hz,MB-VLGC automatic,nonbase,347,347,0,,203.2507204610951,,143.2507204610951
+multifreq_sustained_004.mat,sustained,4,band_40hz,MB-VLGC automatic,all_valid,1131,1131,0,,69.49602122015915,,49.49602122015915
+multifreq_sustained_004.mat,sustained,4,band_40hz,MB-VLGC automatic,nonbase,347,347,0,,163.2507204610951,,143.2507204610951
+multifreq_sustained_004.mat,sustained,4,band_80hz,MB-VLGC automatic,all_valid,1135,1135,1135,0.694273127753304,52.51453744493392,53.941850220264314,52.51453744493392
+multifreq_sustained_004.mat,sustained,4,band_80hz,MB-VLGC automatic,nonbase,347,347,347,0.0,126.9077809798271,138.95965417867436,126.9077809798271
+multifreq_sustained_004.mat,sustained,4,band_10hz,MB-VLGC old order,all_valid,1124,905,0,,114.59341637010677,,58.00883977900553
+multifreq_sustained_004.mat,sustained,4,band_10hz,MB-VLGC old order,nonbase,347,275,0,,203.2507204610951,,156.5381818181818
+multifreq_sustained_004.mat,sustained,4,band_40hz,MB-VLGC old order,all_valid,1131,905,0,,69.49602122015915,,59.8585635359116
+multifreq_sustained_004.mat,sustained,4,band_40hz,MB-VLGC old order,nonbase,347,347,0,,163.2507204610951,,143.2507204610951
+multifreq_sustained_004.mat,sustained,4,band_80hz,MB-VLGC old order,all_valid,1135,905,1135,0.694273127753304,52.51453744493392,53.941850220264314,61.15911602209945
+multifreq_sustained_004.mat,sustained,4,band_80hz,MB-VLGC old order,nonbase,347,347,347,0.0,126.9077809798271,138.95965417867436,126.9077809798271
+multifreq_sustained_005.mat,sustained,5,band_10hz,MB-VLGC automatic,all_valid,1289,1289,1289,0.0,59.55546935608999,60.02792862684252,59.55546935608999
+multifreq_sustained_005.mat,sustained,5,band_10hz,MB-VLGC automatic,nonbase,398,398,398,0.0,162.75125628140702,164.10050251256283,162.75125628140702
+multifreq_sustained_005.mat,sustained,5,band_40hz,MB-VLGC automatic,all_valid,1296,1243,1296,0.6929012345679012,61.15277777777778,62.632716049382715,63.41914722445696
+multifreq_sustained_005.mat,sustained,5,band_40hz,MB-VLGC automatic,nonbase,398,398,398,0.0,134.21356783919597,171.63819095477388,134.21356783919597
+multifreq_sustained_005.mat,sustained,5,band_80hz,MB-VLGC automatic,all_valid,1300,1300,0,,62.98461538461538,,52.98461538461538
+multifreq_sustained_005.mat,sustained,5,band_80hz,MB-VLGC automatic,nonbase,398,398,0,,174.0,,164.0
+multifreq_sustained_005.mat,sustained,5,band_10hz,MB-VLGC old order,all_valid,1289,1036,1289,0.0,59.55546935608999,60.02792862684252,67.00868725868726
+multifreq_sustained_005.mat,sustained,5,band_10hz,MB-VLGC old order,nonbase,398,346,398,0.0,162.75125628140702,164.10050251256283,173.85549132947978
+multifreq_sustained_005.mat,sustained,5,band_40hz,MB-VLGC old order,all_valid,1296,1036,1296,0.6929012345679012,61.15277777777778,62.632716049382715,69.54054054054055
+multifreq_sustained_005.mat,sustained,5,band_40hz,MB-VLGC old order,nonbase,398,398,398,0.0,134.21356783919597,171.63819095477388,134.21356783919597
+multifreq_sustained_005.mat,sustained,5,band_80hz,MB-VLGC old order,all_valid,1300,1036,0,,62.98461538461538,,64.83494208494209
+multifreq_sustained_005.mat,sustained,5,band_80hz,MB-VLGC old order,nonbase,398,388,0,,174.0,,166.43556701030928
+multifreq_sustained_006.mat,sustained,6,band_10hz,MB-VLGC automatic,all_valid,1719,1719,1719,1.0,105.8999418266434,84.78010471204189,105.8999418266434
+multifreq_sustained_006.mat,sustained,6,band_10hz,MB-VLGC automatic,nonbase,529,529,529,1.0,148.11720226843101,152.79206049149337,148.11720226843101
+multifreq_sustained_006.mat,sustained,6,band_40hz,MB-VLGC automatic,all_valid,1726,1726,1726,0.6935110081112399,75.69756662804171,76.02665121668598,75.69756662804171
+multifreq_sustained_006.mat,sustained,6,band_40hz,MB-VLGC automatic,nonbase,529,529,529,0.0,198.2211720226843,205.37996219281663,198.2211720226843
+multifreq_sustained_006.mat,sustained,6,band_80hz,MB-VLGC automatic,all_valid,1730,1730,0,,90.66647398843931,,69.66647398843931
+multifreq_sustained_006.mat,sustained,6,band_80hz,MB-VLGC automatic,nonbase,529,529,0,,239.75047258979205,,218.75047258979205
+multifreq_sustained_006.mat,sustained,6,band_10hz,MB-VLGC old order,all_valid,1719,1378,1719,1.0,105.8999418266434,84.78010471204189,116.20537010159651
+multifreq_sustained_006.mat,sustained,6,band_10hz,MB-VLGC old order,nonbase,529,382,529,1.0,148.11720226843101,152.79206049149337,154.01832460732984
+multifreq_sustained_006.mat,sustained,6,band_40hz,MB-VLGC old order,all_valid,1726,1378,1726,0.6935110081112399,75.69756662804171,76.02665121668598,89.45718432510886
+multifreq_sustained_006.mat,sustained,6,band_40hz,MB-VLGC old order,nonbase,529,496,529,0.0,198.2211720226843,205.37996219281663,205.69556451612902
+multifreq_sustained_006.mat,sustained,6,band_80hz,MB-VLGC old order,all_valid,1730,1378,0,,90.66647398843931,,86.44049346879535
+multifreq_sustained_006.mat,sustained,6,band_80hz,MB-VLGC old order,nonbase,529,529,0,,239.75047258979205,,218.75047258979205
+multifreq_sustained_007.mat,sustained,7,band_10hz,MB-VLGC automatic,all_valid,1066,1066,0,,112.45778611632271,,52.4577861163227
+multifreq_sustained_007.mat,sustained,7,band_10hz,MB-VLGC automatic,nonbase,330,330,0,,196.0,,136.0
+multifreq_sustained_007.mat,sustained,7,band_40hz,MB-VLGC automatic,all_valid,1073,998,1073,0.7483690587138863,53.06896551724138,46.474370922646784,56.46092184368737
+multifreq_sustained_007.mat,sustained,7,band_40hz,MB-VLGC automatic,nonbase,330,330,330,0.18181818181818182,100.62121212121212,127.02121212121212,100.62121212121212
+multifreq_sustained_007.mat,sustained,7,band_80hz,MB-VLGC automatic,all_valid,1077,1077,0,,65.44568245125348,,44.44568245125348
+multifreq_sustained_007.mat,sustained,7,band_80hz,MB-VLGC automatic,nonbase,330,330,0,,157.0,,136.0
+multifreq_sustained_007.mat,sustained,7,band_10hz,MB-VLGC old order,all_valid,1066,859,0,,112.45778611632271,,61.48428405122235
+multifreq_sustained_007.mat,sustained,7,band_10hz,MB-VLGC old order,nonbase,330,330,0,,196.0,,136.0
+multifreq_sustained_007.mat,sustained,7,band_40hz,MB-VLGC old order,all_valid,1073,859,1073,0.7483690587138863,53.06896551724138,46.474370922646784,60.034924330616995
+multifreq_sustained_007.mat,sustained,7,band_40hz,MB-VLGC old order,nonbase,330,330,330,0.18181818181818182,100.62121212121212,127.02121212121212,100.62121212121212
+multifreq_sustained_007.mat,sustained,7,band_80hz,MB-VLGC old order,all_valid,1077,859,0,,65.44568245125348,,48.37136204889406
+multifreq_sustained_007.mat,sustained,7,band_80hz,MB-VLGC old order,nonbase,330,264,0,,157.0,,148.375
+multifreq_sustained_008.mat,sustained,8,band_10hz,MB-VLGC automatic,all_valid,1839,1839,0,,129.20717781402936,,82.20717781402936
+multifreq_sustained_008.mat,sustained,8,band_10hz,MB-VLGC automatic,nonbase,565,565,0,,280.7504424778761,,233.7504424778761
+multifreq_sustained_008.mat,sustained,8,band_40hz,MB-VLGC automatic,all_valid,1846,1846,1846,0.6939328277356447,77.96424702058505,75.62784398699891,77.96424702058505
+multifreq_sustained_008.mat,sustained,8,band_40hz,MB-VLGC automatic,nonbase,565,565,565,0.0,210.68141592920355,214.141592920354,210.68141592920355
+multifreq_sustained_008.mat,sustained,8,band_80hz,MB-VLGC automatic,all_valid,1850,1850,1850,0.9929729729729729,178.33567567567567,88.07945945945946,178.33567567567567
+multifreq_sustained_008.mat,sustained,8,band_80hz,MB-VLGC automatic,nonbase,565,565,565,0.9769911504424779,186.78938053097346,248.45309734513273,186.78938053097346
+multifreq_sustained_008.mat,sustained,8,band_10hz,MB-VLGC old order,all_valid,1839,1473,0,,129.20717781402936,,98.90631364562118
+multifreq_sustained_008.mat,sustained,8,band_10hz,MB-VLGC old order,nonbase,565,565,0,,280.7504424778761,,233.7504424778761
+multifreq_sustained_008.mat,sustained,8,band_40hz,MB-VLGC old order,all_valid,1846,1473,1846,0.6939328277356447,77.96424702058505,75.62784398699891,94.78750848608283
+multifreq_sustained_008.mat,sustained,8,band_40hz,MB-VLGC old order,nonbase,565,565,565,0.0,210.68141592920355,214.141592920354,210.68141592920355
+multifreq_sustained_008.mat,sustained,8,band_80hz,MB-VLGC old order,all_valid,1850,1473,1850,0.9929729729729729,178.33567567567567,88.07945945945946,214.3408010862186
+multifreq_sustained_008.mat,sustained,8,band_80hz,MB-VLGC old order,nonbase,565,471,565,0.9769911504424779,186.78938053097346,248.45309734513273,196.32908704883226
+multifreq_sustained_009.mat,sustained,9,band_10hz,MB-VLGC automatic,all_valid,1101,1101,0,,55.75567665758401,,53.75567665758401
+multifreq_sustained_009.mat,sustained,9,band_10hz,MB-VLGC automatic,nonbase,340,340,0,,142.5,,140.5
+multifreq_sustained_009.mat,sustained,9,band_40hz,MB-VLGC automatic,all_valid,1108,1108,0,,93.65884476534296,,48.65884476534296
+multifreq_sustained_009.mat,sustained,9,band_40hz,MB-VLGC automatic,nonbase,340,340,0,,185.5,,140.5
+multifreq_sustained_009.mat,sustained,9,band_80hz,MB-VLGC automatic,all_valid,1112,1112,0,,66.73561151079137,,45.735611510791365
+multifreq_sustained_009.mat,sustained,9,band_80hz,MB-VLGC automatic,nonbase,340,340,0,,161.5,,140.5
+multifreq_sustained_009.mat,sustained,9,band_10hz,MB-VLGC old order,all_valid,1101,887,0,,55.75567665758401,,63.10597519729425
+multifreq_sustained_009.mat,sustained,9,band_10hz,MB-VLGC old order,nonbase,340,340,0,,142.5,,140.5
+multifreq_sustained_009.mat,sustained,9,band_40hz,MB-VLGC old order,all_valid,1108,887,0,,93.65884476534296,,56.40811724915445
+multifreq_sustained_009.mat,sustained,9,band_40hz,MB-VLGC old order,nonbase,340,307,0,,185.5,,147.86319218241042
+multifreq_sustained_009.mat,sustained,9,band_80hz,MB-VLGC old order,all_valid,1112,887,0,,66.73561151079137,,55.32468996617813
+multifreq_sustained_009.mat,sustained,9,band_80hz,MB-VLGC old order,nonbase,340,325,0,,161.5,,144.07692307692307
+multifreq_sustained_010.mat,sustained,10,band_10hz,MB-VLGC automatic,all_valid,1599,1599,1599,0.6923076923076923,67.64602876797998,79.59599749843652,67.64602876797998
+multifreq_sustained_010.mat,sustained,10,band_10hz,MB-VLGC automatic,nonbase,492,492,492,0.0,184.5487804878049,217.97764227642276,184.5487804878049
+multifreq_sustained_010.mat,sustained,10,band_40hz,MB-VLGC automatic,all_valid,1606,1606,1606,0.6936488169364882,68.47011207970112,72.36363636363636,68.47011207970112
+multifreq_sustained_010.mat,sustained,10,band_40hz,MB-VLGC automatic,nonbase,492,492,492,0.0,187.28252032520325,203.90040650406505,187.28252032520325
+multifreq_sustained_010.mat,sustained,10,band_80hz,MB-VLGC automatic,all_valid,1610,1610,1610,0.6944099378881987,61.58447204968944,62.49254658385093,61.58447204968944
+multifreq_sustained_010.mat,sustained,10,band_80hz,MB-VLGC automatic,nonbase,492,492,492,0.0,201.20528455284554,203.90243902439025,201.20528455284554
+multifreq_sustained_010.mat,sustained,10,band_10hz,MB-VLGC old order,all_valid,1599,1283,1599,0.6923076923076923,67.64602876797998,79.59599749843652,71.26188620420889
+multifreq_sustained_010.mat,sustained,10,band_10hz,MB-VLGC old order,nonbase,492,389,492,0.0,184.5487804878049,217.97764227642276,202.7146529562982
+multifreq_sustained_010.mat,sustained,10,band_40hz,MB-VLGC old order,all_valid,1606,1283,1606,0.6936488169364882,68.47011207970112,72.36363636363636,81.5510522213562
+multifreq_sustained_010.mat,sustained,10,band_40hz,MB-VLGC old order,nonbase,492,492,492,0.0,187.28252032520325,203.90040650406505,187.28252032520325
+multifreq_sustained_010.mat,sustained,10,band_80hz,MB-VLGC old order,all_valid,1610,1283,1610,0.6944099378881987,61.58447204968944,62.49254658385093,77.26578332034295
+multifreq_sustained_010.mat,sustained,10,band_80hz,MB-VLGC old order,nonbase,492,492,492,0.0,201.20528455284554,203.90243902439025,201.20528455284554
+multifreq_sustained_011.mat,sustained,11,band_10hz,MB-VLGC automatic,all_valid,771,771,771,0.0,38.90142671854734,39.447470817120625,38.90142671854734
+multifreq_sustained_011.mat,sustained,11,band_10hz,MB-VLGC automatic,nonbase,240,240,240,0.0,96.6,98.24166666666666,96.6
+multifreq_sustained_011.mat,sustained,11,band_40hz,MB-VLGC automatic,all_valid,778,778,778,0.0,31.60796915167095,32.70051413881748,31.60796915167095
+multifreq_sustained_011.mat,sustained,11,band_40hz,MB-VLGC automatic,nonbase,240,240,240,0.0,95.65833333333333,98.4125,95.65833333333333
+multifreq_sustained_011.mat,sustained,11,band_80hz,MB-VLGC automatic,all_valid,782,652,782,0.9386189258312021,52.529411764705884,34.074168797953966,62.20705521472393
+multifreq_sustained_011.mat,sustained,11,band_80hz,MB-VLGC automatic,nonbase,240,240,240,0.8,70.99166666666666,91.17083333333333,70.99166666666666
+multifreq_sustained_011.mat,sustained,11,band_10hz,MB-VLGC old order,all_valid,771,624,771,0.0,38.90142671854734,39.447470817120625,45.03525641025641
+multifreq_sustained_011.mat,sustained,11,band_10hz,MB-VLGC old order,nonbase,240,240,240,0.0,96.6,98.24166666666666,96.6
+multifreq_sustained_011.mat,sustained,11,band_40hz,MB-VLGC old order,all_valid,778,624,778,0.0,31.60796915167095,32.70051413881748,36.64903846153846
+multifreq_sustained_011.mat,sustained,11,band_40hz,MB-VLGC old order,nonbase,240,213,240,0.0,95.65833333333333,98.4125,101.51173708920187
+multifreq_sustained_011.mat,sustained,11,band_80hz,MB-VLGC old order,all_valid,782,624,782,0.9386189258312021,52.529411764705884,34.074168797953966,61.92147435897436
+multifreq_sustained_011.mat,sustained,11,band_80hz,MB-VLGC old order,nonbase,240,240,240,0.8,70.99166666666666,91.17083333333333,70.99166666666666
+multifreq_sustained_012.mat,sustained,12,band_10hz,MB-VLGC automatic,all_valid,1834,1834,0,,91.886586695747,,81.886586695747
+multifreq_sustained_012.mat,sustained,12,band_10hz,MB-VLGC automatic,nonbase,564,564,0,,242.5,,232.5
+multifreq_sustained_012.mat,sustained,12,band_40hz,MB-VLGC automatic,all_valid,1841,1838,1841,0.6936447582835416,76.82726778924497,76.82944052145574,76.93960826985854
+multifreq_sustained_012.mat,sustained,12,band_40hz,MB-VLGC automatic,nonbase,564,564,564,0.0,216.12056737588654,229.22695035460993,216.12056737588654
+multifreq_sustained_012.mat,sustained,12,band_80hz,MB-VLGC automatic,all_valid,1845,1845,1845,0.6943089430894309,70.49972899728998,71.36856368563686,70.49972899728998
+multifreq_sustained_012.mat,sustained,12,band_80hz,MB-VLGC automatic,nonbase,564,564,564,0.0,230.11702127659575,232.43617021276594,230.11702127659575
+multifreq_sustained_012.mat,sustained,12,band_10hz,MB-VLGC old order,all_valid,1834,1469,0,,91.886586695747,,83.49557522123894
+multifreq_sustained_012.mat,sustained,12,band_10hz,MB-VLGC old order,nonbase,564,417,0,,242.5,,256.294964028777
+multifreq_sustained_012.mat,sustained,12,band_40hz,MB-VLGC old order,all_valid,1841,1469,1841,0.6936447582835416,76.82726778924497,76.82944052145574,91.52893124574541
+multifreq_sustained_012.mat,sustained,12,band_40hz,MB-VLGC old order,nonbase,564,558,564,0.0,216.12056737588654,229.22695035460993,217.6057347670251
+multifreq_sustained_012.mat,sustained,12,band_80hz,MB-VLGC old order,all_valid,1845,1469,1845,0.6943089430894309,70.49972899728998,71.36856368563686,88.45064669843431
+multifreq_sustained_012.mat,sustained,12,band_80hz,MB-VLGC old order,nonbase,564,564,564,0.0,230.11702127659575,232.43617021276594,230.11702127659575
+multifreq_sustained_013.mat,sustained,13,band_10hz,MB-VLGC automatic,all_valid,1849,1849,1849,0.6922660897782585,78.88047593293672,75.87344510546241,78.88047593293672
+multifreq_sustained_013.mat,sustained,13,band_10hz,MB-VLGC automatic,nonbase,569,569,569,0.0,208.86818980667837,215.1493848857645,208.86818980667837
+multifreq_sustained_013.mat,sustained,13,band_40hz,MB-VLGC automatic,all_valid,1856,1856,0,,82.515625,,77.515625
+multifreq_sustained_013.mat,sustained,13,band_40hz,MB-VLGC automatic,nonbase,569,569,0,,239.75043936731106,,234.75043936731106
+multifreq_sustained_013.mat,sustained,13,band_80hz,MB-VLGC automatic,all_valid,1860,1860,1860,0.6940860215053763,86.77150537634408,91.52204301075268,86.77150537634408
+multifreq_sustained_013.mat,sustained,13,band_80hz,MB-VLGC automatic,nonbase,569,569,569,0.0,206.88576449912128,236.72583479789103,206.88576449912128
+multifreq_sustained_013.mat,sustained,13,band_10hz,MB-VLGC old order,all_valid,1849,1481,1849,0.6922660897782585,78.88047593293672,75.87344510546241,97.19513841998649
+multifreq_sustained_013.mat,sustained,13,band_10hz,MB-VLGC old order,nonbase,569,569,569,0.0,208.86818980667837,215.1493848857645,208.86818980667837
+multifreq_sustained_013.mat,sustained,13,band_40hz,MB-VLGC old order,all_valid,1856,1481,0,,82.515625,,95.11748818365969
+multifreq_sustained_013.mat,sustained,13,band_40hz,MB-VLGC old order,nonbase,569,569,0,,239.75043936731106,,234.75043936731106
+multifreq_sustained_013.mat,sustained,13,band_80hz,MB-VLGC old order,all_valid,1860,1481,1860,0.6940860215053763,86.77150537634408,91.52204301075268,100.43551654287643
+multifreq_sustained_013.mat,sustained,13,band_80hz,MB-VLGC old order,nonbase,569,520,569,0.0,206.88576449912128,236.72583479789103,217.64038461538462
+multifreq_sustained_014.mat,sustained,14,band_10hz,MB-VLGC automatic,all_valid,872,872,872,0.6892201834862385,35.48509174311926,39.69266055045872,35.48509174311926
+multifreq_sustained_014.mat,sustained,14,band_10hz,MB-VLGC automatic,nonbase,271,271,271,0.0,96.02214022140221,116.77859778597787,96.02214022140221
+multifreq_sustained_014.mat,sustained,14,band_40hz,MB-VLGC automatic,all_valid,879,873,879,0.6916951080773607,36.22411831626849,40.01137656427759,36.41809851088202
+multifreq_sustained_014.mat,sustained,14,band_40hz,MB-VLGC automatic,nonbase,271,271,271,0.0,103.24723247232473,107.5129151291513,103.24723247232473
+multifreq_sustained_014.mat,sustained,14,band_80hz,MB-VLGC automatic,all_valid,883,883,883,0.6930917327293318,33.46319365798414,34.2718006795017,33.46319365798414
+multifreq_sustained_014.mat,sustained,14,band_80hz,MB-VLGC automatic,nonbase,271,271,271,0.0,108.72324723247233,111.08118081180812,108.72324723247233
+multifreq_sustained_014.mat,sustained,14,band_10hz,MB-VLGC old order,all_valid,872,705,872,0.6892201834862385,35.48509174311926,39.69266055045872,42.92624113475177
+multifreq_sustained_014.mat,sustained,14,band_10hz,MB-VLGC old order,nonbase,271,271,271,0.0,96.02214022140221,116.77859778597787,96.02214022140221
+multifreq_sustained_014.mat,sustained,14,band_40hz,MB-VLGC old order,all_valid,879,705,879,0.6916951080773607,36.22411831626849,40.01137656427759,43.64822695035461
+multifreq_sustained_014.mat,sustained,14,band_40hz,MB-VLGC old order,nonbase,271,268,271,0.0,103.24723247232473,107.5129151291513,104.02985074626865
+multifreq_sustained_014.mat,sustained,14,band_80hz,MB-VLGC old order,all_valid,883,705,883,0.6930917327293318,33.46319365798414,34.2718006795017,38.3177304964539
+multifreq_sustained_014.mat,sustained,14,band_80hz,MB-VLGC old order,nonbase,271,230,271,0.0,108.72324723247233,111.08118081180812,117.09565217391304
+multifreq_sustained_015.mat,sustained,15,band_10hz,MB-VLGC automatic,all_valid,502,502,0,,90.73705179282868,,30.737051792828684
+multifreq_sustained_015.mat,sustained,15,band_10hz,MB-VLGC automatic,nonbase,158,158,0,,125.0,,65.0
+multifreq_sustained_015.mat,sustained,15,band_40hz,MB-VLGC automatic,all_valid,509,509,509,1.0,63.20432220039293,46.47151277013752,63.20432220039293
+multifreq_sustained_015.mat,sustained,15,band_40hz,MB-VLGC automatic,nonbase,158,158,158,1.0,52.60126582278481,82.68354430379746,52.60126582278481
+multifreq_sustained_015.mat,sustained,15,band_80hz,MB-VLGC automatic,all_valid,513,513,513,0.6920077972709552,19.263157894736842,19.775828460038987,19.263157894736842
+multifreq_sustained_015.mat,sustained,15,band_80hz,MB-VLGC automatic,nonbase,158,158,158,0.0,62.35443037974684,63.607594936708864,62.35443037974684
+multifreq_sustained_015.mat,sustained,15,band_10hz,MB-VLGC old order,all_valid,502,411,0,,90.73705179282868,,33.89294403892944
+multifreq_sustained_015.mat,sustained,15,band_10hz,MB-VLGC old order,nonbase,158,149,0,,125.0,,67.11409395973155
+multifreq_sustained_015.mat,sustained,15,band_40hz,MB-VLGC old order,all_valid,509,411,509,1.0,63.20432220039293,46.47151277013752,73.89537712895377
+multifreq_sustained_015.mat,sustained,15,band_40hz,MB-VLGC old order,nonbase,158,127,158,1.0,52.60126582278481,82.68354430379746,55.488188976377955
+multifreq_sustained_015.mat,sustained,15,band_80hz,MB-VLGC old order,all_valid,513,411,513,0.6920077972709552,19.263157894736842,19.775828460038987,24.043795620437955
+multifreq_sustained_015.mat,sustained,15,band_80hz,MB-VLGC old order,nonbase,158,158,158,0.0,62.35443037974684,63.607594936708864,62.35443037974684
+multifreq_sustained_016.mat,sustained,16,band_10hz,MB-VLGC automatic,all_valid,960,960,960,0.690625,36.395833333333336,53.30416666666667,36.395833333333336
+multifreq_sustained_016.mat,sustained,16,band_10hz,MB-VLGC automatic,nonbase,297,297,297,0.0,114.51515151515152,119.93602693602693,114.51515151515152
+multifreq_sustained_016.mat,sustained,16,band_40hz,MB-VLGC automatic,all_valid,967,967,967,0.6928645294725957,44.35056876938987,43.439503619441574,44.35056876938987
+multifreq_sustained_016.mat,sustained,16,band_40hz,MB-VLGC automatic,nonbase,297,297,297,0.0,107.78114478114477,117.31313131313131,107.78114478114477
+multifreq_sustained_016.mat,sustained,16,band_80hz,MB-VLGC automatic,all_valid,971,971,971,0.9927909371781668,103.8908341915551,47.135942327497425,103.8908341915551
+multifreq_sustained_016.mat,sustained,16,band_80hz,MB-VLGC automatic,nonbase,297,297,297,0.9764309764309764,92.85521885521885,120.0942760942761,92.85521885521885
+multifreq_sustained_016.mat,sustained,16,band_10hz,MB-VLGC old order,all_valid,960,775,960,0.690625,36.395833333333336,53.30416666666667,44.774193548387096
+multifreq_sustained_016.mat,sustained,16,band_10hz,MB-VLGC old order,nonbase,297,297,297,0.0,114.51515151515152,119.93602693602693,114.51515151515152
+multifreq_sustained_016.mat,sustained,16,band_40hz,MB-VLGC old order,all_valid,967,775,967,0.6928645294725957,44.35056876938987,43.439503619441574,51.10064516129032
+multifreq_sustained_016.mat,sustained,16,band_40hz,MB-VLGC old order,nonbase,297,297,297,0.0,107.78114478114477,117.31313131313131,107.78114478114477
+multifreq_sustained_016.mat,sustained,16,band_80hz,MB-VLGC old order,all_valid,971,775,971,0.9927909371781668,103.8908341915551,47.135942327497425,122.3883870967742
+multifreq_sustained_016.mat,sustained,16,band_80hz,MB-VLGC old order,nonbase,297,229,297,0.9764309764309764,92.85521885521885,120.0942760942761,96.34497816593887
+multifreq_sustained_017.mat,sustained,17,band_10hz,MB-VLGC automatic,all_valid,983,983,0,,109.17293997965412,,49.17293997965412
+multifreq_sustained_017.mat,sustained,17,band_10hz,MB-VLGC automatic,nonbase,304,304,0,,185.5,,125.5
+multifreq_sustained_017.mat,sustained,17,band_40hz,MB-VLGC automatic,all_valid,990,990,0,,186.08080808080808,,44.08080808080808
+multifreq_sustained_017.mat,sustained,17,band_40hz,MB-VLGC automatic,nonbase,304,304,0,,267.5,,125.5
+multifreq_sustained_017.mat,sustained,17,band_80hz,MB-VLGC automatic,all_valid,994,994,0,,48.158953722334005,,41.158953722334005
+multifreq_sustained_017.mat,sustained,17,band_80hz,MB-VLGC automatic,nonbase,304,304,0,,132.5,,125.5
+multifreq_sustained_017.mat,sustained,17,band_10hz,MB-VLGC old order,all_valid,983,793,0,,109.17293997965412,,57.36065573770492
+multifreq_sustained_017.mat,sustained,17,band_10hz,MB-VLGC old order,nonbase,304,304,0,,185.5,,125.5
+multifreq_sustained_017.mat,sustained,17,band_40hz,MB-VLGC old order,all_valid,990,793,0,,186.08080808080808,,53.044136191677175
+multifreq_sustained_017.mat,sustained,17,band_40hz,MB-VLGC old order,nonbase,304,304,0,,267.5,,125.5
+multifreq_sustained_017.mat,sustained,17,band_80hz,MB-VLGC old order,all_valid,994,793,0,,48.158953722334005,,47.79697351828499
+multifreq_sustained_017.mat,sustained,17,band_80hz,MB-VLGC old order,nonbase,304,269,0,,132.5,,133.11152416356876
+multifreq_sustained_018.mat,sustained,18,band_10hz,MB-VLGC automatic,all_valid,1969,1969,1969,0.0,79.12696800406297,92.66480446927375,79.12696800406297
+multifreq_sustained_018.mat,sustained,18,band_10hz,MB-VLGC automatic,nonbase,605,605,605,0.0,242.5586776859504,250.08264462809916,242.5586776859504
+multifreq_sustained_018.mat,sustained,18,band_40hz,MB-VLGC automatic,all_valid,1976,1976,0,,99.01771255060729,,82.01771255060729
+multifreq_sustained_018.mat,sustained,18,band_40hz,MB-VLGC automatic,nonbase,605,605,0,,266.75041322314047,,249.7504132231405
+multifreq_sustained_018.mat,sustained,18,band_80hz,MB-VLGC automatic,all_valid,1980,1980,1980,0.953030303030303,172.87424242424242,101.3,172.87424242424242
+multifreq_sustained_018.mat,sustained,18,band_80hz,MB-VLGC automatic,nonbase,605,605,605,0.8462809917355372,175.6892561983471,281.07438016528926,175.6892561983471
+multifreq_sustained_018.mat,sustained,18,band_10hz,MB-VLGC old order,all_valid,1969,1577,1969,0.0,79.12696800406297,92.66480446927375,97.22194039315156
+multifreq_sustained_018.mat,sustained,18,band_10hz,MB-VLGC old order,nonbase,605,605,605,0.0,242.5586776859504,250.08264462809916,242.5586776859504
+multifreq_sustained_018.mat,sustained,18,band_40hz,MB-VLGC old order,all_valid,1976,1577,0,,99.01771255060729,,98.427393785669
+multifreq_sustained_018.mat,sustained,18,band_40hz,MB-VLGC old order,nonbase,605,571,0,,266.75041322314047,,257.74430823117336
+multifreq_sustained_018.mat,sustained,18,band_80hz,MB-VLGC old order,all_valid,1980,1577,1980,0.953030303030303,172.87424242424242,101.3,199.82371591629678
+multifreq_sustained_018.mat,sustained,18,band_80hz,MB-VLGC old order,nonbase,605,440,605,0.8462809917355372,175.6892561983471,281.07438016528926,181.98863636363637
+multifreq_sustained_019.mat,sustained,19,band_10hz,MB-VLGC automatic,all_valid,680,680,0,,160.60294117647058,,37.60294117647059
+multifreq_sustained_019.mat,sustained,19,band_10hz,MB-VLGC automatic,nonbase,212,212,0,,210.5,,87.5
+multifreq_sustained_019.mat,sustained,19,band_40hz,MB-VLGC automatic,all_valid,687,687,687,0.6914119359534207,31.355167394468705,36.8296943231441,31.355167394468705
+multifreq_sustained_019.mat,sustained,19,band_40hz,MB-VLGC automatic,nonbase,212,212,212,0.0,73.84433962264151,96.65566037735849,73.84433962264151
+multifreq_sustained_019.mat,sustained,19,band_80hz,MB-VLGC automatic,all_valid,691,691,691,0.6931982633863966,36.98118668596237,43.914616497829236,36.98118668596237
+multifreq_sustained_019.mat,sustained,19,band_80hz,MB-VLGC automatic,nonbase,212,212,212,0.0,72.83018867924528,97.55660377358491,72.83018867924528
+multifreq_sustained_019.mat,sustained,19,band_10hz,MB-VLGC old order,all_valid,680,552,0,,160.60294117647058,,42.844202898550726
+multifreq_sustained_019.mat,sustained,19,band_10hz,MB-VLGC old order,nonbase,212,212,0,,210.5,,87.5
+multifreq_sustained_019.mat,sustained,19,band_40hz,MB-VLGC old order,all_valid,687,552,687,0.6914119359534207,31.355167394468705,36.8296943231441,35.757246376811594
+multifreq_sustained_019.mat,sustained,19,band_40hz,MB-VLGC old order,nonbase,212,212,212,0.0,73.84433962264151,96.65566037735849,73.84433962264151
+multifreq_sustained_019.mat,sustained,19,band_80hz,MB-VLGC old order,all_valid,691,552,691,0.6931982633863966,36.98118668596237,43.914616497829236,38.94927536231884
+multifreq_sustained_019.mat,sustained,19,band_80hz,MB-VLGC old order,nonbase,212,159,212,0.0,72.83018867924528,97.55660377358491,81.33333333333333
+multifreq_sustained_020.mat,sustained,20,band_10hz,MB-VLGC automatic,all_valid,1662,1662,0,,85.33935018050542,,75.33935018050542
+multifreq_sustained_020.mat,sustained,20,band_10hz,MB-VLGC automatic,nonbase,511,511,0,,221.2504892367906,,211.2504892367906
+multifreq_sustained_020.mat,sustained,20,band_40hz,MB-VLGC automatic,all_valid,1669,1669,1669,0.7237866986219293,92.24266027561414,73.7932893948472,92.24266027561414
+multifreq_sustained_020.mat,sustained,20,band_40hz,MB-VLGC automatic,nonbase,511,511,511,0.09784735812133072,158.31898238747553,182.8747553816047,158.31898238747553
+multifreq_sustained_020.mat,sustained,20,band_80hz,MB-VLGC automatic,all_valid,1673,1673,0,,163.30245068738793,,67.30245068738793
+multifreq_sustained_020.mat,sustained,20,band_80hz,MB-VLGC automatic,nonbase,511,511,0,,307.2504892367906,,211.2504892367906
+multifreq_sustained_020.mat,sustained,20,band_10hz,MB-VLGC old order,all_valid,1662,1333,0,,85.33935018050542,,90.231807951988
+multifreq_sustained_020.mat,sustained,20,band_10hz,MB-VLGC old order,nonbase,511,511,0,,221.2504892367906,,211.2504892367906
+multifreq_sustained_020.mat,sustained,20,band_40hz,MB-VLGC old order,all_valid,1669,1333,1669,0.7237866986219293,92.24266027561414,73.7932893948472,100.16579144786196
+multifreq_sustained_020.mat,sustained,20,band_40hz,MB-VLGC old order,nonbase,511,431,511,0.09784735812133072,158.31898238747553,182.8747553816047,174.58700696055683
+multifreq_sustained_020.mat,sustained,20,band_80hz,MB-VLGC old order,all_valid,1673,1333,0,,163.30245068738793,,83.44861215303825
+multifreq_sustained_020.mat,sustained,20,band_80hz,MB-VLGC old order,nonbase,511,511,0,,307.2504892367906,,211.2504892367906
+multifreq_sustained_021.mat,sustained,21,band_10hz,MB-VLGC automatic,all_valid,1182,1182,0,,79.91962774957699,,56.91962774957699
+multifreq_sustained_021.mat,sustained,21,band_10hz,MB-VLGC automatic,nonbase,365,365,0,,173.75068493150684,,150.75068493150684
+multifreq_sustained_021.mat,sustained,21,band_40hz,MB-VLGC automatic,all_valid,1189,1189,1189,0.9857022708158116,104.97140454163163,53.984020185029436,104.97140454163163
+multifreq_sustained_021.mat,sustained,21,band_40hz,MB-VLGC automatic,nonbase,365,365,365,0.9534246575342465,120.65479452054795,146.67397260273972,120.65479452054795
+multifreq_sustained_021.mat,sustained,21,band_80hz,MB-VLGC automatic,all_valid,1193,1179,1193,0.694048616932104,48.71668063704946,50.49036043587594,49.26887192536047
+multifreq_sustained_021.mat,sustained,21,band_80hz,MB-VLGC automatic,nonbase,365,365,365,0.0,139.1205479452055,148.77260273972604,139.1205479452055
+multifreq_sustained_021.mat,sustained,21,band_10hz,MB-VLGC old order,all_valid,1182,951,0,,79.91962774957699,,67.10199789695058
+multifreq_sustained_021.mat,sustained,21,band_10hz,MB-VLGC old order,nonbase,365,365,0,,173.75068493150684,,150.75068493150684
+multifreq_sustained_021.mat,sustained,21,band_40hz,MB-VLGC old order,all_valid,1189,951,1189,0.9857022708158116,104.97140454163163,53.984020185029436,122.44900105152472
+multifreq_sustained_021.mat,sustained,21,band_40hz,MB-VLGC old order,nonbase,365,286,365,0.9534246575342465,120.65479452054795,146.67397260273972,128.66433566433565
+multifreq_sustained_021.mat,sustained,21,band_80hz,MB-VLGC old order,all_valid,1193,951,1193,0.694048616932104,48.71668063704946,50.49036043587594,59.019978969505786
+multifreq_sustained_021.mat,sustained,21,band_80hz,MB-VLGC old order,nonbase,365,365,365,0.0,139.1205479452055,148.77260273972604,139.1205479452055
+multifreq_sustained_022.mat,sustained,22,band_10hz,MB-VLGC automatic,all_valid,1723,1723,1723,0.0,76.22692977365061,76.69413813116657,76.22692977365061
+multifreq_sustained_022.mat,sustained,22,band_10hz,MB-VLGC automatic,nonbase,530,530,530,0.0,217.8056603773585,219.21320754716982,217.8056603773585
+multifreq_sustained_022.mat,sustained,22,band_40hz,MB-VLGC automatic,all_valid,1730,1730,1730,0.6936416184971098,65.84335260115607,66.9485549132948,65.84335260115607
+multifreq_sustained_022.mat,sustained,22,band_40hz,MB-VLGC automatic,nonbase,530,530,530,0.0,214.50566037735848,217.71509433962265,214.50566037735848
+multifreq_sustained_022.mat,sustained,22,band_80hz,MB-VLGC automatic,all_valid,1734,1734,1734,0.6943483275663207,73.4446366782007,71.16897347174164,73.4446366782007
+multifreq_sustained_022.mat,sustained,22,band_80hz,MB-VLGC automatic,nonbase,530,530,530,0.0,200.86603773584906,209.74150943396228,200.86603773584906
+multifreq_sustained_022.mat,sustained,22,band_10hz,MB-VLGC old order,all_valid,1723,1381,1723,0.0,76.22692977365061,76.69413813116657,91.81679942070963
+multifreq_sustained_022.mat,sustained,22,band_10hz,MB-VLGC old order,nonbase,530,530,530,0.0,217.8056603773585,219.21320754716982,217.8056603773585
+multifreq_sustained_022.mat,sustained,22,band_40hz,MB-VLGC old order,all_valid,1730,1381,1730,0.6936416184971098,65.84335260115607,66.9485549132948,82.47719044170891
+multifreq_sustained_022.mat,sustained,22,band_40hz,MB-VLGC old order,nonbase,530,530,530,0.0,214.50566037735848,217.71509433962265,214.50566037735848
+multifreq_sustained_022.mat,sustained,22,band_80hz,MB-VLGC old order,all_valid,1734,1381,1734,0.6943483275663207,73.4446366782007,71.16897347174164,84.01520637219406
+multifreq_sustained_022.mat,sustained,22,band_80hz,MB-VLGC old order,nonbase,530,457,530,0.0,200.86603773584906,209.74150943396228,215.36980306345734
+multifreq_sustained_023.mat,sustained,23,band_10hz,MB-VLGC automatic,all_valid,1221,1221,0,,107.45864045864046,,58.45864045864046
+multifreq_sustained_023.mat,sustained,23,band_10hz,MB-VLGC automatic,nonbase,377,377,0,,204.75066312997347,,155.75066312997347
+multifreq_sustained_023.mat,sustained,23,band_40hz,MB-VLGC automatic,all_valid,1228,1228,1228,0.6929967426710097,51.435667752442995,50.84771986970684,51.435667752442995
+multifreq_sustained_023.mat,sustained,23,band_40hz,MB-VLGC automatic,nonbase,377,377,377,0.0,138.81167108753317,153.28647214854112,138.81167108753317
+multifreq_sustained_023.mat,sustained,23,band_80hz,MB-VLGC automatic,all_valid,1232,1232,0,,160.4366883116883,,50.436688311688314
+multifreq_sustained_023.mat,sustained,23,band_80hz,MB-VLGC automatic,nonbase,377,377,0,,265.7506631299735,,155.75066312997347
+multifreq_sustained_023.mat,sustained,23,band_10hz,MB-VLGC old order,all_valid,1221,982,0,,107.45864045864046,,68.67922606924644
+multifreq_sustained_023.mat,sustained,23,band_10hz,MB-VLGC old order,nonbase,377,370,0,,204.75066312997347,,157.46756756756756
+multifreq_sustained_023.mat,sustained,23,band_40hz,MB-VLGC old order,all_valid,1228,982,1228,0.6929967426710097,51.435667752442995,50.84771986970684,56.96537678207739
+multifreq_sustained_023.mat,sustained,23,band_40hz,MB-VLGC old order,nonbase,377,312,377,0.0,138.81167108753317,153.28647214854112,151.32371794871796
+multifreq_sustained_023.mat,sustained,23,band_80hz,MB-VLGC old order,all_valid,1232,982,0,,160.4366883116883,,62.258655804480654
+multifreq_sustained_023.mat,sustained,23,band_80hz,MB-VLGC old order,nonbase,377,377,0,,265.7506631299735,,155.75066312997347
+multifreq_sustained_024.mat,sustained,24,band_10hz,MB-VLGC automatic,all_valid,707,707,0,,123.4936350777935,,38.49363507779349
+multifreq_sustained_024.mat,sustained,24,band_10hz,MB-VLGC automatic,nonbase,220,220,0,,175.5,,90.5
+multifreq_sustained_024.mat,sustained,24,band_40hz,MB-VLGC automatic,all_valid,714,714,714,0.6918767507002801,31.144257703081234,27.140056022408963,31.144257703081234
+multifreq_sustained_024.mat,sustained,24,band_40hz,MB-VLGC automatic,nonbase,220,220,220,0.0,72.08181818181818,76.85,72.08181818181818
+multifreq_sustained_024.mat,sustained,24,band_80hz,MB-VLGC automatic,all_valid,718,718,0,,176.5041782729805,,30.5041782729805
+multifreq_sustained_024.mat,sustained,24,band_80hz,MB-VLGC automatic,nonbase,220,220,0,,236.5,,90.5
+multifreq_sustained_024.mat,sustained,24,band_10hz,MB-VLGC old order,all_valid,707,573,0,,123.4936350777935,,43.98778359511344
+multifreq_sustained_024.mat,sustained,24,band_10hz,MB-VLGC old order,nonbase,220,220,0,,175.5,,90.5
+multifreq_sustained_024.mat,sustained,24,band_40hz,MB-VLGC old order,all_valid,714,573,714,0.6918767507002801,31.144257703081234,27.140056022408963,36.726003490401396
+multifreq_sustained_024.mat,sustained,24,band_40hz,MB-VLGC old order,nonbase,220,220,220,0.0,72.08181818181818,76.85,72.08181818181818
+multifreq_sustained_024.mat,sustained,24,band_80hz,MB-VLGC old order,all_valid,718,573,0,,176.5041782729805,,33.73996509598604
+multifreq_sustained_024.mat,sustained,24,band_80hz,MB-VLGC old order,nonbase,220,181,0,,236.5,,98.14917127071823
+multifreq_sustained_025.mat,sustained,25,band_10hz,MB-VLGC automatic,all_valid,1373,1373,1373,0.0,62.05535324107793,62.74945375091041,62.05535324107793
+multifreq_sustained_025.mat,sustained,25,band_10hz,MB-VLGC automatic,nonbase,423,423,423,0.0,172.3356973995272,174.1371158392435,172.3356973995272
+multifreq_sustained_025.mat,sustained,25,band_40hz,MB-VLGC automatic,all_valid,1380,1380,1380,0.6934782608695652,52.75,54.527536231884056,52.75
+multifreq_sustained_025.mat,sustained,25,band_40hz,MB-VLGC automatic,nonbase,423,423,423,0.0,170.13002364066193,173.46572104018912,170.13002364066193
+multifreq_sustained_025.mat,sustained,25,band_80hz,MB-VLGC automatic,all_valid,1384,1384,1384,0.694364161849711,60.642341040462426,60.32442196531792,60.642341040462426
+multifreq_sustained_025.mat,sustained,25,band_80hz,MB-VLGC automatic,nonbase,423,423,423,0.0,156.73995271867614,168.5271867612293,156.73995271867614
+multifreq_sustained_025.mat,sustained,25,band_10hz,MB-VLGC old order,all_valid,1373,1103,1373,0.0,62.05535324107793,62.74945375091041,65.61831368993654
+multifreq_sustained_025.mat,sustained,25,band_10hz,MB-VLGC old order,nonbase,423,330,423,0.0,172.3356973995272,174.1371158392435,189.0818181818182
+multifreq_sustained_025.mat,sustained,25,band_40hz,MB-VLGC old order,all_valid,1380,1103,1380,0.6934782608695652,52.75,54.527536231884056,65.9918404351768
+multifreq_sustained_025.mat,sustained,25,band_40hz,MB-VLGC old order,nonbase,423,423,423,0.0,170.13002364066193,173.46572104018912,170.13002364066193
+multifreq_sustained_025.mat,sustained,25,band_80hz,MB-VLGC old order,all_valid,1384,1103,1384,0.694364161849711,60.642341040462426,60.32442196531792,72.4687216681777
+multifreq_sustained_025.mat,sustained,25,band_80hz,MB-VLGC old order,nonbase,423,423,423,0.0,156.73995271867614,168.5271867612293,156.73995271867614
+multifreq_sustained_026.mat,sustained,26,band_10hz,MB-VLGC automatic,all_valid,1424,1424,1424,0.0,64.94452247191012,65.63764044943821,64.94452247191012
+multifreq_sustained_026.mat,sustained,26,band_10hz,MB-VLGC automatic,nonbase,439,439,439,0.0,179.9635535307517,181.12072892938497,179.9635535307517
+multifreq_sustained_026.mat,sustained,26,band_40hz,MB-VLGC automatic,all_valid,1431,1431,1431,0.6932215234102026,54.64989517819706,56.04122990915444,54.64989517819706
+multifreq_sustained_026.mat,sustained,26,band_40hz,MB-VLGC automatic,nonbase,439,439,439,0.0,176.82915717539862,180.24373576309796,176.82915717539862
+multifreq_sustained_026.mat,sustained,26,band_80hz,MB-VLGC automatic,all_valid,1435,1435,0,,68.22508710801394,,58.22508710801394
+multifreq_sustained_026.mat,sustained,26,band_80hz,MB-VLGC automatic,nonbase,439,439,0,,191.250569476082,,181.250569476082
+multifreq_sustained_026.mat,sustained,26,band_10hz,MB-VLGC old order,all_valid,1424,1144,1424,0.0,64.94452247191012,65.63764044943821,77.49912587412588
+multifreq_sustained_026.mat,sustained,26,band_10hz,MB-VLGC old order,nonbase,439,439,439,0.0,179.9635535307517,181.12072892938497,179.9635535307517
+multifreq_sustained_026.mat,sustained,26,band_40hz,MB-VLGC old order,all_valid,1431,1144,1431,0.6932215234102026,54.64989517819706,56.04122990915444,68.35926573426573
+multifreq_sustained_026.mat,sustained,26,band_40hz,MB-VLGC old order,nonbase,439,439,439,0.0,176.82915717539862,180.24373576309796,176.82915717539862
+multifreq_sustained_026.mat,sustained,26,band_80hz,MB-VLGC old order,all_valid,1435,1144,0,,68.22508710801394,,68.57604895104895
+multifreq_sustained_026.mat,sustained,26,band_80hz,MB-VLGC old order,nonbase,439,395,0,,191.250569476082,,191.0253164556962
+multifreq_sustained_027.mat,sustained,27,band_10hz,MB-VLGC automatic,all_valid,1084,1084,1084,0.0,46.51383763837639,53.989852398523986,46.51383763837639
+multifreq_sustained_027.mat,sustained,27,band_10hz,MB-VLGC automatic,nonbase,335,335,335,0.0,132.3462686567164,141.25671641791044,132.3462686567164
+multifreq_sustained_027.mat,sustained,27,band_40hz,MB-VLGC automatic,all_valid,1091,1091,1091,0.692942254812099,41.16773602199817,42.74518790100825,41.16773602199817
+multifreq_sustained_027.mat,sustained,27,band_40hz,MB-VLGC automatic,nonbase,335,335,335,0.0,133.81194029850747,138.35223880597016,133.81194029850747
+multifreq_sustained_027.mat,sustained,27,band_80hz,MB-VLGC automatic,all_valid,1095,1095,0,,66.07214611872146,,45.07214611872146
+multifreq_sustained_027.mat,sustained,27,band_80hz,MB-VLGC automatic,nonbase,335,335,0,,159.2507462686567,,138.2507462686567
+multifreq_sustained_027.mat,sustained,27,band_10hz,MB-VLGC old order,all_valid,1084,873,1084,0.0,46.51383763837639,53.989852398523986,48.965635738831615
+multifreq_sustained_027.mat,sustained,27,band_10hz,MB-VLGC old order,nonbase,335,261,335,0.0,132.3462686567164,141.25671641791044,145.55555555555554
+multifreq_sustained_027.mat,sustained,27,band_40hz,MB-VLGC old order,all_valid,1091,873,1091,0.692942254812099,41.16773602199817,42.74518790100825,49.46162657502864
+multifreq_sustained_027.mat,sustained,27,band_40hz,MB-VLGC old order,nonbase,335,308,335,0.0,133.81194029850747,138.35223880597016,139.91883116883116
+multifreq_sustained_027.mat,sustained,27,band_80hz,MB-VLGC old order,all_valid,1095,873,0,,66.07214611872146,,55.516609392898054
+multifreq_sustained_027.mat,sustained,27,band_80hz,MB-VLGC old order,nonbase,335,335,0,,159.2507462686567,,138.2507462686567
+multifreq_sustained_028.mat,sustained,28,band_10hz,MB-VLGC automatic,all_valid,569,569,0,,56.14411247803164,,33.14411247803164
+multifreq_sustained_028.mat,sustained,28,band_10hz,MB-VLGC automatic,nonbase,178,178,0,,96.0,,73.0
+multifreq_sustained_028.mat,sustained,28,band_40hz,MB-VLGC automatic,all_valid,576,576,576,0.6909722222222222,20.89409722222222,21.260416666666668,20.89409722222222
+multifreq_sustained_028.mat,sustained,28,band_40hz,MB-VLGC automatic,nonbase,178,178,178,0.0,67.42134831460675,68.51123595505618,67.42134831460675
+multifreq_sustained_028.mat,sustained,28,band_80hz,MB-VLGC automatic,all_valid,580,580,0,,35.175862068965515,,25.175862068965518
+multifreq_sustained_028.mat,sustained,28,band_80hz,MB-VLGC automatic,nonbase,178,178,0,,83.0,,73.0
+multifreq_sustained_028.mat,sustained,28,band_10hz,MB-VLGC old order,all_valid,569,464,0,,56.14411247803164,,37.25
+multifreq_sustained_028.mat,sustained,28,band_10hz,MB-VLGC old order,nonbase,178,178,0,,96.0,,73.0
+multifreq_sustained_028.mat,sustained,28,band_40hz,MB-VLGC old order,all_valid,576,464,576,0.6909722222222222,20.89409722222222,21.260416666666668,25.924568965517242
+multifreq_sustained_028.mat,sustained,28,band_40hz,MB-VLGC old order,nonbase,178,178,178,0.0,67.42134831460675,68.51123595505618,67.42134831460675
+multifreq_sustained_028.mat,sustained,28,band_80hz,MB-VLGC old order,all_valid,580,464,0,,35.175862068965515,,27.676724137931036
+multifreq_sustained_028.mat,sustained,28,band_80hz,MB-VLGC old order,nonbase,178,146,0,,83.0,,79.24657534246575
+multifreq_sustained_029.mat,sustained,29,band_10hz,MB-VLGC automatic,all_valid,1558,1558,0,,94.53401797175866,,71.53401797175866
+multifreq_sustained_029.mat,sustained,29,band_10hz,MB-VLGC automatic,nonbase,480,480,0,,221.5,,198.5
+multifreq_sustained_029.mat,sustained,29,band_40hz,MB-VLGC automatic,all_valid,1565,1562,0,,108.42811501597444,,66.5403329065301
+multifreq_sustained_029.mat,sustained,29,band_40hz,MB-VLGC automatic,nonbase,480,480,0,,240.5,,198.5
+multifreq_sustained_029.mat,sustained,29,band_80hz,MB-VLGC automatic,all_valid,1569,1558,1569,0.6940726577437859,64.2708731676227,67.82472912683238,64.696405648267
+multifreq_sustained_029.mat,sustained,29,band_80hz,MB-VLGC automatic,nonbase,480,480,480,0.0,190.42083333333332,200.325,190.42083333333332
+multifreq_sustained_029.mat,sustained,29,band_10hz,MB-VLGC old order,all_valid,1558,1250,0,,94.53401797175866,,82.2808
+multifreq_sustained_029.mat,sustained,29,band_10hz,MB-VLGC old order,nonbase,480,434,0,,221.5,,208.7811059907834
+multifreq_sustained_029.mat,sustained,29,band_40hz,MB-VLGC old order,all_valid,1565,1250,0,,108.42811501597444,,81.152
+multifreq_sustained_029.mat,sustained,29,band_40hz,MB-VLGC old order,nonbase,480,480,0,,240.5,,198.5
+multifreq_sustained_029.mat,sustained,29,band_80hz,MB-VLGC old order,all_valid,1569,1250,1569,0.6940726577437859,64.2708731676227,67.82472912683238,77.2104
+multifreq_sustained_029.mat,sustained,29,band_80hz,MB-VLGC old order,nonbase,480,458,480,0.0,190.42083333333332,200.325,195.66157205240174
+multifreq_sustained_030.mat,sustained,30,band_10hz,MB-VLGC automatic,all_valid,1912,1912,0,,107.9633891213389,,84.9633891213389
+multifreq_sustained_030.mat,sustained,30,band_10hz,MB-VLGC automatic,nonbase,588,588,0,,265.5,,242.5
+multifreq_sustained_030.mat,sustained,30,band_40hz,MB-VLGC automatic,all_valid,1919,1919,1919,0.6935904116727463,75.2068785825951,81.65242313705055,75.2068785825951
+multifreq_sustained_030.mat,sustained,30,band_40hz,MB-VLGC automatic,nonbase,588,588,588,0.0,238.7091836734694,245.01020408163265,238.7091836734694
+multifreq_sustained_030.mat,sustained,30,band_80hz,MB-VLGC automatic,all_valid,1923,1923,0,,97.92667706708268,,76.92667706708268
+multifreq_sustained_030.mat,sustained,30,band_80hz,MB-VLGC automatic,nonbase,588,588,0,,263.5,,242.5
+multifreq_sustained_030.mat,sustained,30,band_10hz,MB-VLGC old order,all_valid,1912,1531,0,,107.9633891213389,,101.19203135205748
+multifreq_sustained_030.mat,sustained,30,band_10hz,MB-VLGC old order,nonbase,588,568,0,,265.5,,247.32394366197184
+multifreq_sustained_030.mat,sustained,30,band_40hz,MB-VLGC old order,all_valid,1919,1531,1919,0.6935904116727463,75.2068785825951,81.65242313705055,88.73807968647942
+multifreq_sustained_030.mat,sustained,30,band_40hz,MB-VLGC old order,nonbase,588,527,588,0.0,238.7091836734694,245.01020408163265,252.25237191650854
+multifreq_sustained_030.mat,sustained,30,band_80hz,MB-VLGC old order,all_valid,1923,1531,0,,97.92667706708268,,95.59895493141737
+multifreq_sustained_030.mat,sustained,30,band_80hz,MB-VLGC old order,nonbase,588,588,0,,263.5,,242.5

@@ -1,0 +1,12 @@
+{
+  "observed_gg_var_fits": 240,
+  "new_gg_bootstrap_fits": 0,
+  "synthetic_primary_pair_fits": 360,
+  "camels_off_diagonal_pair_fits": 120,
+  "camels_reused_diagonal_fits": 120,
+  "deterministic_fixture_estimates": 12,
+  "primary_estimates_total": 720,
+  "preserved_workspace_paths": 4713,
+  "preserved_github_checkout_paths": 93
+}
+Verified frozen design, integration, decisions, regression support, trace indexing, and before/after evidence.

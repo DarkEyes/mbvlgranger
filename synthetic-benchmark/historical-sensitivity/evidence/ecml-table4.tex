@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\caption{MB-VLGC detection accuracy across synthetic regimes under three
+bandpass filter implementations.}
+
+\label{tab:filter-sensitivity}
+\mbtableformat
+
+\begin{tabular}{|L{2.0cm}|c|c|c|}
+
+\hline
+\multicolumn{1}{|c|}{} & \multicolumn{3}{c|}{\textbf{Accuracies of Methods}} \\
+\hline
+
+\textbf{Datasets} & \textbf{Butterworth} & \textbf{FIR-zerophase} & \textbf{FIR-minphase} \\
+\hline
+Fixed-lag        & 0.833 & 0.833 & 0.833 \\
+\hline
+Variable-lag     & 0.733 & 0.733 & 0.733 \\
+\hline
+Spectrally rich  & 0.933 & 0.700 & \textbf{0.967} \\
+\hline
+Multi-frequency  & 0.967 & 0.967 & \textbf{1.000} \\
+\hline
+Random Noise     & 0.958 & 0.958 & 0.958 \\
+\hline
+\textbf{Macro-F1} & \textbf{0.908} & 0.874 & \textbf{0.918} \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,1391 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Asia/Bangkok
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] gtable_0.3.6            strucchange_1.5-4       compiler_4.5.1         
+ [4] Rcpp_1.1.0              parallel_4.5.1          RTransferEntropy_0.2.21
+ [7] globals_0.18.0          scales_1.4.0            grangers_0.1.0         
+[10] lattice_0.22-7          R6_2.6.1                ggplot2_3.5.2          
+[13] dtw_1.23-1              curl_6.4.0              lmtest_0.9-40          
+[16] MASS_7.3-65             tibble_3.3.0            future_1.58.0          
+[19] VLTimeCausality_0.1.5   pillar_1.11.0           RColorBrewer_1.1-3     
+[22] R.utils_2.13.0          rlang_1.1.6             quantmod_0.4.28        
+[25] urca_1.3-4              vars_1.6-1              quadprog_1.5-8         
+[28] cli_3.6.5               magrittr_2.0.3          R.matlab_3.7.0         
+[31] xts_0.14.1              digest_0.6.37           grid_4.5.1             
+[34] sandwich_3.1-1          lifecycle_1.0.4         nlme_3.1-168           
+[37] vctrs_0.6.5             R.methodsS3_1.8.2       R.oo_1.27.1            
+[40] proxy_0.4-27            glue_1.8.0              farver_2.1.2           
+[43] listenv_0.9.1           tseries_0.10-58         codetools_0.2-20       
+[46] zoo_1.8-14              parallelly_1.45.0       TTR_0.24.4             
+[49] pkgconfig_2.0.3         tools_4.5.1            
+revised basic_causation_002.mat VLGC (corrected) TRUE NA 
+revised basic_causation_001.mat VLGC (corrected) FALSE NA 
+revised basic_causation_006.mat VLGC (corrected) TRUE NA 
+revised basic_causation_005.mat VLGC (corrected) TRUE NA 
+revised basic_causation_009.mat VLGC (corrected) FALSE NA 
+revised basic_causation_010.mat VLGC (corrected) TRUE NA 
+revised basic_causation_004.mat VLGC (corrected) TRUE NA 
+revised basic_causation_003.mat VLGC (corrected) TRUE NA 
+revised basic_causation_007.mat VLGC (corrected) TRUE NA 
+revised basic_causation_008.mat VLGC (corrected) TRUE NA 
+revised basic_causation_011.mat VLGC (corrected) TRUE NA 
+revised basic_causation_012.mat VLGC (corrected) TRUE NA 
+revised basic_causation_015.mat VLGC (corrected) TRUE NA 
+revised basic_causation_013.mat VLGC (corrected) TRUE NA 
+revised basic_causation_017.mat VLGC (corrected) FALSE NA 
+revised basic_causation_014.mat VLGC (corrected) TRUE NA 
+revised basic_causation_016.mat VLGC (corrected) TRUE NA 
+revised basic_causation_019.mat VLGC (corrected) TRUE NA 
+revised basic_causation_020.mat VLGC (corrected) TRUE NA 
+revised basic_causation_021.mat VLGC (corrected) TRUE NA 
+revised basic_causation_023.mat VLGC (corrected) TRUE NA 
+revised basic_causation_018.mat VLGC (corrected) TRUE NA 
+revised basic_causation_024.mat VLGC (corrected) FALSE NA 
+revised basic_causation_027.mat VLGC (corrected) TRUE NA 
+revised basic_causation_025.mat VLGC (corrected) TRUE NA 
+revised basic_causation_028.mat VLGC (corrected) FALSE NA 
+revised broadband_001.mat VLGC (corrected) FALSE NA 
+revised basic_causation_029.mat VLGC (corrected) TRUE NA 
+revised broadband_005.mat VLGC (corrected) TRUE NA 
+revised basic_causation_022.mat VLGC (corrected) FALSE NA 
+revised basic_causation_026.mat VLGC (corrected) TRUE NA 
+revised broadband_003.mat VLGC (corrected) FALSE NA 
+revised broadband_002.mat VLGC (corrected) FALSE NA 
+revised broadband_009.mat VLGC (corrected) FALSE NA 
+revised basic_causation_030.mat VLGC (corrected) TRUE NA 
+revised broadband_007.mat VLGC (corrected) TRUE NA 
+revised broadband_004.mat VLGC (corrected) TRUE NA 
+revised broadband_013.mat VLGC (corrected) FALSE NA 
+revised broadband_008.mat VLGC (corrected) FALSE NA 
+revised broadband_006.mat VLGC (corrected) FALSE NA 
+revised broadband_017.mat VLGC (corrected) TRUE NA 
+revised broadband_012.mat VLGC (corrected) TRUE NA 
+revised broadband_021.mat VLGC (corrected) TRUE NA 
+revised broadband_016.mat VLGC (corrected) TRUE NA 
+revised broadband_020.mat VLGC (corrected) TRUE NA 
+revised broadband_024.mat VLGC (corrected) FALSE NA 
+revised broadband_011.mat VLGC (corrected) TRUE NA 
+revised broadband_010.mat VLGC (corrected) FALSE NA 
+revised broadband_025.mat VLGC (corrected) FALSE NA 
+revised broadband_015.mat VLGC (corrected) FALSE NA 
+revised broadband_028.mat VLGC (corrected) TRUE NA 
+revised multifreq_002.mat VLGC (corrected) FALSE NA 
+revised broadband_029.mat VLGC (corrected) FALSE NA 
+revised multifreq_003.mat VLGC (corrected) FALSE NA 
+revised multifreq_007.mat VLGC (corrected) FALSE NA 
+revised broadband_019.mat VLGC (corrected) TRUE NA 
+revised multifreq_011.mat VLGC (corrected) TRUE NA 
+revised broadband_014.mat VLGC (corrected) TRUE NA 
+revised multifreq_015.mat VLGC (corrected) FALSE NA 
+revised multifreq_019.mat VLGC (corrected) FALSE NA 
+revised broadband_023.mat VLGC (corrected) TRUE NA 
+revised broadband_018.mat VLGC (corrected) TRUE NA 
+revised broadband_022.mat VLGC (corrected) FALSE NA 
+revised broadband_027.mat VLGC (corrected) FALSE NA 
+revised multifreq_001.mat VLGC (corrected) FALSE NA 
+revised broadband_026.mat VLGC (corrected) TRUE NA 
+revised multifreq_023.mat VLGC (corrected) FALSE NA 
+revised multifreq_006.mat VLGC (corrected) TRUE NA 
+revised multifreq_010.mat VLGC (corrected) FALSE NA 
+revised multifreq_014.mat VLGC (corrected) FALSE NA 
+revised broadband_030.mat VLGC (corrected) TRUE NA 
+revised multifreq_004.mat VLGC (corrected) FALSE NA 
+revised multifreq_018.mat VLGC (corrected) FALSE NA 
+revised multifreq_027.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_001.mat GC FALSE NA 
+revised multifreq_005.mat VLGC (corrected) TRUE NA 
+revised multifreq_009.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_001.mat TE FALSE NA 
+revised multifreq_variable_001.mat VLTE FALSE NA 
+revised multifreq_022.mat VLGC (corrected) TRUE NA 
+revised multifreq_008.mat VLGC (corrected) TRUE NA 
+revised multifreq_012.mat VLGC (corrected) FALSE NA 
+revised multifreq_016.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_005.mat GC FALSE NA 
+revised multifreq_026.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_005.mat VLGC (original) FALSE NA 
+revised multifreq_013.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_005.mat VLGC (corrected) TRUE NA 
+revised multifreq_017.mat VLGC (corrected) TRUE NA 
+revised multifreq_020.mat VLGC (corrected) FALSE NA 
+revised multifreq_024.mat VLGC (corrected) FALSE NA 
+revised multifreq_028.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_005.mat TE FALSE NA 
+revised multifreq_030.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_004.mat GC TRUE NA 
+revised multifreq_variable_004.mat VLGC (original) FALSE NA 
+revised multifreq_variable_004.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_002.mat GC FALSE NA 
+revised multifreq_021.mat VLGC (corrected) FALSE NA 
+revised multifreq_025.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_002.mat TE FALSE NA 
+revised multifreq_variable_004.mat TE TRUE NA 
+revised multifreq_variable_004.mat VLTE FALSE NA 
+revised multifreq_029.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_005.mat VLTE TRUE NA 
+revised multifreq_variable_003.mat GC FALSE NA 
+revised multifreq_variable_003.mat TE FALSE NA 
+revised multifreq_variable_004.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_003.mat VLTE FALSE NA 
+revised multifreq_variable_007.mat GC FALSE NA 
+revised multifreq_variable_007.mat VLGC (original) FALSE NA 
+revised multifreq_variable_007.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_005.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_007.mat TE TRUE NA 
+revised multifreq_variable_009.mat GC FALSE NA 
+revised multifreq_variable_009.mat VLGC (original) FALSE NA 
+revised multifreq_variable_009.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_007.mat VLTE FALSE NA 
+revised multifreq_variable_008.mat GC TRUE NA 
+revised multifreq_variable_009.mat TE TRUE NA 
+revised multifreq_variable_009.mat VLTE FALSE NA 
+revised multifreq_variable_008.mat VLGC (original) FALSE NA 
+revised multifreq_variable_007.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_011.mat GC FALSE NA 
+revised multifreq_variable_011.mat VLGC (original) FALSE NA 
+revised multifreq_variable_011.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_009.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_011.mat TE TRUE NA 
+revised multifreq_variable_008.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_013.mat GC FALSE NA 
+revised multifreq_variable_008.mat TE TRUE NA 
+revised multifreq_variable_011.mat VLTE TRUE NA 
+revised multifreq_variable_013.mat VLGC (original) FALSE NA 
+revised multifreq_variable_011.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_015.mat GC FALSE NA 
+revised multifreq_variable_015.mat VLGC (original) FALSE NA 
+revised multifreq_variable_015.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_015.mat TE FALSE NA 
+revised multifreq_variable_008.mat VLTE TRUE NA 
+revised multifreq_variable_013.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_013.mat TE TRUE NA 
+revised multifreq_variable_008.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_013.mat VLTE TRUE NA 
+revised multifreq_variable_012.mat GC FALSE NA 
+revised multifreq_variable_012.mat VLGC (original) FALSE NA 
+revised multifreq_variable_013.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_017.mat GC TRUE NA 
+revised multifreq_variable_012.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_017.mat VLGC (original) TRUE NA 
+revised multifreq_variable_012.mat TE TRUE NA 
+revised multifreq_variable_017.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_017.mat TE TRUE NA 
+revised multifreq_variable_017.mat VLTE TRUE NA 
+revised multifreq_variable_002.mat VLTE TRUE NA 
+revised multifreq_variable_017.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_006.mat GC TRUE NA 
+revised multifreq_variable_021.mat GC FALSE NA 
+revised multifreq_variable_021.mat VLGC (original) FALSE NA 
+revised multifreq_variable_006.mat VLGC (original) TRUE NA 
+revised multifreq_variable_021.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_021.mat TE FALSE NA 
+revised multifreq_variable_006.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_006.mat TE TRUE NA 
+revised multifreq_variable_015.mat VLTE FALSE NA 
+revised multifreq_variable_015.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_019.mat GC FALSE NA 
+revised multifreq_variable_019.mat VLGC (original) FALSE NA 
+revised multifreq_variable_019.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_006.mat VLTE TRUE NA 
+revised multifreq_variable_019.mat TE TRUE NA 
+revised multifreq_variable_019.mat VLTE FALSE NA 
+revised multifreq_variable_019.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_023.mat GC FALSE NA 
+revised multifreq_variable_006.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_010.mat GC FALSE NA 
+revised multifreq_variable_010.mat VLGC (original) FALSE NA 
+revised multifreq_variable_010.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_023.mat VLGC (original) FALSE NA 
+revised multifreq_variable_010.mat TE TRUE NA 
+revised multifreq_variable_023.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_010.mat VLTE FALSE NA 
+revised multifreq_variable_023.mat TE FALSE NA 
+revised multifreq_variable_023.mat VLTE TRUE NA 
+revised multifreq_variable_010.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_014.mat GC FALSE NA 
+revised multifreq_variable_014.mat VLGC (original) FALSE NA 
+revised multifreq_variable_023.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_014.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_027.mat GC TRUE NA 
+revised multifreq_variable_014.mat TE TRUE NA 
+revised multifreq_variable_027.mat VLGC (original) TRUE NA 
+revised multifreq_variable_027.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_027.mat TE FALSE NA 
+revised multifreq_variable_027.mat VLTE TRUE NA 
+revised multifreq_variable_027.mat GG (analytical BC) TRUE NA 
+revised random_noise_001.mat GC FALSE NA 
+revised random_noise_001.mat TE FALSE NA 
+revised random_noise_001.mat VLTE TRUE NA 
+revised random_noise_005.mat GC FALSE NA 
+revised random_noise_005.mat VLGC (original) FALSE NA 
+revised random_noise_005.mat VLGC (corrected) TRUE NA 
+revised random_noise_005.mat TE FALSE NA 
+revised multifreq_variable_021.mat VLTE TRUE NA 
+revised multifreq_variable_014.mat VLTE TRUE NA 
+revised multifreq_variable_021.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_014.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_025.mat GC TRUE NA 
+revised multifreq_variable_018.mat GC FALSE NA 
+revised multifreq_variable_025.mat VLGC (original) FALSE NA 
+revised multifreq_variable_018.mat VLGC (original) FALSE NA 
+revised multifreq_variable_018.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_025.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_025.mat TE TRUE NA 
+revised multifreq_variable_018.mat TE FALSE NA 
+revised multifreq_variable_025.mat VLTE FALSE NA 
+revised multifreq_variable_018.mat VLTE FALSE NA 
+revised multifreq_variable_025.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_018.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_029.mat GC FALSE NA 
+revised multifreq_variable_029.mat VLGC (original) FALSE NA 
+revised multifreq_variable_022.mat GC TRUE NA 
+revised multifreq_variable_029.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_022.mat VLGC (original) TRUE NA 
+revised multifreq_variable_029.mat TE FALSE NA 
+revised multifreq_variable_022.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_022.mat TE FALSE NA 
+revised multifreq_variable_022.mat VLTE TRUE NA 
+revised multifreq_variable_022.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_026.mat GC FALSE NA 
+revised multifreq_variable_026.mat VLGC (original) FALSE NA 
+revised multifreq_variable_026.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_026.mat TE TRUE NA 
+revised multifreq_variable_012.mat VLTE TRUE NA 
+revised multifreq_variable_012.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_016.mat GC FALSE NA 
+revised multifreq_variable_016.mat VLGC (original) FALSE NA 
+revised multifreq_variable_016.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_016.mat TE FALSE NA 
+revised multifreq_variable_016.mat VLTE FALSE NA 
+revised multifreq_variable_016.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_020.mat GC FALSE NA 
+revised random_noise_005.mat VLTE TRUE NA 
+revised random_noise_005.mat GG (analytical BC) FALSE NA 
+revised random_noise_009.mat GC FALSE NA 
+revised multifreq_variable_020.mat VLGC (original) FALSE NA 
+revised random_noise_009.mat VLGC (original) FALSE NA 
+revised random_noise_009.mat VLGC (corrected) TRUE NA 
+revised random_noise_009.mat TE TRUE NA 
+revised multifreq_variable_020.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_020.mat TE TRUE NA 
+revised random_noise_009.mat VLTE FALSE NA 
+revised random_noise_009.mat GG (analytical BC) FALSE NA 
+revised random_noise_013.mat GC FALSE NA 
+revised random_noise_013.mat VLGC (original) FALSE NA 
+revised random_noise_013.mat VLGC (corrected) FALSE NA 
+revised random_noise_013.mat TE TRUE NA 
+revised random_noise_013.mat VLTE FALSE NA 
+revised random_noise_013.mat GG (analytical BC) FALSE NA 
+revised random_noise_017.mat GC FALSE NA 
+revised random_noise_017.mat VLGC (original) FALSE NA 
+revised random_noise_017.mat VLGC (corrected) TRUE NA 
+revised random_noise_017.mat TE FALSE NA 
+revised random_noise_017.mat VLTE TRUE NA 
+revised random_noise_017.mat GG (analytical BC) FALSE NA 
+revised random_noise_021.mat GC FALSE NA 
+revised random_noise_021.mat VLGC (original) FALSE NA 
+revised random_noise_021.mat VLGC (corrected) FALSE NA 
+revised random_noise_021.mat TE TRUE NA 
+revised random_noise_021.mat VLTE FALSE NA 
+revised random_noise_021.mat GG (analytical BC) FALSE NA 
+revised random_noise_025.mat GC FALSE NA 
+revised random_noise_025.mat VLGC (original) FALSE NA 
+revised random_noise_025.mat VLGC (corrected) FALSE NA 
+revised random_noise_025.mat TE FALSE NA 
+revised random_noise_025.mat VLTE FALSE NA 
+revised random_noise_025.mat GG (analytical BC) FALSE NA 
+revised random_noise_029.mat GC FALSE NA 
+revised random_noise_029.mat VLGC (original) FALSE NA 
+revised random_noise_029.mat VLGC (corrected) TRUE NA 
+revised random_noise_029.mat TE TRUE NA 
+revised random_noise_029.mat VLTE TRUE NA 
+revised random_noise_029.mat GG (analytical BC) FALSE NA 
+revised random_noise_033.mat GC FALSE NA 
+revised random_noise_033.mat VLGC (original) FALSE NA 
+revised random_noise_033.mat VLGC (corrected) FALSE NA 
+revised random_noise_033.mat TE TRUE NA 
+revised multifreq_variable_029.mat VLTE TRUE NA 
+revised random_noise_033.mat VLTE FALSE NA 
+revised random_noise_033.mat GG (analytical BC) FALSE NA 
+revised random_noise_037.mat GC FALSE NA 
+revised random_noise_037.mat VLGC (original) FALSE NA 
+revised random_noise_037.mat VLGC (corrected) TRUE NA 
+revised random_noise_037.mat TE FALSE NA 
+revised multifreq_variable_029.mat GG (analytical BC) TRUE NA 
+revised random_noise_003.mat GC FALSE NA 
+revised random_noise_003.mat TE FALSE NA 
+revised random_noise_003.mat VLTE FALSE NA 
+revised random_noise_007.mat GC FALSE NA 
+revised random_noise_007.mat VLGC (original) FALSE NA 
+revised random_noise_007.mat VLGC (corrected) TRUE NA 
+revised random_noise_007.mat TE FALSE NA 
+revised multifreq_variable_026.mat VLTE TRUE NA 
+revised multifreq_variable_026.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_030.mat GC TRUE NA 
+revised multifreq_variable_030.mat VLGC (original) TRUE NA 
+revised multifreq_variable_030.mat VLGC (corrected) TRUE NA 
+revised multifreq_variable_030.mat TE TRUE NA 
+revised multifreq_variable_030.mat VLTE TRUE NA 
+revised multifreq_variable_030.mat GG (analytical BC) TRUE NA 
+revised random_noise_004.mat GC FALSE NA 
+revised random_noise_004.mat VLGC (original) FALSE NA 
+revised random_noise_004.mat VLGC (corrected) TRUE NA 
+revised random_noise_004.mat TE FALSE NA 
+revised random_noise_037.mat VLTE FALSE NA 
+revised random_noise_037.mat GG (analytical BC) TRUE NA 
+revised random_noise_041.mat GC FALSE NA 
+revised random_noise_041.mat VLGC (original) FALSE NA 
+revised random_noise_041.mat VLGC (corrected) FALSE NA 
+revised multifreq_variable_020.mat VLTE TRUE NA 
+revised random_noise_041.mat TE TRUE NA 
+revised random_noise_041.mat VLTE FALSE NA 
+revised random_noise_004.mat VLTE TRUE NA 
+revised random_noise_041.mat GG (analytical BC) FALSE NA 
+revised random_noise_045.mat GC FALSE NA 
+revised random_noise_045.mat VLGC (original) FALSE NA 
+revised random_noise_045.mat VLGC (corrected) FALSE NA 
+revised random_noise_004.mat GG (analytical BC) FALSE NA 
+revised random_noise_008.mat GC FALSE NA 
+revised random_noise_008.mat VLGC (original) FALSE NA 
+revised random_noise_008.mat VLGC (corrected) FALSE NA 
+revised random_noise_045.mat TE FALSE NA 
+revised multifreq_variable_020.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_024.mat GC FALSE NA 
+revised multifreq_variable_024.mat VLGC (original) FALSE NA 
+revised multifreq_variable_024.mat VLGC (corrected) FALSE NA 
+revised random_noise_045.mat VLTE FALSE NA 
+revised random_noise_008.mat TE TRUE NA 
+revised multifreq_variable_024.mat TE FALSE NA 
+revised random_noise_045.mat GG (analytical BC) FALSE NA 
+revised random_noise_049.mat GC FALSE NA 
+revised random_noise_049.mat VLGC (original) FALSE NA 
+revised random_noise_049.mat VLGC (corrected) FALSE NA 
+revised random_noise_008.mat VLTE FALSE NA 
+revised multifreq_variable_024.mat VLTE FALSE NA 
+revised random_noise_049.mat TE FALSE NA 
+revised random_noise_008.mat GG (analytical BC) FALSE NA 
+revised random_noise_012.mat GC FALSE NA 
+revised random_noise_012.mat VLGC (original) FALSE NA 
+revised random_noise_049.mat VLTE FALSE NA 
+revised random_noise_012.mat VLGC (corrected) FALSE NA 
+revised random_noise_049.mat GG (analytical BC) FALSE NA 
+revised random_noise_012.mat TE FALSE NA 
+revised random_noise_012.mat VLTE FALSE NA 
+revised multifreq_variable_024.mat GG (analytical BC) TRUE NA 
+revised multifreq_variable_028.mat GC FALSE NA 
+revised random_noise_012.mat GG (analytical BC) FALSE NA 
+revised random_noise_053.mat GC FALSE NA 
+revised multifreq_variable_028.mat VLGC (original) FALSE NA 
+revised multifreq_variable_028.mat VLGC (corrected) FALSE NA 
+revised random_noise_053.mat VLGC (original) FALSE NA 
+revised multifreq_variable_028.mat TE FALSE NA 
+revised random_noise_053.mat VLGC (corrected) TRUE NA 
+revised random_noise_053.mat TE FALSE NA 
+revised random_noise_016.mat GC FALSE NA 
+revised random_noise_016.mat VLGC (original) FALSE NA 
+revised random_noise_016.mat VLGC (corrected) FALSE NA 
+revised random_noise_016.mat TE FALSE NA 
+revised random_noise_016.mat VLTE FALSE NA 
+revised random_noise_016.mat GG (analytical BC) FALSE NA 
+revised random_noise_020.mat GC FALSE NA 
+revised random_noise_020.mat VLGC (original) FALSE NA 
+revised random_noise_020.mat VLGC (corrected) TRUE NA 
+revised random_noise_020.mat TE TRUE NA 
+revised multifreq_variable_028.mat VLTE TRUE NA 
+revised multifreq_variable_028.mat GG (analytical BC) TRUE NA 
+revised random_noise_002.mat GC FALSE NA 
+revised random_noise_002.mat TE FALSE NA 
+revised random_noise_002.mat VLTE TRUE NA 
+revised random_noise_006.mat GC FALSE NA 
+revised random_noise_006.mat VLGC (original) FALSE NA 
+revised random_noise_006.mat VLGC (corrected) TRUE NA 
+revised random_noise_006.mat TE FALSE NA 
+revised random_noise_053.mat VLTE TRUE NA 
+revised random_noise_007.mat VLTE FALSE NA 
+revised random_noise_053.mat GG (analytical BC) FALSE NA 
+revised random_noise_057.mat GC FALSE NA 
+revised random_noise_007.mat GG (analytical BC) FALSE NA 
+revised random_noise_057.mat VLGC (original) FALSE NA 
+revised random_noise_006.mat VLTE TRUE NA 
+revised random_noise_006.mat GG (analytical BC) FALSE NA 
+revised random_noise_011.mat GC FALSE NA 
+revised random_noise_057.mat VLGC (corrected) TRUE NA 
+revised random_noise_011.mat VLGC (original) FALSE NA 
+revised random_noise_057.mat TE TRUE NA 
+revised random_noise_011.mat VLGC (corrected) TRUE NA 
+revised random_noise_011.mat TE FALSE NA 
+revised random_noise_010.mat GC FALSE NA 
+revised random_noise_010.mat VLGC (original) FALSE NA 
+revised random_noise_010.mat VLGC (corrected) TRUE NA 
+revised random_noise_010.mat TE FALSE NA 
+revised random_noise_020.mat VLTE FALSE NA 
+revised random_noise_020.mat GG (analytical BC) FALSE NA 
+revised random_noise_024.mat GC FALSE NA 
+revised random_noise_024.mat VLGC (original) FALSE NA 
+revised random_noise_024.mat VLGC (corrected) TRUE NA 
+revised random_noise_024.mat TE FALSE NA 
+revised random_noise_011.mat VLTE TRUE NA 
+revised random_noise_011.mat GG (analytical BC) FALSE NA 
+revised random_noise_015.mat GC FALSE NA 
+revised random_noise_015.mat VLGC (original) FALSE NA 
+revised random_noise_015.mat VLGC (corrected) TRUE NA 
+revised random_noise_015.mat TE FALSE NA 
+revised random_noise_057.mat VLTE TRUE NA 
+revised random_noise_057.mat GG (analytical BC) FALSE NA 
+revised random_noise_061.mat GC FALSE NA 
+revised random_noise_061.mat VLGC (original) FALSE NA 
+revised random_noise_061.mat VLGC (corrected) FALSE NA 
+revised random_noise_061.mat TE TRUE NA 
+revised random_noise_061.mat VLTE FALSE NA 
+revised random_noise_061.mat GG (analytical BC) FALSE NA 
+revised random_noise_065.mat GC FALSE NA 
+revised random_noise_065.mat VLGC (original) FALSE NA 
+revised random_noise_065.mat VLGC (corrected) TRUE NA 
+revised random_noise_065.mat TE TRUE NA 
+revised random_noise_024.mat VLTE FALSE NA 
+revised random_noise_024.mat GG (analytical BC) FALSE NA 
+revised random_noise_028.mat GC FALSE NA 
+revised random_noise_015.mat VLTE TRUE NA 
+revised random_noise_028.mat VLGC (original) FALSE NA 
+revised random_noise_015.mat GG (analytical BC) FALSE NA 
+revised random_noise_019.mat GC FALSE NA 
+revised random_noise_019.mat VLGC (original) FALSE NA 
+revised random_noise_019.mat VLGC (corrected) FALSE NA 
+revised random_noise_028.mat VLGC (corrected) FALSE NA 
+revised random_noise_019.mat TE TRUE NA 
+revised random_noise_019.mat VLTE FALSE NA 
+revised random_noise_028.mat TE TRUE NA 
+revised random_noise_019.mat GG (analytical BC) FALSE NA 
+revised random_noise_028.mat VLTE TRUE NA 
+revised random_noise_028.mat GG (analytical BC) FALSE NA 
+revised random_noise_032.mat GC FALSE NA 
+revised random_noise_032.mat VLGC (original) FALSE NA 
+revised random_noise_032.mat VLGC (corrected) TRUE NA 
+revised random_noise_032.mat TE TRUE NA 
+revised random_noise_023.mat GC FALSE NA 
+revised random_noise_023.mat VLGC (original) FALSE NA 
+revised random_noise_023.mat VLGC (corrected) FALSE NA 
+revised random_noise_023.mat TE TRUE NA 
+revised random_noise_023.mat VLTE FALSE NA 
+revised random_noise_023.mat GG (analytical BC) FALSE NA 
+revised random_noise_027.mat GC FALSE NA 
+revised random_noise_027.mat VLGC (original) FALSE NA 
+revised random_noise_027.mat VLGC (corrected) FALSE NA 
+revised random_noise_027.mat TE TRUE NA 
+revised random_noise_027.mat VLTE FALSE NA 
+revised random_noise_027.mat GG (analytical BC) TRUE NA 
+revised random_noise_031.mat GC FALSE NA 
+revised random_noise_031.mat VLGC (original) FALSE NA 
+revised random_noise_031.mat VLGC (corrected) TRUE NA 
+revised random_noise_031.mat TE TRUE NA 
+revised random_noise_065.mat VLTE TRUE NA 
+revised random_noise_065.mat GG (analytical BC) FALSE NA 
+revised random_noise_069.mat GC FALSE NA 
+revised random_noise_069.mat VLGC (original) FALSE NA 
+revised random_noise_069.mat VLGC (corrected) TRUE NA 
+revised random_noise_069.mat TE FALSE NA 
+revised random_noise_032.mat VLTE TRUE NA 
+revised random_noise_032.mat GG (analytical BC) FALSE NA 
+revised random_noise_036.mat GC FALSE NA 
+revised random_noise_036.mat VLGC (original) FALSE NA 
+revised random_noise_036.mat VLGC (corrected) TRUE NA 
+revised random_noise_031.mat VLTE FALSE NA 
+revised random_noise_031.mat GG (analytical BC) FALSE NA 
+revised random_noise_036.mat TE FALSE NA 
+revised random_noise_035.mat GC FALSE NA 
+revised random_noise_035.mat VLGC (original) FALSE NA 
+revised random_noise_035.mat VLGC (corrected) TRUE NA 
+revised random_noise_035.mat TE FALSE NA 
+revised random_noise_010.mat VLTE TRUE NA 
+revised random_noise_010.mat GG (analytical BC) FALSE NA 
+revised random_noise_014.mat GC FALSE NA 
+revised random_noise_014.mat VLGC (original) FALSE NA 
+revised random_noise_014.mat VLGC (corrected) TRUE NA 
+revised random_noise_014.mat TE FALSE NA 
+revised random_noise_035.mat VLTE FALSE NA 
+revised random_noise_035.mat GG (analytical BC) FALSE NA 
+revised random_noise_039.mat GC FALSE NA 
+revised random_noise_039.mat VLGC (original) FALSE NA 
+revised random_noise_039.mat VLGC (corrected) FALSE NA 
+revised random_noise_039.mat TE TRUE NA 
+revised random_noise_039.mat VLTE FALSE NA 
+revised random_noise_039.mat GG (analytical BC) FALSE NA 
+revised random_noise_043.mat GC FALSE NA 
+revised random_noise_043.mat VLGC (original) FALSE NA 
+revised random_noise_043.mat VLGC (corrected) FALSE NA 
+revised random_noise_014.mat VLTE TRUE NA 
+revised random_noise_043.mat TE FALSE NA 
+revised random_noise_043.mat VLTE FALSE NA 
+revised random_noise_014.mat GG (analytical BC) FALSE NA 
+revised random_noise_069.mat VLTE FALSE NA 
+revised random_noise_043.mat GG (analytical BC) FALSE NA 
+revised random_noise_069.mat GG (analytical BC) FALSE NA 
+revised random_noise_073.mat GC FALSE NA 
+revised random_noise_073.mat VLGC (original) FALSE NA 
+revised random_noise_073.mat VLGC (corrected) FALSE NA 
+revised random_noise_073.mat TE TRUE NA 
+revised random_noise_073.mat VLTE FALSE NA 
+revised random_noise_073.mat GG (analytical BC) FALSE NA 
+revised random_noise_077.mat GC FALSE NA 
+revised random_noise_077.mat VLGC (original) FALSE NA 
+revised random_noise_077.mat VLGC (corrected) FALSE NA 
+revised random_noise_077.mat TE TRUE NA 
+revised random_noise_077.mat VLTE FALSE NA 
+revised random_noise_077.mat GG (analytical BC) FALSE NA 
+revised random_noise_081.mat GC FALSE NA 
+revised random_noise_081.mat VLGC (original) FALSE NA 
+revised random_noise_081.mat VLGC (corrected) TRUE NA 
+revised random_noise_081.mat TE TRUE NA 
+revised random_noise_047.mat GC FALSE NA 
+revised random_noise_047.mat VLGC (original) FALSE NA 
+revised random_noise_018.mat GC FALSE NA 
+revised random_noise_018.mat VLGC (original) FALSE NA 
+revised random_noise_018.mat VLGC (corrected) FALSE NA 
+revised random_noise_018.mat TE TRUE NA 
+revised random_noise_018.mat VLTE FALSE NA 
+revised random_noise_047.mat VLGC (corrected) TRUE NA 
+revised random_noise_018.mat GG (analytical BC) FALSE NA 
+revised random_noise_047.mat TE FALSE NA 
+revised random_noise_036.mat VLTE TRUE NA 
+revised random_noise_022.mat GC FALSE NA 
+revised random_noise_022.mat VLGC (original) FALSE NA 
+revised random_noise_036.mat GG (analytical BC) FALSE NA 
+revised random_noise_040.mat GC FALSE NA 
+revised random_noise_022.mat VLGC (corrected) FALSE NA 
+revised random_noise_022.mat TE TRUE NA 
+revised random_noise_040.mat VLGC (original) FALSE NA 
+revised random_noise_022.mat VLTE FALSE NA 
+revised random_noise_022.mat GG (analytical BC) FALSE NA 
+revised random_noise_026.mat GC FALSE NA 
+revised random_noise_026.mat VLGC (original) FALSE NA 
+revised random_noise_026.mat VLGC (corrected) FALSE NA 
+revised random_noise_040.mat VLGC (corrected) TRUE NA 
+revised random_noise_026.mat TE FALSE NA 
+revised random_noise_040.mat TE FALSE NA 
+revised random_noise_026.mat VLTE FALSE NA 
+revised random_noise_026.mat GG (analytical BC) FALSE NA 
+revised random_noise_040.mat VLTE TRUE NA 
+revised random_noise_040.mat GG (analytical BC) FALSE NA 
+revised random_noise_030.mat GC FALSE NA 
+revised random_noise_030.mat VLGC (original) FALSE NA 
+revised random_noise_030.mat VLGC (corrected) FALSE NA 
+revised random_noise_044.mat GC FALSE NA 
+revised random_noise_030.mat TE TRUE NA 
+revised random_noise_030.mat VLTE FALSE NA 
+revised random_noise_044.mat VLGC (original) FALSE NA 
+revised random_noise_030.mat GG (analytical BC) FALSE NA 
+revised random_noise_044.mat VLGC (corrected) TRUE NA 
+revised random_noise_044.mat TE FALSE NA 
+revised random_noise_081.mat VLTE TRUE NA 
+revised random_noise_081.mat GG (analytical BC) FALSE NA 
+revised random_noise_085.mat GC FALSE NA 
+revised random_noise_085.mat VLGC (original) FALSE NA 
+revised random_noise_085.mat VLGC (corrected) FALSE NA 
+revised random_noise_085.mat TE TRUE NA 
+revised random_noise_085.mat VLTE FALSE NA 
+revised random_noise_034.mat GC FALSE NA 
+revised random_noise_034.mat VLGC (original) FALSE NA 
+revised random_noise_034.mat VLGC (corrected) FALSE NA 
+revised random_noise_034.mat TE TRUE NA 
+revised random_noise_085.mat GG (analytical BC) FALSE NA 
+revised random_noise_034.mat VLTE FALSE NA 
+revised random_noise_089.mat GC FALSE NA 
+revised random_noise_089.mat VLGC (original) FALSE NA 
+revised random_noise_034.mat GG (analytical BC) FALSE NA 
+revised random_noise_089.mat VLGC (corrected) FALSE NA 
+revised random_noise_038.mat GC FALSE NA 
+revised random_noise_038.mat VLGC (original) FALSE NA 
+revised random_noise_089.mat TE FALSE NA 
+revised random_noise_038.mat VLGC (corrected) FALSE NA 
+revised random_noise_038.mat TE FALSE NA 
+revised random_noise_038.mat VLTE FALSE NA 
+revised random_noise_089.mat VLTE TRUE NA 
+revised random_noise_038.mat GG (analytical BC) FALSE NA 
+revised random_noise_042.mat GC FALSE NA 
+revised random_noise_089.mat GG (analytical BC) TRUE NA 
+revised random_noise_093.mat GC FALSE NA 
+revised random_noise_042.mat VLGC (original) FALSE NA 
+revised random_noise_042.mat VLGC (corrected) TRUE NA 
+revised random_noise_093.mat VLGC (original) FALSE NA 
+revised random_noise_042.mat TE TRUE NA 
+revised random_noise_093.mat VLGC (corrected) TRUE NA 
+revised random_noise_093.mat TE FALSE NA 
+revised random_noise_042.mat VLTE TRUE NA 
+revised random_noise_093.mat VLTE TRUE NA 
+revised random_noise_093.mat GG (analytical BC) FALSE NA 
+revised random_noise_042.mat GG (analytical BC) FALSE NA 
+revised random_noise_097.mat GC FALSE NA 
+revised random_noise_097.mat VLGC (original) FALSE NA 
+revised random_noise_097.mat VLGC (corrected) TRUE NA 
+revised random_noise_097.mat TE FALSE NA 
+revised random_noise_047.mat VLTE TRUE NA 
+revised random_noise_047.mat GG (analytical BC) FALSE NA 
+revised random_noise_051.mat GC FALSE NA 
+revised random_noise_051.mat VLGC (original) FALSE NA 
+revised random_noise_051.mat VLGC (corrected) FALSE NA 
+revised random_noise_051.mat TE FALSE NA 
+revised random_noise_051.mat VLTE FALSE NA 
+revised random_noise_051.mat GG (analytical BC) FALSE NA 
+revised random_noise_055.mat GC FALSE NA 
+revised random_noise_055.mat VLGC (original) FALSE NA 
+revised random_noise_055.mat VLGC (corrected) TRUE NA 
+revised random_noise_055.mat TE TRUE NA 
+revised random_noise_046.mat GC FALSE NA 
+revised random_noise_046.mat VLGC (original) FALSE NA 
+revised random_noise_046.mat VLGC (corrected) FALSE NA 
+revised random_noise_046.mat TE FALSE NA 
+revised random_noise_046.mat VLTE FALSE NA 
+revised random_noise_046.mat GG (analytical BC) FALSE NA 
+revised random_noise_050.mat GC FALSE NA 
+revised random_noise_050.mat VLGC (original) FALSE NA 
+revised random_noise_050.mat VLGC (corrected) TRUE NA 
+revised random_noise_050.mat TE FALSE NA 
+revised random_noise_050.mat VLTE FALSE NA 
+revised random_noise_050.mat GG (analytical BC) FALSE NA 
+revised random_noise_054.mat GC FALSE NA 
+revised random_noise_054.mat VLGC (original) FALSE NA 
+revised random_noise_054.mat VLGC (corrected) FALSE NA 
+revised random_noise_054.mat TE FALSE NA 
+revised random_noise_054.mat VLTE FALSE NA 
+revised random_noise_054.mat GG (analytical BC) FALSE NA 
+revised random_noise_058.mat GC FALSE NA 
+revised random_noise_058.mat VLGC (original) FALSE NA 
+revised random_noise_058.mat VLGC (corrected) TRUE NA 
+revised random_noise_058.mat TE FALSE NA 
+revised random_noise_044.mat VLTE FALSE NA 
+revised random_noise_044.mat GG (analytical BC) FALSE NA 
+revised random_noise_048.mat GC FALSE NA 
+revised random_noise_048.mat VLGC (original) FALSE NA 
+revised random_noise_058.mat VLTE TRUE NA 
+revised random_noise_058.mat GG (analytical BC) FALSE NA 
+revised random_noise_048.mat VLGC (corrected) TRUE NA 
+revised random_noise_062.mat GC FALSE NA 
+revised random_noise_048.mat TE FALSE NA 
+revised random_noise_055.mat VLTE FALSE NA 
+revised random_noise_055.mat GG (analytical BC) FALSE NA 
+revised random_noise_062.mat VLGC (original) FALSE NA 
+revised random_noise_059.mat GC FALSE NA 
+revised random_noise_062.mat VLGC (corrected) TRUE NA 
+revised random_noise_059.mat VLGC (original) FALSE NA 
+revised random_noise_062.mat TE FALSE NA 
+revised random_noise_059.mat VLGC (corrected) TRUE NA 
+revised random_noise_059.mat TE FALSE NA 
+revised random_noise_048.mat VLTE TRUE NA 
+revised random_noise_048.mat GG (analytical BC) FALSE NA 
+revised random_noise_097.mat VLTE TRUE NA 
+revised random_noise_097.mat GG (analytical BC) FALSE NA 
+revised random_noise_101.mat GC FALSE NA 
+revised random_noise_101.mat VLGC (original) FALSE NA 
+revised random_noise_101.mat VLGC (corrected) FALSE NA 
+revised random_noise_052.mat GC FALSE NA 
+revised random_noise_101.mat TE FALSE NA 
+revised random_noise_052.mat VLGC (original) FALSE NA 
+revised random_noise_101.mat VLTE FALSE NA 
+revised random_noise_052.mat VLGC (corrected) TRUE NA 
+revised random_noise_101.mat GG (analytical BC) FALSE NA 
+revised random_noise_105.mat GC FALSE NA 
+revised random_noise_105.mat VLGC (original) FALSE NA 
+revised random_noise_105.mat VLGC (corrected) TRUE NA 
+revised random_noise_052.mat TE TRUE NA 
+revised random_noise_105.mat TE TRUE NA 
+revised random_noise_105.mat VLTE FALSE NA 
+revised random_noise_105.mat GG (analytical BC) FALSE NA 
+revised random_noise_062.mat VLTE TRUE NA 
+revised random_noise_062.mat GG (analytical BC) FALSE NA 
+revised random_noise_066.mat GC FALSE NA 
+revised random_noise_066.mat VLGC (original) FALSE NA 
+revised random_noise_066.mat VLGC (corrected) FALSE NA 
+revised random_noise_066.mat TE TRUE NA 
+revised random_noise_066.mat VLTE FALSE NA 
+revised random_noise_066.mat GG (analytical BC) FALSE NA 
+revised random_noise_070.mat GC FALSE NA 
+revised random_noise_070.mat VLGC (original) FALSE NA 
+revised random_noise_070.mat VLGC (corrected) FALSE NA 
+revised random_noise_070.mat TE TRUE NA 
+revised random_noise_070.mat VLTE FALSE NA 
+revised random_noise_070.mat GG (analytical BC) FALSE NA 
+revised random_noise_109.mat GC FALSE NA 
+revised random_noise_109.mat VLGC (original) FALSE NA 
+revised random_noise_074.mat GC FALSE NA 
+revised random_noise_109.mat VLGC (corrected) FALSE NA 
+revised random_noise_074.mat VLGC (original) FALSE NA 
+revised random_noise_074.mat VLGC (corrected) FALSE NA 
+revised random_noise_074.mat TE TRUE NA 
+revised random_noise_109.mat TE FALSE NA 
+revised random_noise_074.mat VLTE FALSE NA 
+revised random_noise_109.mat VLTE FALSE NA 
+revised random_noise_074.mat GG (analytical BC) FALSE NA 
+revised random_noise_109.mat GG (analytical BC) FALSE NA 
+revised random_noise_113.mat GC FALSE NA 
+revised random_noise_113.mat VLGC (original) FALSE NA 
+revised random_noise_078.mat GC FALSE NA 
+revised random_noise_113.mat VLGC (corrected) TRUE NA 
+revised random_noise_078.mat VLGC (original) FALSE NA 
+revised random_noise_113.mat TE TRUE NA 
+revised random_noise_078.mat VLGC (corrected) TRUE NA 
+revised random_noise_078.mat TE FALSE NA 
+revised random_noise_113.mat VLTE TRUE NA 
+revised random_noise_113.mat GG (analytical BC) FALSE NA 
+revised random_noise_052.mat VLTE FALSE NA 
+revised random_noise_052.mat GG (analytical BC) FALSE NA 
+revised random_noise_056.mat GC FALSE NA 
+revised random_noise_056.mat VLGC (original) FALSE NA 
+revised random_noise_056.mat VLGC (corrected) FALSE NA 
+revised random_noise_056.mat TE TRUE NA 
+revised random_noise_056.mat VLTE FALSE NA 
+revised random_noise_056.mat GG (analytical BC) FALSE NA 
+revised random_noise_060.mat GC FALSE NA 
+revised random_noise_060.mat VLGC (original) FALSE NA 
+revised random_noise_060.mat VLGC (corrected) FALSE NA 
+revised random_noise_060.mat TE FALSE NA 
+revised random_noise_060.mat VLTE FALSE NA 
+revised random_noise_060.mat GG (analytical BC) FALSE NA 
+revised random_noise_117.mat GC FALSE NA 
+revised random_noise_117.mat VLGC (original) FALSE NA 
+revised random_noise_064.mat GC FALSE NA 
+revised random_noise_064.mat VLGC (original) FALSE NA 
+revised random_noise_117.mat VLGC (corrected) TRUE NA 
+revised random_noise_064.mat VLGC (corrected) TRUE NA 
+revised random_noise_117.mat TE TRUE NA 
+revised random_noise_064.mat TE TRUE NA 
+revised random_noise_078.mat VLTE FALSE NA 
+revised random_noise_078.mat GG (analytical BC) FALSE NA 
+revised random_noise_082.mat GC FALSE NA 
+revised random_noise_082.mat VLGC (original) FALSE NA 
+revised random_noise_082.mat VLGC (corrected) FALSE NA 
+revised random_noise_082.mat TE TRUE NA 
+revised random_noise_082.mat VLTE FALSE NA 
+revised random_noise_082.mat GG (analytical BC) FALSE NA 
+revised random_noise_059.mat VLTE TRUE NA 
+revised random_noise_059.mat GG (analytical BC) FALSE NA 
+revised random_noise_063.mat GC FALSE NA 
+revised random_noise_063.mat VLGC (original) FALSE NA 
+revised random_noise_063.mat VLGC (corrected) FALSE NA 
+revised random_noise_063.mat TE FALSE NA 
+revised random_noise_063.mat VLTE FALSE NA 
+revised random_noise_063.mat GG (analytical BC) FALSE NA 
+revised random_noise_067.mat GC FALSE NA 
+revised random_noise_067.mat VLGC (original) FALSE NA 
+revised random_noise_067.mat VLGC (corrected) TRUE NA 
+revised random_noise_067.mat TE TRUE NA 
+revised random_noise_067.mat VLTE TRUE NA 
+revised random_noise_067.mat GG (analytical BC) FALSE NA 
+revised random_noise_071.mat GC FALSE NA 
+revised random_noise_071.mat VLGC (original) FALSE NA 
+revised random_noise_071.mat VLGC (corrected) TRUE NA 
+revised random_noise_071.mat TE FALSE NA 
+revised random_noise_086.mat GC FALSE NA 
+revised random_noise_086.mat VLGC (original) FALSE NA 
+revised random_noise_071.mat VLTE TRUE NA 
+revised random_noise_071.mat GG (analytical BC) FALSE NA 
+revised random_noise_075.mat GC FALSE NA 
+revised random_noise_086.mat VLGC (corrected) TRUE NA 
+revised random_noise_075.mat VLGC (original) FALSE NA 
+revised random_noise_075.mat VLGC (corrected) TRUE NA 
+revised random_noise_086.mat TE FALSE NA 
+revised random_noise_075.mat TE TRUE NA 
+revised random_noise_075.mat VLTE FALSE NA 
+revised random_noise_075.mat GG (analytical BC) FALSE NA 
+revised random_noise_079.mat GC FALSE NA 
+revised random_noise_079.mat VLGC (original) FALSE NA 
+revised random_noise_079.mat VLGC (corrected) FALSE NA 
+revised random_noise_079.mat TE TRUE NA 
+revised random_noise_079.mat VLTE FALSE NA 
+revised random_noise_079.mat GG (analytical BC) FALSE NA 
+revised random_noise_083.mat GC FALSE NA 
+revised random_noise_083.mat VLGC (original) FALSE NA 
+revised random_noise_083.mat VLGC (corrected) TRUE NA 
+revised random_noise_083.mat TE TRUE NA 
+revised random_noise_064.mat VLTE TRUE NA 
+revised random_noise_064.mat GG (analytical BC) FALSE NA 
+revised random_noise_068.mat GC FALSE NA 
+revised random_noise_068.mat VLGC (original) FALSE NA 
+revised random_noise_068.mat VLGC (corrected) TRUE NA 
+revised random_noise_068.mat TE TRUE NA 
+revised random_noise_117.mat VLTE FALSE NA 
+revised random_noise_117.mat GG (analytical BC) FALSE NA 
+revised random_noise_121.mat GC FALSE NA 
+revised random_noise_121.mat VLGC (original) FALSE NA 
+revised random_noise_121.mat VLGC (corrected) TRUE NA 
+revised random_noise_121.mat TE FALSE NA 
+revised random_noise_121.mat VLTE TRUE NA 
+revised random_noise_121.mat GG (analytical BC) FALSE NA 
+revised random_noise_125.mat GC FALSE NA 
+revised random_noise_125.mat VLGC (original) FALSE NA 
+revised random_noise_125.mat VLGC (corrected) FALSE NA 
+revised random_noise_125.mat TE FALSE NA 
+revised random_noise_125.mat VLTE TRUE NA 
+revised random_noise_125.mat GG (analytical BC) FALSE NA 
+revised random_noise_129.mat GC FALSE NA 
+revised random_noise_129.mat VLGC (original) FALSE NA 
+revised random_noise_129.mat VLGC (corrected) FALSE NA 
+revised random_noise_129.mat TE FALSE NA 
+revised random_noise_083.mat VLTE TRUE NA 
+revised random_noise_129.mat VLTE FALSE NA 
+revised random_noise_083.mat GG (analytical BC) FALSE NA 
+revised random_noise_087.mat GC FALSE NA 
+revised random_noise_087.mat VLGC (original) FALSE NA 
+revised random_noise_087.mat VLGC (corrected) FALSE NA 
+revised random_noise_129.mat GG (analytical BC) FALSE NA 
+revised random_noise_133.mat GC FALSE NA 
+revised random_noise_133.mat VLGC (original) FALSE NA 
+revised random_noise_133.mat VLGC (corrected) FALSE NA 
+revised random_noise_087.mat TE FALSE NA 
+revised random_noise_133.mat TE TRUE NA 
+revised random_noise_087.mat VLTE FALSE NA 
+revised random_noise_133.mat VLTE FALSE NA 
+revised random_noise_087.mat GG (analytical BC) FALSE NA 
+revised random_noise_133.mat GG (analytical BC) FALSE NA 
+revised random_noise_091.mat GC FALSE NA 
+revised random_noise_091.mat VLGC (original) FALSE NA 
+revised random_noise_091.mat VLGC (corrected) TRUE NA 
+revised random_noise_091.mat TE FALSE NA 
+revised random_noise_137.mat GC FALSE NA 
+revised random_noise_137.mat VLGC (original) FALSE NA 
+revised random_noise_137.mat VLGC (corrected) FALSE NA 
+revised random_noise_137.mat TE TRUE NA 
+revised random_noise_137.mat VLTE FALSE NA 
+revised random_noise_137.mat GG (analytical BC) TRUE NA 
+revised random_noise_141.mat GC FALSE NA 
+revised random_noise_141.mat VLGC (original) FALSE NA 
+revised random_noise_141.mat VLGC (corrected) TRUE NA 
+revised random_noise_141.mat TE FALSE NA 
+revised random_noise_086.mat VLTE TRUE NA 
+revised random_noise_086.mat GG (analytical BC) FALSE NA 
+revised random_noise_091.mat VLTE TRUE NA 
+revised random_noise_091.mat GG (analytical BC) FALSE NA 
+revised random_noise_095.mat GC FALSE NA 
+revised random_noise_095.mat VLGC (original) FALSE NA 
+revised random_noise_095.mat VLGC (corrected) FALSE NA 
+revised random_noise_095.mat TE TRUE NA 
+revised random_noise_095.mat VLTE FALSE NA 
+revised random_noise_090.mat GC FALSE NA 
+revised random_noise_095.mat GG (analytical BC) FALSE NA 
+revised random_noise_090.mat VLGC (original) FALSE NA 
+revised random_noise_141.mat VLTE TRUE NA 
+revised random_noise_099.mat GC FALSE NA 
+revised random_noise_141.mat GG (analytical BC) FALSE NA 
+revised random_noise_099.mat VLGC (original) FALSE NA 
+revised random_noise_090.mat VLGC (corrected) TRUE NA 
+revised random_noise_099.mat VLGC (corrected) TRUE NA 
+revised random_noise_090.mat TE FALSE NA 
+revised random_noise_099.mat TE FALSE NA 
+revised random_noise_145.mat GC FALSE NA 
+revised random_noise_145.mat VLGC (original) FALSE NA 
+revised random_noise_145.mat VLGC (corrected) FALSE NA 
+revised random_noise_090.mat VLTE TRUE NA 
+revised random_noise_145.mat TE FALSE NA 
+revised random_noise_145.mat VLTE FALSE NA 
+revised random_noise_090.mat GG (analytical BC) TRUE NA 
+revised random_noise_094.mat GC FALSE NA 
+revised random_noise_094.mat VLGC (original) FALSE NA 
+revised random_noise_094.mat VLGC (corrected) FALSE NA 
+revised random_noise_145.mat GG (analytical BC) FALSE NA 
+revised random_noise_149.mat GC FALSE NA 
+revised random_noise_094.mat TE FALSE NA 
+revised random_noise_149.mat VLGC (original) FALSE NA 
+revised random_noise_094.mat VLTE FALSE NA 
+revised random_noise_149.mat VLGC (corrected) TRUE NA 
+revised random_noise_094.mat GG (analytical BC) FALSE NA 
+revised random_noise_149.mat TE TRUE NA 
+revised random_noise_098.mat GC FALSE NA 
+revised random_noise_098.mat VLGC (original) FALSE NA 
+revised random_noise_098.mat VLGC (corrected) FALSE NA 
+revised random_noise_098.mat TE TRUE NA 
+revised random_noise_098.mat VLTE FALSE NA 
+revised random_noise_098.mat GG (analytical BC) FALSE NA 
+revised random_noise_102.mat GC FALSE NA 
+revised random_noise_102.mat VLGC (original) FALSE NA 
+revised random_noise_102.mat VLGC (corrected) FALSE NA 
+revised random_noise_102.mat TE FALSE NA 
+revised random_noise_102.mat VLTE FALSE NA 
+revised random_noise_102.mat GG (analytical BC) FALSE NA 
+revised random_noise_106.mat GC FALSE NA 
+revised random_noise_106.mat VLGC (original) FALSE NA 
+revised random_noise_106.mat VLGC (corrected) TRUE NA 
+revised random_noise_106.mat TE TRUE NA 
+revised random_noise_106.mat VLTE TRUE NA 
+revised random_noise_106.mat GG (analytical BC) FALSE NA 
+revised random_noise_110.mat GC FALSE NA 
+revised random_noise_110.mat VLGC (original) FALSE NA 
+revised random_noise_110.mat VLGC (corrected) FALSE NA 
+revised random_noise_099.mat VLTE TRUE NA 
+revised random_noise_099.mat GG (analytical BC) FALSE NA 
+revised random_noise_103.mat GC FALSE NA 
+revised random_noise_103.mat VLGC (original) FALSE NA 
+revised random_noise_110.mat TE FALSE NA 
+revised random_noise_103.mat VLGC (corrected) FALSE NA 
+revised random_noise_110.mat VLTE FALSE NA 
+revised random_noise_103.mat TE FALSE NA 
+revised random_noise_103.mat VLTE FALSE NA 
+revised random_noise_110.mat GG (analytical BC) FALSE NA 
+revised random_noise_068.mat VLTE FALSE NA 
+revised random_noise_114.mat GC FALSE NA 
+revised random_noise_114.mat VLGC (original) FALSE NA 
+revised random_noise_103.mat GG (analytical BC) FALSE NA 
+revised random_noise_114.mat VLGC (corrected) TRUE NA 
+revised random_noise_068.mat GG (analytical BC) FALSE NA 
+revised random_noise_114.mat TE FALSE NA 
+revised random_noise_107.mat GC FALSE NA 
+revised random_noise_107.mat VLGC (original) FALSE NA 
+revised random_noise_107.mat VLGC (corrected) TRUE NA 
+revised random_noise_107.mat TE FALSE NA 
+revised random_noise_072.mat GC FALSE NA 
+revised random_noise_072.mat VLGC (original) FALSE NA 
+revised random_noise_072.mat VLGC (corrected) TRUE NA 
+revised random_noise_072.mat TE FALSE NA 
+revised random_noise_114.mat VLTE TRUE NA 
+revised random_noise_114.mat GG (analytical BC) FALSE NA 
+revised random_noise_118.mat GC FALSE NA 
+revised random_noise_118.mat VLGC (original) FALSE NA 
+revised random_noise_118.mat VLGC (corrected) FALSE NA 
+revised random_noise_118.mat TE FALSE NA 
+revised random_noise_118.mat VLTE FALSE NA 
+revised random_noise_118.mat GG (analytical BC) FALSE NA 
+revised random_noise_149.mat VLTE FALSE NA 
+revised random_noise_122.mat GC FALSE NA 
+revised random_noise_149.mat GG (analytical BC) FALSE NA 
+revised random_noise_122.mat VLGC (original) FALSE NA 
+revised random_noise_122.mat VLGC (corrected) TRUE NA 
+revised random_noise_122.mat TE FALSE NA 
+revised variable_lag_003.mat GC TRUE NA 
+revised variable_lag_003.mat TE TRUE NA 
+revised random_noise_072.mat VLTE TRUE NA 
+revised random_noise_072.mat GG (analytical BC) FALSE NA 
+revised random_noise_076.mat GC FALSE NA 
+revised random_noise_076.mat VLGC (original) FALSE NA 
+revised random_noise_076.mat VLGC (corrected) FALSE NA 
+revised random_noise_076.mat TE TRUE NA 
+revised random_noise_076.mat VLTE FALSE NA 
+revised random_noise_076.mat GG (analytical BC) FALSE NA 
+revised random_noise_080.mat GC FALSE NA 
+revised random_noise_080.mat VLGC (original) FALSE NA 
+revised random_noise_080.mat VLGC (corrected) FALSE NA 
+revised random_noise_080.mat TE TRUE NA 
+revised random_noise_080.mat VLTE FALSE NA 
+revised random_noise_080.mat GG (analytical BC) TRUE NA 
+revised random_noise_084.mat GC FALSE NA 
+revised random_noise_084.mat VLGC (original) FALSE NA 
+revised random_noise_084.mat VLGC (corrected) TRUE NA 
+revised random_noise_084.mat TE FALSE NA 
+revised random_noise_107.mat VLTE FALSE NA 
+revised random_noise_107.mat GG (analytical BC) FALSE NA 
+revised random_noise_111.mat GC FALSE NA 
+revised random_noise_111.mat VLGC (original) FALSE NA 
+revised random_noise_111.mat VLGC (corrected) TRUE NA 
+revised random_noise_111.mat TE TRUE NA 
+revised random_noise_111.mat VLTE TRUE NA 
+revised random_noise_111.mat GG (analytical BC) FALSE NA 
+revised random_noise_115.mat GC FALSE NA 
+revised random_noise_115.mat VLGC (original) FALSE NA 
+revised random_noise_115.mat VLGC (corrected) TRUE NA 
+revised random_noise_115.mat TE FALSE NA 
+revised variable_lag_003.mat VLTE TRUE NA 
+revised variable_lag_007.mat GC TRUE NA 
+revised variable_lag_007.mat VLGC (original) TRUE NA 
+revised variable_lag_007.mat VLGC (corrected) TRUE NA 
+revised variable_lag_007.mat TE TRUE NA 
+revised random_noise_084.mat VLTE FALSE NA 
+revised random_noise_084.mat GG (analytical BC) FALSE NA 
+revised random_noise_088.mat GC FALSE NA 
+revised random_noise_088.mat VLGC (original) FALSE NA 
+revised random_noise_088.mat VLGC (corrected) TRUE NA 
+revised random_noise_088.mat TE FALSE NA 
+revised random_noise_115.mat VLTE TRUE NA 
+revised random_noise_115.mat GG (analytical BC) FALSE NA 
+revised random_noise_119.mat GC FALSE NA 
+revised random_noise_119.mat VLGC (original) FALSE NA 
+revised random_noise_119.mat VLGC (corrected) TRUE NA 
+revised random_noise_122.mat VLTE FALSE NA 
+revised random_noise_119.mat TE TRUE NA 
+revised random_noise_122.mat GG (analytical BC) FALSE NA 
+revised random_noise_126.mat GC FALSE NA 
+revised random_noise_126.mat VLGC (original) FALSE NA 
+revised random_noise_126.mat VLGC (corrected) TRUE NA 
+revised random_noise_126.mat TE FALSE NA 
+revised variable_lag_007.mat VLTE TRUE NA 
+revised variable_lag_007.mat GG (analytical BC) TRUE NA 
+revised variable_lag_011.mat GC TRUE NA 
+revised variable_lag_011.mat VLGC (original) TRUE NA 
+revised variable_lag_011.mat VLGC (corrected) TRUE NA 
+revised variable_lag_011.mat TE TRUE NA 
+revised variable_lag_011.mat VLTE TRUE NA 
+revised variable_lag_011.mat GG (analytical BC) TRUE NA 
+revised variable_lag_015.mat GC TRUE NA 
+revised variable_lag_015.mat VLGC (original) TRUE NA 
+revised variable_lag_015.mat VLGC (corrected) TRUE NA 
+revised random_noise_119.mat VLTE FALSE NA 
+revised variable_lag_015.mat TE FALSE NA 
+revised random_noise_119.mat GG (analytical BC) FALSE NA 
+revised random_noise_123.mat GC FALSE NA 
+revised random_noise_123.mat VLGC (original) FALSE NA 
+revised random_noise_123.mat VLGC (corrected) TRUE NA 
+revised random_noise_123.mat TE TRUE NA 
+revised random_noise_088.mat VLTE FALSE NA 
+revised random_noise_088.mat GG (analytical BC) FALSE NA 
+revised random_noise_092.mat GC FALSE NA 
+revised random_noise_092.mat VLGC (original) FALSE NA 
+revised random_noise_092.mat VLGC (corrected) FALSE NA 
+revised random_noise_126.mat VLTE FALSE NA 
+revised random_noise_092.mat TE TRUE NA 
+revised random_noise_092.mat VLTE FALSE NA 
+revised random_noise_126.mat GG (analytical BC) FALSE NA 
+revised random_noise_130.mat GC FALSE NA 
+revised random_noise_130.mat VLGC (original) FALSE NA 
+revised random_noise_130.mat VLGC (corrected) FALSE NA 
+revised random_noise_092.mat GG (analytical BC) FALSE NA 
+revised random_noise_096.mat GC FALSE NA 
+revised random_noise_096.mat VLGC (original) FALSE NA 
+revised random_noise_096.mat VLGC (corrected) FALSE NA 
+revised random_noise_096.mat TE TRUE NA 
+revised random_noise_130.mat TE TRUE NA 
+revised random_noise_096.mat VLTE FALSE NA 
+revised random_noise_130.mat VLTE FALSE NA 
+revised random_noise_096.mat GG (analytical BC) FALSE NA 
+revised random_noise_100.mat GC FALSE NA 
+revised random_noise_130.mat GG (analytical BC) FALSE NA 
+revised random_noise_100.mat VLGC (original) FALSE NA 
+revised random_noise_100.mat VLGC (corrected) TRUE NA 
+revised random_noise_100.mat TE FALSE NA 
+revised random_noise_134.mat GC FALSE NA 
+revised random_noise_134.mat VLGC (original) FALSE NA 
+revised random_noise_134.mat VLGC (corrected) FALSE NA 
+revised random_noise_134.mat TE TRUE NA 
+revised random_noise_134.mat VLTE FALSE NA 
+revised random_noise_134.mat GG (analytical BC) FALSE NA 
+revised random_noise_138.mat GC FALSE NA 
+revised random_noise_138.mat VLGC (original) FALSE NA 
+revised random_noise_138.mat VLGC (corrected) FALSE NA 
+revised random_noise_138.mat TE TRUE NA 
+revised random_noise_138.mat VLTE FALSE NA 
+revised random_noise_138.mat GG (analytical BC) FALSE NA 
+revised random_noise_142.mat GC FALSE NA 
+revised random_noise_142.mat VLGC (original) FALSE NA 
+revised random_noise_142.mat VLGC (corrected) FALSE NA 
+revised random_noise_142.mat TE FALSE NA 
+revised random_noise_142.mat VLTE FALSE NA 
+revised random_noise_142.mat GG (analytical BC) FALSE NA 
+revised random_noise_123.mat VLTE TRUE NA 
+revised random_noise_123.mat GG (analytical BC) TRUE NA 
+revised random_noise_127.mat GC FALSE NA 
+revised random_noise_127.mat VLGC (original) FALSE NA 
+revised random_noise_127.mat VLGC (corrected) FALSE NA 
+revised random_noise_127.mat TE FALSE NA 
+revised random_noise_127.mat VLTE FALSE NA 
+revised random_noise_127.mat GG (analytical BC) FALSE NA 
+revised random_noise_146.mat GC FALSE NA 
+revised random_noise_146.mat VLGC (original) FALSE NA 
+revised random_noise_146.mat VLGC (corrected) FALSE NA 
+revised random_noise_146.mat TE TRUE NA 
+revised random_noise_131.mat GC FALSE NA 
+revised random_noise_131.mat VLGC (original) FALSE NA 
+revised random_noise_131.mat VLGC (corrected) FALSE NA 
+revised random_noise_131.mat TE TRUE NA 
+revised random_noise_146.mat VLTE TRUE NA 
+revised random_noise_131.mat VLTE FALSE NA 
+revised random_noise_146.mat GG (analytical BC) FALSE NA 
+revised random_noise_150.mat GC FALSE NA 
+revised random_noise_131.mat GG (analytical BC) FALSE NA 
+revised random_noise_150.mat VLGC (original) FALSE NA 
+revised random_noise_150.mat VLGC (corrected) TRUE NA 
+revised random_noise_135.mat GC FALSE NA 
+revised random_noise_135.mat VLGC (original) FALSE NA 
+revised random_noise_135.mat VLGC (corrected) FALSE NA 
+revised random_noise_150.mat TE TRUE NA 
+revised random_noise_135.mat TE TRUE NA 
+revised random_noise_135.mat VLTE FALSE NA 
+revised random_noise_135.mat GG (analytical BC) FALSE NA 
+revised random_noise_139.mat GC FALSE NA 
+revised random_noise_139.mat VLGC (original) FALSE NA 
+revised random_noise_139.mat VLGC (corrected) TRUE NA 
+revised random_noise_139.mat TE TRUE NA 
+revised random_noise_139.mat VLTE TRUE NA 
+revised random_noise_139.mat GG (analytical BC) FALSE NA 
+revised random_noise_143.mat GC FALSE NA 
+revised random_noise_143.mat VLGC (original) FALSE NA 
+revised random_noise_143.mat VLGC (corrected) FALSE NA 
+revised random_noise_143.mat TE FALSE NA 
+revised random_noise_143.mat VLTE FALSE NA 
+revised variable_lag_015.mat VLTE TRUE NA 
+revised random_noise_143.mat GG (analytical BC) FALSE NA 
+revised variable_lag_015.mat GG (analytical BC) TRUE NA 
+revised variable_lag_019.mat GC TRUE NA 
+revised random_noise_147.mat GC FALSE NA 
+revised variable_lag_019.mat VLGC (original) TRUE NA 
+revised variable_lag_019.mat VLGC (corrected) TRUE NA 
+revised variable_lag_019.mat TE FALSE NA 
+revised random_noise_147.mat VLGC (original) FALSE NA 
+revised random_noise_147.mat VLGC (corrected) TRUE NA 
+revised random_noise_147.mat TE TRUE NA 
+revised random_noise_150.mat VLTE TRUE NA 
+revised random_noise_150.mat GG (analytical BC) FALSE NA 
+revised variable_lag_004.mat GC TRUE NA 
+revised variable_lag_004.mat VLGC (original) TRUE NA 
+revised variable_lag_004.mat VLGC (corrected) TRUE NA 
+revised variable_lag_004.mat TE FALSE NA 
+revised random_noise_100.mat VLTE FALSE NA 
+revised random_noise_100.mat GG (analytical BC) FALSE NA 
+revised random_noise_104.mat GC FALSE NA 
+revised random_noise_104.mat VLGC (original) FALSE NA 
+revised random_noise_104.mat VLGC (corrected) FALSE NA 
+revised random_noise_104.mat TE FALSE NA 
+revised random_noise_104.mat VLTE FALSE NA 
+revised random_noise_104.mat GG (analytical BC) FALSE NA 
+revised random_noise_108.mat GC FALSE NA 
+revised random_noise_108.mat VLGC (original) FALSE NA 
+revised random_noise_108.mat VLGC (corrected) TRUE NA 
+revised random_noise_108.mat TE TRUE NA 
+revised random_noise_108.mat VLTE TRUE NA 
+revised random_noise_108.mat GG (analytical BC) FALSE NA 
+revised variable_lag_019.mat VLTE TRUE NA 
+revised variable_lag_004.mat VLTE TRUE NA 
+revised variable_lag_019.mat GG (analytical BC) TRUE NA 
+revised variable_lag_004.mat GG (analytical BC) TRUE NA 
+revised variable_lag_023.mat GC FALSE NA 
+revised variable_lag_008.mat GC TRUE NA 
+revised variable_lag_023.mat VLGC (original) FALSE NA 
+revised variable_lag_008.mat VLGC (original) TRUE NA 
+revised random_noise_112.mat GC FALSE NA 
+revised random_noise_112.mat VLGC (original) FALSE NA 
+revised random_noise_112.mat VLGC (corrected) FALSE NA 
+revised variable_lag_023.mat VLGC (corrected) TRUE NA 
+revised random_noise_112.mat TE FALSE NA 
+revised variable_lag_008.mat VLGC (corrected) TRUE NA 
+revised variable_lag_023.mat TE FALSE NA 
+revised random_noise_112.mat VLTE FALSE NA 
+revised variable_lag_008.mat TE FALSE NA 
+revised random_noise_112.mat GG (analytical BC) FALSE NA 
+revised random_noise_116.mat GC FALSE NA 
+revised random_noise_116.mat VLGC (original) FALSE NA 
+revised random_noise_116.mat VLGC (corrected) TRUE NA 
+revised random_noise_116.mat TE TRUE NA 
+revised random_noise_116.mat VLTE TRUE NA 
+revised random_noise_116.mat GG (analytical BC) FALSE NA 
+revised random_noise_120.mat GC FALSE NA 
+revised random_noise_120.mat VLGC (original) FALSE NA 
+revised random_noise_120.mat VLGC (corrected) FALSE NA 
+revised random_noise_120.mat TE TRUE NA 
+revised random_noise_120.mat VLTE FALSE NA 
+revised random_noise_120.mat GG (analytical BC) FALSE NA 
+revised random_noise_124.mat GC FALSE NA 
+revised random_noise_124.mat VLGC (original) FALSE NA 
+revised random_noise_124.mat VLGC (corrected) TRUE NA 
+revised random_noise_124.mat TE TRUE NA 
+revised random_noise_124.mat VLTE TRUE NA 
+revised random_noise_124.mat GG (analytical BC) FALSE NA 
+revised random_noise_128.mat GC FALSE NA 
+revised random_noise_128.mat VLGC (original) FALSE NA 
+revised random_noise_128.mat VLGC (corrected) FALSE NA 
+revised random_noise_128.mat TE FALSE NA 
+revised random_noise_128.mat VLTE FALSE NA 
+revised random_noise_128.mat GG (analytical BC) FALSE NA 
+revised random_noise_132.mat GC FALSE NA 
+revised random_noise_132.mat VLGC (original) FALSE NA 
+revised random_noise_132.mat VLGC (corrected) FALSE NA 
+revised random_noise_132.mat TE FALSE NA 
+revised random_noise_132.mat VLTE FALSE NA 
+revised random_noise_132.mat GG (analytical BC) FALSE NA 
+revised random_noise_136.mat GC FALSE NA 
+revised random_noise_136.mat VLGC (original) FALSE NA 
+revised random_noise_136.mat VLGC (corrected) FALSE NA 
+revised random_noise_136.mat TE FALSE NA 
+revised random_noise_136.mat VLTE TRUE NA 
+revised random_noise_136.mat GG (analytical BC) TRUE NA 
+revised random_noise_140.mat GC FALSE NA 
+revised random_noise_140.mat VLGC (original) FALSE NA 
+revised random_noise_140.mat VLGC (corrected) FALSE NA 
+revised random_noise_140.mat TE FALSE NA 
+revised random_noise_140.mat VLTE FALSE NA 
+revised random_noise_140.mat GG (analytical BC) FALSE NA 
+revised random_noise_144.mat GC FALSE NA 
+revised random_noise_144.mat VLGC (original) FALSE NA 
+revised random_noise_144.mat VLGC (corrected) FALSE NA 
+revised random_noise_144.mat TE TRUE NA 
+revised random_noise_144.mat VLTE TRUE NA 
+revised random_noise_144.mat GG (analytical BC) FALSE NA 
+revised random_noise_148.mat GC FALSE NA 
+revised random_noise_148.mat VLGC (original) FALSE NA 
+revised random_noise_148.mat VLGC (corrected) TRUE NA 
+revised random_noise_147.mat VLTE FALSE NA 
+revised random_noise_148.mat TE FALSE NA 
+revised random_noise_147.mat GG (analytical BC) FALSE NA 
+revised variable_lag_001.mat GC TRUE NA 
+revised variable_lag_001.mat TE TRUE NA 
+revised variable_lag_008.mat VLTE TRUE NA 
+revised variable_lag_008.mat GG (analytical BC) TRUE NA 
+revised variable_lag_012.mat GC TRUE NA 
+revised variable_lag_012.mat VLGC (original) FALSE NA 
+revised variable_lag_012.mat VLGC (corrected) TRUE NA 
+revised variable_lag_012.mat TE TRUE NA 
+revised random_noise_148.mat VLTE TRUE NA 
+revised random_noise_148.mat GG (analytical BC) FALSE NA 
+revised variable_lag_002.mat GC FALSE NA 
+revised variable_lag_002.mat TE TRUE NA 
+revised variable_lag_012.mat VLTE TRUE NA 
+revised variable_lag_012.mat GG (analytical BC) TRUE NA 
+revised variable_lag_023.mat VLTE TRUE NA 
+revised variable_lag_016.mat GC TRUE NA 
+revised variable_lag_016.mat VLGC (original) TRUE NA 
+revised variable_lag_023.mat GG (analytical BC) TRUE NA 
+revised variable_lag_016.mat VLGC (corrected) TRUE NA 
+revised variable_lag_027.mat GC TRUE NA 
+revised variable_lag_027.mat VLGC (original) TRUE NA 
+revised variable_lag_027.mat VLGC (corrected) TRUE NA 
+revised variable_lag_016.mat TE FALSE NA 
+revised variable_lag_027.mat TE TRUE NA 
+revised variable_lag_027.mat VLTE TRUE NA 
+revised variable_lag_027.mat GG (analytical BC) TRUE NA 
+canonical_variable variable_lag_001.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_005.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_009.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_013.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_017.mat VLGC (corrected) FALSE NA 
+revised variable_lag_001.mat VLTE TRUE NA 
+canonical_variable variable_lag_021.mat VLGC (corrected) TRUE NA 
+revised variable_lag_005.mat GC TRUE NA 
+canonical_variable variable_lag_025.mat VLGC (corrected) TRUE NA 
+revised variable_lag_005.mat VLGC (original) TRUE NA 
+canonical_variable variable_lag_029.mat VLGC (corrected) TRUE NA 
+revised variable_lag_005.mat VLGC (corrected) TRUE NA 
+revised variable_lag_005.mat TE FALSE NA 
+revised variable_lag_002.mat VLTE TRUE NA 
+revised variable_lag_006.mat GC FALSE NA 
+revised variable_lag_006.mat VLGC (original) FALSE NA 
+revised variable_lag_006.mat VLGC (corrected) FALSE NA 
+revised variable_lag_006.mat TE FALSE NA 
+revised variable_lag_016.mat VLTE TRUE NA 
+revised variable_lag_016.mat GG (analytical BC) TRUE NA 
+revised variable_lag_020.mat GC FALSE NA 
+revised variable_lag_020.mat VLGC (original) FALSE NA 
+revised variable_lag_020.mat VLGC (corrected) FALSE NA 
+revised variable_lag_020.mat TE TRUE NA 
+revised variable_lag_005.mat VLTE TRUE NA 
+revised variable_lag_005.mat GG (analytical BC) TRUE NA 
+revised variable_lag_020.mat VLTE FALSE NA 
+revised variable_lag_009.mat GC TRUE NA 
+revised variable_lag_020.mat GG (analytical BC) FALSE NA 
+revised variable_lag_024.mat GC FALSE NA 
+revised variable_lag_024.mat VLGC (original) FALSE NA 
+revised variable_lag_024.mat VLGC (corrected) FALSE NA 
+revised variable_lag_009.mat VLGC (original) TRUE NA 
+revised variable_lag_024.mat TE FALSE NA 
+revised variable_lag_009.mat VLGC (corrected) TRUE NA 
+revised variable_lag_009.mat TE TRUE NA 
+revised variable_lag_024.mat VLTE FALSE NA 
+revised variable_lag_024.mat GG (analytical BC) FALSE NA 
+revised variable_lag_028.mat GC TRUE NA 
+revised variable_lag_028.mat VLGC (original) TRUE NA 
+revised variable_lag_028.mat VLGC (corrected) TRUE NA 
+revised variable_lag_028.mat TE FALSE NA 
+revised variable_lag_006.mat VLTE TRUE NA 
+revised variable_lag_006.mat GG (analytical BC) TRUE NA 
+revised variable_lag_010.mat GC TRUE NA 
+revised variable_lag_010.mat VLGC (original) TRUE NA 
+revised variable_lag_010.mat VLGC (corrected) TRUE NA 
+revised variable_lag_010.mat TE TRUE NA 
+revised variable_lag_009.mat VLTE TRUE NA 
+revised variable_lag_009.mat GG (analytical BC) TRUE NA 
+revised variable_lag_013.mat GC TRUE NA 
+revised variable_lag_013.mat VLGC (original) TRUE NA 
+revised variable_lag_013.mat VLGC (corrected) TRUE NA 
+revised variable_lag_013.mat TE TRUE NA 
+revised variable_lag_010.mat VLTE TRUE NA 
+revised variable_lag_010.mat GG (analytical BC) TRUE NA 
+revised variable_lag_014.mat GC FALSE NA 
+revised variable_lag_014.mat VLGC (original) FALSE NA 
+revised variable_lag_014.mat VLGC (corrected) TRUE NA 
+revised variable_lag_014.mat TE FALSE NA 
+revised variable_lag_028.mat VLTE TRUE NA 
+revised variable_lag_028.mat GG (analytical BC) TRUE NA 
+canonical_variable variable_lag_002.mat VLGC (corrected) FALSE NA 
+canonical_variable variable_lag_006.mat VLGC (corrected) FALSE NA 
+canonical_variable variable_lag_010.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_014.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_018.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_022.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_026.mat VLGC (corrected) FALSE NA 
+canonical_variable variable_lag_030.mat VLGC (corrected) TRUE NA 
+revised variable_lag_014.mat VLTE TRUE NA 
+revised variable_lag_014.mat GG (analytical BC) TRUE NA 
+revised variable_lag_018.mat GC TRUE NA 
+revised variable_lag_018.mat VLGC (original) TRUE NA 
+revised variable_lag_018.mat VLGC (corrected) TRUE NA 
+revised variable_lag_018.mat TE TRUE NA 
+revised variable_lag_013.mat VLTE TRUE NA 
+revised variable_lag_013.mat GG (analytical BC) TRUE NA 
+revised variable_lag_017.mat GC FALSE NA 
+revised variable_lag_017.mat VLGC (original) FALSE NA 
+revised variable_lag_017.mat VLGC (corrected) FALSE NA 
+revised variable_lag_017.mat TE TRUE NA 
+revised variable_lag_018.mat VLTE TRUE NA 
+revised variable_lag_018.mat GG (analytical BC) TRUE NA 
+revised variable_lag_022.mat GC TRUE NA 
+revised variable_lag_022.mat VLGC (original) TRUE NA 
+revised variable_lag_022.mat VLGC (corrected) TRUE NA 
+revised variable_lag_022.mat TE TRUE NA 
+revised variable_lag_017.mat VLTE TRUE NA 
+revised variable_lag_017.mat GG (analytical BC) FALSE NA 
+revised variable_lag_021.mat GC TRUE NA 
+revised variable_lag_021.mat VLGC (original) TRUE NA 
+revised variable_lag_021.mat VLGC (corrected) TRUE NA 
+revised variable_lag_021.mat TE TRUE NA 
+revised variable_lag_022.mat VLTE TRUE NA 
+revised variable_lag_022.mat GG (analytical BC) TRUE NA 
+revised variable_lag_026.mat GC FALSE NA 
+revised variable_lag_026.mat VLGC (original) FALSE NA 
+revised variable_lag_026.mat VLGC (corrected) FALSE NA 
+revised variable_lag_026.mat TE FALSE NA 
+revised variable_lag_021.mat VLTE TRUE NA 
+revised variable_lag_021.mat GG (analytical BC) TRUE NA 
+revised variable_lag_025.mat GC TRUE NA 
+revised variable_lag_025.mat VLGC (original) TRUE NA 
+revised variable_lag_025.mat VLGC (corrected) TRUE NA 
+revised variable_lag_025.mat TE FALSE NA 
+revised variable_lag_026.mat VLTE FALSE NA 
+revised variable_lag_026.mat GG (analytical BC) FALSE NA 
+revised variable_lag_030.mat GC TRUE NA 
+revised variable_lag_030.mat VLGC (original) TRUE NA 
+revised variable_lag_030.mat VLGC (corrected) TRUE NA 
+revised variable_lag_030.mat TE FALSE NA 
+revised variable_lag_025.mat VLTE TRUE NA 
+revised variable_lag_025.mat GG (analytical BC) TRUE NA 
+revised variable_lag_029.mat GC TRUE NA 
+revised variable_lag_029.mat VLGC (original) TRUE NA 
+revised variable_lag_029.mat VLGC (corrected) TRUE NA 
+revised variable_lag_029.mat TE FALSE NA 
+revised variable_lag_030.mat VLTE TRUE NA 
+revised variable_lag_030.mat GG (analytical BC) TRUE NA 
+canonical_variable variable_lag_004.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_008.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_012.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_016.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_020.mat VLGC (corrected) FALSE NA 
+canonical_variable variable_lag_024.mat VLGC (corrected) FALSE NA 
+canonical_variable variable_lag_028.mat VLGC (corrected) TRUE NA 
+revised variable_lag_029.mat VLTE TRUE NA 
+revised variable_lag_029.mat GG (analytical BC) TRUE NA 
+canonical_variable variable_lag_003.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_007.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_011.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_015.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_019.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_023.mat VLGC (corrected) TRUE NA 
+canonical_variable variable_lag_027.mat VLGC (corrected) TRUE NA 

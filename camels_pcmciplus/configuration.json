@@ -1,0 +1,47 @@
+{
+  "archive": "research/frozen/CAMELS_final_results_review.zip",
+  "synthetic_reference": "synthetic_final/config.json",
+  "cohort_size": 30,
+  "fit_budget": 90,
+  "sample_interval_days": 1,
+  "variables": ["P", "Q"],
+  "representations": {
+    "broadband": {"role": "primary", "tau_max": 45, "period_days": null},
+    "high": {"role": "supplementary retrospective", "tau_max": 5, "period_days": [3, 10]},
+    "low": {"role": "supplementary retrospective", "tau_max": 45, "period_days": [30, 240]}
+  },
+  "ci_test": {"name": "ParCorr", "significance": "analytic"},
+  "run_pcmciplus": {
+    "selected_links": null,
+    "link_assumptions": null,
+    "tau_min": 0,
+    "pc_alpha": 0.01,
+    "contemp_collider_rule": "majority",
+    "conflict_resolution": true,
+    "reset_lagged_links": false,
+    "max_conds_dim": null,
+    "max_combinations": 1,
+    "max_conds_py": null,
+    "max_conds_px": null,
+    "max_conds_px_lagged": null,
+    "fdr_method": "none"
+  },
+  "decision": "At least one native --> cross-variable edge at a positive lag in the specified direction.",
+  "contemporaneous": "Report the native pair of endpoint marks and adjacency statistics separately from lagged directional decisions.",
+  "lag_sensitivity": {
+    "method": "Holm step-down",
+    "alpha": 0.01,
+    "family": "All 2*tau_max returned cross-variable p-values at positive lags, pooling both directions within a basin and representation.",
+    "retention": "Retain only native directed lagged edges with Holm-adjusted p <= 0.01. Do not reorient the graph. Use p=1 for unavailable values in the full family.",
+    "scope": "Descriptive post-fit sensitivity. No new fits or across-basin adjustment."
+  },
+  "comparators": {
+    "GG": "Native Bonferroni-any flag on archived broadband spectrum bins within each reported interval. Preserve pointwise flags for context.",
+    "VLGC": "Primary native_enhanced flag per band from archived results/fits.csv. Integrated native decision from archived results/decisions.csv for display only.",
+    "paired_summary": "Both positive, PCMCI+ only, comparator only, both negative on paired successful fits, with missing coverage reported separately."
+  },
+  "timing_summary": "Summarize shortest and strongest-absolute-ParCorr positive lag per basin and direction. Break strongest-lag ties toward shorter lags. Compare high vs low descriptively on jointly detected basins, keeping estimands distinct.",
+  "dependencies": {"tigramite": "5.2.8.1", "numpy": "2.2.6", "scipy": "1.15.3", "pandas": "2.2.3"},
+  "workers": 6,
+  "blas_threads_per_worker": 1
+}

@@ -1,0 +1,181 @@
+frequency_hz,metric,contrast_type,effect,n,difference,difference_lo,difference_hi,high,low
+10,representative_mae,total,frozen_minus_June_settings,30,20.733333333333334,15.6325,25.866666666666667,,
+10,representative_mae,factorial,wider_bands,30,7.166666666666667,3.9914583333333336,10.233333333333333,,
+10,representative_mae,factorial,longer_horizon,30,2.2333333333333334,1.15,3.3833333333333333,,
+10,representative_mae,factorial,signed_search,30,9.116666666666667,6.575,11.733541666666662,,
+10,representative_mae,factorial,wider_bands × longer_horizon,30,4.633333333333334,2.5,6.9,,
+10,representative_mae,factorial,wider_bands × signed_search,30,2.3333333333333335,-3.3333333333333335,7.9,,
+10,representative_mae,factorial,longer_horizon × signed_search,30,4.666666666666667,2.5166666666666666,6.933333333333334,,
+10,representative_mae,factorial,wider_bands × longer_horizon × signed_search,30,8.866666666666667,4.533333333333333,13.466666666666667,,
+10,representative_mae,attributed_change,wider_bands,30,7.905555555555557,4.53861111111111,11.177916666666663,,
+10,representative_mae,simple,wider_bands,30,5.9,3.7666666666666666,8.066666666666666,wide_20_nonnegative,narrow_20_nonnegative
+10,representative_mae,simple,wider_bands,30,3.8,-1.3,8.833333333333334,wide_20_signed,narrow_20_signed
+10,representative_mae,simple,wider_bands,30,6.1,3.9,8.333333333333334,wide_25_nonnegative,narrow_25_nonnegative
+10,representative_mae,simple,wider_bands,30,12.866666666666667,6.1,19.533333333333335,wide_25_signed,narrow_25_signed
+10,representative_mae,attributed_change,longer_horizon,30,2.972222222222222,1.5333333333333334,4.5055555555555555,,
+10,representative_mae,simple,longer_horizon,30,-0.2,-0.6,0.0,narrow_25_nonnegative,narrow_20_nonnegative
+10,representative_mae,simple,longer_horizon,30,0.03333333333333333,0.0,0.1,narrow_25_signed,narrow_20_signed
+10,representative_mae,simple,longer_horizon,30,0.0,0.0,0.0,wide_25_nonnegative,wide_20_nonnegative
+10,representative_mae,simple,longer_horizon,30,9.1,4.933333333333334,13.634166666666655,wide_25_signed,wide_20_signed
+10,representative_mae,attributed_change,signed_search,30,9.855555555555554,7.216666666666669,12.533333333333331,,
+10,representative_mae,simple,signed_search,30,7.833333333333333,4.0,11.966666666666667,narrow_20_signed,narrow_20_nonnegative
+10,representative_mae,simple,signed_search,30,8.066666666666666,4.1,12.1,narrow_25_signed,narrow_25_nonnegative
+10,representative_mae,simple,signed_search,30,5.733333333333333,2.4,9.7,wide_20_signed,wide_20_nonnegative
+10,representative_mae,simple,signed_search,30,14.833333333333334,10.1,19.533333333333335,wide_25_signed,wide_25_nonnegative
+10,representative_mae,versus_frozen,narrow_20_nonnegative,30,-20.733333333333334,-25.866666666666667,-15.632500000000011,narrow_20_nonnegative,wide_25_signed
+10,representative_mae,versus_frozen,narrow_20_signed,30,-12.9,-19.566666666666666,-6.166666666666667,narrow_20_signed,wide_25_signed
+10,representative_mae,versus_frozen,narrow_25_nonnegative,30,-20.933333333333334,-26.066666666666666,-15.8,narrow_25_nonnegative,wide_25_signed
+10,representative_mae,versus_frozen,narrow_25_signed,30,-12.866666666666667,-19.533333333333335,-6.1,narrow_25_signed,wide_25_signed
+10,representative_mae,versus_frozen,wide_20_nonnegative,30,-14.833333333333334,-19.533333333333335,-10.1,wide_20_nonnegative,wide_25_signed
+10,representative_mae,versus_frozen,wide_20_signed,30,-9.1,-13.634166666666665,-4.933333333333334,wide_20_signed,wide_25_signed
+10,representative_mae,versus_frozen,wide_25_nonnegative,30,-14.833333333333334,-19.533333333333335,-10.1,wide_25_nonnegative,wide_25_signed
+10,pointwise_mae,total,frozen_minus_June_settings,30,20.510906490400387,15.572303155880885,25.442083506695436,,
+10,pointwise_mae,factorial,wider_bands,30,6.762475371161482,3.8043734321579925,9.656965780711946,,
+10,pointwise_mae,factorial,longer_horizon,30,2.2180628756195433,1.1925977654342386,3.3293389819827057,,
+10,pointwise_mae,factorial,signed_search,30,9.325516750113641,6.921810316183282,11.782828020221979,,
+10,pointwise_mae,factorial,wider_bands × longer_horizon,30,4.468708615529267,2.4247165181723966,6.686573642038626,,
+10,pointwise_mae,factorial,wider_bands × signed_search,30,1.9127411936762573,-3.289040989572976,7.009788994629316,,
+10,pointwise_mae,factorial,longer_horizon × signed_search,30,4.49513137975691,2.4270836607737287,6.7094826920854524,,
+10,pointwise_mae,factorial,wider_bands × longer_horizon × signed_search,30,8.819405974022887,4.664699481699294,13.273412228964842,,
+10,pointwise_mae,attributed_change,wider_bands,30,7.497425868996721,4.33277546280082,10.610250058411586,,
+10,pointwise_mae,simple,wider_bands,30,5.776601960064441,3.67588362003693,7.934897275032179,wide_20_nonnegative,narrow_20_nonnegative
+10,pointwise_mae,simple,wider_bands,30,3.2796401667292554,-1.4418997944906535,7.939499203638519,wide_20_signed,narrow_20_signed
+10,pointwise_mae,simple,wider_bands,30,5.835607588582264,3.7250566127719997,7.9699231269173305,wide_25_nonnegative,narrow_25_nonnegative
+10,pointwise_mae,simple,wider_bands,30,12.158051769269965,5.786484283618797,18.430304135266624,wide_25_signed,narrow_25_signed
+10,pointwise_mae,attributed_change,longer_horizon,30,2.953013373454783,1.5834551371145762,4.435491377018771,,
+10,pointwise_mae,simple,longer_horizon,30,-0.05900562851782363,-0.1770168855534709,0.0,narrow_25_nonnegative,narrow_20_nonnegative
+10,pointwise_mae,simple,longer_horizon,30,0.026422764227642226,0.0,0.07926829268292668,narrow_25_signed,narrow_20_signed
+10,pointwise_mae,simple,longer_horizon,30,0.0,0.0,0.0,wide_25_nonnegative,wide_20_nonnegative
+10,pointwise_mae,simple,longer_horizon,30,8.904834366768352,4.824169097245793,13.348298318623652,wide_25_signed,wide_20_signed
+10,pointwise_mae,attributed_change,signed_search,30,10.06046724794888,7.565334071944304,12.565044001228655,,
+10,pointwise_mae,simple,signed_search,30,8.326431956902777,4.6816007030655244,12.086698247573226,narrow_20_signed,narrow_20_nonnegative
+10,pointwise_mae,simple,signed_search,30,8.411860349648244,4.795044729396628,12.163742141808754,narrow_25_signed,narrow_25_nonnegative
+10,pointwise_mae,simple,signed_search,30,5.829470163567591,2.603063938799449,9.563538242812323,wide_20_signed,wide_20_nonnegative
+10,pointwise_mae,simple,signed_search,30,14.734304530335942,10.258049898468009,19.188812969162452,wide_25_signed,wide_25_nonnegative
+10,pointwise_mae,versus_frozen,narrow_20_nonnegative,30,-20.510906490400387,-25.442083506695436,-15.572303155880885,narrow_20_nonnegative,wide_25_signed
+10,pointwise_mae,versus_frozen,narrow_20_signed,30,-12.184474533497609,-18.45466044036785,-5.821989580241533,narrow_20_signed,wide_25_signed
+10,pointwise_mae,versus_frozen,narrow_25_nonnegative,30,-20.569912118918214,-25.456686584202945,-15.650722471532177,narrow_25_nonnegative,wide_25_signed
+10,pointwise_mae,versus_frozen,narrow_25_signed,30,-12.158051769269965,-18.430304135266624,-5.786484283618799,narrow_25_signed,wide_25_signed
+10,pointwise_mae,versus_frozen,wide_20_nonnegative,30,-14.734304530335942,-19.188812969162452,-10.25804989846801,wide_20_nonnegative,wide_25_signed
+10,pointwise_mae,versus_frozen,wide_20_signed,30,-8.904834366768352,-13.348298318623652,-4.824169097245793,wide_20_signed,wide_25_signed
+10,pointwise_mae,versus_frozen,wide_25_nonnegative,30,-14.734304530335942,-19.188812969162452,-10.25804989846801,wide_25_nonnegative,wide_25_signed
+40,representative_mae,total,frozen_minus_June_settings,30,10.033333333333333,5.833333333333333,14.266666666666667,,
+40,representative_mae,factorial,wider_bands,30,2.7083333333333335,-0.31666666666666665,5.616874999999997,,
+40,representative_mae,factorial,longer_horizon,30,0.075,0.0,0.225,,
+40,representative_mae,factorial,signed_search,30,7.275,4.941458333333333,9.666666666666666,,
+40,representative_mae,factorial,wider_bands × longer_horizon,30,0.15,0.0,0.45,,
+40,representative_mae,factorial,wider_bands × signed_search,30,4.95,-1.1833333333333333,10.8,,
+40,representative_mae,factorial,longer_horizon × signed_search,30,-0.05,-0.15,0.0,,
+40,representative_mae,factorial,wider_bands × longer_horizon × signed_search,30,-0.1,-0.3,0.0,,
+40,representative_mae,attributed_change,wider_bands,30,2.7,-0.31666666666666643,5.6,,
+40,representative_mae,simple,wider_bands,30,0.13333333333333333,-0.5666666666666667,0.8333333333333334,wide_20_nonnegative,narrow_20_nonnegative
+40,representative_mae,simple,wider_bands,30,5.133333333333334,-0.8333333333333334,10.9,wide_20_signed,narrow_20_signed
+40,representative_mae,simple,wider_bands,30,0.3333333333333333,-0.4666666666666667,1.1666666666666667,wide_25_nonnegative,narrow_25_nonnegative
+40,representative_mae,simple,wider_bands,30,5.233333333333333,-0.7674999999999993,11.034166666666655,wide_25_signed,narrow_25_signed
+40,representative_mae,attributed_change,longer_horizon,30,0.06666666666666667,0.0,0.2,,
+40,representative_mae,simple,longer_horizon,30,0.0,0.0,0.0,narrow_25_nonnegative,narrow_20_nonnegative
+40,representative_mae,simple,longer_horizon,30,0.0,0.0,0.0,narrow_25_signed,narrow_20_signed
+40,representative_mae,simple,longer_horizon,30,0.2,0.0,0.6,wide_25_nonnegative,wide_20_nonnegative
+40,representative_mae,simple,longer_horizon,30,0.1,0.0,0.3,wide_25_signed,wide_20_signed
+40,representative_mae,attributed_change,signed_search,30,7.266666666666667,4.933333333333334,9.65,,
+40,representative_mae,simple,signed_search,30,4.8,1.6666666666666667,8.333333333333334,narrow_20_signed,narrow_20_nonnegative
+40,representative_mae,simple,signed_search,30,4.8,1.6666666666666667,8.333333333333334,narrow_25_signed,narrow_25_nonnegative
+40,representative_mae,simple,signed_search,30,9.8,5.633333333333334,13.966666666666667,wide_20_signed,wide_20_nonnegative
+40,representative_mae,simple,signed_search,30,9.7,5.566666666666666,13.866666666666667,wide_25_signed,wide_25_nonnegative
+40,representative_mae,versus_frozen,narrow_20_nonnegative,30,-10.033333333333333,-14.266666666666667,-5.833333333333333,narrow_20_nonnegative,wide_25_signed
+40,representative_mae,versus_frozen,narrow_20_signed,30,-5.233333333333333,-11.034166666666666,0.767499999999988,narrow_20_signed,wide_25_signed
+40,representative_mae,versus_frozen,narrow_25_nonnegative,30,-10.033333333333333,-14.266666666666667,-5.833333333333333,narrow_25_nonnegative,wide_25_signed
+40,representative_mae,versus_frozen,narrow_25_signed,30,-5.233333333333333,-11.034166666666666,0.767499999999988,narrow_25_signed,wide_25_signed
+40,representative_mae,versus_frozen,wide_20_nonnegative,30,-9.9,-14.133333333333333,-5.7,wide_20_nonnegative,wide_25_signed
+40,representative_mae,versus_frozen,wide_20_signed,30,-0.1,-0.3,0.0,wide_20_signed,wide_25_signed
+40,representative_mae,versus_frozen,wide_25_nonnegative,30,-9.7,-13.866666666666667,-5.566666666666666,wide_25_nonnegative,wide_25_signed
+40,pointwise_mae,total,frozen_minus_June_settings,30,10.475458355049016,6.3944675213376945,14.579888463074917,,
+40,pointwise_mae,factorial,wider_bands,30,3.0449679232772633,0.08411040584451597,5.919380665839817,,
+40,pointwise_mae,factorial,longer_horizon,30,0.07718234723569346,-8.881784197001253e-17,0.2315470417070805,,
+40,pointwise_mae,factorial,signed_search,30,7.380490431771751,5.119774744018827,9.737452445315606,,
+40,pointwise_mae,factorial,wider_bands × longer_horizon,30,0.15436469447138693,-1.7023419710919068e-16,0.463094083414161,,
+40,pointwise_mae,factorial,wider_bands × signed_search,30,4.566654552644702,-1.4244005760323013,10.287329096273316,,
+40,pointwise_mae,factorial,longer_horizon × signed_search,30,-0.05436469447138705,-0.16309408341416115,0.0,,
+40,pointwise_mae,factorial,wider_bands × longer_horizon × signed_search,30,-0.1087293889427741,-0.3261881668283223,0.0,,
+40,pointwise_mae,attributed_change,wider_bands,30,3.035907140865366,0.08004309173320226,5.898968024104686,,
+40,pointwise_mae,simple,wider_bands,30,0.6572759524835251,0.2285441060613967,1.133739857349154,wide_20_nonnegative,narrow_20_nonnegative
+40,pointwise_mae,simple,wider_bands,30,5.278295199599614,-0.6467366600533919,10.961791920837806,wide_20_signed,narrow_20_signed
+40,pointwise_mae,simple,wider_bands,30,0.866005341426299,0.3455230164649986,1.4546953565460148,wide_25_nonnegative,narrow_25_nonnegative
+40,pointwise_mae,simple,wider_bands,30,5.378295199599615,-0.586009481295083,11.06847425208041,wide_25_signed,narrow_25_signed
+40,pointwise_mae,attributed_change,longer_horizon,30,0.06812156482379565,0.0,0.20436469447138697,,
+40,pointwise_mae,simple,longer_horizon,30,0.0,0.0,0.0,narrow_25_nonnegative,narrow_20_nonnegative
+40,pointwise_mae,simple,longer_horizon,30,0.0,0.0,0.0,narrow_25_signed,narrow_20_signed
+40,pointwise_mae,simple,longer_horizon,30,0.20872938894277399,0.0,0.626188166828322,wide_25_nonnegative,wide_20_nonnegative
+40,pointwise_mae,simple,longer_horizon,30,0.1,0.0,0.3,wide_25_signed,wide_20_signed
+40,pointwise_mae,attributed_change,signed_search,30,7.371429649359854,5.11230149910701,9.72796462242168,,
+40,pointwise_mae,simple,signed_search,30,5.0971631554494,1.8935419283401578,8.647857087235183,narrow_20_signed,narrow_20_nonnegative
+40,pointwise_mae,simple,signed_search,30,5.0971631554494,1.8935419283401578,8.647857087235183,narrow_25_signed,narrow_25_nonnegative
+40,pointwise_mae,simple,signed_search,30,9.71818240256549,5.732589080177767,13.72751708113976,wide_20_signed,wide_20_nonnegative
+40,pointwise_mae,simple,signed_search,30,9.609453013622716,5.645952320039405,13.584165104997092,wide_25_signed,wide_25_nonnegative
+40,pointwise_mae,versus_frozen,narrow_20_nonnegative,30,-10.475458355049016,-14.579888463074917,-6.394467521337696,narrow_20_nonnegative,wide_25_signed
+40,pointwise_mae,versus_frozen,narrow_20_signed,30,-5.378295199599615,-11.068474252080412,0.5860094812950821,narrow_20_signed,wide_25_signed
+40,pointwise_mae,versus_frozen,narrow_25_nonnegative,30,-10.475458355049016,-14.579888463074917,-6.394467521337696,narrow_25_nonnegative,wide_25_signed
+40,pointwise_mae,versus_frozen,narrow_25_signed,30,-5.378295199599615,-11.068474252080412,0.5860094812950821,narrow_25_signed,wide_25_signed
+40,pointwise_mae,versus_frozen,wide_20_nonnegative,30,-9.81818240256549,-13.846560151976258,-5.797042431888734,wide_20_nonnegative,wide_25_signed
+40,pointwise_mae,versus_frozen,wide_20_signed,30,-0.1,-0.3,0.0,wide_20_signed,wide_25_signed
+40,pointwise_mae,versus_frozen,wide_25_nonnegative,30,-9.609453013622716,-13.584165104997094,-5.645952320039406,wide_25_nonnegative,wide_25_signed
+80,representative_mae,total,frozen_minus_June_settings,30,9.566666666666666,5.766666666666667,13.7,,
+80,representative_mae,factorial,wider_bands,30,1.3416666666666666,-0.5585416666666665,3.3,,
+80,representative_mae,factorial,longer_horizon,30,3.841666666666667,2.3414583333333336,5.458333333333333,,
+80,representative_mae,factorial,signed_search,30,4.941666666666666,3.2916666666666665,6.666666666666667,,
+80,representative_mae,factorial,wider_bands × longer_horizon,30,-1.1166666666666667,-3.3333333333333335,1.0666666666666667,,
+80,representative_mae,factorial,wider_bands × signed_search,30,-1.5166666666666666,-4.466666666666667,1.4,,
+80,representative_mae,factorial,longer_horizon × signed_search,30,7.683333333333334,4.682916666666667,10.916666666666666,,
+80,representative_mae,factorial,wider_bands × longer_horizon × signed_search,30,-2.2333333333333334,-6.666666666666667,2.1333333333333333,,
+80,representative_mae,attributed_change,wider_bands,30,1.1555555555555554,-0.9666666666666668,3.2944444444444447,,
+80,representative_mae,simple,wider_bands,30,2.1,0.5666666666666667,3.8666666666666667,wide_20_nonnegative,narrow_20_nonnegative
+80,representative_mae,simple,wider_bands,30,1.7,-0.3,3.8,wide_20_signed,narrow_20_signed
+80,representative_mae,simple,wider_bands,30,2.1,0.5666666666666667,3.8666666666666667,wide_25_nonnegative,narrow_25_nonnegative
+80,representative_mae,simple,wider_bands,30,-0.5333333333333333,-5.434166666666666,4.3,wide_25_signed,narrow_25_signed
+80,representative_mae,attributed_change,longer_horizon,30,3.655555555555556,2.188888888888889,5.261111111111111,,
+80,representative_mae,simple,longer_horizon,30,0.0,0.0,0.0,narrow_25_nonnegative,narrow_20_nonnegative
+80,representative_mae,simple,longer_horizon,30,8.8,4.833333333333333,12.966666666666667,narrow_25_signed,narrow_20_signed
+80,representative_mae,simple,longer_horizon,30,0.0,0.0,0.0,wide_25_nonnegative,wide_20_nonnegative
+80,representative_mae,simple,longer_horizon,30,6.566666666666666,3.2333333333333334,10.366666666666667,wide_25_signed,wide_20_signed
+80,representative_mae,attributed_change,signed_search,30,4.755555555555556,3.088888888888889,6.522222222222223,,
+80,representative_mae,simple,signed_search,30,1.3,0.0,2.8666666666666667,narrow_20_signed,narrow_20_nonnegative
+80,representative_mae,simple,signed_search,30,10.1,5.833333333333333,14.366666666666667,narrow_25_signed,narrow_25_nonnegative
+80,representative_mae,simple,signed_search,30,0.9,-0.1,2.2333333333333334,wide_20_signed,wide_20_nonnegative
+80,representative_mae,simple,signed_search,30,7.466666666666667,4.0,11.233333333333333,wide_25_signed,wide_25_nonnegative
+80,representative_mae,versus_frozen,narrow_20_nonnegative,30,-9.566666666666666,-13.7,-5.766666666666667,narrow_20_nonnegative,wide_25_signed
+80,representative_mae,versus_frozen,narrow_20_signed,30,-8.266666666666667,-12.433333333333334,-4.366666666666666,narrow_20_signed,wide_25_signed
+80,representative_mae,versus_frozen,narrow_25_nonnegative,30,-9.566666666666666,-13.7,-5.766666666666667,narrow_25_nonnegative,wide_25_signed
+80,representative_mae,versus_frozen,narrow_25_signed,30,0.5333333333333333,-4.3,5.434166666666655,narrow_25_signed,wide_25_signed
+80,representative_mae,versus_frozen,wide_20_nonnegative,30,-7.466666666666667,-11.233333333333333,-4.0,wide_20_nonnegative,wide_25_signed
+80,representative_mae,versus_frozen,wide_20_signed,30,-6.566666666666666,-10.366666666666667,-3.2333333333333334,wide_20_signed,wide_25_signed
+80,representative_mae,versus_frozen,wide_25_nonnegative,30,-7.466666666666667,-11.233333333333333,-4.0,wide_25_nonnegative,wide_25_signed
+80,pointwise_mae,total,frozen_minus_June_settings,30,9.460552509941472,5.643914833316918,13.553202733252876,,
+80,pointwise_mae,factorial,wider_bands,30,1.241643548956361,-0.5791442431399724,3.119742033399723,,
+80,pointwise_mae,factorial,longer_horizon,30,3.8954101405892985,2.373857365209244,5.503655892314821,,
+80,pointwise_mae,factorial,signed_search,30,4.880787999707623,3.1984177804948493,6.631172693396794,,
+80,pointwise_mae,factorial,wider_bands × longer_horizon,30,-1.11457835862362,-3.3430664307974833,1.0999360954404631,,
+80,pointwise_mae,factorial,wider_bands × signed_search,30,-1.303982091395563,-4.2566905841359395,1.6171387922026015,,
+80,pointwise_mae,factorial,longer_horizon × signed_search,30,7.790820281178597,4.747714730418486,11.007311784629643,,
+80,pointwise_mae,factorial,wider_bands × longer_horizon × signed_search,30,-2.22915671724724,-6.686132861594967,2.199872190880926,,
+80,pointwise_mae,attributed_change,wider_bands,30,1.0558804891857578,-1.0057958089744041,3.135294805566181,,
+80,pointwise_mae,simple,wider_bands,30,1.8936345946541426,0.5171059238693521,3.5004351640520652,wide_20_nonnegative,narrow_20_nonnegative
+80,pointwise_mae,simple,wider_bands,30,1.7042308618821995,-0.25776083640176933,3.732649229939856,wide_20_signed,narrow_20_signed
+80,pointwise_mae,simple,wider_bands,30,1.8936345946541426,0.5171059238693521,3.5004351640520652,wide_25_nonnegative,narrow_25_nonnegative
+80,pointwise_mae,simple,wider_bands,30,-0.5249258553650404,-5.441504424322541,4.300044932947143,wide_25_signed,narrow_25_signed
+80,pointwise_mae,attributed_change,longer_horizon,30,3.709647080818695,2.2322465122211352,5.3162338415351185,,
+80,pointwise_mae,simple,longer_horizon,30,0.0,0.0,0.0,narrow_25_nonnegative,narrow_20_nonnegative
+80,pointwise_mae,simple,longer_horizon,30,8.905398639802218,4.894814106282818,13.071015096704562,narrow_25_signed,narrow_20_signed
+80,pointwise_mae,simple,longer_horizon,30,0.0,0.0,0.0,wide_25_nonnegative,wide_20_nonnegative
+80,pointwise_mae,simple,longer_horizon,30,6.676241922554977,3.2700944773688536,10.42252787482874,wide_25_signed,wide_20_signed
+80,pointwise_mae,attributed_change,signed_search,30,4.69502493993702,2.9934777800174337,6.469295053181018,,
+80,pointwise_mae,simple,signed_search,30,1.080079725504296,-0.1443398415659342,2.6468317681454256,narrow_20_signed,narrow_20_nonnegative
+80,pointwise_mae,simple,signed_search,30,9.985478365306513,5.66554120377549,14.345134939956816,narrow_25_signed,narrow_25_nonnegative
+80,pointwise_mae,simple,signed_search,30,0.8906759927323527,-0.11186521442919552,2.2335866877700057,wide_20_signed,wide_20_nonnegative
+80,pointwise_mae,simple,signed_search,30,7.56691791528733,4.072646553074715,11.370883273091952,wide_25_signed,wide_25_nonnegative
+80,pointwise_mae,versus_frozen,narrow_20_nonnegative,30,-9.460552509941472,-13.553202733252876,-5.643914833316919,narrow_20_nonnegative,wide_25_signed
+80,pointwise_mae,versus_frozen,narrow_20_signed,30,-8.380472784437178,-12.502133804404943,-4.499467153781525,narrow_20_signed,wide_25_signed
+80,pointwise_mae,versus_frozen,narrow_25_nonnegative,30,-9.460552509941472,-13.553202733252876,-5.643914833316919,narrow_25_nonnegative,wide_25_signed
+80,pointwise_mae,versus_frozen,narrow_25_signed,30,0.5249258553650404,-4.300044932947144,5.441504424322535,narrow_25_signed,wide_25_signed
+80,pointwise_mae,versus_frozen,wide_20_nonnegative,30,-7.56691791528733,-11.370883273091952,-4.072646553074715,wide_20_nonnegative,wide_25_signed
+80,pointwise_mae,versus_frozen,wide_20_signed,30,-6.676241922554977,-10.422527874828742,-3.270094477368855,wide_20_signed,wide_25_signed
+80,pointwise_mae,versus_frozen,wide_25_nonnegative,30,-7.56691791528733,-11.370883273091952,-4.072646553074715,wide_25_nonnegative,wide_25_signed

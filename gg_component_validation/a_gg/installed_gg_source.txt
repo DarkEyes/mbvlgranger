@@ -1,0 +1,340 @@
+function (x, y, ic.chosen = "SC", max.lag = min(4, length(x) - 
+    1), plot = F, type.chosen = "none", p = 0) 
+{
+    if (length(x) == 1) {
+        return("The length of x is only 1")
+    }
+    if (length(x) != length(y)) {
+        return("x and y do not have the same length")
+    }
+    if (max.lag > length(x) - 1) {
+        return("The chosen number of lags is larger than or equal to the time length")
+    }
+    if (!requireNamespace("vars")) {
+        message("The packages 'vars' could not be found. Please install it to \nproceed.")
+    }
+    requireNamespace("vars")
+    if (p == 0) {
+        mod = VAR(cbind(x, y), ic = ic.chosen, lag.max = max.lag, 
+            type.chosen)
+    }
+    if (p > 0) {
+        mod = VAR(cbind(x, y), p = p, type.chosen)
+    }
+    coef_mod = array(0, dim = c(mod$K, mod$K, mod$p))
+    freq.good = spec.pgram(y, plot = F)$freq/frequency(x)
+    add <- array(0, dim = c(mod$K, mod$K, mod$p, length(freq.good)))
+    ADD = array(0, dim = c(mod$K, mod$K, length(freq.good)))
+    H1 = array(0, dim = c(mod$K, mod$K, length(freq.good)))
+    ADD_x = array(0, dim = c(mod$K, mod$K, length(freq.good)))
+    ADD_2 = array(0, dim = c(mod$K, mod$K, length(freq.good)))
+    H1_x = array(0, dim = c(mod$K, mod$K, length(freq.good)))
+    H1_2 = array(0, dim = c(mod$K, mod$K, length(freq.good)))
+    astr = vector("numeric", length(freq.good))
+    astr1 = vector("numeric", length(freq.good))
+    astr3 = vector("numeric", length(freq.good))
+    boh = vector("numeric", length(freq.good))
+    astr_2 = vector("numeric", length(freq.good))
+    astr_2_1 = vector("numeric", length(freq.good))
+    astr_2_3 = vector("numeric", length(freq.good))
+    boh_2 = vector("numeric", length(freq.good))
+    for (p in 1:mod$K) {
+        for (k in 1:mod$p) {
+            coef_mod[1, p, k] = coef(mod)$x[p + (k - 1) * mod$K, 
+                1]
+        }
+    }
+    for (p in 1:mod$K) {
+        for (k in 1:mod$p) {
+            coef_mod[2, p, k] = coef(mod)$y[p + (k - 1) * mod$K, 
+                1]
+        }
+    }
+    for (l in 1:length(freq.good)) {
+        for (k in 1:mod$p) {
+            add[, , k, l] <- -coef_mod[, , k] * exp(-2 * pi * 
+                k * (0+1i) * freq.good[l])
+        }
+    }
+    for (l in 1:length(freq.good)) {
+        for (k in 1:mod$p) {
+            ADD[, , l] = ADD[, , l] + add[, , k, l]
+        }
+        H1[, , l] = solve(ADD[, , l] + diag(x = 1, mod$K, mod$K) * 
+            exp(-2 * pi * 0 * (0+1i) * freq.good[l]))
+    }
+    Sigma <- summary(mod)$cov
+    P_x <- matrix(c(1, -Sigma[1, 2]/Sigma[1, 1], 0, 1), 2, 2)
+    P_2 <- matrix(c(1, 0, -Sigma[2, 1]/Sigma[2, 2], 1), 2, 2)
+    for (l in 1:length(freq.good)) {
+        ADD_x[, , l] = (P_x) %*% (ADD[, , l] + diag(x = 1, mod$K, 
+            mod$K) * exp(-2 * pi * 0 * (0+1i) * freq.good[l]))
+        ADD_2[, , l] = (P_2) %*% (ADD[, , l] + diag(x = 1, mod$K, 
+            mod$K) * exp(-2 * pi * 0 * (0+1i) * freq.good[l]))
+    }
+    for (l in 1:length(freq.good)) {
+        H1_x[, , l] = solve(ADD_x[, , l])
+        H1_2[, , l] = solve(ADD_2[, , l])
+    }
+    for (l in 1:length(freq.good)) {
+        astr1[l] = 1/4 * H1_x[1, 1, l] * Sigma[1, 1] * Conj(H1_x[1, 
+            1, l])
+        astr3[l] = 1/4 * (H1[1, 2, l] %*% Sigma[2, 2]) %*% Conj((H1[1, 
+            2, l]))
+        astr[l] = astr1[l] + astr3[l]
+        boh[l] = log(abs(astr[l])/abs(astr1[l]))
+        astr_2_1[l] = 1/4 * H1_2[2, 2, l] * Sigma[2, 2] * Conj(H1_2[2, 
+            2, l])
+        astr_2_3[l] = 1/4 * (H1[2, 1, l] %*% Sigma[1, 1]) %*% 
+            Conj((H1[2, 1, l]))
+        astr_2[l] = astr_2_1[l] + astr_2_3[l]
+        boh_2[l] = log(abs(astr_2[l])/abs(astr_2_1[l]))
+    }
+    Granger_uncond_y.to.x <- boh
+    Granger_uncond_x.to.y <- boh_2
+    GG <- list(freq.good, length(x), Granger_uncond_y.to.x, Granger_uncond_x.to.y, 
+        roots(mod))
+    names(GG) <- c("frequency", "n", "Unconditional_causality_y.to.x", 
+        "Unconditional_causality_x.to.y", "roots")
+    if (plot == F) {
+        return(GG)
+    }
+    if (plot == T) {
+        par(mfrow = c(1, 2))
+        plot(freq.good, Granger_uncond_y.to.x, main = "Granger-causality y to x", 
+            type = "l")
+        plot(freq.good, Granger_uncond_x.to.y, main = "Granger-causality x to y", 
+            type = "l")
+    }
+}
+<bytecode: 0x11a2243d8>
+<environment: namespace:grangers>
+function (x, y, ic.chosen = "SC", max.lag = min(4, length(x) - 
+    1), plot = F, type.chosen = "none", p = 0, nboots = 1000, 
+    conf = 0.95, bp = NULL, ts_boot = 1) 
+{
+    if (length(x) == 1) {
+        return("The length of x is only 1")
+    }
+    if (length(x) != length(y)) {
+        return("x and y do not have the same length")
+    }
+    if (max.lag > length(x) - 1) {
+        return("The chosen number of lags is larger than or equal to the time length")
+    }
+    if (!requireNamespace("vars")) {
+        return("The packages 'vars' could not be found. Please install it to \nproceed.")
+    }
+    if (!requireNamespace("tseries")) {
+        return("The packages 'tseries' could not be found. Please install it to \nproceed.")
+    }
+    requireNamespace("vars")
+    requireNamespace("tseries")
+    if (ts_boot == 1) {
+        if (is.array(bp) != TRUE) {
+            x_bp <- tsbootstrap(x, nb = nboots)
+            y_bp <- tsbootstrap(y, nb = nboots)
+        }
+        if (is.array(bp) == TRUE) {
+            x_bp <- bp[, , 1]
+            y_bp <- bp[, , 2]
+        }
+        freq.good = spec.pgram(y, plot = F)$freq/frequency(x)
+    }
+    if (p == 0) {
+        mod = VAR(cbind(x, y), ic = ic.chosen, lag.max = max.lag, 
+            type.chosen)
+    }
+    if (p > 0) {
+        mod = VAR(cbind(x, y), ic = ic.chosen, lag.max = max.lag, 
+            type.chosen, p = p)
+    }
+    delay_bp <- vector("numeric", nboots)
+    test_stationarity <- vector("numeric", nboots)
+    top_bp_y.to.x <- vector("numeric", nboots)
+    top_bp_x.to.y <- vector("numeric", nboots)
+    cause_y.to.x_bp <- array(0, dim = c(nboots, length(freq.good)))
+    cause_x.to.y_bp <- array(0, dim = c(nboots, length(freq.good)))
+    for (w in 1:nboots) {
+        xy_mat <- as.data.frame(cbind(x_bp[, w], y_bp[, w]))
+        colnames(xy_mat) <- c("x_bp", "y_bp")
+        if (p > 0) {
+            mod_bp <- VAR(xy_mat, ic = ic.chosen, lag.max = max.lag, 
+                type.chosen, p = mod$p)
+            G.xy <- Granger.unconditional(xy_mat[, 1], xy_mat[, 
+                2], plot = F, type.chosen, p = mod$p)
+        }
+        if (p == 0) {
+            mod_bp <- VAR(xy_mat, ic = ic.chosen, lag.max = max.lag, 
+                type.chosen)
+            G.xy <- Granger.unconditional(xy_mat[, 1], xy_mat[, 
+                2], ic.chosen, max.lag, F, type.chosen)
+        }
+        delay_bp[w] <- mod_bp$p
+        cause_y.to.x_bp[w, ] <- G.xy$Unconditional_causality_y.to.x
+        cause_x.to.y_bp[w, ] <- G.xy$Unconditional_causality_x.to.y
+        if (length(which(abs(G.xy$roots) >= 1)) > 0) {
+            test_stationarity[w] = 1
+        }
+    }
+    for (w in 1:(nboots)) {
+        top_bp_y.to.x[w] <- median(cause_y.to.x_bp[w, ])
+        top_bp_x.to.y[w] <- median(cause_x.to.y_bp[w, ])
+    }
+    q_x <- quantile(top_bp_y.to.x[test_stationarity == 0], conf)
+    q_y <- quantile(top_bp_x.to.y[test_stationarity == 0], conf)
+    alpha_bonf <- (1 - conf)/length(freq.good)
+    conf_bonf <- 1 - alpha_bonf
+    q_max_x <- quantile(top_bp_y.to.x[test_stationarity == 0], 
+        conf_bonf)
+    q_max_y <- quantile(top_bp_x.to.y[test_stationarity == 0], 
+        conf_bonf)
+    non_stationarity_rate <- sum(test_stationarity)/nboots
+    stat_rate <- 1 - non_stationarity_rate
+    if (stat_rate >= 1/nboots) {
+        stat_yes = 1
+        n <- G.xy$n
+        GG_x_orig <- Granger.unconditional(x, y, ic.chosen, max.lag, 
+            F)$Unconditional_causality_y.to.x
+        GG_y_orig <- Granger.unconditional(x, y, ic.chosen, max.lag, 
+            F)$Unconditional_causality_x.to.y
+        signif_x <- which(GG_x_orig > q_x)
+        signif_y <- which(GG_y_orig > q_y)
+        signif_max_x <- which(GG_x_orig > q_max_x)
+        signif_max_y <- which(GG_y_orig > q_max_y)
+        GG <- list(freq.good, n, nboots, conf, stat_yes, non_stationarity_rate, 
+            mean(delay_bp[test_stationarity == 0]), q_x, q_y, 
+            freq.good[signif_x], freq.good[signif_y], q_max_x, 
+            q_max_y, freq.good[signif_max_x], freq.good[signif_max_y])
+        names(GG) <- c("frequency", "n", "nboots", "confidence_level", 
+            "stat_yes", "non_stationarity_rate", "delay_mean", 
+            "quantile_unconditional_causality_y.to.x", "quantile_unconditional_causality_x.to.y", 
+            "freq_y.to.x", "freq_x.to.y", "q_max_x", "q_max_y", 
+            "freq_max_y.to.x", "freq_max_x.to.y")
+    }
+    if (stat_rate == 0) {
+        stat_yes = 0
+        GG <- list(stat_yes)
+        names(GG) <- c("stat_yes")
+    }
+    if (plot == F) {
+        return(GG)
+    }
+    if (plot == T) {
+        par(mfrow = c(1, 2))
+        plot(freq.good, GG_x_orig, type = "l", main = "Unconditional Granger-causality y to x")
+        abline(h = q_x)
+        plot(freq.good, GG_y_orig, type = "l", main = "Unconditional Granger-causality x to y")
+        abline(h = q_y)
+    }
+}
+<bytecode: 0x11a24c440>
+<environment: namespace:grangers>
+function (x, nb = 1, statistic = NULL, m = 1, b = NULL, type = c("stationary", 
+    "block"), ...) 
+{
+    call <- match.call()
+    type <- match.arg(type)
+    if (NCOL(x) > 1) 
+        stop("x is not a vector or univariate time series")
+    if (any(is.na(x))) 
+        stop("NAs in x")
+    if (nb < 1) 
+        stop("nb is not positive")
+    n <- NROW(x)
+    if (n <= m) 
+        stop("x should contain more than m observations")
+    const <- 3.15
+    if (type == "stationary") {
+        type <- 0
+        if (is.null(b)) 
+            b <- const * n^(1/3)
+        b <- 1/b
+        if ((b <= 1/n) || (b >= 1)) 
+            stop(paste("b should be in (1,length(x))", "for the stationary bootstrap"))
+    }
+    else {
+        type <- 1
+        if (is.null(b)) 
+            b <- const * n^(1/3)
+        if ((b < 1) || (b > n)) 
+            stop(paste("b should be in [1,length(x)]", "for the blockwise bootstrap"))
+    }
+    if (is.null(statistic)) {
+        if (m > 1) 
+            stop("can only return bootstrap data for m = 1")
+        ists <- is.ts(x)
+        if (ists) 
+            xtsp <- tsp(x)
+        boot <- matrix(x, nrow = n, ncol = nb)
+        boot <- apply(boot, 2, boot.sample, b, type)
+        if (ists) {
+            attr(boot, "tsp") <- xtsp
+            attr(boot, "class") <- "ts"
+        }
+        return(drop(boot))
+    }
+    else {
+        y <- embed(x, m)
+        yi <- 1:NROW(y)
+        orig.statistic <- statistic(drop(y), ...)
+        l.stat <- length(orig.statistic)
+        names(orig.statistic) <- paste("t", 1:l.stat, sep = "")
+        stat <- matrix(0, nb, l.stat)
+        for (i in 1:nb) stat[i, ] <- statistic(y[boot.sample(yi, 
+            b, type), , drop = TRUE], ...)
+        colnames(stat) <- names(orig.statistic)
+        bias <- colMeans(stat) - orig.statistic
+        se <- apply(stat, 2, sd)
+        res <- list(statistic = drop(stat), orig.statistic = drop(orig.statistic), 
+            bias = drop(bias), se = drop(se), call = call)
+        attr(res, "class") <- "resample.statistic"
+        return(res)
+    }
+}
+<bytecode: 0x11a26c440>
+<environment: namespace:tseries>
+$y
+
+
+$p
+[1] 1
+
+$type
+c("const", "trend", "both", "none")
+
+$season
+NULL
+
+$exogen
+NULL
+
+$lag.max
+NULL
+
+$ic
+c("AIC", "HQ", "SC", "FPE")
+
+R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Asia/Bangkok
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] xts_0.14.1        quantmod_0.4.28   lattice_0.22-7    TTR_0.24.4       
+ [5] urca_1.3-4        vars_1.6-1        zoo_1.8-14        grangers_0.1.0   
+ [9] grid_4.5.1        sandwich_3.1-1    tseries_0.10-58   compiler_4.5.1   
+[13] lmtest_0.9-40     nlme_3.1-168      curl_6.4.0        strucchange_1.5-4
+[17] quadprog_1.5-8    MASS_7.3-65      

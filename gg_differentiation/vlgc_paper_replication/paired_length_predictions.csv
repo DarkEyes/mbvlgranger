@@ -1,0 +1,721 @@
+filename,model,actual,method,fraction,original_200,scaled
+ar1_causal_001.mat,ar1,True,GC,0.1,True,True
+ar1_causal_001.mat,ar1,True,GC,0.2,True,True
+ar1_causal_001.mat,ar1,True,GC,0.3,True,True
+ar1_causal_001.mat,ar1,True,GC,0.4,True,True
+ar1_causal_001.mat,ar1,True,MB-VLGC inclusive,0.1,True,True
+ar1_causal_001.mat,ar1,True,MB-VLGC inclusive,0.2,True,False
+ar1_causal_001.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_001.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_001.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_001.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_001.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_001.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_002.mat,ar1,True,GC,0.1,True,True
+ar1_causal_002.mat,ar1,True,GC,0.2,True,True
+ar1_causal_002.mat,ar1,True,GC,0.3,True,True
+ar1_causal_002.mat,ar1,True,GC,0.4,True,True
+ar1_causal_002.mat,ar1,True,MB-VLGC inclusive,0.1,True,True
+ar1_causal_002.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_002.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_002.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_002.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_002.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_002.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_002.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_003.mat,ar1,True,GC,0.1,True,True
+ar1_causal_003.mat,ar1,True,GC,0.2,True,True
+ar1_causal_003.mat,ar1,True,GC,0.3,True,True
+ar1_causal_003.mat,ar1,True,GC,0.4,True,True
+ar1_causal_003.mat,ar1,True,MB-VLGC inclusive,0.1,True,False
+ar1_causal_003.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_003.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_003.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_003.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_003.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_003.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_003.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_004.mat,ar1,True,GC,0.1,True,True
+ar1_causal_004.mat,ar1,True,GC,0.2,True,True
+ar1_causal_004.mat,ar1,True,GC,0.3,True,True
+ar1_causal_004.mat,ar1,True,GC,0.4,True,True
+ar1_causal_004.mat,ar1,True,MB-VLGC inclusive,0.1,True,False
+ar1_causal_004.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_004.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_004.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_004.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_004.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_004.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_004.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_005.mat,ar1,True,GC,0.1,True,True
+ar1_causal_005.mat,ar1,True,GC,0.2,True,True
+ar1_causal_005.mat,ar1,True,GC,0.3,True,True
+ar1_causal_005.mat,ar1,True,GC,0.4,True,True
+ar1_causal_005.mat,ar1,True,MB-VLGC inclusive,0.1,True,True
+ar1_causal_005.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_005.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_005.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_005.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_005.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_005.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_005.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_006.mat,ar1,True,GC,0.1,True,True
+ar1_causal_006.mat,ar1,True,GC,0.2,True,True
+ar1_causal_006.mat,ar1,True,GC,0.3,True,True
+ar1_causal_006.mat,ar1,True,GC,0.4,True,True
+ar1_causal_006.mat,ar1,True,MB-VLGC inclusive,0.1,True,False
+ar1_causal_006.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_006.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_006.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_006.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_006.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_006.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_006.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_007.mat,ar1,True,GC,0.1,True,True
+ar1_causal_007.mat,ar1,True,GC,0.2,True,True
+ar1_causal_007.mat,ar1,True,GC,0.3,True,True
+ar1_causal_007.mat,ar1,True,GC,0.4,True,True
+ar1_causal_007.mat,ar1,True,MB-VLGC inclusive,0.1,True,False
+ar1_causal_007.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_007.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_007.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_007.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_007.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_007.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_007.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_008.mat,ar1,True,GC,0.1,True,True
+ar1_causal_008.mat,ar1,True,GC,0.2,True,True
+ar1_causal_008.mat,ar1,True,GC,0.3,True,True
+ar1_causal_008.mat,ar1,True,GC,0.4,True,True
+ar1_causal_008.mat,ar1,True,MB-VLGC inclusive,0.1,True,True
+ar1_causal_008.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_008.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_008.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_008.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_008.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_008.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_008.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_009.mat,ar1,True,GC,0.1,True,True
+ar1_causal_009.mat,ar1,True,GC,0.2,True,True
+ar1_causal_009.mat,ar1,True,GC,0.3,True,True
+ar1_causal_009.mat,ar1,True,GC,0.4,True,True
+ar1_causal_009.mat,ar1,True,MB-VLGC inclusive,0.1,True,False
+ar1_causal_009.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_009.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_009.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_009.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_009.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_009.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_009.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_010.mat,ar1,True,GC,0.1,True,True
+ar1_causal_010.mat,ar1,True,GC,0.2,True,True
+ar1_causal_010.mat,ar1,True,GC,0.3,True,True
+ar1_causal_010.mat,ar1,True,GC,0.4,True,True
+ar1_causal_010.mat,ar1,True,MB-VLGC inclusive,0.1,True,True
+ar1_causal_010.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_010.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_010.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_010.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_010.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_010.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_010.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_011.mat,ar1,True,GC,0.1,True,True
+ar1_causal_011.mat,ar1,True,GC,0.2,True,True
+ar1_causal_011.mat,ar1,True,GC,0.3,True,True
+ar1_causal_011.mat,ar1,True,GC,0.4,True,True
+ar1_causal_011.mat,ar1,True,MB-VLGC inclusive,0.1,True,True
+ar1_causal_011.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_011.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_011.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_011.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_011.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_011.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_011.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_012.mat,ar1,True,GC,0.1,True,True
+ar1_causal_012.mat,ar1,True,GC,0.2,True,True
+ar1_causal_012.mat,ar1,True,GC,0.3,True,True
+ar1_causal_012.mat,ar1,True,GC,0.4,True,True
+ar1_causal_012.mat,ar1,True,MB-VLGC inclusive,0.1,True,True
+ar1_causal_012.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_012.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_012.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_012.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_012.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_012.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_012.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_013.mat,ar1,True,GC,0.1,True,True
+ar1_causal_013.mat,ar1,True,GC,0.2,True,True
+ar1_causal_013.mat,ar1,True,GC,0.3,True,True
+ar1_causal_013.mat,ar1,True,GC,0.4,True,True
+ar1_causal_013.mat,ar1,True,MB-VLGC inclusive,0.1,False,False
+ar1_causal_013.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_013.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_013.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_013.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_013.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_013.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_013.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_014.mat,ar1,True,GC,0.1,True,True
+ar1_causal_014.mat,ar1,True,GC,0.2,True,True
+ar1_causal_014.mat,ar1,True,GC,0.3,True,True
+ar1_causal_014.mat,ar1,True,GC,0.4,True,True
+ar1_causal_014.mat,ar1,True,MB-VLGC inclusive,0.1,True,False
+ar1_causal_014.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_014.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_014.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_014.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_014.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_014.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_014.mat,ar1,True,VLGC,0.4,True,True
+ar1_causal_015.mat,ar1,True,GC,0.1,True,True
+ar1_causal_015.mat,ar1,True,GC,0.2,True,True
+ar1_causal_015.mat,ar1,True,GC,0.3,True,True
+ar1_causal_015.mat,ar1,True,GC,0.4,True,True
+ar1_causal_015.mat,ar1,True,MB-VLGC inclusive,0.1,False,True
+ar1_causal_015.mat,ar1,True,MB-VLGC inclusive,0.2,False,False
+ar1_causal_015.mat,ar1,True,MB-VLGC inclusive,0.3,False,False
+ar1_causal_015.mat,ar1,True,MB-VLGC inclusive,0.4,False,False
+ar1_causal_015.mat,ar1,True,VLGC,0.1,True,True
+ar1_causal_015.mat,ar1,True,VLGC,0.2,True,True
+ar1_causal_015.mat,ar1,True,VLGC,0.3,True,True
+ar1_causal_015.mat,ar1,True,VLGC,0.4,True,True
+ar1_independent_001.mat,ar1,False,GC,0.1,True,False
+ar1_independent_001.mat,ar1,False,GC,0.2,True,False
+ar1_independent_001.mat,ar1,False,GC,0.3,True,False
+ar1_independent_001.mat,ar1,False,GC,0.4,True,False
+ar1_independent_001.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_001.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_001.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_001.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_001.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_001.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_001.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_001.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_002.mat,ar1,False,GC,0.1,False,False
+ar1_independent_002.mat,ar1,False,GC,0.2,False,False
+ar1_independent_002.mat,ar1,False,GC,0.3,False,False
+ar1_independent_002.mat,ar1,False,GC,0.4,False,False
+ar1_independent_002.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_002.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_002.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_002.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_002.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_002.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_002.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_002.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_003.mat,ar1,False,GC,0.1,False,True
+ar1_independent_003.mat,ar1,False,GC,0.2,True,False
+ar1_independent_003.mat,ar1,False,GC,0.3,True,False
+ar1_independent_003.mat,ar1,False,GC,0.4,True,False
+ar1_independent_003.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_003.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_003.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_003.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_003.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_003.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_003.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_003.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_004.mat,ar1,False,GC,0.1,False,False
+ar1_independent_004.mat,ar1,False,GC,0.2,False,False
+ar1_independent_004.mat,ar1,False,GC,0.3,False,False
+ar1_independent_004.mat,ar1,False,GC,0.4,False,False
+ar1_independent_004.mat,ar1,False,MB-VLGC inclusive,0.1,False,True
+ar1_independent_004.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_004.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_004.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_004.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_004.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_004.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_004.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_005.mat,ar1,False,GC,0.1,False,False
+ar1_independent_005.mat,ar1,False,GC,0.2,False,False
+ar1_independent_005.mat,ar1,False,GC,0.3,False,False
+ar1_independent_005.mat,ar1,False,GC,0.4,False,False
+ar1_independent_005.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_005.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_005.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_005.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_005.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_005.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_005.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_005.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_006.mat,ar1,False,GC,0.1,False,False
+ar1_independent_006.mat,ar1,False,GC,0.2,False,False
+ar1_independent_006.mat,ar1,False,GC,0.3,False,False
+ar1_independent_006.mat,ar1,False,GC,0.4,False,False
+ar1_independent_006.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_006.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_006.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_006.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_006.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_006.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_006.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_006.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_007.mat,ar1,False,GC,0.1,False,False
+ar1_independent_007.mat,ar1,False,GC,0.2,False,False
+ar1_independent_007.mat,ar1,False,GC,0.3,False,False
+ar1_independent_007.mat,ar1,False,GC,0.4,False,False
+ar1_independent_007.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_007.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_007.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_007.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_007.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_007.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_007.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_007.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_008.mat,ar1,False,GC,0.1,False,False
+ar1_independent_008.mat,ar1,False,GC,0.2,False,False
+ar1_independent_008.mat,ar1,False,GC,0.3,False,False
+ar1_independent_008.mat,ar1,False,GC,0.4,False,False
+ar1_independent_008.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_008.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_008.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_008.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_008.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_008.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_008.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_008.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_009.mat,ar1,False,GC,0.1,True,True
+ar1_independent_009.mat,ar1,False,GC,0.2,True,True
+ar1_independent_009.mat,ar1,False,GC,0.3,True,True
+ar1_independent_009.mat,ar1,False,GC,0.4,True,NA
+ar1_independent_009.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_009.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_009.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_009.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_009.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_009.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_009.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_009.mat,ar1,False,VLGC,0.4,False,NA
+ar1_independent_010.mat,ar1,False,GC,0.1,False,False
+ar1_independent_010.mat,ar1,False,GC,0.2,False,False
+ar1_independent_010.mat,ar1,False,GC,0.3,False,False
+ar1_independent_010.mat,ar1,False,GC,0.4,False,False
+ar1_independent_010.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_010.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_010.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_010.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_010.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_010.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_010.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_010.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_011.mat,ar1,False,GC,0.1,False,False
+ar1_independent_011.mat,ar1,False,GC,0.2,False,False
+ar1_independent_011.mat,ar1,False,GC,0.3,False,False
+ar1_independent_011.mat,ar1,False,GC,0.4,False,False
+ar1_independent_011.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_011.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_011.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_011.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_011.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_011.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_011.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_011.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_012.mat,ar1,False,GC,0.1,False,False
+ar1_independent_012.mat,ar1,False,GC,0.2,False,False
+ar1_independent_012.mat,ar1,False,GC,0.3,False,False
+ar1_independent_012.mat,ar1,False,GC,0.4,False,False
+ar1_independent_012.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_012.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_012.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_012.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_012.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_012.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_012.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_012.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_013.mat,ar1,False,GC,0.1,False,False
+ar1_independent_013.mat,ar1,False,GC,0.2,False,False
+ar1_independent_013.mat,ar1,False,GC,0.3,False,False
+ar1_independent_013.mat,ar1,False,GC,0.4,False,False
+ar1_independent_013.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_013.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_013.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_013.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_013.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_013.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_013.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_013.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_014.mat,ar1,False,GC,0.1,False,False
+ar1_independent_014.mat,ar1,False,GC,0.2,False,False
+ar1_independent_014.mat,ar1,False,GC,0.3,False,False
+ar1_independent_014.mat,ar1,False,GC,0.4,False,False
+ar1_independent_014.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_014.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_014.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_014.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_014.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_014.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_014.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_014.mat,ar1,False,VLGC,0.4,False,False
+ar1_independent_015.mat,ar1,False,GC,0.1,False,False
+ar1_independent_015.mat,ar1,False,GC,0.2,False,False
+ar1_independent_015.mat,ar1,False,GC,0.3,False,False
+ar1_independent_015.mat,ar1,False,GC,0.4,False,False
+ar1_independent_015.mat,ar1,False,MB-VLGC inclusive,0.1,False,False
+ar1_independent_015.mat,ar1,False,MB-VLGC inclusive,0.2,False,False
+ar1_independent_015.mat,ar1,False,MB-VLGC inclusive,0.3,False,False
+ar1_independent_015.mat,ar1,False,MB-VLGC inclusive,0.4,False,False
+ar1_independent_015.mat,ar1,False,VLGC,0.1,False,False
+ar1_independent_015.mat,ar1,False,VLGC,0.2,False,False
+ar1_independent_015.mat,ar1,False,VLGC,0.3,False,False
+ar1_independent_015.mat,ar1,False,VLGC,0.4,False,False
+gaussian_causal_001.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_001.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_001.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_001.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_001.mat,gaussian,True,MB-VLGC inclusive,0.1,True,False
+gaussian_causal_001.mat,gaussian,True,MB-VLGC inclusive,0.2,True,False
+gaussian_causal_001.mat,gaussian,True,MB-VLGC inclusive,0.3,True,False
+gaussian_causal_001.mat,gaussian,True,MB-VLGC inclusive,0.4,True,False
+gaussian_causal_001.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_001.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_001.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_001.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_002.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_002.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_002.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_002.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_002.mat,gaussian,True,MB-VLGC inclusive,0.1,True,True
+gaussian_causal_002.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_002.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_002.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_002.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_002.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_002.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_002.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_003.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_003.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_003.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_003.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_003.mat,gaussian,True,MB-VLGC inclusive,0.1,True,True
+gaussian_causal_003.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_003.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_003.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_003.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_003.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_003.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_003.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_004.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_004.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_004.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_004.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_004.mat,gaussian,True,MB-VLGC inclusive,0.1,True,False
+gaussian_causal_004.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_004.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_004.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_004.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_004.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_004.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_004.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_005.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_005.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_005.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_005.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_005.mat,gaussian,True,MB-VLGC inclusive,0.1,True,False
+gaussian_causal_005.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_005.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_005.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_005.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_005.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_005.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_005.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_006.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_006.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_006.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_006.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_006.mat,gaussian,True,MB-VLGC inclusive,0.1,True,False
+gaussian_causal_006.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_006.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_006.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_006.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_006.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_006.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_006.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_007.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_007.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_007.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_007.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_007.mat,gaussian,True,MB-VLGC inclusive,0.1,True,True
+gaussian_causal_007.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_007.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_007.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_007.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_007.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_007.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_007.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_008.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_008.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_008.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_008.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_008.mat,gaussian,True,MB-VLGC inclusive,0.1,True,True
+gaussian_causal_008.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_008.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_008.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_008.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_008.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_008.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_008.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_009.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_009.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_009.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_009.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_009.mat,gaussian,True,MB-VLGC inclusive,0.1,False,False
+gaussian_causal_009.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_009.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_009.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_009.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_009.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_009.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_009.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_010.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_010.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_010.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_010.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_010.mat,gaussian,True,MB-VLGC inclusive,0.1,False,False
+gaussian_causal_010.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_010.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_010.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_010.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_010.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_010.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_010.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_011.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_011.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_011.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_011.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_011.mat,gaussian,True,MB-VLGC inclusive,0.1,True,False
+gaussian_causal_011.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_011.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_011.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_011.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_011.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_011.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_011.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_012.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_012.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_012.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_012.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_012.mat,gaussian,True,MB-VLGC inclusive,0.1,True,True
+gaussian_causal_012.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_012.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_012.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_012.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_012.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_012.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_012.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_013.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_013.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_013.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_013.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_013.mat,gaussian,True,MB-VLGC inclusive,0.1,True,False
+gaussian_causal_013.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_013.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_013.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_013.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_013.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_013.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_013.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_014.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_014.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_014.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_014.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_014.mat,gaussian,True,MB-VLGC inclusive,0.1,False,True
+gaussian_causal_014.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_014.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_014.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_014.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_014.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_014.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_014.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_causal_015.mat,gaussian,True,GC,0.1,True,True
+gaussian_causal_015.mat,gaussian,True,GC,0.2,True,True
+gaussian_causal_015.mat,gaussian,True,GC,0.3,True,True
+gaussian_causal_015.mat,gaussian,True,GC,0.4,True,True
+gaussian_causal_015.mat,gaussian,True,MB-VLGC inclusive,0.1,False,True
+gaussian_causal_015.mat,gaussian,True,MB-VLGC inclusive,0.2,False,False
+gaussian_causal_015.mat,gaussian,True,MB-VLGC inclusive,0.3,False,False
+gaussian_causal_015.mat,gaussian,True,MB-VLGC inclusive,0.4,False,False
+gaussian_causal_015.mat,gaussian,True,VLGC,0.1,True,True
+gaussian_causal_015.mat,gaussian,True,VLGC,0.2,True,True
+gaussian_causal_015.mat,gaussian,True,VLGC,0.3,True,True
+gaussian_causal_015.mat,gaussian,True,VLGC,0.4,True,True
+gaussian_independent_001.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_001.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_001.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_001.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_001.mat,gaussian,False,MB-VLGC inclusive,0.1,True,False
+gaussian_independent_001.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_001.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_001.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_001.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_001.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_001.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_001.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_002.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_002.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_002.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_002.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_002.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_002.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_002.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_002.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_002.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_002.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_002.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_002.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_003.mat,gaussian,False,GC,0.1,True,True
+gaussian_independent_003.mat,gaussian,False,GC,0.2,True,True
+gaussian_independent_003.mat,gaussian,False,GC,0.3,True,True
+gaussian_independent_003.mat,gaussian,False,GC,0.4,True,True
+gaussian_independent_003.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_003.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_003.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_003.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_003.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_003.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_003.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_003.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_004.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_004.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_004.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_004.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_004.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_004.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_004.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_004.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_004.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_004.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_004.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_004.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_005.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_005.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_005.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_005.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_005.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_005.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_005.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_005.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_005.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_005.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_005.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_005.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_006.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_006.mat,gaussian,False,GC,0.2,False,True
+gaussian_independent_006.mat,gaussian,False,GC,0.3,False,True
+gaussian_independent_006.mat,gaussian,False,GC,0.4,False,True
+gaussian_independent_006.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_006.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_006.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_006.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_006.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_006.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_006.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_006.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_007.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_007.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_007.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_007.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_007.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_007.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_007.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_007.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_007.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_007.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_007.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_007.mat,gaussian,False,VLGC,0.4,True,False
+gaussian_independent_008.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_008.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_008.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_008.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_008.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_008.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_008.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_008.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_008.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_008.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_008.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_008.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_009.mat,gaussian,False,GC,0.1,True,False
+gaussian_independent_009.mat,gaussian,False,GC,0.2,True,False
+gaussian_independent_009.mat,gaussian,False,GC,0.3,True,False
+gaussian_independent_009.mat,gaussian,False,GC,0.4,True,False
+gaussian_independent_009.mat,gaussian,False,MB-VLGC inclusive,0.1,False,True
+gaussian_independent_009.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_009.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_009.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_009.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_009.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_009.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_009.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_010.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_010.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_010.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_010.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_010.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_010.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_010.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_010.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_010.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_010.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_010.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_010.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_011.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_011.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_011.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_011.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_011.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_011.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_011.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_011.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_011.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_011.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_011.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_011.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_012.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_012.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_012.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_012.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_012.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_012.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_012.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_012.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_012.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_012.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_012.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_012.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_013.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_013.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_013.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_013.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_013.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_013.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_013.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_013.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_013.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_013.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_013.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_013.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_014.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_014.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_014.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_014.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_014.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_014.mat,gaussian,False,MB-VLGC inclusive,0.2,False,False
+gaussian_independent_014.mat,gaussian,False,MB-VLGC inclusive,0.3,False,False
+gaussian_independent_014.mat,gaussian,False,MB-VLGC inclusive,0.4,False,False
+gaussian_independent_014.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_014.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_014.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_014.mat,gaussian,False,VLGC,0.4,False,False
+gaussian_independent_015.mat,gaussian,False,GC,0.1,False,False
+gaussian_independent_015.mat,gaussian,False,GC,0.2,False,False
+gaussian_independent_015.mat,gaussian,False,GC,0.3,False,False
+gaussian_independent_015.mat,gaussian,False,GC,0.4,False,False
+gaussian_independent_015.mat,gaussian,False,MB-VLGC inclusive,0.1,False,False
+gaussian_independent_015.mat,gaussian,False,MB-VLGC inclusive,0.2,True,False
+gaussian_independent_015.mat,gaussian,False,MB-VLGC inclusive,0.3,True,False
+gaussian_independent_015.mat,gaussian,False,MB-VLGC inclusive,0.4,True,False
+gaussian_independent_015.mat,gaussian,False,VLGC,0.1,False,False
+gaussian_independent_015.mat,gaussian,False,VLGC,0.2,False,False
+gaussian_independent_015.mat,gaussian,False,VLGC,0.3,False,False
+gaussian_independent_015.mat,gaussian,False,VLGC,0.4,False,False

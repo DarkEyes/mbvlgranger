@@ -1,0 +1,7 @@
+Python 3.12.3 on macOS-15.3.2-arm64-arm-64bit
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.2.3
+dtaidistance==2.3.13
+statsmodels==0.14.4
+matplotlib==3.10.3

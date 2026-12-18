@@ -1,0 +1,21 @@
+{
+  "original_audit_gauges_matched": 671,
+  "fields_matched_per_gauge": 17,
+  "series_member_headers_matched": 1342,
+  "implementation_sha256": {
+    "bandpass-granger.ipynb": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+    "real_world_cves/run_analysis.py": "362f2e01a3fe6d7aa435eb0b3bdd5da0322b8a96b20b0dc7cfbd9e0c9b46e509"
+  },
+  "notebook_source_cells": {
+    "3": {
+      "path": "sources/notebook_cell_3.py.txt",
+      "sha256": "aeb97baf1a977eb7a3e62373c8b28452d327a33091acccbcd9a550939a6c772e"
+    },
+    "5": {
+      "path": "sources/notebook_cell_5.py.txt",
+      "sha256": "fd5ae98c55f106e807d0b4838cca06e6fb106dc7b5b65a2e0c80ff83b23577af"
+    }
+  },
+  "approval_status": "pending_author_review_and_advisor_approval",
+  "camels_bivariate_model_fits_executed": 0
+}

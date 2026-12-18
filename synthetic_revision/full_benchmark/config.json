@@ -1,0 +1,328 @@
+{
+  "scope": "300 revised + 30 original variable-lag pairs; 11 methods",
+  "full_regime_counts": {
+    "basic": 30,
+    "variable": 30,
+    "broadband": 30,
+    "multifreq": 30,
+    "multifreq_variable": 30,
+    "random": 150
+  },
+  "full_class_counts": {
+    "causal": 150,
+    "noncausal": 150
+  },
+  "noise_pool_hashes": "noise_data/dataset_hashes.csv",
+  "canonical_metadata_md5": "a97c9370db82e0fdadcd543217d5acef",
+  "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-15.3.2-arm64-arm-64bit",
+  "python_packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "dtaidistance": "2.3.13",
+    "statsmodels": "0.14.4"
+  },
+  "r_environment": "r_pilot.log sessionInfo(), LC_ALL=en_US.UTF-8",
+  "generation": {
+    "seed": 2020,
+    "seed_derivation": "NumPy default_rng(SeedSequence([2020, regime_id, dataset_num]))",
+    "regime_ids": {
+      "variable": 0,
+      "multifreq_variable": 1,
+      "random": 2
+    },
+    "noise_seed_derivation": "RandomState(int(SeedSequence([2020, 2, dataset_num]).generate_state(1)[0]))",
+    "noise_distribution": "independent standard normal X and Y with shared uniformly sampled length 500\u20132000",
+    "legacy_seeds_preserved": {
+      "variable": "3000+id",
+      "multifreq": "5000+id"
+    },
+    "base_delay_variable": "first realized canonical lag",
+    "base_delays_multifreq": [
+      15,
+      8,
+      4
+    ],
+    "fs": 250,
+    "frequencies_multifreq_hz": [
+      10,
+      40,
+      80
+    ],
+    "max_lag": 25,
+    "holds_per_component": 1,
+    "duration": "uniform integer 2 through 26 minus base delay",
+    "position": "uniform integer in randomly assigned nonoverlapping equal slots in the middle half; entire hold fits",
+    "indexing": "zero-based source and target; hold end exclusive; negative source indices indicate prehistory",
+    "preserved": "paired length, source, clean components, coupling coefficients and noise draws"
+  },
+  "mb_vlgc": {
+    "source": "notebook cells 3,5,7,33 (zero-based)",
+    "max_lag": 25,
+    "gamma": 0.5,
+    "alpha": 0.05,
+    "allow_neg_lag": true,
+    "noise_aware": false,
+    "adaptive_lag": false,
+    "combination": "Fisher",
+    "filter": "butter_zerophase when banded",
+    "bands_hz": {
+      "variable": null,
+      "multifreq_variable": [
+        [
+          1,
+          20
+        ],
+        [
+          20,
+          60
+        ],
+        [
+          60,
+          100
+        ]
+      ],
+      "random": null
+    },
+    "change": "DTAIDistance window argument increments by one to include intended maximum offset"
+  },
+  "vlgc": {
+    "max_lag_argument": 25,
+    "autoLagflag": true,
+    "gamma": 0.5,
+    "alpha": 0.05,
+    "input": "unfiltered for all regimes",
+    "original": "VLTimeCausality::VLGrangerFunc",
+    "corrected": "local copy with followingRelation mapping last index2 per index1"
+  },
+  "gg": {
+    "estimator": "grangers::Granger.unconditional",
+    "ic_chosen": "SC",
+    "max_lag": 25,
+    "type_chosen": "const",
+    "p": 0,
+    "target": "X -> Y",
+    "alpha": 0.05,
+    "frequency_cycles_per_sample": [
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.09,
+      0.1,
+      0.11,
+      0.12,
+      0.13,
+      0.14,
+      0.15,
+      0.16,
+      0.17,
+      0.18,
+      0.19,
+      0.2,
+      0.21,
+      0.22,
+      0.23,
+      0.24,
+      0.25,
+      0.26,
+      0.27,
+      0.28,
+      0.29,
+      0.3,
+      0.31,
+      0.32,
+      0.33,
+      0.34,
+      0.35,
+      0.36,
+      0.37,
+      0.38,
+      0.39,
+      0.4,
+      0.41,
+      0.42,
+      0.43,
+      0.44,
+      0.45,
+      0.46,
+      0.47,
+      0.48,
+      0.49
+    ],
+    "inference": "Breitung-Candelon linear restrictions, OLS Wald F in the full Y equation",
+    "correction": "Bonferroni across distinct frequency hypotheses within each dataset",
+    "decision": "any adjusted p-value <= alpha",
+    "duplicate_restrictions": "All interior frequencies test the same null for VAR(1) and VAR(2); count once"
+  },
+  "source_sha256": {
+    "synthetic_revision/generate.py": "9a8e269a62613f0fcc1efb2dd7e85c6f037d0dd2b00053590a1a8544b2e772f2",
+    "synthetic_revision/full_data/dataset_metadata.json": "072b0377554dc897960c61e51ae8b9c33834e0f9a6a4f37e56a00fb101149557",
+    "bandpass-granger.ipynb": "0d05f6a365d8625e1f50ffbe135cdd45e5945721641694528565e64107998459",
+    "mb_vlgc_benchmark/predictions.csv": "c1b97e43b6c0b74434471230cadef5001eef7a4ae9a59723212852b15513338e",
+    "synthetic_revision/pilot_results.csv": "5912ae069ee9d5f1e2cc87f030044f671407552a6dfe055d4f8ee638ed21d4b3",
+    "granger_geweke_bc_audit/run.R": "865a1bd2eaa25fd1cc3506b952c5f565f700dc8b016a608b8ebcb021e6bc3050",
+    "synthetic_revision/pilot_r.R": "c1a447c0980564fb6cea306a0ddce8c4f6326f9478f1e9dc3b7ec8b0a752ff7e",
+    "synthetic_revision/full_benchmark/inputs.csv": "4600fde5047ef3f3ab8e8425ea674ba38187af21f1c249bf3842db92fae56d62",
+    "synthetic_revision/full_benchmark/jobs.csv": "c8060fdb3e58cad9a2883f716b0e324ea94ebc4bba873eb5e4a8216a97b0a9b4",
+    "synthetic_revision/full_benchmark/reused_predictions.csv": "fa01fe1dfe8381eaa398ecd626e4d7985dba20fea0768ae1ddb761c6a5ca6ed8",
+    "synthetic_revision/full_benchmark/prepare.py": "38823b9b77341aad4ec258bbbf08a25069d544a02753bee692ffd302d56442a2",
+    "synthetic_revision/full_benchmark/report.py": "f9895db8af67440e9da3bb4c3a0b6d5bb732c6fa0da249a5e182ac1d62d02c11",
+    "synthetic_revision/full_benchmark/run_python.py": "7884209502fdddcc6624c91ce1bf5743712bd76a134ab594b6325eb73a43e68d",
+    "synthetic_revision/full_benchmark/run_r.R": "3b2743caff45dd348f277cd4a14195284d89f6b105c3a99a306c7f54894f7019",
+    "synthetic_revision/full_benchmark/bootstrap.R": "035af55aa216c20c5b0b43a8e099317f855fbf5c8b8bb703922b58c9e4270cf9"
+  },
+  "original_pipeline": {
+    "MB-VLGC": {
+      "adaptive_lag": false,
+      "allow_neg_lag": true,
+      "alpha": 0.05,
+      "bands_hz": {
+        "basic": null,
+        "broadband": {
+          "other": [
+            81,
+            160
+          ],
+          "signal": [
+            1,
+            80
+          ]
+        },
+        "multifreq": {
+          "band_10hz": [
+            1,
+            20
+          ],
+          "band_40hz": [
+            20,
+            60
+          ],
+          "band_80hz": [
+            60,
+            100
+          ]
+        },
+        "random": null,
+        "variable": null
+      },
+      "combination_method": "fisher",
+      "filter": "butter_zerophase",
+      "gamma": 0.5,
+      "max_lag": 25,
+      "noise_aware": false,
+      "source": "cell 33 test_single_file, cell 7 vlf_granger, cells 3/5 estimators"
+    },
+    "PCMCI+": {
+      "ci_test": "ParCorr analytic",
+      "decision": "any nonempty graph[0, 1, lag] in decision lags",
+      "decision_lags": [
+        1,
+        20
+      ],
+      "identical_alpha_reuse": true,
+      "installed_default_pc_alpha": 0.01,
+      "installed_signature": "(self, selected_links=None, link_assumptions=None, tau_min=0, tau_max=1, pc_alpha=0.01, contemp_collider_rule='majority', conflict_resolution=True, reset_lagged_links=False, max_conds_dim=None, max_combinations=1, max_conds_py=None, max_conds_px=None, max_conds_px_lagged=None, fdr_method='none')",
+      "original_pc_alpha": 0.01,
+      "source": "cell 30 run_pcmci_analysis, run_comprehensive_test decision lag",
+      "tau_max": 30,
+      "tau_min": 0
+    },
+    "dependencies": {
+      "dtaidistance": "2.3.13",
+      "matplotlib": "3.10.3",
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.7.0",
+      "scipy": "1.15.3",
+      "statsmodels": "0.14.4",
+      "tigramite": "5.2.8.1"
+    },
+    "notebook_cell_indices_zero_based": {
+      "MB-VLGC": [
+        3,
+        5,
+        7,
+        33
+      ],
+      "PCMCI+": [
+        30
+      ]
+    },
+    "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "workers": 4
+  },
+  "r_methods": {
+    "GC": "GrangerFunc(Y=Y, X=X, maxLag=25), XgCsY; installed automatic lag default retained",
+    "TE": "transfer_entropy(x=X, y=Y, nboot=0, quiet=TRUE), non-NA forward/reverse ratio > 1",
+    "VLGC": "VLGrangerFunc(Y=Y, X=X, maxLag=25), XgCsY",
+    "VLTE": "VLTransferEntropy(Y=Y, X=X, maxLag=25), XgCsY_trns",
+    "rng": "Mersenne-Twister / Inversion / Rejection",
+    "seed": "20261206 + 2 * one-based sorted file index for TE; plus 1 for VLTE",
+    "session": "r_execution.log",
+    "source": "simulated_dataset.r lines 57\u201379, excluding Granger\u2013Geweke"
+  },
+  "bootstrap": {
+    "alpha": 0.05,
+    "bootstrap_prediction": "any native freq_max_x.to.y (package Bonferroni option)",
+    "bp": null,
+    "conf": 0.95,
+    "dataset_count": 240,
+    "dataset_dir": "vlgranger_test_data",
+    "dependencies": {
+      "R.matlab": "3.7.0",
+      "RTransferEntropy": "0.2.21",
+      "VLTimeCausality": "0.1.5",
+      "grangers": "0.1.0",
+      "jsonlite": "2.0.0",
+      "tseries": "0.10-58",
+      "vars": "1.6-1"
+    },
+    "f1_convention": "both fixed labels for macro F1; zero score for a zero F1 denominator",
+    "fpr_convention": "NA if no actual negatives",
+    "frequency_units": "cycles per sample",
+    "generator": "bandpass-granger.ipynb cell index 9",
+    "ic": "SC",
+    "inference": "grangers::Granger.inference.unconditional",
+    "input_order": "sorted by filename (radix)",
+    "manifest": "vlgranger_test_data/dataset_metadata.json",
+    "max_lag": 25,
+    "missing_prediction": "NA on package error or no usable inference; use available and paired scopes",
+    "nboots": 199,
+    "original_prediction": "sum of X->Y spectrum > sum of Y->X spectrum, na.rm=TRUE",
+    "original_script": "simulated_dataset.r",
+    "p": 0,
+    "platform": "aarch64-apple-darwin20",
+    "pointwise_prediction": "any native freq_x.to.y (unadjusted alternative)",
+    "positive_class": "X causes Y",
+    "r_version": "R version 4.5.1 (2025-06-13)",
+    "rng": [
+      "Mersenne-Twister",
+      "Inversion",
+      "Rejection"
+    ],
+    "seed_base": 20261207,
+    "seed_rule": "seed_base + one-based sorted file index",
+    "started_at": "2026-12-05 22:08:20 +07",
+    "ts_boot": 1,
+    "type_chosen": "const",
+    "workers": 8
+  },
+  "inference_seed_index": "Original sorted 1-based index for canonical filenames and 241 + revised 0-based sorted row index for new filenames",
+  "table_i_positive_counts": {
+    "multi_frequency_fixed": 30,
+    "multi_frequency_variable": 30,
+    "multi_frequency_pooled": 60
+  },
+  "table_i_negative_count": 150,
+  "coverage": "Accuracy and F1 conditional on successful estimation; also compute all-method intersection.",
+  "runtime": {
+    "R_locale": "en_US.UTF-8",
+    "tigramite": "5.2.8.1"
+  }
+}

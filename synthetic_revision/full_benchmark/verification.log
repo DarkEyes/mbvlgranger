@@ -1,0 +1,2 @@
+Verified 374 confusion/metric rows against scikit-learn.
+Verified 270 all-method matches and identical PCMCI+ alpha configurations.

@@ -1,0 +1,29 @@
+{
+  "change": "Regression order only; R CCF peak clipped below at 1 when auto_lag=True",
+  "regression_ccf": "Signed R stats::ccf order scan over original supplied max_lag; constant full-series normalization",
+  "alignment": "Existing Python alignment and notebook T//4 alignment-horizon clamp; inclusive DTW in both comparisons",
+  "fixed_order": "Existing notebook behavior with auto_lag=False, including T//4 cap",
+  "thresholds": {
+    "alpha": 0.05,
+    "gamma": 0.5
+  },
+  "reference_fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4
+  ],
+  "benchmark_max_lag": 25,
+  "var_horizon": "No R-style upper clamp beyond input sample length; existing Python F/BIC logic retained",
+  "source_sha256": {
+    "bandpass-granger.ipynb": "0d05f6a365d8625e1f50ffbe135cdd45e5945721641694528565e64107998459",
+    "synthetic_revision/full_benchmark/predictions.csv": "4fa8ae229fe5c67639774941e877986f3893f43c74339a0a49cf86fa79b4dfe6",
+    "synthetic_revision/full_benchmark/inputs.csv": "4600fde5047ef3f3ab8e8425ea674ba38187af21f1c249bf3842db92fae56d62",
+    "gg_differentiation/vlgc_paper_replication/dataset_hashes.csv": "60c136c9d0cc9640eaa9cd4f3a15ac663cf16cad424e61fe3828dc7d7c85c26f",
+    "gg_differentiation/vlgc_auto_order/evaluate.py": "1c386590a8f2cb7fe80035c70cfac8e3bbdcd3c71515bebb54a4965df3767061",
+    "gg_differentiation/vlgc_auto_order/report.py": "682eb5f9de33b05a18e8b80544d11a434e0529bbf970a7255c94c6089cdd8017",
+    "gg_differentiation/vlgc_auto_order/variant.py": "e65c53697724027697600d9e6c9a0f8de1d01d4ee295888f58d66fac847b7a37",
+    "gg_differentiation/vlgc_auto_order/verify_reference.py": "ff4ff520aa3a8505f2cf2b4b847dc6d718ff56638fee9c3e82eb2bc6cfc980cb",
+    "gg_differentiation/vlgc_auto_order/verify_order.R": "b5312c53e258796eda276be4fb55d11da5f1ec8abb4b1d51c57ece9b7d0da2cb"
+  }
+}

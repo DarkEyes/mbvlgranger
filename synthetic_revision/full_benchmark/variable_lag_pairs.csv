@@ -1,0 +1,331 @@
+filename,method,canonical_variable,revised
+variable_lag_001.mat,GC,False,True
+variable_lag_001.mat,GG (analytical BC),True,True
+variable_lag_001.mat,GG (bootstrap),True,True
+variable_lag_001.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_001.mat,MB-VLGC (original),True,True
+variable_lag_001.mat,PCMCI+ (default alpha),True,True
+variable_lag_001.mat,PCMCI+ (notebook),True,True
+variable_lag_001.mat,TE,False,True
+variable_lag_001.mat,VLGC (corrected),True,True
+variable_lag_001.mat,VLGC (original),True,True
+variable_lag_001.mat,VLTE,True,True
+variable_lag_002.mat,GC,False,False
+variable_lag_002.mat,GG (analytical BC),True,True
+variable_lag_002.mat,GG (bootstrap),False,False
+variable_lag_002.mat,MB-VLGC (inclusive DTW),False,False
+variable_lag_002.mat,MB-VLGC (original),False,False
+variable_lag_002.mat,PCMCI+ (default alpha),True,True
+variable_lag_002.mat,PCMCI+ (notebook),True,True
+variable_lag_002.mat,TE,False,True
+variable_lag_002.mat,VLGC (corrected),False,False
+variable_lag_002.mat,VLGC (original),False,False
+variable_lag_002.mat,VLTE,True,True
+variable_lag_003.mat,GC,False,True
+variable_lag_003.mat,GG (analytical BC),True,True
+variable_lag_003.mat,GG (bootstrap),True,True
+variable_lag_003.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_003.mat,MB-VLGC (original),True,True
+variable_lag_003.mat,PCMCI+ (default alpha),True,True
+variable_lag_003.mat,PCMCI+ (notebook),True,True
+variable_lag_003.mat,TE,False,True
+variable_lag_003.mat,VLGC (corrected),True,True
+variable_lag_003.mat,VLGC (original),True,True
+variable_lag_003.mat,VLTE,True,True
+variable_lag_004.mat,GC,True,True
+variable_lag_004.mat,GG (analytical BC),True,True
+variable_lag_004.mat,GG (bootstrap),True,True
+variable_lag_004.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_004.mat,MB-VLGC (original),True,True
+variable_lag_004.mat,PCMCI+ (default alpha),True,True
+variable_lag_004.mat,PCMCI+ (notebook),True,True
+variable_lag_004.mat,TE,False,False
+variable_lag_004.mat,VLGC (corrected),True,True
+variable_lag_004.mat,VLGC (original),True,True
+variable_lag_004.mat,VLTE,True,True
+variable_lag_005.mat,GC,True,True
+variable_lag_005.mat,GG (analytical BC),True,True
+variable_lag_005.mat,GG (bootstrap),True,True
+variable_lag_005.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_005.mat,MB-VLGC (original),True,True
+variable_lag_005.mat,PCMCI+ (default alpha),True,True
+variable_lag_005.mat,PCMCI+ (notebook),True,True
+variable_lag_005.mat,TE,False,False
+variable_lag_005.mat,VLGC (corrected),True,True
+variable_lag_005.mat,VLGC (original),True,True
+variable_lag_005.mat,VLTE,True,True
+variable_lag_006.mat,GC,False,False
+variable_lag_006.mat,GG (analytical BC),False,True
+variable_lag_006.mat,GG (bootstrap),False,True
+variable_lag_006.mat,MB-VLGC (inclusive DTW),False,False
+variable_lag_006.mat,MB-VLGC (original),False,False
+variable_lag_006.mat,PCMCI+ (default alpha),True,True
+variable_lag_006.mat,PCMCI+ (notebook),True,True
+variable_lag_006.mat,TE,False,False
+variable_lag_006.mat,VLGC (corrected),False,False
+variable_lag_006.mat,VLGC (original),False,False
+variable_lag_006.mat,VLTE,True,True
+variable_lag_007.mat,GC,False,True
+variable_lag_007.mat,GG (analytical BC),False,True
+variable_lag_007.mat,GG (bootstrap),False,True
+variable_lag_007.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_007.mat,MB-VLGC (original),True,True
+variable_lag_007.mat,PCMCI+ (default alpha),True,True
+variable_lag_007.mat,PCMCI+ (notebook),True,True
+variable_lag_007.mat,TE,False,True
+variable_lag_007.mat,VLGC (corrected),True,True
+variable_lag_007.mat,VLGC (original),False,True
+variable_lag_007.mat,VLTE,True,True
+variable_lag_008.mat,GC,False,True
+variable_lag_008.mat,GG (analytical BC),True,True
+variable_lag_008.mat,GG (bootstrap),True,True
+variable_lag_008.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_008.mat,MB-VLGC (original),True,True
+variable_lag_008.mat,PCMCI+ (default alpha),True,True
+variable_lag_008.mat,PCMCI+ (notebook),True,True
+variable_lag_008.mat,TE,False,False
+variable_lag_008.mat,VLGC (corrected),True,True
+variable_lag_008.mat,VLGC (original),True,True
+variable_lag_008.mat,VLTE,True,True
+variable_lag_009.mat,GC,False,True
+variable_lag_009.mat,GG (analytical BC),True,True
+variable_lag_009.mat,GG (bootstrap),True,True
+variable_lag_009.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_009.mat,MB-VLGC (original),True,True
+variable_lag_009.mat,PCMCI+ (default alpha),True,True
+variable_lag_009.mat,PCMCI+ (notebook),True,True
+variable_lag_009.mat,TE,False,True
+variable_lag_009.mat,VLGC (corrected),True,True
+variable_lag_009.mat,VLGC (original),True,True
+variable_lag_009.mat,VLTE,True,True
+variable_lag_010.mat,GC,True,True
+variable_lag_010.mat,GG (analytical BC),True,True
+variable_lag_010.mat,GG (bootstrap),True,True
+variable_lag_010.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_010.mat,MB-VLGC (original),True,True
+variable_lag_010.mat,PCMCI+ (default alpha),True,True
+variable_lag_010.mat,PCMCI+ (notebook),True,True
+variable_lag_010.mat,TE,True,True
+variable_lag_010.mat,VLGC (corrected),True,True
+variable_lag_010.mat,VLGC (original),True,True
+variable_lag_010.mat,VLTE,True,True
+variable_lag_011.mat,GC,False,True
+variable_lag_011.mat,GG (analytical BC),False,True
+variable_lag_011.mat,GG (bootstrap),False,True
+variable_lag_011.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_011.mat,MB-VLGC (original),True,True
+variable_lag_011.mat,PCMCI+ (default alpha),True,True
+variable_lag_011.mat,PCMCI+ (notebook),True,True
+variable_lag_011.mat,TE,True,True
+variable_lag_011.mat,VLGC (corrected),True,True
+variable_lag_011.mat,VLGC (original),False,True
+variable_lag_011.mat,VLTE,True,True
+variable_lag_012.mat,GC,False,True
+variable_lag_012.mat,GG (analytical BC),False,True
+variable_lag_012.mat,GG (bootstrap),False,True
+variable_lag_012.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_012.mat,MB-VLGC (original),True,False
+variable_lag_012.mat,PCMCI+ (default alpha),True,True
+variable_lag_012.mat,PCMCI+ (notebook),True,True
+variable_lag_012.mat,TE,False,True
+variable_lag_012.mat,VLGC (corrected),True,True
+variable_lag_012.mat,VLGC (original),False,False
+variable_lag_012.mat,VLTE,False,True
+variable_lag_013.mat,GC,True,True
+variable_lag_013.mat,GG (analytical BC),True,True
+variable_lag_013.mat,GG (bootstrap),True,True
+variable_lag_013.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_013.mat,MB-VLGC (original),True,True
+variable_lag_013.mat,PCMCI+ (default alpha),True,True
+variable_lag_013.mat,PCMCI+ (notebook),True,True
+variable_lag_013.mat,TE,True,True
+variable_lag_013.mat,VLGC (corrected),True,True
+variable_lag_013.mat,VLGC (original),True,True
+variable_lag_013.mat,VLTE,True,True
+variable_lag_014.mat,GC,False,False
+variable_lag_014.mat,GG (analytical BC),True,True
+variable_lag_014.mat,GG (bootstrap),True,True
+variable_lag_014.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_014.mat,MB-VLGC (original),False,False
+variable_lag_014.mat,PCMCI+ (default alpha),True,True
+variable_lag_014.mat,PCMCI+ (notebook),True,True
+variable_lag_014.mat,TE,False,False
+variable_lag_014.mat,VLGC (corrected),True,True
+variable_lag_014.mat,VLGC (original),False,False
+variable_lag_014.mat,VLTE,True,True
+variable_lag_015.mat,GC,False,True
+variable_lag_015.mat,GG (analytical BC),True,True
+variable_lag_015.mat,GG (bootstrap),True,True
+variable_lag_015.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_015.mat,MB-VLGC (original),True,True
+variable_lag_015.mat,PCMCI+ (default alpha),True,True
+variable_lag_015.mat,PCMCI+ (notebook),True,True
+variable_lag_015.mat,TE,True,False
+variable_lag_015.mat,VLGC (corrected),True,True
+variable_lag_015.mat,VLGC (original),True,True
+variable_lag_015.mat,VLTE,True,True
+variable_lag_016.mat,GC,False,True
+variable_lag_016.mat,GG (analytical BC),True,True
+variable_lag_016.mat,GG (bootstrap),True,True
+variable_lag_016.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_016.mat,MB-VLGC (original),True,True
+variable_lag_016.mat,PCMCI+ (default alpha),True,True
+variable_lag_016.mat,PCMCI+ (notebook),True,True
+variable_lag_016.mat,TE,False,False
+variable_lag_016.mat,VLGC (corrected),True,True
+variable_lag_016.mat,VLGC (original),True,True
+variable_lag_016.mat,VLTE,True,True
+variable_lag_017.mat,GC,False,False
+variable_lag_017.mat,GG (analytical BC),False,False
+variable_lag_017.mat,GG (bootstrap),False,False
+variable_lag_017.mat,MB-VLGC (inclusive DTW),False,False
+variable_lag_017.mat,MB-VLGC (original),False,False
+variable_lag_017.mat,PCMCI+ (default alpha),True,True
+variable_lag_017.mat,PCMCI+ (notebook),True,True
+variable_lag_017.mat,TE,True,True
+variable_lag_017.mat,VLGC (corrected),False,False
+variable_lag_017.mat,VLGC (original),False,False
+variable_lag_017.mat,VLTE,True,True
+variable_lag_018.mat,GC,False,True
+variable_lag_018.mat,GG (analytical BC),True,True
+variable_lag_018.mat,GG (bootstrap),True,True
+variable_lag_018.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_018.mat,MB-VLGC (original),True,True
+variable_lag_018.mat,PCMCI+ (default alpha),True,True
+variable_lag_018.mat,PCMCI+ (notebook),True,True
+variable_lag_018.mat,TE,True,True
+variable_lag_018.mat,VLGC (corrected),True,True
+variable_lag_018.mat,VLGC (original),True,True
+variable_lag_018.mat,VLTE,True,True
+variable_lag_019.mat,GC,False,True
+variable_lag_019.mat,GG (analytical BC),True,True
+variable_lag_019.mat,GG (bootstrap),True,True
+variable_lag_019.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_019.mat,MB-VLGC (original),True,True
+variable_lag_019.mat,PCMCI+ (default alpha),True,True
+variable_lag_019.mat,PCMCI+ (notebook),True,True
+variable_lag_019.mat,TE,False,False
+variable_lag_019.mat,VLGC (corrected),True,True
+variable_lag_019.mat,VLGC (original),True,True
+variable_lag_019.mat,VLTE,True,True
+variable_lag_020.mat,GC,False,False
+variable_lag_020.mat,GG (analytical BC),False,False
+variable_lag_020.mat,GG (bootstrap),False,False
+variable_lag_020.mat,MB-VLGC (inclusive DTW),False,False
+variable_lag_020.mat,MB-VLGC (original),False,False
+variable_lag_020.mat,PCMCI+ (default alpha),True,True
+variable_lag_020.mat,PCMCI+ (notebook),True,True
+variable_lag_020.mat,TE,True,True
+variable_lag_020.mat,VLGC (corrected),False,False
+variable_lag_020.mat,VLGC (original),False,False
+variable_lag_020.mat,VLTE,False,False
+variable_lag_021.mat,GC,False,True
+variable_lag_021.mat,GG (analytical BC),True,True
+variable_lag_021.mat,GG (bootstrap),True,True
+variable_lag_021.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_021.mat,MB-VLGC (original),True,True
+variable_lag_021.mat,PCMCI+ (default alpha),True,True
+variable_lag_021.mat,PCMCI+ (notebook),True,True
+variable_lag_021.mat,TE,False,True
+variable_lag_021.mat,VLGC (corrected),True,True
+variable_lag_021.mat,VLGC (original),False,True
+variable_lag_021.mat,VLTE,True,True
+variable_lag_022.mat,GC,False,True
+variable_lag_022.mat,GG (analytical BC),True,True
+variable_lag_022.mat,GG (bootstrap),True,True
+variable_lag_022.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_022.mat,MB-VLGC (original),True,True
+variable_lag_022.mat,PCMCI+ (default alpha),True,True
+variable_lag_022.mat,PCMCI+ (notebook),True,True
+variable_lag_022.mat,TE,False,True
+variable_lag_022.mat,VLGC (corrected),True,True
+variable_lag_022.mat,VLGC (original),True,True
+variable_lag_022.mat,VLTE,True,True
+variable_lag_023.mat,GC,False,False
+variable_lag_023.mat,GG (analytical BC),False,True
+variable_lag_023.mat,GG (bootstrap),False,True
+variable_lag_023.mat,MB-VLGC (inclusive DTW),False,False
+variable_lag_023.mat,MB-VLGC (original),False,False
+variable_lag_023.mat,PCMCI+ (default alpha),True,True
+variable_lag_023.mat,PCMCI+ (notebook),True,True
+variable_lag_023.mat,TE,True,False
+variable_lag_023.mat,VLGC (corrected),True,True
+variable_lag_023.mat,VLGC (original),False,False
+variable_lag_023.mat,VLTE,True,True
+variable_lag_024.mat,GC,False,False
+variable_lag_024.mat,GG (analytical BC),False,False
+variable_lag_024.mat,GG (bootstrap),False,False
+variable_lag_024.mat,MB-VLGC (inclusive DTW),False,False
+variable_lag_024.mat,MB-VLGC (original),False,False
+variable_lag_024.mat,PCMCI+ (default alpha),True,True
+variable_lag_024.mat,PCMCI+ (notebook),True,True
+variable_lag_024.mat,TE,False,False
+variable_lag_024.mat,VLGC (corrected),False,False
+variable_lag_024.mat,VLGC (original),False,False
+variable_lag_024.mat,VLTE,True,False
+variable_lag_025.mat,GC,True,True
+variable_lag_025.mat,GG (analytical BC),True,True
+variable_lag_025.mat,GG (bootstrap),True,True
+variable_lag_025.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_025.mat,MB-VLGC (original),True,True
+variable_lag_025.mat,PCMCI+ (default alpha),True,True
+variable_lag_025.mat,PCMCI+ (notebook),True,True
+variable_lag_025.mat,TE,False,False
+variable_lag_025.mat,VLGC (corrected),True,True
+variable_lag_025.mat,VLGC (original),True,True
+variable_lag_025.mat,VLTE,True,True
+variable_lag_026.mat,GC,False,False
+variable_lag_026.mat,GG (analytical BC),False,False
+variable_lag_026.mat,GG (bootstrap),False,False
+variable_lag_026.mat,MB-VLGC (inclusive DTW),False,False
+variable_lag_026.mat,MB-VLGC (original),False,False
+variable_lag_026.mat,PCMCI+ (default alpha),True,True
+variable_lag_026.mat,PCMCI+ (notebook),True,True
+variable_lag_026.mat,TE,False,False
+variable_lag_026.mat,VLGC (corrected),False,False
+variable_lag_026.mat,VLGC (original),False,False
+variable_lag_026.mat,VLTE,False,False
+variable_lag_027.mat,GC,True,True
+variable_lag_027.mat,GG (analytical BC),True,True
+variable_lag_027.mat,GG (bootstrap),True,True
+variable_lag_027.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_027.mat,MB-VLGC (original),True,True
+variable_lag_027.mat,PCMCI+ (default alpha),True,True
+variable_lag_027.mat,PCMCI+ (notebook),True,True
+variable_lag_027.mat,TE,False,True
+variable_lag_027.mat,VLGC (corrected),True,True
+variable_lag_027.mat,VLGC (original),True,True
+variable_lag_027.mat,VLTE,False,True
+variable_lag_028.mat,GC,False,True
+variable_lag_028.mat,GG (analytical BC),True,True
+variable_lag_028.mat,GG (bootstrap),True,True
+variable_lag_028.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_028.mat,MB-VLGC (original),True,True
+variable_lag_028.mat,PCMCI+ (default alpha),True,True
+variable_lag_028.mat,PCMCI+ (notebook),True,True
+variable_lag_028.mat,TE,False,False
+variable_lag_028.mat,VLGC (corrected),True,True
+variable_lag_028.mat,VLGC (original),True,True
+variable_lag_028.mat,VLTE,True,True
+variable_lag_029.mat,GC,True,True
+variable_lag_029.mat,GG (analytical BC),True,True
+variable_lag_029.mat,GG (bootstrap),True,True
+variable_lag_029.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_029.mat,MB-VLGC (original),True,True
+variable_lag_029.mat,PCMCI+ (default alpha),True,True
+variable_lag_029.mat,PCMCI+ (notebook),True,True
+variable_lag_029.mat,TE,True,False
+variable_lag_029.mat,VLGC (corrected),True,True
+variable_lag_029.mat,VLGC (original),True,True
+variable_lag_029.mat,VLTE,True,True
+variable_lag_030.mat,GC,False,True
+variable_lag_030.mat,GG (analytical BC),True,True
+variable_lag_030.mat,GG (bootstrap),True,True
+variable_lag_030.mat,MB-VLGC (inclusive DTW),True,True
+variable_lag_030.mat,MB-VLGC (original),True,True
+variable_lag_030.mat,PCMCI+ (default alpha),True,True
+variable_lag_030.mat,PCMCI+ (notebook),True,True
+variable_lag_030.mat,TE,True,False
+variable_lag_030.mat,VLGC (corrected),True,True
+variable_lag_030.mat,VLGC (original),True,True
+variable_lag_030.mat,VLTE,True,True

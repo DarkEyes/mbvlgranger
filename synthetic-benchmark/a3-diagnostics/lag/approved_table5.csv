@@ -1,0 +1,4 @@
+band_low_hz,band_high_hz,true_lag,signed_lag_mean,signed_lag_sd,signed_error_mean,signed_error_sd,nonnegative_lag_mean,nonnegative_lag_sd,nonnegative_error_mean,nonnegative_error_sd
+8,12,15,4.87,10.89,10.13,10.89,13.20,2.74,1.80,2.74
+38,42,8,2.02,9.82,5.98,9.82,7.11,1.68,1.04,1.59
+74,83,4,3.71,5.16,2.38,4.57,5.32,3.76,1.51,3.68

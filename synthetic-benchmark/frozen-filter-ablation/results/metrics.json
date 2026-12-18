@@ -1,0 +1,176 @@
+[
+  {
+    "filter_method": "butter_zerophase",
+    "regime": {
+      "basic": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "variable": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "broadband": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "multifreq": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "multifreq_variable": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "random": {
+        "n": 150,
+        "scored": 150,
+        "correct": 140,
+        "accuracy": 0.9333333333333333
+      }
+    },
+    "accuracy": 0.9666666666666667,
+    "macro_f1": 0.9666295884315907,
+    "binary_f1": 0.967741935483871,
+    "tp": 150,
+    "fn": 0,
+    "tn": 140,
+    "fp": 10,
+    "n_expected": 300,
+    "n_scored": 300,
+    "new_evaluations": 0,
+    "failed_cases": 0,
+    "observed_archived_filter_fallback_warnings": 0,
+    "observed_new_raw_channel_fallbacks": 0,
+    "observed_new_failed_band_fits": 0,
+    "band_routing_errors": 0,
+    "dtw_fallback_warnings": 0,
+    "cases_with_warnings": 0
+  },
+  {
+    "filter_method": "fir_zerophase",
+    "regime": {
+      "basic": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "variable": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "broadband": {
+        "n": 30,
+        "scored": 30,
+        "correct": 29,
+        "accuracy": 0.9666666666666667
+      },
+      "multifreq": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "multifreq_variable": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "random": {
+        "n": 150,
+        "scored": 150,
+        "correct": 140,
+        "accuracy": 0.9333333333333333
+      }
+    },
+    "accuracy": 0.9633333333333334,
+    "macro_f1": 0.9633003036065793,
+    "binary_f1": 0.9644012944983819,
+    "tp": 149,
+    "fn": 1,
+    "tn": 140,
+    "fp": 10,
+    "n_expected": 300,
+    "n_scored": 300,
+    "new_evaluations": 90,
+    "failed_cases": 0,
+    "observed_archived_filter_fallback_warnings": 0,
+    "observed_new_raw_channel_fallbacks": 0,
+    "observed_new_failed_band_fits": 0,
+    "band_routing_errors": 0,
+    "dtw_fallback_warnings": 0,
+    "cases_with_warnings": 0
+  },
+  {
+    "filter_method": "fir_minphase",
+    "regime": {
+      "basic": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "variable": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "broadband": {
+        "n": 30,
+        "scored": 30,
+        "correct": 29,
+        "accuracy": 0.9666666666666667
+      },
+      "multifreq": {
+        "n": 30,
+        "scored": 30,
+        "correct": 29,
+        "accuracy": 0.9666666666666667
+      },
+      "multifreq_variable": {
+        "n": 30,
+        "scored": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "random": {
+        "n": 150,
+        "scored": 150,
+        "correct": 140,
+        "accuracy": 0.9333333333333333
+      }
+    },
+    "accuracy": 0.96,
+    "macro_f1": 0.959971535314001,
+    "binary_f1": 0.961038961038961,
+    "tp": 148,
+    "fn": 2,
+    "tn": 140,
+    "fp": 10,
+    "n_expected": 300,
+    "n_scored": 300,
+    "new_evaluations": 90,
+    "failed_cases": 0,
+    "observed_archived_filter_fallback_warnings": 0,
+    "observed_new_raw_channel_fallbacks": 0,
+    "observed_new_failed_band_fits": 0,
+    "band_routing_errors": 0,
+    "dtw_fallback_warnings": 0,
+    "cases_with_warnings": 0
+  }
+]

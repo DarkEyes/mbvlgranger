@@ -1,0 +1,1282 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+
+ basic_causation_001.mat 
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  strings not representable in native encoding will be translated to UTF-8
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<80>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<81>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<82>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<83>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<84>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<85>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<86>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<87>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<88>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<89>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8a>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8b>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8c>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8d>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8e>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8f>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<90>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<91>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<92>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<93>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<94>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<95>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<96>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<97>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<98>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<99>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9a>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9b>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9c>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9d>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9e>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9f>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<aa>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ab>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ac>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ad>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ae>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<af>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ba>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<be>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bf>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ca>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ce>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cf>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<da>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<db>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<dc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<dd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<de>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<df>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ea>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<eb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ec>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ed>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ee>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ef>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fa>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fe>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ff>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<80>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<81>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<82>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<83>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<84>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<85>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<86>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<87>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<88>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<89>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8a>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8b>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8c>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8d>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8e>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<8f>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<90>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<91>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<92>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<93>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<94>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<95>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<96>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<97>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<98>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<99>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9a>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9b>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9c>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9d>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9e>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<9f>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<a9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<aa>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ab>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ac>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ad>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ae>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<af>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<b9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ba>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<be>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<bf>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<c9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ca>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ce>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<cf>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<d9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<da>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<db>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<dc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<dd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<de>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<df>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<e9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ea>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<eb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ec>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ed>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ee>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ef>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f0>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f1>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f2>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f3>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f4>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f5>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f6>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f7>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f8>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<f9>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fa>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fb>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fc>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fd>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<fe>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+Warning in R.matlab::readMat(file.path("vlgranger_test_data", file)) :
+  input string '<ff>' cannot be translated to UTF-8, is it valid in 'UTF-8'?
+estimate const 
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(x) :
+  essentially perfect fit: summary may be unreliable
+Timing stopped at: 0.07 0.006 0.078
+Error in solve.default(Sigma) : 
+  system is computationally singular: reciprocal condition number = 1.10619e-32
+estimate none 
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(x) :
+  essentially perfect fit: summary may be unreliable
+Timing stopped at: 0.067 0.004 0.071
+Error in solve.default(Sigma) : 
+  system is computationally singular: reciprocal condition number = 1.10619e-32
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(X[[i]], ...) :
+  essentially perfect fit: summary may be unreliable
+Warning in summary.lm(x) :
+  essentially perfect fit: summary may be unreliable
+Timing stopped at: 0.74 0.037 0.778
+Error in solve.default(Sigma) : 
+  system is computationally singular: reciprocal condition number = 1.10619e-32
+
+ random_noise_001.mat 
+estimate const 
+[1] 2.00000000 0.01505525 0.62870017
+   user  system elapsed 
+  0.064   0.003   0.068 
+estimate none 
+[1] 2.00000000 0.01505525 0.62870017
+   user  system elapsed 
+  0.066   0.003   0.070 
+$frequency
+[1] 720
+
+$n
+[1] 1
+
+$nboots
+[1] 1
+
+$confidence_level
+[1] 1
+
+$stat_yes
+[1] 1
+
+$non_stationarity_rate
+[1] 1
+
+$delay_mean
+[1] 1
+
+$quantile_unconditional_causality_y.to.x
+[1] 1
+
+$quantile_unconditional_causality_x.to.y
+[1] 1
+
+$freq_y.to.x
+[1] 0
+
+$freq_x.to.y
+[1] 0
+
+$q_max_x
+[1] 1
+
+$q_max_y
+[1] 1
+
+$freq_max_y.to.x
+[1] 0
+
+$freq_max_x.to.y
+[1] 0
+
+$q_max_x
+  99.99306% 
+0.003809271 
+
+$q_max_y
+  99.99306% 
+0.003142102 
+
+   user  system elapsed 
+  1.175   0.052   1.303 
+
+ multifreq_001.mat 
+estimate const 
+[1] 30.00000 51.19593 35.13866
+   user  system elapsed 
+  0.046   0.002   0.049 
+estimate none 
+[1] 30.00000 51.19593 35.13866
+   user  system elapsed 
+  0.047   0.002   0.050 
+$frequency
+[1] 288
+
+$n
+[1] 1
+
+$nboots
+[1] 1
+
+$confidence_level
+[1] 1
+
+$stat_yes
+[1] 1
+
+$non_stationarity_rate
+[1] 1
+
+$delay_mean
+[1] 1
+
+$quantile_unconditional_causality_y.to.x
+[1] 1
+
+$quantile_unconditional_causality_x.to.y
+[1] 1
+
+$freq_y.to.x
+[1] 173
+
+$freq_x.to.y
+[1] 164
+
+$q_max_x
+[1] 1
+
+$q_max_y
+[1] 1
+
+$freq_max_y.to.x
+[1] 168
+
+$freq_max_x.to.y
+[1] 160
+
+$q_max_x
+ 99.98264% 
+0.03147601 
+
+$q_max_y
+ 99.98264% 
+0.03993522 
+
+   user  system elapsed 
+  0.642   0.021   0.664 
+
+ variable_lag_001.mat 
+estimate const 
+[1]  40.000000 605.197337   5.403289
+   user  system elapsed 
+  0.126   0.005   0.132 
+estimate none 
+[1]  40.000000 605.197337   5.403289
+   user  system elapsed 
+  0.126   0.005   0.131 
+$frequency
+[1] 750
+
+$n
+[1] 1
+
+$nboots
+[1] 1
+
+$confidence_level
+[1] 1
+
+$stat_yes
+[1] 1
+
+$non_stationarity_rate
+[1] 1
+
+$delay_mean
+[1] 1
+
+$quantile_unconditional_causality_y.to.x
+[1] 1
+
+$quantile_unconditional_causality_x.to.y
+[1] 1
+
+$freq_y.to.x
+[1] 701
+
+$freq_x.to.y
+[1] 750
+
+$q_max_x
+[1] 1
+
+$q_max_y
+[1] 1
+
+$freq_max_y.to.x
+[1] 695
+
+$freq_max_x.to.y
+[1] 750
+
+$q_max_x
+  99.99333% 
+0.001192684 
+
+$q_max_y
+  99.99333% 
+0.001102975 
+
+   user  system elapsed 
+  1.390   0.061   1.456 
+
+ broadband_001.mat 
+estimate const 
+[1]  14.000000 664.034032   8.754093
+   user  system elapsed 
+  0.044   0.002   0.046 
+estimate none 
+[1]  14.000000 664.034032   8.754093
+   user  system elapsed 
+  0.045   0.000   0.047 
+$frequency
+[1] 384
+
+$n
+[1] 1
+
+$nboots
+[1] 1
+
+$confidence_level
+[1] 1
+
+$stat_yes
+[1] 1
+
+$non_stationarity_rate
+[1] 1
+
+$delay_mean
+[1] 1
+
+$quantile_unconditional_causality_y.to.x
+[1] 1
+
+$quantile_unconditional_causality_x.to.y
+[1] 1
+
+$freq_y.to.x
+[1] 242
+
+$freq_x.to.y
+[1] 384
+
+$q_max_x
+[1] 1
+
+$q_max_y
+[1] 1
+
+$freq_max_y.to.x
+[1] 239
+
+$freq_max_x.to.y
+[1] 384
+
+$q_max_x
+ 99.98698% 
+0.01206208 
+
+$q_max_y
+ 99.98698% 
+0.01978018 
+
+   user  system elapsed 
+  0.740   0.027   0.767 

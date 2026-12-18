@@ -1,0 +1,18 @@
+{
+  "original_archive_sha256": "48199754333c4a45f3ede03a1d7f5e90b4ea0f458d5cfd114ee28bbf89e5c770",
+  "review_archive_sha256": "bc24dd20f1b2dea95f1f875cb089e5e742e41eb6fa631a3809c7f9e68c24c739",
+  "original_notebook_member_sha256": "0d05f6a365d8625e1f50ffbe135cdd45e5945721641694528565e64107998459",
+  "review_notebook_member_sha256": "de7f7a11cc1aa8d5d35406f894de415c537990ebc464b6e8273e9d9e40c33d1a",
+  "original_authoritative_notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "review_authoritative_notebook_sha256": "8027d0ac3df4715dbfd9550e85b14711d2c456c442fd24c0a0e6cad98365539a",
+  "runtime_cells": {
+    "3": "aeb97baf1a977eb7a3e62373c8b28452d327a33091acccbcd9a550939a6c772e",
+    "5": "fd5ae98c55f106e807d0b4838cca06e6fb106dc7b5b65a2e0c80ff83b23577af",
+    "7": "6926eefabb3055dd3eedab443234c8aac67f102f6c44c5d7d4f5386a8e991d19",
+    "9": "60556ab2a1db87c50f5fb20c1138124ec18f0c2e0301fc384456b87e05845a60",
+    "30": "b9fef46bd96b2bfba1f53294febba9153059ad427eec13164a179e89a4658465",
+    "33": "c4a986ff3a789cceee35f4a2780ee41b7ef7e42463b381fddc3a0e55a683f0ae"
+  },
+  "review_benchmark_helper_sha256": "431b2cb00e5236886a5a79b535731b5c815affd74c26210fce265b1a90a272e0",
+  "original_benchmark_helper_sha256": "4c71d1968854bfc14c9a4a6b91435d882ec70b76fba59da1c324c95ba45bd50a"
+}

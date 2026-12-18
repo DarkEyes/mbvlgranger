@@ -1,0 +1,21 @@
+Loading required package: dtw
+Loading required package: proxy
+
+Attaching package: 'proxy'
+
+The following objects are masked from 'package:stats':
+
+    as.dist, dist
+
+The following object is masked from 'package:base':
+
+    as.matrix
+
+Loaded dtw v1.23-1. See ?dtw for help, citation("dtw") for use in publication.
+
+Loading required package: tseries
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+Loading required package: RTransferEntropy
+There were 50 or more warnings (use warnings() to see the first 50)

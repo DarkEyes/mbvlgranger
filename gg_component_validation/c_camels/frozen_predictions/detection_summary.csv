@@ -1,0 +1,7 @@
+setting,direction,method,selected,positive,failures,negative_successful,rate_all,possible_rate_if_all_failed_were_positive
+primary,P_to_Q,MB_VLGC,30,30,0,0,1.0,1.0
+primary,P_to_Q,broadband_VLGC,30,28,0,2,0.9333333333333333,0.9333333333333333
+primary,Q_to_P,MB_VLGC,30,30,0,0,1.0,1.0
+primary,Q_to_P,broadband_VLGC,30,27,0,3,0.9,0.9
+shared,P_to_Q,MB_VLGC,30,30,0,0,1.0,1.0
+shared,Q_to_P,MB_VLGC,30,30,0,0,1.0,1.0

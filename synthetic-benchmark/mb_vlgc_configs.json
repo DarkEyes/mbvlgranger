@@ -1,0 +1,158 @@
+{
+  "notebook_member": "synthetic_final/notebook_before.ipynb",
+  "notebook_sha256": "0d05f6a365d8625e1f50ffbe135cdd45e5945721641694528565e64107998459",
+  "sampling_rate_hz": 250,
+  "nominal_horizon_by_regime": {
+    "basic": 25,
+    "variable": "round(0.20*N)",
+    "broadband": 25,
+    "multifreq": 25,
+    "multifreq_variable": 25,
+    "random": 25
+  },
+  "notebook_call": {
+    "function": "vlf_granger",
+    "alpha": 0.05,
+    "gamma": 0.5,
+    "allow_neg_lag": true,
+    "adaptive_lag": false,
+    "noise_aware": false,
+    "combination_method": "fisher",
+    "filter_method": "butter_zerophase"
+  },
+  "internal_auto_lag": true,
+  "alignment": {
+    "search_horizon": "max(1, min(H, floor(N/4)))",
+    "dtw_window": "inclusive anchor bound, DTAIDistance receives anchor + 1",
+    "anchor": "signed overlap Pearson CCF peak; skip DTW when negative"
+  },
+  "requested_bands_hz": {
+    "basic": null,
+    "broadband": {
+      "other": [
+        81,
+        160
+      ],
+      "signal": [
+        1,
+        80
+      ]
+    },
+    "multifreq": {
+      "band_10hz": [
+        1,
+        20
+      ],
+      "band_40hz": [
+        20,
+        60
+      ],
+      "band_80hz": [
+        60,
+        100
+      ]
+    },
+    "random": null,
+    "variable": null,
+    "multifreq_variable": {
+      "band_10hz": [
+        1,
+        20
+      ],
+      "band_40hz": [
+        20,
+        60
+      ],
+      "band_80hz": [
+        60,
+        100
+      ]
+    }
+  },
+  "filter": {
+    "type": "zero-phase Butterworth",
+    "order": 4,
+    "normalized_cutoff_limits": [
+      0.01,
+      0.95
+    ]
+  },
+  "unfiltered_decision": "XgCsY from notebook BIC ratio",
+  "banded_decision": "Fisher combined p-value <= alpha",
+  "variants": {
+    "HC": {
+      "name": "MB-VLGC-HC",
+      "archived_method": "MB-VLGC (inclusive DTW)",
+      "analyze_causality_source": "frozen notebook cell 3",
+      "regression_order": "Start at the capped alignment horizon, then take the maximum of that and the positive returned alignment delay capped at N//4. All frozen HC orders equal the nominal horizon."
+    },
+    "AO": {
+      "name": "MB-VLGC-AO",
+      "archived_method": "MB-VLGC (inclusive DTW, R auto order)",
+      "analyze_causality_source": "authoritative notebook cell 3",
+      "regression_order": "max(1, signed lag at the first maximum absolute globally demeaned R-style CCF(Y, X), over +/- min(H, N-1)). No N//4 cap for the AO scan."
+    }
+  },
+  "historical_dependencies": {
+    "dtaidistance": "2.3.13",
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.7.0",
+    "scipy": "1.15.3",
+    "statsmodels": "0.14.4",
+    "tigramite": "5.2.8.1"
+  },
+  "authoritative_notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "authoritative_cell3_sha256": "aeb97baf1a977eb7a3e62373c8b28452d327a33091acccbcd9a550939a6c772e",
+  "runtime_notebook_cells_zero_based": [
+    3,
+    5,
+    7
+  ],
+  "benchmark_routing_reference_cell_zero_based": 33,
+  "effective_bands_hz": {
+    "basic": null,
+    "broadband": {
+      "other": [
+        81,
+        118.75
+      ],
+      "signal": [
+        1.25,
+        80
+      ]
+    },
+    "multifreq": {
+      "band_10hz": [
+        1.25,
+        20
+      ],
+      "band_40hz": [
+        20,
+        60
+      ],
+      "band_80hz": [
+        60,
+        100
+      ]
+    },
+    "random": null,
+    "variable": null,
+    "multifreq_variable": {
+      "band_10hz": [
+        1.25,
+        20
+      ],
+      "band_40hz": [
+        20,
+        60
+      ],
+      "band_80hz": [
+        60,
+        100
+      ]
+    }
+  },
+  "band_flag": "F-test p <= alpha or BIC ratio >= gamma"
+}

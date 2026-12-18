@@ -1,0 +1,18 @@
+{
+  "verified_utc": "2026-12-15T16:22:29.116481+00:00",
+  "gauges": 30,
+  "fits": 300,
+  "fits_failed": 0,
+  "ccf_curves": 240,
+  "ccf_values": 17040,
+  "gg_band_rows": 180,
+  "gg_spectra": 60,
+  "gg_inference_directions": 60,
+  "figures": [
+    "02065500",
+    "09510200",
+    "11476600"
+  ],
+  "archive_validation": "all requested output files and ZIP integrity checked by package_review.py",
+  "gg_band_rows_with_integer_edge_reconciliation": 60
+}

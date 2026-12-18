@@ -1,0 +1,32 @@
+Checked 120 archived Fisher decisions and aggregate p-values.
+Checked identical signed/nonnegative filtered signals and orders in 450/450 control×band pairs.
+search_mode aggregation  fixed_tp  fixed_scored  fixed_expected  fixed_recall  variable_tp  variable_scored  variable_expected  variable_recall  tp  tn  fp  fn  specificity  false_positive_rate  controls_scored  controls_expected  accuracy  macro_f1  decisions  expected  coverage  failures  invalid_band_rows
+     signed      Fisher        30            30              30           1.0           30               30                 30              1.0  60  64  86   0     0.426667             0.573333              150                150  0.590476  0.590328        210       210       1.0         0                  0
+nonnegative      Fisher        30            30              30           1.0           30               30                 30              1.0  60  12 138   0     0.080000             0.920000              150                150  0.342857  0.306632        210       210       1.0         0                  0
+     signed  Bonferroni        30            30              30           1.0           30               30                 30              1.0  60  65  85   0     0.433333             0.566667              150                150  0.595238  0.595009        210       210       1.0         0                  0
+nonnegative  Bonferroni        30            30              30           1.0           30               30                 30              1.0  60  14 136   0     0.093333             0.906667              150                150  0.352381  0.319741        210       210       1.0         0                  0
+     factor left_search left_aggregation right_search right_aggregation             regime  expected  paired  unpaired  left_only  right_only  disagreements  both_reject  neither_reject
+     search      signed           Fisher  nonnegative            Fisher          multifreq        30      30         0          0           0              0           30               0
+     search      signed           Fisher  nonnegative            Fisher multifreq_variable        30      30         0          0           0              0           30               0
+     search      signed           Fisher  nonnegative            Fisher             random       150     150         0          2          54             56           84              10
+     search      signed           Fisher  nonnegative            Fisher                all       210     210         0          2          54             56          144              10
+aggregation      signed           Fisher       signed        Bonferroni          multifreq        30      30         0          0           0              0           30               0
+aggregation      signed           Fisher       signed        Bonferroni multifreq_variable        30      30         0          0           0              0           30               0
+aggregation      signed           Fisher       signed        Bonferroni             random       150     150         0          6           5             11           80              59
+aggregation      signed           Fisher       signed        Bonferroni                all       210     210         0          6           5             11          140              59
+       both      signed           Fisher  nonnegative        Bonferroni          multifreq        30      30         0          0           0              0           30               0
+       both      signed           Fisher  nonnegative        Bonferroni multifreq_variable        30      30         0          0           0              0           30               0
+       both      signed           Fisher  nonnegative        Bonferroni             random       150     150         0          3          53             56           83              11
+       both      signed           Fisher  nonnegative        Bonferroni                all       210     210         0          3          53             56          143              11
+       both nonnegative           Fisher       signed        Bonferroni          multifreq        30      30         0          0           0              0           30               0
+       both nonnegative           Fisher       signed        Bonferroni multifreq_variable        30      30         0          0           0              0           30               0
+       both nonnegative           Fisher       signed        Bonferroni             random       150     150         0         55           2             57           83              10
+       both nonnegative           Fisher       signed        Bonferroni                all       210     210         0         55           2             57          143              10
+aggregation nonnegative           Fisher  nonnegative        Bonferroni          multifreq        30      30         0          0           0              0           30               0
+aggregation nonnegative           Fisher  nonnegative        Bonferroni multifreq_variable        30      30         0          0           0              0           30               0
+aggregation nonnegative           Fisher  nonnegative        Bonferroni             random       150     150         0          2           0              2          136              12
+aggregation nonnegative           Fisher  nonnegative        Bonferroni                all       210     210         0          2           0              2          196              12
+     search      signed       Bonferroni  nonnegative        Bonferroni          multifreq        30      30         0          0           0              0           30               0
+     search      signed       Bonferroni  nonnegative        Bonferroni multifreq_variable        30      30         0          0           0              0           30               0
+     search      signed       Bonferroni  nonnegative        Bonferroni             random       150     150         0          3          54             57           82              11
+     search      signed       Bonferroni  nonnegative        Bonferroni                all       210     210         0          3          54             57          142              11

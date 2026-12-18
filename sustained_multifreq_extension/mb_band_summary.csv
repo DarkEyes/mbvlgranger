@@ -1,0 +1,19 @@
+cohort,method,band,attempts,detected,order_min,order_median,order_max,horizon_min,horizon_max,anchor_min,anchor_median,anchor_max,dtw_used,dtw_min,dtw_max
+control,MB-VLGC automatic,band_10hz,150,63,1,1.0,337,103,409,-386,-6.0,394,71,0.0,394.0
+control,MB-VLGC automatic,band_40hz,150,39,1,1.0,314,103,409,-371,12.0,350,77,4.0,350.0
+control,MB-VLGC automatic,band_80hz,150,45,1,1.0,381,103,409,-387,1.0,381,75,5.0,381.0
+control,MB-VLGC old order,band_10hz,150,41,103,254.0,409,103,409,-386,-6.0,394,71,0.0,394.0
+control,MB-VLGC old order,band_40hz,150,10,103,254.0,409,103,409,-371,12.0,350,77,4.0,350.0
+control,MB-VLGC old order,band_80hz,150,14,103,254.0,409,103,409,-387,1.0,381,75,5.0,381.0
+near_matched,MB-VLGC automatic,band_10hz,30,27,1,2.5,15,106,407,-335,-16.5,290,13,2.0,290.0
+near_matched,MB-VLGC automatic,band_40hz,30,25,1,8.0,83,106,407,-317,45.5,336,22,8.0,336.0
+near_matched,MB-VLGC automatic,band_80hz,30,29,1,4.0,43,106,407,-335,22.0,368,18,4.0,368.0
+near_matched,MB-VLGC old order,band_10hz,30,15,106,250.0,407,106,407,-335,-16.5,290,13,2.0,290.0
+near_matched,MB-VLGC old order,band_40hz,30,6,106,250.0,407,106,407,-317,45.5,336,22,8.0,336.0
+near_matched,MB-VLGC old order,band_80hz,30,9,106,250.0,407,106,407,-335,22.0,368,18,4.0,368.0
+sustained,MB-VLGC automatic,band_10hz,30,25,1,2.0,15,106,407,-123,-10.0,352,13,2.0,352.0
+sustained,MB-VLGC automatic,band_40hz,30,16,1,8.0,83,106,407,-142,11.0,233,23,5.0,233.0
+sustained,MB-VLGC automatic,band_80hz,30,28,1,4.0,134,106,407,-146,4.0,368,16,4.0,368.0
+sustained,MB-VLGC old order,band_10hz,30,18,106,250.0,407,106,407,-123,-10.0,352,13,2.0,352.0
+sustained,MB-VLGC old order,band_40hz,30,7,106,250.0,407,106,407,-142,11.0,233,23,5.0,233.0
+sustained,MB-VLGC old order,band_80hz,30,7,106,250.0,407,106,407,-146,4.0,368,16,4.0,368.0

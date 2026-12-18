@@ -1,0 +1,19 @@
+{
+  "source_sha256": {
+    "bandpass-granger.ipynb": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+    "synthetic_final/dataset_hashes.csv": "4a0745810de949165bbca10875fc21f6586cd89ee3b77c56e764b8baef7d9f2a",
+    "synthetic_final/data/dataset_metadata.json": "e94dd6e6007ea4d1fc6afff31c4c6e00eff83df037188301285974254f25d26e",
+    "synthetic_final/mb_band_regressions_and_lags.csv": "3a26a7ab8bbc0da5b0b32619aac648712477c299a8586e3b7b80f3ea3ad372f7",
+    "c6eb9d85:bandpass-granger.ipynb": "47e4e5c8e692e3390e4cdadd8c2efe7d97d4c49ea7e4a59c22e51b6d8680828a",
+    "b3f5797f:bandpass-granger.ipynb": "73523908015a273ed512bee73abee700ab8ec504ca049997bba2f1f91a810fd6"
+  },
+  "notebook_cells": [
+    3,
+    5,
+    7,
+    33
+  ],
+  "cohort_size": 30,
+  "june_array_comparisons": 30,
+  "frozen_trace_pairs_checked": 180
+}

@@ -1,0 +1,3 @@
+# CAMELS PCMCI+ supplement
+
+[Protocol settings](configuration.json), [90-fit ledger](configuration_ledger.json), [native graph arrays](native/), [comparisons](results/) and [report](report.md) preserve broadband and filtered evaluation. Table 7 of the consolidated review includes native broadband PCMCI+ alone; filtered, Holm and contemporaneous results are supplementary. The release archive `comparison-evidence.zip` contains 32 exact comparator exports from the original CAMELS archive, pinned by [member hashes](comparison-evidence.json). Run the archive-only command in [reproduction](../docs/reproduction.md). Full fits require the original sealed CAMELS inputs and original [execution guide](reproduction.md).

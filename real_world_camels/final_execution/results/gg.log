@@ -1,0 +1,57 @@
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+2026-12-15 12:30:47 UTC  01664000  spectrum=TRUE inference=TRUE  1934.46 s
+2026-12-15 12:30:48 UTC  02092500  spectrum=TRUE inference=TRUE  1935.08 s
+2026-12-15 12:30:52 UTC  01644000  spectrum=TRUE inference=TRUE  1939.52 s
+2026-12-15 12:30:58 UTC  02065500  spectrum=TRUE inference=TRUE  1945.65 s
+2026-12-15 13:06:55 UTC  02111180  spectrum=TRUE inference=TRUE  2167.36 s
+2026-12-15 13:07:10 UTC  02465493  spectrum=TRUE inference=TRUE  2181.91 s
+2026-12-15 13:07:28 UTC  02481000  spectrum=TRUE inference=TRUE  2196.01 s
+2026-12-15 13:07:34 UTC  03173000  spectrum=TRUE inference=TRUE  2195.35 s
+2026-12-15 13:44:58 UTC  03237280  spectrum=TRUE inference=TRUE  2283.19 s
+2026-12-15 13:45:28 UTC  03285000  spectrum=TRUE inference=TRUE  2298.02 s
+2026-12-15 13:46:09 UTC  04196800  spectrum=TRUE inference=TRUE  2315.51 s
+2026-12-15 13:46:21 UTC  03455500  spectrum=TRUE inference=TRUE  2333.04 s
+2026-12-15 14:22:01 UTC  05508805  spectrum=TRUE inference=TRUE  2223.25 s
+2026-12-15 14:22:51 UTC  05525500  spectrum=TRUE inference=TRUE  2243.08 s
+2026-12-15 14:23:28 UTC  06888500  spectrum=TRUE inference=TRUE  2238.91 s
+2026-12-15 14:23:41 UTC  06889500  spectrum=TRUE inference=TRUE  2239.28 s
+2026-12-15 14:53:58 UTC  07060710  spectrum=TRUE inference=TRUE  1916.89 s
+2026-12-15 14:54:34 UTC  07066000  spectrum=TRUE inference=TRUE  1902.73 s
+2026-12-15 14:55:18 UTC  07291000  spectrum=TRUE inference=TRUE  1896.71 s
+2026-12-15 14:55:19 UTC  07261000  spectrum=TRUE inference=TRUE  1910.89 s
+2026-12-15 15:24:41 UTC  07362100  spectrum=TRUE inference=TRUE  1842.33 s
+2026-12-15 15:25:10 UTC  08066200  spectrum=TRUE inference=TRUE  1836.70 s
+2026-12-15 15:25:53 UTC  08195000  spectrum=TRUE inference=TRUE  1833.31 s
+2026-12-15 15:26:00 UTC  08066300  spectrum=TRUE inference=TRUE  1842.36 s
+2026-12-15 15:56:41 UTC  09510200  spectrum=TRUE inference=TRUE  1920.34 s
+2026-12-15 15:56:48 UTC  11476600  spectrum=TRUE inference=TRUE  1847.60 s
+2026-12-15 15:56:56 UTC  11148900  spectrum=TRUE inference=TRUE  1863.77 s
+2026-12-15 15:57:18 UTC  10259000  spectrum=TRUE inference=TRUE  1927.43 s
+2026-12-15 16:21:57 UTC  14400000  spectrum=TRUE inference=TRUE  1509.58 s
+2026-12-15 16:22:02 UTC  12073500  spectrum=TRUE inference=TRUE  1520.97 s
+R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C
+
+time zone: Asia/Bangkok
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] xts_0.14.1        quantmod_0.4.28   lattice_0.22-7    TTR_0.24.4       
+ [5] urca_1.3-4        vars_1.6-1        zoo_1.8-14        parallel_4.5.1   
+ [9] grangers_0.1.0    grid_4.5.1        sandwich_3.1-1    tseries_0.10-58  
+[13] compiler_4.5.1    lmtest_0.9-40     tools_4.5.1       nlme_3.1-168     
+[17] curl_6.4.0        strucchange_1.5-4 quadprog_1.5-8    jsonlite_2.0.0   
+[21] MASS_7.3-65      

@@ -1,0 +1,1 @@
+filename,regime,actual,input_sha256,search_mode,band,requested_low_hz,requested_high_hz,effective_low_hz,effective_high_hz,evidence,status,warning,error,p_value,f_statistic,regression_order,n_obs,ccf_anchor,dtw_ran,dtw_radius,filtered_x_sha256,filtered_y_sha256

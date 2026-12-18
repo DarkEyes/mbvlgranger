@@ -1,0 +1,5 @@
+Diagnostic additions only
+
+- trace_r.R calls the installed R implementations on the 60 hash-verified files and records their native fits and paths. The grouped-path counterfactual is confined to this runner. It replaces positional path indexing with the final X index for each actual Y index, while retaining the original pointwise crossover rule.
+- trace.py loads the notebook's VLGrangerCausality class and captures native fits and trajectories. An isolated subclass tests the installed DTW library's inclusive-window equivalent. Shared-row OLS comparisons use the original method's regression order and BIC penalty convention. The oracle, cross-correlation-only and ordinary-lag alternatives are diagnostic. A second row scope removes rows with non-past estimated X sources.
+- The runners reproduced all 180 existing MB-VLGC, VLGC and GC binary decisions on the 60 files. No notebook, installed package, dataset or canonical result was edited. The diagnostic alternatives have no impact on the published benchmark outputs.

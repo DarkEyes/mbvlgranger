@@ -1,0 +1,3 @@
+Rehashed 210 inputs and verified the exact 300 control evaluations and all 900 checkpointed band p-values.
+Independently verified all 840 decisions, all four metric columns and all 24 paired summaries.
+Confirmed SHA-256 preservation of all 3,240 snapshotted files, including the manuscript, frozen benchmark and lag evidence.

@@ -1,0 +1,4 @@
+Verified prediction and diagnostic fields for 240 datasets.
+Recomputed and matched all counts and metrics across 36 aggregate rows.
+Execution log contains one completed attempt per method per file.
+Verified all 246 original input hashes after execution.

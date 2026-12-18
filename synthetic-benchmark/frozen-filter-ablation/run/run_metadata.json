@@ -1,0 +1,22 @@
+{
+  "python": "3.12.3",
+  "platform": "macOS-15.3.2-arm64-arm-64bit",
+  "versions": {
+    "dtaidistance": "2.3.13",
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.7.0",
+    "scipy": "1.15.3",
+    "statsmodels": "0.14.4",
+    "tigramite": "5.2.8.1"
+  },
+  "blas_thread_limits": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "configuration_sha256": "6df5ea65e7417b65fb3afcd3c26fc5ea7d5ea6c3a0185aafc93cf3c3347d151b",
+  "script_sha256": "8c68c14c603d105589d0582fe46a9b37e9ff344c6401f8587aa317f872575cb4",
+  "new_evaluations_per_filter": 90
+}

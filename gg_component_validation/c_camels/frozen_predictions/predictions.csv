@@ -1,0 +1,7 @@
+prediction,numerator,denominator,coverage,estimate,target,threshold_met,threshold_sensitive_to_failures,failed,negative_successful,failure_lower,failure_upper,outcome
+P1,30.0,30,30,1.0,0.7,True,False,,,,,
+P2,30.0,30,30,1.0,0.1,False,False,0.0,0.0,1.0,1.0,missed
+P3,27.0,30,30,0.9,0.6,True,False,,,,,
+P3_shared,27.0,30,30,0.9,0.6,True,False,,,,,
+P4,,30,30,0.4331479421579533,0.2,True,,,,,,
+P5a,2.0,30,30,0.06666666666666667,0.05,True,False,,,,,

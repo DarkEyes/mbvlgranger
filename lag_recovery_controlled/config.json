@@ -1,0 +1,12 @@
+{
+  "pilot_case_ids": [1, 2, 3],
+  "full_case_ids": [1, 30],
+  "multifreq_signal_seed_base": 5000,
+  "multifreq_original_hold_seed_sequence": [2020, 1],
+  "plateau_samples": 50,
+  "horizon_samples": 25,
+  "scaled_envelope_fraction": 0.5,
+  "bootstrap_seed": 20261214,
+  "bootstrap_draws": 10000,
+  "period_tolerance_cycles": 0.15
+}

@@ -1,0 +1,33 @@
+Multifreq: 30, controls: 120, total: 150
+
+--- butter_zerophase ---
+  50/150
+  100/150
+  150/150
+
+--- fir_zerophase ---
+  50/150
+  100/150
+  150/150
+
+--- fir_minphase ---
+  50/150
+  100/150
+  150/150
+
+================================================================================
+FILTER SENSITIVITY — MB-VLGC ON MULTIFREQ + CONTROLS
+================================================================================
+                  accuracy  precision  recall     f1  multifreq_acc  fp_rate  \
+filter                                                                         
+butter_zerophase     0.827      0.537   0.967  0.690          0.967    0.208   
+fir_zerophase        0.580      0.319   0.967  0.479          0.967    0.517   
+fir_minphase         0.407      0.252   1.000  0.403          1.000    0.742   
+
+                  n_multifreq  n_controls  
+filter                                     
+butter_zerophase           30         120  
+fir_zerophase              30         120  
+fir_minphase               30         120  
+
+Saved: filter_sensitivity_summary.csv + per-method files

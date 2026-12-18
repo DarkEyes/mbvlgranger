@@ -1,75 +1,28 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=61", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "mbvlgranger"
-version = "0.1.3"
-authors = [
-    {name = "Chakattrai Sookkongwaree", email = "6632033821@student.chula.ac.th"},
-]
-description = "Multi-Band Variable-Lag Granger Causality: A Unified Framework for Causal Time Series Inference across Frequencies"
+version = "0.1.4"
+description = "Multi-band variable-lag Granger causality — ECML-PKDD review implementation"
 readme = "README.md"
+requires-python = ">=3.12"
 license = {text = "MIT"}
-requires-python = ">=3.8"
-classifiers = [
-    "Development Status :: 4 - Beta",
-    "Intended Audience :: Science/Research",
-    "Topic :: Scientific/Engineering :: Information Analysis",
-    "License :: OSI Approved :: MIT License",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-]
-keywords = ["granger-causality", "time-series", "neuroscience", "causality", "frequency-analysis"]
 dependencies = [
-    "numpy>=1.20.0",
-    "pandas>=1.3.0",
-    "scipy>=1.7.0",
-    "matplotlib>=3.3.0",
-    "statsmodels>=0.12.0",
-    "scikit-learn>=1.0.0",
-    "dtaidistance>=2.3.0",
-]
-
-[project.optional-dependencies]
-dev = [
-    "pytest>=6.0",
-    "pytest-cov>=2.10",
-    "black>=21.0",
-    "flake8>=3.8",
-    "mypy>=0.812",
-]
-docs = [
-    "sphinx>=4.0",
-    "sphinx-rtd-theme>=0.5",
-]
-examples = [
-    "jupyter>=1.0",
-    "seaborn>=0.11",
+    "numpy==2.2.6", "pandas==2.2.3", "scipy==1.15.3",
+    "matplotlib==3.10.3", "statsmodels==0.14.4", "dtaidistance==2.3.13",
+    "scikit-learn==1.7.0",
 ]
 
 [project.urls]
-Homepage = "https://github.com/Teddy50060/mbvlgranger"
-Documentation = "https://github.com/Teddy50060/mbvlgranger/docs"
-Repository = "https://github.com/Teddy50060/mbvlgranger.git"
-"Bug Tracker" = "https://github.com/Teddy50060/mbvlgranger/issues"
-
+Repository = "https://github.com/Teddy50060/mbvlgranger"
 
 [tool.setuptools.packages.find]
-where = ["."]
 include = ["mbvlgranger*"]
 
 [tool.setuptools.package-data]
-mbvlgranger = ["data/*.mat"]
+mbvlgranger = ["source/*.txt"]
 
-[tool.black]
-line-length = 100
-target-version = ['py38']
-
-[tool.mypy]
-python_version = "3.8"
-warn_return_any = true
-warn_unused_configs = true
+[tool.pytest.ini_options]
+testpaths = ["tests"]

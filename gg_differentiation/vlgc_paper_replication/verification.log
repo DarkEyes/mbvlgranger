@@ -1,0 +1,20 @@
+     version    model            method  tp  fn  tn  fp  coverage      auc
+original_200      ar1                GC  15   0  12   3       1.0 1.000000
+original_200 gaussian                GC  15   0  13   2       1.0 1.000000
+original_200   pooled                GC  30   0  25   5       1.0 1.000000
+original_200      ar1 MB-VLGC inclusive   1  14  15   0       1.0 0.924444
+original_200 gaussian MB-VLGC inclusive   1  14  14   1       1.0 0.848889
+original_200   pooled MB-VLGC inclusive   2  28  29   1       1.0 0.885556
+original_200      ar1              VLGC  15   0  15   0       1.0 1.000000
+original_200 gaussian              VLGC  15   0  15   0       1.0 1.000000
+original_200   pooled              VLGC  30   0  30   0       1.0 1.000000
+      scaled      ar1                GC  15   0  14   1       1.0 1.000000
+      scaled gaussian                GC  15   0  13   2       1.0 1.000000
+      scaled   pooled                GC  30   0  27   3       1.0 1.000000
+      scaled      ar1 MB-VLGC inclusive   0  15  15   0       1.0 0.844444
+      scaled gaussian MB-VLGC inclusive   0  15  15   0       1.0 0.813333
+      scaled   pooled MB-VLGC inclusive   0  30  30   0       1.0 0.827778
+      scaled      ar1              VLGC  15   0  15   0       1.0 1.000000
+      scaled gaussian              VLGC  15   0  15   0       1.0 1.000000
+      scaled   pooled              VLGC  30   0  30   0       1.0 1.000000
+Verified 120 inputs, 1,440 method evaluations, and two length-paired versions.

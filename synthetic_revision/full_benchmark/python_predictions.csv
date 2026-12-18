@@ -1,0 +1,952 @@
+method,predicted,error,p_value,warnings,cohort,filename,detected_lags
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_004.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_001.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_003.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_007.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,canonical_variable,variable_lag_002.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,canonical_variable,variable_lag_006.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_005.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_008.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_010.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_009.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_011.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_012.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_015.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_014.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_013.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_018.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,canonical_variable,variable_lag_017.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_016.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_019.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,canonical_variable,variable_lag_020.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_021.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,canonical_variable,variable_lag_024.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_022.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,canonical_variable,variable_lag_023.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_027.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,canonical_variable,variable_lag_026.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_025.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_001.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_030.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_028.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,canonical_variable,variable_lag_029.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_002.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_005.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_006.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_004.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_007.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_003.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_009.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_008.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,basic_causation_011.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_010.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_012.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_015.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_017.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_013.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_014.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_016.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_019.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_020.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_018.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_021.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_022.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_024.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_023.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_026.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_025.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_028.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_027.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_029.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,basic_causation_030.mat,
+MB-VLGC (inclusive DTW),True,,0.00019031292469140482,,revised,broadband_001.mat,
+MB-VLGC (inclusive DTW),True,,2.7755575615628914e-15,,revised,broadband_003.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-15,,revised,broadband_002.mat,
+MB-VLGC (inclusive DTW),True,,4.218847493575595e-15,,revised,broadband_004.mat,
+MB-VLGC (inclusive DTW),True,,3.885780586188048e-15,,revised,broadband_005.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,broadband_006.mat,
+MB-VLGC (inclusive DTW),True,,1.124322990264659e-07,,revised,broadband_008.mat,
+MB-VLGC (inclusive DTW),True,,3.4416913763379853e-15,,revised,broadband_009.mat,
+MB-VLGC (inclusive DTW),True,,3.3306690738754696e-15,,revised,broadband_007.mat,
+MB-VLGC (inclusive DTW),True,,1.2212453270876722e-15,,revised,broadband_012.mat,
+MB-VLGC (inclusive DTW),True,,1.6653345369377348e-15,,revised,broadband_010.mat,
+MB-VLGC (inclusive DTW),True,,9.992007221626409e-16,,revised,broadband_011.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,broadband_016.mat,
+MB-VLGC (inclusive DTW),True,,6.661338147750939e-16,,revised,broadband_013.mat,
+MB-VLGC (inclusive DTW),True,,2.275986155098053e-08,,revised,broadband_017.mat,
+MB-VLGC (inclusive DTW),True,,2.55351295663786e-15,,revised,broadband_014.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,broadband_015.mat,
+MB-VLGC (inclusive DTW),True,,0.0011746114483102144,,revised,broadband_020.mat,
+MB-VLGC (inclusive DTW),True,,3.1086244689504383e-15,,revised,broadband_018.mat,
+MB-VLGC (inclusive DTW),True,,4.107825191113079e-15,,revised,broadband_021.mat,
+MB-VLGC (inclusive DTW),True,,2.3314683517128287e-15,,revised,broadband_019.mat,
+MB-VLGC (inclusive DTW),True,,2.6645352591003757e-15,,revised,broadband_023.mat,
+MB-VLGC (inclusive DTW),True,,2.3347102029447342e-11,,revised,broadband_022.mat,
+MB-VLGC (inclusive DTW),True,,8.681944052568724e-14,,revised,broadband_026.mat,
+MB-VLGC (inclusive DTW),False,,0.07373305337697078,,revised,broadband_024.mat,
+MB-VLGC (inclusive DTW),True,,2.220446049250313e-15,,revised,broadband_027.mat,
+MB-VLGC (inclusive DTW),True,,2.55351295663786e-15,,revised,broadband_025.mat,
+MB-VLGC (inclusive DTW),True,,8.807399254351367e-13,,revised,broadband_029.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_001.mat,
+MB-VLGC (inclusive DTW),True,,2.55351295663786e-15,,revised,broadband_028.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_003.mat,
+MB-VLGC (inclusive DTW),True,,1.5641510309194473e-09,,revised,broadband_030.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_004.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_005.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_007.mat,
+MB-VLGC (inclusive DTW),True,,0.04749847247735495,,revised,multifreq_002.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_009.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_011.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_006.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_010.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_008.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_012.mat,
+MB-VLGC (inclusive DTW),True,,3.219646771412954e-15,,revised,multifreq_015.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_014.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_017.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_019.mat,
+MB-VLGC (inclusive DTW),True,,9.325873406851315e-15,,revised,multifreq_016.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_013.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_021.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_020.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_018.mat,
+MB-VLGC (inclusive DTW),True,,0.0004128034508207312,,revised,multifreq_024.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_022.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_023.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_028.mat,
+MB-VLGC (inclusive DTW),True,,5.417888360170764e-14,,revised,multifreq_027.mat,
+MB-VLGC (inclusive DTW),True,,0.00011551343464910602,,revised,multifreq_025.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_030.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,multifreq_029.mat,
+MB-VLGC (inclusive DTW),True,,3.091142363298438e-06,,revised,multifreq_026.mat,
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_001.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_001.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_001.mat,[]
+MB-VLGC (original),True,,0.014575552458402363,,revised,multifreq_variable_002.mat,
+PCMCI+ (notebook),True,,0.0003077399413545049,,revised,multifreq_variable_002.mat,[5]
+PCMCI+ (default alpha),True,,0.0003077399413545049,,revised,multifreq_variable_002.mat,[5]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_003.mat,
+PCMCI+ (notebook),True,,0.0017386451100323505,,revised,multifreq_variable_003.mat,[6]
+PCMCI+ (default alpha),True,,0.0017386451100323505,,revised,multifreq_variable_003.mat,[6]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_004.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_004.mat,
+PCMCI+ (notebook),True,,1.792768766043263e-05,,revised,multifreq_variable_004.mat,"[1, 18]"
+PCMCI+ (default alpha),True,,1.792768766043263e-05,,revised,multifreq_variable_004.mat,"[1, 18]"
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_005.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_005.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_005.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_005.mat,[]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_007.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_007.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_007.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_007.mat,[]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_006.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_006.mat,
+PCMCI+ (notebook),True,,1.1772350592062641e-05,,revised,multifreq_variable_006.mat,"[12, 18]"
+PCMCI+ (default alpha),True,,1.1772350592062641e-05,,revised,multifreq_variable_006.mat,"[12, 18]"
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_009.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_009.mat,
+PCMCI+ (notebook),True,,0.0014505680015011926,,revised,multifreq_variable_009.mat,[18]
+PCMCI+ (default alpha),True,,0.0014505680015011926,,revised,multifreq_variable_009.mat,[18]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_011.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_011.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_011.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_011.mat,[]
+MB-VLGC (original),True,,1.3322676295501878e-15,,revised,multifreq_variable_008.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,multifreq_variable_008.mat,
+PCMCI+ (notebook),True,,5.7739695014420853e-08,,revised,multifreq_variable_008.mat,[1]
+PCMCI+ (default alpha),True,,5.7739695014420853e-08,,revised,multifreq_variable_008.mat,[1]
+MB-VLGC (original),True,,2.2870594307278225e-14,,revised,multifreq_variable_010.mat,
+MB-VLGC (inclusive DTW),True,,7.105427357601002e-15,,revised,multifreq_variable_010.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_010.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_010.mat,[]
+MB-VLGC (original),True,,8.881784197001252e-16,,revised,multifreq_variable_015.mat,
+MB-VLGC (inclusive DTW),True,,1.2212453270876722e-15,,revised,multifreq_variable_015.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_015.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_015.mat,[]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_012.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_012.mat,
+PCMCI+ (notebook),True,,1.628921298241723e-07,,revised,multifreq_variable_012.mat,"[4, 15]"
+PCMCI+ (default alpha),True,,1.628921298241723e-07,,revised,multifreq_variable_012.mat,"[4, 15]"
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,multifreq_variable_014.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_014.mat,
+PCMCI+ (notebook),True,,4.243456852065672e-06,,revised,multifreq_variable_014.mat,[15]
+PCMCI+ (default alpha),True,,4.243456852065672e-06,,revised,multifreq_variable_014.mat,[15]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_017.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_017.mat,
+PCMCI+ (notebook),True,,0.00010587092759668695,,revised,multifreq_variable_017.mat,[2]
+PCMCI+ (default alpha),True,,0.00010587092759668695,,revised,multifreq_variable_017.mat,[2]
+MB-VLGC (original),True,,1.865174681370263e-14,,revised,multifreq_variable_016.mat,
+MB-VLGC (inclusive DTW),True,,1.0513812043200232e-13,,revised,multifreq_variable_016.mat,
+PCMCI+ (notebook),True,,5.229278136787479e-07,,revised,multifreq_variable_016.mat,[14]
+PCMCI+ (default alpha),True,,5.229278136787479e-07,,revised,multifreq_variable_016.mat,[14]
+MB-VLGC (original),True,,1.7763568394002505e-15,,revised,multifreq_variable_013.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,multifreq_variable_013.mat,
+PCMCI+ (notebook),True,,6.95326663495071e-05,,revised,multifreq_variable_013.mat,"[1, 4, 18]"
+PCMCI+ (default alpha),True,,6.95326663495071e-05,,revised,multifreq_variable_013.mat,"[1, 4, 18]"
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_019.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_019.mat,
+PCMCI+ (notebook),True,,0.0044827923324691895,,revised,multifreq_variable_019.mat,[2]
+PCMCI+ (default alpha),True,,0.0044827923324691895,,revised,multifreq_variable_019.mat,[2]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_018.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_018.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_018.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_018.mat,[]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_021.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_021.mat,
+PCMCI+ (notebook),True,,0.00011216304410712605,,revised,multifreq_variable_021.mat,"[5, 14]"
+PCMCI+ (default alpha),True,,0.00011216304410712605,,revised,multifreq_variable_021.mat,"[5, 14]"
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_020.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_020.mat,
+PCMCI+ (notebook),True,,3.230690174602781e-10,,revised,multifreq_variable_020.mat,[15]
+PCMCI+ (default alpha),True,,3.230690174602781e-10,,revised,multifreq_variable_020.mat,[15]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_023.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_023.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_023.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_023.mat,[]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_022.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_022.mat,
+PCMCI+ (notebook),True,,2.0918147050994516e-07,,revised,multifreq_variable_022.mat,"[2, 17]"
+PCMCI+ (default alpha),True,,2.0918147050994516e-07,,revised,multifreq_variable_022.mat,"[2, 17]"
+MB-VLGC (original),True,,0.006417010813279167,,revised,multifreq_variable_024.mat,
+MB-VLGC (inclusive DTW),True,,0.005456578840622117,,revised,multifreq_variable_024.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_024.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_024.mat,[]
+MB-VLGC (original),True,,5.384137580222159e-12,,revised,multifreq_variable_025.mat,
+MB-VLGC (inclusive DTW),True,,6.188383139260623e-13,,revised,multifreq_variable_025.mat,
+PCMCI+ (notebook),True,,0.00017073841049875763,,revised,multifreq_variable_025.mat,"[1, 17, 18]"
+PCMCI+ (default alpha),True,,0.00017073841049875763,,revised,multifreq_variable_025.mat,"[1, 17, 18]"
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_028.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_028.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_028.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_028.mat,[]
+MB-VLGC (original),True,,3.0617175461600254e-11,,revised,multifreq_variable_027.mat,
+MB-VLGC (inclusive DTW),True,,1.884770117754897e-11,,revised,multifreq_variable_027.mat,
+PCMCI+ (notebook),False,,1.0,,revised,multifreq_variable_027.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,multifreq_variable_027.mat,[]
+MB-VLGC (original),True,,0.007982080465393837,,revised,multifreq_variable_026.mat,
+MB-VLGC (inclusive DTW),True,,0.00015447743853114204,,revised,multifreq_variable_026.mat,
+PCMCI+ (notebook),True,,0.008253373441207237,,revised,multifreq_variable_026.mat,[14]
+PCMCI+ (default alpha),True,,0.008253373441207237,,revised,multifreq_variable_026.mat,[14]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_001.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_001.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_001.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_002.mat,
+PCMCI+ (notebook),True,,0.0029131511568424935,,revised,random_noise_002.mat,[2]
+PCMCI+ (default alpha),True,,0.0029131511568424935,,revised,random_noise_002.mat,[2]
+MB-VLGC (original),False,,0.8106472167761113,,revised,random_noise_003.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_003.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_003.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_004.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_004.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_004.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_004.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_006.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_006.mat,
+PCMCI+ (notebook),True,,0.006087987850266145,,revised,random_noise_006.mat,[15]
+PCMCI+ (default alpha),True,,0.006087987850266145,,revised,random_noise_006.mat,[15]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_005.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_005.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_005.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_005.mat,[]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,multifreq_variable_029.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_029.mat,
+PCMCI+ (notebook),True,,2.401615441982933e-09,,revised,multifreq_variable_029.mat,"[5, 14]"
+PCMCI+ (default alpha),True,,2.401615441982933e-09,,revised,multifreq_variable_029.mat,"[5, 14]"
+MB-VLGC (original),False,,0.985338687538391,,revised,random_noise_008.mat,
+MB-VLGC (inclusive DTW),False,,0.985338687538391,,revised,random_noise_008.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_008.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_008.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_009.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_009.mat,
+PCMCI+ (notebook),True,,0.007869900147703163,,revised,random_noise_009.mat,[6]
+PCMCI+ (default alpha),True,,0.007869900147703163,,revised,random_noise_009.mat,[6]
+MB-VLGC (original),True,,0.0,,revised,multifreq_variable_030.mat,
+MB-VLGC (inclusive DTW),True,,0.0,,revised,multifreq_variable_030.mat,
+PCMCI+ (notebook),True,,0.002307536047226378,,revised,multifreq_variable_030.mat,[12]
+PCMCI+ (default alpha),True,,0.002307536047226378,,revised,multifreq_variable_030.mat,[12]
+MB-VLGC (original),False,,0.7981832863690966,,revised,random_noise_012.mat,
+MB-VLGC (inclusive DTW),False,,0.7981832863690966,,revised,random_noise_012.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_012.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_012.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_007.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_007.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_007.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_007.mat,[]
+MB-VLGC (original),False,,0.4113367980057361,,revised,random_noise_013.mat,
+MB-VLGC (inclusive DTW),False,,0.4113367980057361,,revised,random_noise_013.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_013.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_013.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_011.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_011.mat,
+PCMCI+ (notebook),True,,0.006814083403026805,,revised,random_noise_011.mat,[9]
+PCMCI+ (default alpha),True,,0.006814083403026805,,revised,random_noise_011.mat,[9]
+MB-VLGC (original),False,,0.3252914175098842,,revised,random_noise_016.mat,
+MB-VLGC (inclusive DTW),False,,0.3252914175098842,,revised,random_noise_016.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_016.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_016.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_015.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_015.mat,
+PCMCI+ (notebook),True,,0.007614289173066411,,revised,random_noise_015.mat,[19]
+PCMCI+ (default alpha),True,,0.007614289173066411,,revised,random_noise_015.mat,[19]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_010.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,random_noise_010.mat,
+PCMCI+ (notebook),True,,0.00931754842776604,,revised,random_noise_010.mat,[19]
+PCMCI+ (default alpha),True,,0.00931754842776604,,revised,random_noise_010.mat,[19]
+MB-VLGC (original),False,,0.9508084675816609,,revised,random_noise_017.mat,
+MB-VLGC (inclusive DTW),False,,0.9508084675816609,,revised,random_noise_017.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_017.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_017.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_014.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_014.mat,
+PCMCI+ (notebook),True,,0.008077095586265418,,revised,random_noise_014.mat,[11]
+PCMCI+ (default alpha),True,,0.008077095586265418,,revised,random_noise_014.mat,[11]
+MB-VLGC (original),False,,0.14263492937217637,,revised,random_noise_019.mat,
+MB-VLGC (inclusive DTW),False,,0.14263492937217637,,revised,random_noise_019.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_019.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_019.mat,[]
+MB-VLGC (original),False,,0.8390902854817984,,revised,random_noise_018.mat,
+MB-VLGC (inclusive DTW),False,,0.8390902854817984,,revised,random_noise_018.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_018.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_018.mat,[]
+MB-VLGC (original),False,,0.03402641834427611,,revised,random_noise_021.mat,
+MB-VLGC (inclusive DTW),False,,0.03402641834427611,,revised,random_noise_021.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_021.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_021.mat,[]
+MB-VLGC (original),False,,0.9700785544770049,,revised,random_noise_022.mat,
+MB-VLGC (inclusive DTW),False,,0.9700785544770049,,revised,random_noise_022.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_022.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_022.mat,[]
+MB-VLGC (original),False,,0.41042691077619486,,revised,random_noise_023.mat,
+MB-VLGC (inclusive DTW),False,,0.41042691077619486,,revised,random_noise_023.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_023.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_023.mat,[]
+MB-VLGC (original),False,,0.39918590171102775,,revised,random_noise_025.mat,
+MB-VLGC (inclusive DTW),False,,0.39918590171102775,,revised,random_noise_025.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_025.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_025.mat,[]
+MB-VLGC (original),False,,0.8558564068335316,,revised,random_noise_026.mat,
+MB-VLGC (inclusive DTW),False,,0.8558564068335316,,revised,random_noise_026.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_026.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_026.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_020.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_020.mat,
+PCMCI+ (notebook),True,,0.009907915139409166,,revised,random_noise_020.mat,"[13, 16]"
+PCMCI+ (default alpha),True,,0.009907915139409166,,revised,random_noise_020.mat,"[13, 16]"
+MB-VLGC (original),False,,0.5786943978614604,,revised,random_noise_027.mat,
+MB-VLGC (inclusive DTW),False,,0.5786943978614604,,revised,random_noise_027.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_027.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_027.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_024.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_024.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_024.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_024.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_029.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_029.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_029.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_029.mat,[]
+MB-VLGC (original),False,,0.7571005084939788,,revised,random_noise_030.mat,
+MB-VLGC (inclusive DTW),False,,0.7571005084939788,,revised,random_noise_030.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_030.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_030.mat,[]
+MB-VLGC (original),False,,0.9070470489990127,,revised,random_noise_028.mat,
+MB-VLGC (inclusive DTW),False,,0.9070470489990127,,revised,random_noise_028.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_028.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_028.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_031.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_031.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_031.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_031.mat,[]
+MB-VLGC (original),False,,0.7932271715564089,,revised,random_noise_033.mat,
+MB-VLGC (inclusive DTW),False,,0.7932271715564089,,revised,random_noise_033.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_033.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_033.mat,[]
+MB-VLGC (original),False,,0.4391772156530358,,revised,random_noise_034.mat,
+MB-VLGC (inclusive DTW),False,,0.4391772156530358,,revised,random_noise_034.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_034.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_034.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_032.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_032.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_032.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_032.mat,[]
+MB-VLGC (original),False,,0.6081179196840363,,revised,random_noise_038.mat,
+MB-VLGC (inclusive DTW),False,,0.6081179196840363,,revised,random_noise_038.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_038.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_038.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_037.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_037.mat,
+PCMCI+ (notebook),True,,0.007727444464488912,,revised,random_noise_037.mat,[19]
+PCMCI+ (default alpha),True,,0.007727444464488912,,revised,random_noise_037.mat,[19]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_035.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_035.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_035.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_035.mat,[]
+MB-VLGC (original),False,,0.8473258708111822,,revised,random_noise_039.mat,
+MB-VLGC (inclusive DTW),False,,0.8473258708111822,,revised,random_noise_039.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_039.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_039.mat,[]
+MB-VLGC (original),False,,0.8500211917201033,,revised,random_noise_041.mat,
+MB-VLGC (inclusive DTW),False,,0.8500211917201033,,revised,random_noise_041.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_041.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_041.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_036.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_036.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_036.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_036.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_040.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_040.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_040.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_040.mat,[]
+MB-VLGC (original),False,,0.3802156026822635,,revised,random_noise_043.mat,
+MB-VLGC (inclusive DTW),False,,0.3802156026822635,,revised,random_noise_043.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_043.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_043.mat,[]
+MB-VLGC (original),False,,0.9992555933371768,,revised,random_noise_045.mat,
+MB-VLGC (inclusive DTW),False,,0.9992555933371768,,revised,random_noise_045.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_045.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_045.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_042.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_042.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_042.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_042.mat,[]
+MB-VLGC (original),False,,0.8235138641126096,,revised,random_noise_046.mat,
+MB-VLGC (inclusive DTW),False,,0.8235138641126096,,revised,random_noise_046.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_046.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_046.mat,[]
+MB-VLGC (original),False,,0.8116638544250858,,revised,random_noise_049.mat,
+MB-VLGC (inclusive DTW),False,,0.8116638544250858,,revised,random_noise_049.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_049.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_049.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_044.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_044.mat,
+PCMCI+ (notebook),True,,0.0023588773717975217,,revised,random_noise_044.mat,[20]
+PCMCI+ (default alpha),True,,0.0023588773717975217,,revised,random_noise_044.mat,[20]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_050.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_050.mat,
+PCMCI+ (notebook),True,,0.008486871344078396,,revised,random_noise_050.mat,[2]
+PCMCI+ (default alpha),True,,0.008486871344078396,,revised,random_noise_050.mat,[2]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_048.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_048.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_048.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_048.mat,[]
+MB-VLGC (original),False,,0.7834255737852451,,revised,random_noise_051.mat,
+MB-VLGC (inclusive DTW),False,,0.7834255737852451,,revised,random_noise_051.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_051.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_051.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_047.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_047.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_047.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_047.mat,[]
+MB-VLGC (original),False,,0.21765213518859694,,revised,random_noise_054.mat,
+MB-VLGC (inclusive DTW),False,,0.21765213518859694,,revised,random_noise_054.mat,
+PCMCI+ (notebook),True,,0.004298559527337835,,revised,random_noise_054.mat,[15]
+PCMCI+ (default alpha),True,,0.004298559527337835,,revised,random_noise_054.mat,[15]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_052.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_052.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_052.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_052.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_053.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_053.mat,
+PCMCI+ (notebook),True,,0.001998268801444753,,revised,random_noise_053.mat,[14]
+PCMCI+ (default alpha),True,,0.001998268801444753,,revised,random_noise_053.mat,[14]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_055.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,random_noise_055.mat,
+PCMCI+ (notebook),True,,0.006810575617713737,,revised,random_noise_055.mat,[16]
+PCMCI+ (default alpha),True,,0.006810575617713737,,revised,random_noise_055.mat,[16]
+MB-VLGC (original),False,,0.7175013554746558,,revised,random_noise_056.mat,
+MB-VLGC (inclusive DTW),False,,0.7175013554746558,,revised,random_noise_056.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_056.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_056.mat,[]
+MB-VLGC (original),False,,0.9390198765755563,,revised,random_noise_060.mat,
+MB-VLGC (inclusive DTW),False,,0.9390198765755563,,revised,random_noise_060.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_060.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_060.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_058.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_058.mat,
+PCMCI+ (notebook),True,,0.004264670440632744,,revised,random_noise_058.mat,[4]
+PCMCI+ (default alpha),True,,0.004264670440632744,,revised,random_noise_058.mat,[4]
+MB-VLGC (original),False,,0.5692575695519428,,revised,random_noise_061.mat,
+MB-VLGC (inclusive DTW),False,,0.5692575695519428,,revised,random_noise_061.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_061.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_061.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_057.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_057.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_057.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_057.mat,[]
+MB-VLGC (original),False,,0.5770292775835717,,revised,random_noise_063.mat,
+MB-VLGC (inclusive DTW),False,,0.5770292775835717,,revised,random_noise_063.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_063.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_063.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_062.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_062.mat,
+PCMCI+ (notebook),True,,0.0036492092697940543,,revised,random_noise_062.mat,[8]
+PCMCI+ (default alpha),True,,0.0036492092697940543,,revised,random_noise_062.mat,[8]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_059.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_059.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_059.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_059.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_065.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_065.mat,
+PCMCI+ (notebook),True,,0.008571266884751325,,revised,random_noise_065.mat,[8]
+PCMCI+ (default alpha),True,,0.008571266884751325,,revised,random_noise_065.mat,[8]
+MB-VLGC (original),False,,0.6127092872381837,,revised,random_noise_066.mat,
+MB-VLGC (inclusive DTW),False,,0.6127092872381837,,revised,random_noise_066.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_066.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_066.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_067.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_067.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_067.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_067.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_064.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_064.mat,
+PCMCI+ (notebook),True,,0.00588744040920743,,revised,random_noise_064.mat,[19]
+PCMCI+ (default alpha),True,,0.00588744040920743,,revised,random_noise_064.mat,[19]
+MB-VLGC (original),False,,0.7049918344847079,,revised,random_noise_070.mat,
+MB-VLGC (inclusive DTW),False,,0.7049918344847079,,revised,random_noise_070.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_070.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_070.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_071.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_071.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_071.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_071.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_069.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_069.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_069.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_069.mat,[]
+MB-VLGC (original),False,,0.9393882866387027,,revised,random_noise_073.mat,
+MB-VLGC (inclusive DTW),False,,0.9393882866387027,,revised,random_noise_073.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_073.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_073.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_072.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_072.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_072.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_072.mat,[]
+MB-VLGC (original),False,,0.8141591909469322,,revised,random_noise_074.mat,
+MB-VLGC (inclusive DTW),False,,0.8141591909469322,,revised,random_noise_074.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_074.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_074.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_068.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_068.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_068.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_068.mat,[]
+MB-VLGC (original),False,,0.8843609285608741,,revised,random_noise_076.mat,
+MB-VLGC (inclusive DTW),False,,0.8843609285608741,,revised,random_noise_076.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_076.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_076.mat,[]
+MB-VLGC (original),False,,0.9312787365072759,,revised,random_noise_077.mat,
+MB-VLGC (inclusive DTW),False,,0.9312787365072759,,revised,random_noise_077.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_077.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_077.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_075.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_075.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_075.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_075.mat,[]
+MB-VLGC (original),False,,0.49529382180932846,,revised,random_noise_079.mat,
+MB-VLGC (inclusive DTW),False,,0.49529382180932846,,revised,random_noise_079.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_079.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_079.mat,[]
+MB-VLGC (original),False,,0.05541654562751919,,revised,random_noise_080.mat,
+MB-VLGC (inclusive DTW),False,,0.05541654562751919,,revised,random_noise_080.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_080.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_080.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_081.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_081.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_081.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_081.mat,[]
+MB-VLGC (original),False,,0.6710008931720479,,revised,random_noise_082.mat,
+MB-VLGC (inclusive DTW),False,,0.6710008931720479,,revised,random_noise_082.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_082.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_082.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_078.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_078.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_078.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_078.mat,[]
+MB-VLGC (original),False,,0.5579365716814555,,revised,random_noise_085.mat,
+MB-VLGC (inclusive DTW),False,,0.5579365716814555,,revised,random_noise_085.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_085.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_085.mat,[]
+MB-VLGC (original),False,,0.9658519498214504,,revised,random_noise_087.mat,
+MB-VLGC (inclusive DTW),False,,0.9658519498214504,,revised,random_noise_087.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_087.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_087.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_083.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,random_noise_083.mat,
+PCMCI+ (notebook),True,,0.001748043225989839,,revised,random_noise_083.mat,[17]
+PCMCI+ (default alpha),True,,0.001748043225989839,,revised,random_noise_083.mat,[17]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_084.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_084.mat,
+PCMCI+ (notebook),True,,0.0037044541828394465,,revised,random_noise_084.mat,[19]
+PCMCI+ (default alpha),True,,0.0037044541828394465,,revised,random_noise_084.mat,[19]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_089.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_089.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_089.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_089.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_090.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_090.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_090.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_090.mat,[]
+MB-VLGC (original),False,,0.6646372228638735,,revised,random_noise_092.mat,
+MB-VLGC (inclusive DTW),False,,0.6646372228638735,,revised,random_noise_092.mat,
+PCMCI+ (notebook),True,,0.009412855242807244,,revised,random_noise_092.mat,[19]
+PCMCI+ (default alpha),True,,0.009412855242807244,,revised,random_noise_092.mat,[19]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_086.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_086.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_086.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_086.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_088.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_088.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_088.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_088.mat,[]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,random_noise_091.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,random_noise_091.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_091.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_091.mat,[]
+MB-VLGC (original),False,,0.3192478183271751,,revised,random_noise_094.mat,
+MB-VLGC (inclusive DTW),False,,0.3192478183271751,,revised,random_noise_094.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_094.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_094.mat,[]
+MB-VLGC (original),False,,0.7043073086300493,,revised,random_noise_095.mat,
+MB-VLGC (inclusive DTW),False,,0.7043073086300493,,revised,random_noise_095.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_095.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_095.mat,[]
+MB-VLGC (original),False,,0.7264330832527993,,revised,random_noise_096.mat,
+MB-VLGC (inclusive DTW),False,,0.7264330832527993,,revised,random_noise_096.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_096.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_096.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_093.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_093.mat,
+PCMCI+ (notebook),True,,0.0036828771533613546,,revised,random_noise_093.mat,[17]
+PCMCI+ (default alpha),True,,0.0036828771533613546,,revised,random_noise_093.mat,[17]
+MB-VLGC (original),False,,0.6226199960284295,,revised,random_noise_098.mat,
+MB-VLGC (inclusive DTW),False,,0.6226199960284295,,revised,random_noise_098.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_098.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_098.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_099.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_099.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_099.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_099.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_097.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_097.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_097.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_097.mat,[]
+MB-VLGC (original),False,,0.9607023300890185,,revised,random_noise_101.mat,
+MB-VLGC (inclusive DTW),False,,0.9607023300890185,,revised,random_noise_101.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_101.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_101.mat,[]
+MB-VLGC (original),False,,0.36185007429082994,,revised,random_noise_102.mat,
+MB-VLGC (inclusive DTW),False,,0.36185007429082994,,revised,random_noise_102.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_102.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_102.mat,[]
+MB-VLGC (original),False,,0.72786473627441,,revised,random_noise_104.mat,
+MB-VLGC (inclusive DTW),False,,0.72786473627441,,revised,random_noise_104.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_104.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_104.mat,[]
+MB-VLGC (original),False,,0.3561025127874755,,revised,random_noise_103.mat,
+MB-VLGC (inclusive DTW),False,,0.3561025127874755,,revised,random_noise_103.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_103.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_103.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_105.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_105.mat,
+PCMCI+ (notebook),True,,0.009153375553606673,,revised,random_noise_105.mat,[5]
+PCMCI+ (default alpha),True,,0.009153375553606673,,revised,random_noise_105.mat,[5]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_100.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_100.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_100.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_100.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_106.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_106.mat,
+PCMCI+ (notebook),True,,0.005648223431054168,,revised,random_noise_106.mat,[7]
+PCMCI+ (default alpha),True,,0.005648223431054168,,revised,random_noise_106.mat,[7]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_108.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_108.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_108.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_108.mat,[]
+MB-VLGC (original),False,,0.5568671296600338,,revised,random_noise_109.mat,
+MB-VLGC (inclusive DTW),False,,0.5568671296600338,,revised,random_noise_109.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_109.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_109.mat,[]
+MB-VLGC (original),False,,0.7522312434516232,,revised,random_noise_110.mat,
+MB-VLGC (inclusive DTW),False,,0.7522312434516232,,revised,random_noise_110.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_110.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_110.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_111.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_111.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_111.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_111.mat,[]
+MB-VLGC (original),False,,0.14726657331924198,,revised,random_noise_112.mat,
+MB-VLGC (inclusive DTW),False,,0.14726657331924198,,revised,random_noise_112.mat,
+PCMCI+ (notebook),True,,0.006409344115806119,,revised,random_noise_112.mat,[5]
+PCMCI+ (default alpha),True,,0.006409344115806119,,revised,random_noise_112.mat,[5]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_107.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_107.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_107.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_107.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_113.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_113.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_113.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_113.mat,[]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,random_noise_114.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,random_noise_114.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_114.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_114.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_116.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_116.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_116.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_116.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_115.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_115.mat,
+PCMCI+ (notebook),True,,0.007653255935540683,,revised,random_noise_115.mat,[6]
+PCMCI+ (default alpha),True,,0.007653255935540683,,revised,random_noise_115.mat,[6]
+MB-VLGC (original),False,,0.8303296188808578,,revised,random_noise_118.mat,
+MB-VLGC (inclusive DTW),False,,0.8303296188808578,,revised,random_noise_118.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_118.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_118.mat,[]
+MB-VLGC (original),False,,0.8522238820016041,,revised,random_noise_120.mat,
+MB-VLGC (inclusive DTW),False,,0.8522238820016041,,revised,random_noise_120.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_120.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_120.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_119.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_119.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_119.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_119.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_121.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_121.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_121.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_121.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_117.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_117.mat,
+PCMCI+ (notebook),True,,0.005207724431855042,,revised,random_noise_117.mat,[20]
+PCMCI+ (default alpha),True,,0.005207724431855042,,revised,random_noise_117.mat,[20]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_123.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_123.mat,
+PCMCI+ (notebook),True,,0.00012203786900788679,,revised,random_noise_123.mat,"[16, 17]"
+PCMCI+ (default alpha),True,,0.00012203786900788679,,revised,random_noise_123.mat,"[16, 17]"
+MB-VLGC (original),False,,0.5863442553778178,,revised,random_noise_125.mat,
+MB-VLGC (inclusive DTW),False,,0.5863442553778178,,revised,random_noise_125.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_125.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_125.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_124.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_124.mat,
+PCMCI+ (notebook),True,,0.0010283127756025672,,revised,random_noise_124.mat,[5]
+PCMCI+ (default alpha),True,,0.0010283127756025672,,revised,random_noise_124.mat,[5]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_122.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_122.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_122.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_122.mat,[]
+MB-VLGC (original),False,,0.08280592563921951,,revised,random_noise_127.mat,
+MB-VLGC (inclusive DTW),False,,0.08280592563921951,,revised,random_noise_127.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_127.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_127.mat,[]
+MB-VLGC (original),False,,0.9272007716210076,,revised,random_noise_128.mat,
+MB-VLGC (inclusive DTW),False,,0.9272007716210076,,revised,random_noise_128.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_128.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_128.mat,[]
+MB-VLGC (original),False,,0.41705161735026364,,revised,random_noise_129.mat,
+MB-VLGC (inclusive DTW),False,,0.41705161735026364,,revised,random_noise_129.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_129.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_129.mat,[]
+MB-VLGC (original),False,,0.8405571526751477,,revised,random_noise_130.mat,
+MB-VLGC (inclusive DTW),False,,0.8405571526751477,,revised,random_noise_130.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_130.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_130.mat,[]
+MB-VLGC (original),False,,0.962029065664289,,revised,random_noise_131.mat,
+MB-VLGC (inclusive DTW),False,,0.962029065664289,,revised,random_noise_131.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_131.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_131.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_126.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_126.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_126.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_126.mat,[]
+MB-VLGC (original),False,,0.7563819126824677,,revised,random_noise_133.mat,
+MB-VLGC (inclusive DTW),False,,0.7563819126824677,,revised,random_noise_133.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_133.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_133.mat,[]
+MB-VLGC (original),False,,0.14008440066229544,,revised,random_noise_132.mat,
+MB-VLGC (inclusive DTW),False,,0.14008440066229544,,revised,random_noise_132.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_132.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_132.mat,[]
+MB-VLGC (original),False,,0.685465346714215,,revised,random_noise_134.mat,
+MB-VLGC (inclusive DTW),False,,0.685465346714215,,revised,random_noise_134.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_134.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_134.mat,[]
+MB-VLGC (original),False,,0.9875593606430233,,revised,random_noise_135.mat,
+MB-VLGC (inclusive DTW),False,,0.9875593606430233,,revised,random_noise_135.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_135.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_135.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_136.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_136.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_136.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_136.mat,[]
+MB-VLGC (original),False,,0.1617740438588151,,revised,random_noise_138.mat,
+MB-VLGC (inclusive DTW),False,,0.1617740438588151,,revised,random_noise_138.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_138.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_138.mat,[]
+MB-VLGC (original),False,,0.15456311661494926,,revised,random_noise_137.mat,
+MB-VLGC (inclusive DTW),False,,0.15456311661494926,,revised,random_noise_137.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_137.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_137.mat,[]
+MB-VLGC (original),False,,0.7654570593721328,,revised,random_noise_140.mat,
+MB-VLGC (inclusive DTW),False,,0.7654570593721328,,revised,random_noise_140.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_140.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_140.mat,[]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,random_noise_139.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,random_noise_139.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_139.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_139.mat,[]
+MB-VLGC (original),False,,0.6638947312574148,,revised,random_noise_142.mat,
+MB-VLGC (inclusive DTW),False,,0.6638947312574148,,revised,random_noise_142.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_142.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_142.mat,[]
+MB-VLGC (original),False,,0.8162624130912131,,revised,random_noise_143.mat,
+MB-VLGC (inclusive DTW),False,,0.8162624130912131,,revised,random_noise_143.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_143.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_143.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_141.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_141.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_141.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_141.mat,[]
+MB-VLGC (original),False,,0.36286435664822214,,revised,random_noise_145.mat,
+MB-VLGC (inclusive DTW),False,,0.36286435664822214,,revised,random_noise_145.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_145.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_145.mat,[]
+MB-VLGC (original),False,,0.8438995803000982,,revised,random_noise_144.mat,
+MB-VLGC (inclusive DTW),False,,0.8438995803000982,,revised,random_noise_144.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_144.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_144.mat,[]
+MB-VLGC (original),False,,0.617923429700507,,revised,random_noise_146.mat,
+MB-VLGC (inclusive DTW),False,,0.617923429700507,,revised,random_noise_146.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_146.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_146.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_148.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_148.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_148.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_148.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_149.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_149.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_149.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_149.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_150.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_150.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_150.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_150.mat,[]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_001.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_001.mat,[20]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_001.mat,[20]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,random_noise_147.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,random_noise_147.mat,
+PCMCI+ (notebook),False,,1.0,,revised,random_noise_147.mat,[]
+PCMCI+ (default alpha),False,,1.0,,revised,random_noise_147.mat,[]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_002.mat,
+PCMCI+ (notebook),True,,2.98669773698007e-49,,revised,variable_lag_002.mat,[20]
+PCMCI+ (default alpha),True,,2.98669773698007e-49,,revised,variable_lag_002.mat,[20]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_003.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_003.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_003.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_004.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_004.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_004.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_004.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_005.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_005.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_005.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_005.mat,[16]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_007.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_007.mat,
+PCMCI+ (notebook),True,,1.5411394139103674e-307,,revised,variable_lag_007.mat,[20]
+PCMCI+ (default alpha),True,,1.5411394139103674e-307,,revised,variable_lag_007.mat,[20]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_006.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,variable_lag_006.mat,
+PCMCI+ (notebook),True,,1.0395795583681829e-117,,revised,variable_lag_006.mat,[20]
+PCMCI+ (default alpha),True,,1.0395795583681829e-117,,revised,variable_lag_006.mat,[20]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_010.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_010.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_010.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_010.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_008.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_008.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_008.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_008.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_009.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_009.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_009.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_009.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_011.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_011.mat,
+PCMCI+ (notebook),True,,4.93564688174487e-166,,revised,variable_lag_011.mat,[20]
+PCMCI+ (default alpha),True,,4.93564688174487e-166,,revised,variable_lag_011.mat,[20]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_012.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_012.mat,
+PCMCI+ (notebook),True,,9.396159101784209e-106,,revised,variable_lag_012.mat,[16]
+PCMCI+ (default alpha),True,,9.396159101784209e-106,,revised,variable_lag_012.mat,[16]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_014.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_014.mat,
+PCMCI+ (notebook),True,,3.512263780986312e-283,,revised,variable_lag_014.mat,[12]
+PCMCI+ (default alpha),True,,3.512263780986312e-283,,revised,variable_lag_014.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_015.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_015.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_015.mat,[20]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_015.mat,[20]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_013.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_013.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_013.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_013.mat,[16]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_016.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_016.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_016.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_016.mat,[16]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_018.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_018.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_018.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_018.mat,[16]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_017.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,variable_lag_017.mat,
+PCMCI+ (notebook),True,,2.1291278691554382e-75,,revised,variable_lag_017.mat,[16]
+PCMCI+ (default alpha),True,,2.1291278691554382e-75,,revised,variable_lag_017.mat,[16]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_019.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_019.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_019.mat,[20]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_019.mat,[20]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_020.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,variable_lag_020.mat,
+PCMCI+ (notebook),True,,5.3437098547568716e-05,,revised,variable_lag_020.mat,[20]
+PCMCI+ (default alpha),True,,5.3437098547568716e-05,,revised,variable_lag_020.mat,[20]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_021.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_021.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_021.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_021.mat,[16]
+MB-VLGC (original),False,,3.3306690738754696e-16,,revised,variable_lag_024.mat,
+MB-VLGC (inclusive DTW),False,,8.01581023779363e-14,,revised,variable_lag_024.mat,
+PCMCI+ (notebook),True,,4.9013300006048913e-05,,revised,variable_lag_024.mat,[12]
+PCMCI+ (default alpha),True,,4.9013300006048913e-05,,revised,variable_lag_024.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_022.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_022.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_022.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_022.mat,[16]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_027.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_027.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_027.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_027.mat,[16]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_023.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,variable_lag_023.mat,
+PCMCI+ (notebook),True,,8.993313477356512e-203,,revised,variable_lag_023.mat,[16]
+PCMCI+ (default alpha),True,,8.993313477356512e-203,,revised,variable_lag_023.mat,[16]
+MB-VLGC (original),False,,1.1102230246251565e-16,,revised,variable_lag_026.mat,
+MB-VLGC (inclusive DTW),False,,1.1102230246251565e-16,,revised,variable_lag_026.mat,
+PCMCI+ (notebook),True,,2.8833538996891658e-25,,revised,variable_lag_026.mat,[20]
+PCMCI+ (default alpha),True,,2.8833538996891658e-25,,revised,variable_lag_026.mat,[20]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_025.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_025.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_025.mat,[16]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_025.mat,[16]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_030.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_030.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_030.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_030.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_029.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_029.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_029.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_029.mat,[12]
+MB-VLGC (original),True,,1.1102230246251565e-16,,revised,variable_lag_028.mat,
+MB-VLGC (inclusive DTW),True,,1.1102230246251565e-16,,revised,variable_lag_028.mat,
+PCMCI+ (notebook),True,,0.0,,revised,variable_lag_028.mat,[12]
+PCMCI+ (default alpha),True,,0.0,,revised,variable_lag_028.mat,[12]

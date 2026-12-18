@@ -1,0 +1,72 @@
+{
+  "notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "platform": "macOS-15.3.2-arm64-arm-64bit",
+  "python": "3.12.3",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3",
+    "statsmodels": "0.14.4",
+    "dtaidistance": "2.3.13"
+  },
+  "compiled_dtw_available": false,
+  "filter": [
+    {
+      "representation": "high",
+      "requested_cycles_per_day": [
+        0.1,
+        0.3333333333333333
+      ],
+      "notebook_effective_cycles_per_day": [
+        0.1,
+        0.3333333333333333
+      ],
+      "explicit_edge_gain_db": [
+        -6.020599913279625,
+        -6.020599913279625
+      ],
+      "impulse_energy_fraction_outside_trim": 3.2591180371153364e-53
+    },
+    {
+      "representation": "low",
+      "requested_cycles_per_day": [
+        0.004166666666666667,
+        0.03333333333333333
+      ],
+      "notebook_effective_cycles_per_day": [
+        0.005,
+        0.03333333333333333
+      ],
+      "explicit_edge_gain_db": [
+        -6.020599913274214,
+        -6.020599913279571
+      ],
+      "impulse_energy_fraction_outside_trim": 8.523345687105054e-05
+    }
+  ],
+  "dtw_kernel": [
+    {
+      "radius": 5,
+      "days": 5845,
+      "array_mib": 260.7400207519531,
+      "seconds": [
+        0.13925366598414257,
+        0.12342479196377099,
+        0.14686212502419949
+      ],
+      "median_seconds": 0.13925366598414257
+    },
+    {
+      "radius": 45,
+      "days": 5845,
+      "array_mib": 260.7400207519531,
+      "seconds": [
+        0.48310895898612216,
+        0.47736029099905863,
+        0.47843641601502895
+      ],
+      "median_seconds": 0.47843641601502895
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+filter,policy,cross,independent,same
+butter_zerophase,AO,4,10,6
+butter_zerophase,HC,10,5,10
+butter_zerophase,fixed,11,17,30
+fir_minphase,AO,13,13,30
+fir_minphase,HC,14,5,27
+fir_minphase,fixed,16,20,30
+fir_zerophase,AO,2,10,1
+fir_zerophase,HC,7,7,0
+fir_zerophase,fixed,14,18,30

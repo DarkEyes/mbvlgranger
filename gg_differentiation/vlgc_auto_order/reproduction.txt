@@ -1,0 +1,14 @@
+Isolated change
+variant.py loads bandpass-granger.ipynb cells 3, 5, 7, and 33 and derives two in-memory classes. Both use the inclusive DTAIDistance window. Only the after class changes the automatic regression order. R takes max(1, signed peak lag of stats::ccf(Y, X)) before DTW. The Python variant uses global centering and lag-independent normalization for that separate order scan at the supplied horizon. The alignment still uses the notebook's existing capped horizon and its own CCF, DTW, and hybrid rules. The post-hybrid mean delay still controls the original signal shift. auto_lag=False executes the existing fixed-order branch, including its cap. No F-test or BIC expression, threshold, band, generator or authoritative source was edited.
+
+Validation
+verify_order.R executes the installed R CCF order expression on all 480 reference cases/horizons. verify_reference.py requires exact parity for the CCF peak and regression order, reproduces all archived before decisions and fit diagnostics, and compares four explicit fixed-order fits exactly. evaluate.py checks input hashes and requires exact equality of both variants' aligned series, selected lag sequence, mean delay, CCF and alignment correlation on every evaluated band. report.py checks the archived 300 baseline decisions and recomputes BIC and F statistics from the saved regressions. F-test-ineligible rows are reported separately. The notebook's native BIC decision is retained even on such a case.
+
+Reproduce from the repository root
+LC_ALL=en_US.UTF-8 Rscript --vanilla gg_differentiation/vlgc_auto_order/verify_order.R
+venv/bin/python -B gg_differentiation/vlgc_auto_order/evaluate.py reference
+venv/bin/python -B gg_differentiation/vlgc_auto_order/verify_reference.py
+venv/bin/python -B gg_differentiation/vlgc_auto_order/evaluate.py benchmark
+venv/bin/python -B gg_differentiation/vlgc_auto_order/report.py
+
+The Python batch runs used OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, VECLIB_MAXIMUM_THREADS=1 and the Agg matplotlib backend. An easily writable MPLCONFIGDIR can be set for the notebook imports. All data come from existing benchmark manifests. The runners write only under vlgc_auto_order.

@@ -1,0 +1,2 @@
+version,filename,actual,regime,n,max_lag,alignment_search_horizon,variant,band,fit_order,n_used,rss0,rss1,bic_h0,bic_h1,bic_ratio,f_stat,p_value,regression_bic_decision,ftest_decision,h0_rank,h1_rank,effective_f_df,alignment_mean_delay,fit_error,r_ccf_peak,horizon_fraction
+scaled,ar1_independent_009.mat,False,ar1,539,216,134,after,unfiltered,189,350,202.82820929176722,2.2518912089512942e-26,13.935604805908012,3.658824806392857e-26,1.0,0.0,1.0,True,False,190,350,-29,1.1354359925788498,NA,189,0.4

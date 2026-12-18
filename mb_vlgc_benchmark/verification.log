@@ -1,0 +1,2 @@
+Verified 162 pooled/regime count rows, coverage and all metrics against sklearn.
+Verified identical PCMCI+ predictions in both rows and 210 matched files.

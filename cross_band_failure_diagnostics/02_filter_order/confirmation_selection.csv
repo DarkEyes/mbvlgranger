@@ -1,0 +1,10 @@
+filter,policy,cross,independent,same,cross_detect_gain,independent_flag_gain,net_gain,selected_for_confirmation
+butter_zerophase,AO,4,10,6,-7,-7,0,False
+butter_zerophase,HC,10,5,10,-1,-12,11,False
+butter_zerophase,fixed,11,17,30,0,0,0,False
+fir_minphase,AO,13,13,30,2,-4,6,True
+fir_minphase,HC,14,5,27,3,-12,15,True
+fir_minphase,fixed,16,20,30,5,3,2,False
+fir_zerophase,AO,2,10,1,-9,-7,-2,False
+fir_zerophase,HC,7,7,0,-4,-10,6,False
+fir_zerophase,fixed,14,18,30,3,1,2,False

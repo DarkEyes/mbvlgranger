@@ -1,0 +1,641 @@
+import numpy as np
+import pandas as pd
+from scipy import signal
+from scipy.stats import f as f_dist
+from dtaidistance import dtw
+from statsmodels.regression.linear_model import OLS
+from statsmodels.tools import add_constant
+import warnings
+from typing import Dict, Tuple, Optional, Union, List
+import matplotlib.pyplot as plt
+
+class FrequencyBandVLGranger:
+    """
+    CORRECTED: Frequency-Band Specific Variable-Lag Granger Causality Analysis
+    """
+    
+    # Updated EEG frequency bands with better boundaries
+    DEFAULT_EEG_BANDS = {
+        'delta': (1, 4),     # Avoid very low frequencies
+        'theta': (4, 8), 
+        'alpha': (8, 13),
+        'beta': (13, 30),
+        'low_gamma': (30, 50),  # Split gamma for better analysis
+        'high_gamma': (50, 80)
+    }
+    
+    def __init__(self, vl_granger_analyzer=None):
+        if vl_granger_analyzer is None:
+            self.vl_granger = VLGrangerCausality()  # Assume this class exists
+        else:
+            self.vl_granger = vl_granger_analyzer
+        self.last_result = None
+    
+    def design_bandpass_filter(self, low_freq: float, high_freq: float, 
+                              fs: float, filter_order: int = 4) -> Tuple:
+        """
+        CORRECTED: Better filter design with edge case handling
+        """
+        nyquist = fs / 2.0
+        
+        # CRITICAL FIX: Ensure minimum separation from boundaries
+        low_norm = max(low_freq / nyquist, 0.01)    # At least 1% of Nyquist
+        high_norm = min(high_freq / nyquist, 0.95)   # At most 95% of Nyquist
+        
+        # Ensure minimum bandwidth
+        min_bandwidth = 0.02  # 2% of Nyquist minimum
+        if (high_norm - low_norm) < min_bandwidth:
+            center = (low_norm + high_norm) / 2
+            low_norm = max(center - min_bandwidth/2, 0.01)
+            high_norm = min(center + min_bandwidth/2, 0.95)
+            
+        if high_norm <= low_norm:
+            raise ValueError(f"Invalid frequency band: {low_freq}-{high_freq} Hz at fs={fs} Hz")
+        
+        # Use cascaded second-order sections for better numerical stability
+        sos = signal.butter(filter_order, [low_norm, high_norm], 
+                           btype='band', output='sos')
+        
+        return sos, low_norm * nyquist, high_norm * nyquist  # Return actual frequencies used
+    
+    def apply_bandpass_filter(self, data: np.ndarray, low_freq: float, 
+                             high_freq: float, fs: float, 
+                             filter_order: int = 4,
+                             filter_method: str = 'butter_zerophase') -> Tuple[np.ndarray, Dict]:
+        """
+        Apply bandpass filter. filter_method:
+          - 'butter_zerophase' (default, unchanged): Butterworth IIR via sosfiltfilt
+          - 'fir_zerophase': linear-phase FIR via filtfilt
+          - 'fir_minphase':  minimum-phase FIR via lfilter (causal, minimal group delay)
+        """
+        try:
+            data = np.asarray(data, dtype=float)
+            nyquist = fs / 2.0
+            low_norm = max(low_freq / nyquist, 0.01)
+            high_norm = min(high_freq / nyquist, 0.95)
+            min_bw = 0.02
+            if (high_norm - low_norm) < min_bw:
+                c = (low_norm + high_norm) / 2
+                low_norm = max(c - min_bw / 2, 0.01)
+                high_norm = min(c + min_bw / 2, 0.95)
+            if high_norm <= low_norm:
+                raise ValueError(f"Invalid frequency band: {low_freq}-{high_freq} Hz at fs={fs} Hz")
+            actual_low, actual_high = low_norm * nyquist, high_norm * nyquist
+
+            if filter_method == 'butter_zerophase':
+                # unchanged path — same as before
+                sos, _, _ = self.design_bandpass_filter(low_freq, high_freq, fs, filter_order)
+                filtered_data = signal.sosfiltfilt(sos, data)
+            elif filter_method == 'fir_zerophase':
+                nt = int(2 * fs / max(low_freq, 1.0))
+                nt = max(31, min(101, nt))
+                if nt % 2 == 0: nt += 1
+                coeffs = signal.firwin(nt, [low_norm, high_norm], pass_zero=False, window='hamming')
+                filtered_data = signal.filtfilt(coeffs, [1.0], data)
+            elif filter_method == 'fir_minphase':
+                nt = int(2 * fs / max(low_freq, 1.0))
+                nt = max(31, min(101, nt))
+                if nt % 2 == 0: nt += 1
+                proto_n = 3 * nt
+                if proto_n % 2 == 0: proto_n += 1
+                proto = signal.firwin(proto_n, [low_norm, high_norm], pass_zero=False, window='hamming')
+                coeffs = signal.minimum_phase(proto, method='homomorphic')
+                filtered_data = signal.lfilter(coeffs, [1.0], data)
+            else:
+                raise ValueError(f"Unknown filter_method: {filter_method}")
+
+            filter_info = {
+                'success': True,
+                'actual_frequencies': (actual_low, actual_high),
+                'requested_frequencies': (low_freq, high_freq),
+                'filter_order': filter_order,
+                'filter_method': filter_method,
+            }
+            return filtered_data, filter_info
+
+        except Exception as e:
+            warnings.warn(f"Bandpass filtering failed for {low_freq}-{high_freq} Hz [{filter_method}]: {e}")
+            return data.copy(), {
+                'success': False, 'error': str(e),
+                'actual_frequencies': (low_freq, high_freq),
+                'requested_frequencies': (low_freq, high_freq),
+                'filter_method': filter_method,
+            }
+    
+    def assess_band_quality(self, low_freq: float, high_freq: float, 
+                           data_length: int, fs: float) -> Dict:
+        """
+        ENHANCED: Better quality assessment
+        """
+        band_width = high_freq - low_freq
+        quality_flags = []
+        
+        # Frequency-based checks
+        if low_freq < 1:
+            quality_flags.append('very_low_frequency')
+        elif low_freq < 4:
+            quality_flags.append('low_frequency_band')
+        
+        if band_width < 2:
+            quality_flags.append('very_narrow_band')
+        elif band_width < 4:
+            quality_flags.append('narrow_band')
+        
+        # Data length checks (more conservative)
+        min_cycles_needed = 20  # Need more cycles for robust filtering
+        min_samples_needed = min_cycles_needed * fs / low_freq if low_freq > 0 else np.inf
+        
+        if data_length < min_samples_needed:
+            quality_flags.append('insufficient_data_for_frequency')
+        elif data_length < 2 * min_samples_needed:
+            quality_flags.append('borderline_data_length')
+        
+        # Nyquist checks
+        if high_freq > fs / 3:  # More conservative than 25%
+            quality_flags.append('high_frequency_band')
+        
+        # Overall quality score
+        if any(flag in ['very_low_frequency', 'very_narrow_band', 'insufficient_data_for_frequency'] 
+               for flag in quality_flags):
+            quality_score = 'poor'
+        elif quality_flags:
+            quality_score = 'warning'
+        else:
+            quality_score = 'good'
+        
+        return {
+            'quality_score': quality_score,
+            'quality_flags': quality_flags,
+            'band_width': band_width,
+            'min_samples_needed': min_samples_needed,
+            'data_adequacy_ratio': data_length / min_samples_needed if min_samples_needed > 0 else np.inf
+        }
+    
+    def single_band_vl_granger(self, X: np.ndarray, Y: np.ndarray, 
+                              fs: float, frequency_band: Tuple[float, float],
+                              filter_order: int = 4,filter_method='butter_zerophase', **vl_granger_kwargs,) -> Dict:
+        """
+        CORRECTED: Single band analysis with better error handling
+        """
+        X = np.array(X, dtype=float)
+        Y = np.array(Y, dtype=float)
+        
+        if len(X) != len(Y):
+            raise ValueError("X and Y must have the same length")
+        
+        low_freq, high_freq = frequency_band
+        band_name = f"{low_freq}-{high_freq}Hz"
+        
+        # Step 1: Quality assessment
+        quality_assessment = self.assess_band_quality(low_freq, high_freq, len(X), fs)
+        
+        # Step 2: Apply filtering
+        X_filtered, x_filter_info = self.apply_bandpass_filter(X, low_freq, high_freq, fs, filter_order, filter_method=filter_method)
+        Y_filtered, y_filter_info = self.apply_bandpass_filter(Y, low_freq, high_freq, fs, filter_order, filter_method=filter_method)
+        
+        filtering_success = x_filter_info['success'] and y_filter_info['success']
+        
+        if not filtering_success:
+            quality_assessment['quality_flags'].append('filtering_failed')
+            quality_assessment['quality_score'] = 'poor'
+        
+        # Step 3: VL-Granger analysis
+        try:
+            # IMPORTANT: Pass reasonable defaults if not specified
+            default_kwargs = {'gamma': 0.3, 'alpha': 0.05, 'auto_lag': True}
+            default_kwargs.update(vl_granger_kwargs)
+            
+            vl_result = self.vl_granger.analyze_causality(Y_filtered, X_filtered, **default_kwargs)
+            analysis_success = True
+            
+            # Check if analysis actually succeeded (not just didn't crash)
+            if 'error' in vl_result:
+                analysis_success = False
+                quality_assessment['quality_flags'].append('analysis_error')
+            
+        except Exception as e:
+            warnings.warn(f"VL-Granger analysis failed for {band_name}: {e}")
+            vl_result = self._create_failed_vl_result(str(e))
+            analysis_success = False
+            quality_assessment['quality_flags'].append('analysis_failed')
+            quality_assessment['quality_score'] = 'poor'
+        
+        # Step 4: Extract key metrics safely
+        try:
+            causality = vl_result.get('XgCsY', False)
+            causality_ftest = vl_result.get('XgCsY_ftest', False)
+            causality_bic = vl_result.get('XgCsY_BIC', False)
+            bic_ratio = float(vl_result.get('BIC_diff_ratio', 0.0))
+            p_value = float(vl_result.get('p_val', 1.0))
+            f_statistic = float(vl_result.get('ftest', 0.0))
+            
+            # FIXED: Safe extraction of following_result
+            following_result = vl_result.get('following_result', {})
+            detected_delay = int(following_result.get('opt_delay', 0))
+            detected_delay_avg = float(following_result.get('avg_used_lag', detected_delay))
+            variable_lag_percentage = float(following_result.get('VL_val', 0.0))
+            
+        except (TypeError, ValueError, KeyError) as e:
+            warnings.warn(f"Error extracting results for {band_name}: {e}")
+            causality = causality_ftest = causality_bic = False
+            bic_ratio = p_value = f_statistic = 0.0
+            detected_delay = 0
+            detected_delay_avg = 0.0
+            variable_lag_percentage = 0.0
+            analysis_success = False
+
+        final_causality, confidence, method = self.vl_granger._enhanced_causality_decision(vl_result)
+        
+        # Step 5: Compile results
+        band_result = {
+            # Core causality results
+            'causality': final_causality,
+            'causality_ftest': causality_ftest,
+            'causality_bic': causality_bic,
+            'confidence': confidence,  # NEW
+            'detection_method': method,
+            
+            # Statistics
+            'bic_ratio': bic_ratio,
+            'p_value': p_value,
+            'f_statistic': f_statistic,
+            
+            # Lag information  
+            'detected_delay': detected_delay,
+            'detected_delay_avg': detected_delay_avg,
+            'variable_lag_percentage': variable_lag_percentage,
+            
+            # Band metadata
+            'frequency_band': frequency_band,
+            'band_name': band_name,
+            'sampling_rate': fs,
+            'quality': quality_assessment['quality_score'],
+            'quality_flags': quality_assessment['quality_flags'],
+            'band_width': quality_assessment['band_width'],
+            'data_adequacy_ratio': quality_assessment['data_adequacy_ratio'],
+            
+            # Processing info
+            'filtering_success': filtering_success,
+            'analysis_success': analysis_success,
+            'filter_info': {'X': x_filter_info, 'Y': y_filter_info},
+            
+            # Full results
+            'full_vl_result': vl_result
+        }
+        
+        return band_result
+    
+    def _create_failed_vl_result(self, error_msg: str) -> Dict:
+        """Helper to create consistent failed result structure"""
+        return {
+            'XgCsY': False, 'XgCsY_ftest': False, 'XgCsY_BIC': False,
+            'ftest': 0.0, 'p_val': 1.0, 'BIC_H0': np.inf, 'BIC_H1': np.inf,
+            'BIC_diff_ratio': 0.0, 'max_lag': 1,
+            'following_result': {'opt_delay': 0, 'VL_val': 0.0, 'opt_corr': 0.0},
+            'error': error_msg
+        }
+    
+    def multi_band_vl_granger(self, X: np.ndarray, Y: np.ndarray, fs: float,
+                             frequency_bands: Optional[List[Tuple[float, float]]] = None,
+                             band_names: Optional[List[str]] = None,
+                             verbose: bool = True,
+                             **vl_granger_kwargs) -> Dict:
+        """
+        ENHANCED: Multi-band analysis with better validation
+        """
+        X = np.array(X, dtype=float)
+        Y = np.array(Y, dtype=float)
+        
+        if len(X) != len(Y):
+            raise ValueError("X and Y must have the same length")
+        
+        # Use default EEG bands if none provided
+        if frequency_bands is None:
+            frequency_bands = list(self.DEFAULT_EEG_BANDS.values())
+            if band_names is None:
+                band_names = list(self.DEFAULT_EEG_BANDS.keys())
+        
+        # Auto-generate band names
+        if band_names is None:
+            band_names = [f"{low}-{high}Hz" for low, high in frequency_bands]
+        
+        if len(band_names) != len(frequency_bands):
+            raise ValueError("Number of band names must match number of frequency bands")
+        
+        # ENHANCED: Filter out problematic bands before analysis
+        valid_bands = []
+        valid_names = []
+        
+        for band_name, freq_band in zip(band_names, frequency_bands):
+            low_freq, high_freq = freq_band
+            
+            # Basic validation
+            if low_freq >= high_freq:
+                warnings.warn(f"Skipping invalid band {band_name}: {freq_band}")
+                continue
+            if high_freq >= fs / 2:
+                warnings.warn(f"Skipping band {band_name}: above Nyquist frequency")
+                continue
+                
+            valid_bands.append(freq_band)
+            valid_names.append(band_name)
+        
+        if not valid_bands:
+            raise ValueError("No valid frequency bands remaining after filtering")
+        
+        # Analyze each frequency band
+        band_results = {}
+        successful_analyses = 0
+        positive_causality_count = 0
+        
+        for band_name, freq_band in zip(valid_names, valid_bands):
+            if verbose:
+                print(f"Analyzing band: {band_name} ({freq_band[0]}-{freq_band[1]} Hz)")
+            
+            try:
+                band_result = self.single_band_vl_granger(X, Y, fs, freq_band, 
+                                                         **vl_granger_kwargs)
+                band_results[band_name] = band_result
+                
+                # Count successful analyses
+                if band_result['analysis_success'] and band_result['quality'] != 'poor':
+                    successful_analyses += 1
+                    if band_result['causality']:
+                        positive_causality_count += 1
+                        
+            except Exception as e:
+                warnings.warn(f"Failed to analyze band {band_name}: {e}")
+                # Create minimal failed result
+                band_results[band_name] = {
+                    'causality': False, 'analysis_success': False,
+                    'quality': 'poor', 'error': str(e), 'band_name': band_name,
+                    'frequency_band': freq_band
+                }
+        
+        # Cross-band analysis
+        cross_band_consistency = self.assess_cross_band_consistency(band_results)
+        overall_decision = self.make_overall_causality_decision(
+            band_results, cross_band_consistency, successful_analyses, positive_causality_count
+        )
+        
+        # ENHANCED: More detailed summary statistics
+        quality_distribution = {}
+        for result in band_results.values():
+            quality = result.get('quality', 'unknown')
+            quality_distribution[quality] = quality_distribution.get(quality, 0) + 1
+        
+        # Compile final results
+        final_result = {
+            'overall_causality': overall_decision['causality'],
+            'confidence': overall_decision['confidence'],
+            'evidence_strength': overall_decision['evidence_strength'],
+            
+            'band_results': band_results,
+            'cross_band_consistency': cross_band_consistency,
+            
+            'summary_stats': {
+                'total_bands_requested': len(frequency_bands),
+                'valid_bands_analyzed': len(valid_bands),
+                'successful_analyses': successful_analyses,
+                'positive_causality_count': positive_causality_count,
+                'causality_percentage': positive_causality_count / max(successful_analyses, 1),
+                'quality_distribution': quality_distribution
+            },
+            
+            'quality_warnings': self.collect_quality_warnings(band_results),
+            'sampling_rate': fs,
+            'analysis_parameters': vl_granger_kwargs
+        }
+        
+        self.last_result = final_result
+        return final_result
+    
+    def assess_cross_band_consistency(self, band_results: Dict) -> Dict:
+        """
+        ENHANCED: Better cross-band consistency assessment
+        """
+        # Filter for reliable bands only
+        reliable_bands = {name: result for name, result in band_results.items() 
+                         if (result.get('analysis_success', False) and 
+                             result.get('quality', 'poor') in ['good', 'warning'])}
+        
+        if len(reliable_bands) < 2:
+            return {'score': 0.0, 'reliable_bands_count': len(reliable_bands), 'details': 'insufficient_data'}
+        
+        # Extract metrics
+        causality_decisions = [result['causality'] for result in reliable_bands.values()]
+        bic_ratios = [result['bic_ratio'] for result in reliable_bands.values()]
+        detected_delays = [result['detected_delay'] for result in reliable_bands.values()]
+        
+        # Agreement in causality decisions
+        causality_agreement = np.mean(causality_decisions) if len(causality_decisions) > 1 else float(causality_decisions[0])
+        
+        # Consistency in BIC ratios (lower coefficient of variation = more consistent)
+        if len(bic_ratios) > 1 and np.mean(bic_ratios) > 0:
+            bic_cv = np.std(bic_ratios) / np.mean(bic_ratios)
+            bic_consistency = 1.0 / (1.0 + bic_cv)
+        else:
+            bic_consistency = 1.0
+        
+        # Consistency in detected delays
+        if len(detected_delays) > 1:
+            delay_cv = np.std(detected_delays) / max(np.mean(detected_delays), 1)
+            delay_consistency = 1.0 / (1.0 + delay_cv)
+        else:
+            delay_consistency = 1.0
+        
+        # Combined consistency score
+        overall_consistency = (0.5 * causality_agreement + 
+                             0.3 * bic_consistency + 
+                             0.2 * delay_consistency)
+        
+        return {
+            'score': float(np.clip(overall_consistency, 0.0, 1.0)),
+            'reliable_bands_count': len(reliable_bands),
+            'causality_agreement': causality_agreement,
+            'bic_consistency': bic_consistency,
+            'delay_consistency': delay_consistency,
+            'details': 'computed'
+        }
+    
+    def make_overall_causality_decision(self, band_results: Dict, 
+                                       cross_band_consistency: Dict,
+                                       successful_analyses: int,
+                                       positive_causality_count: int) -> Dict:
+        """
+        IMPROVED: More nuanced decision making
+        """
+        if successful_analyses == 0:
+            return {'causality': False, 'confidence': 0.0, 'evidence_strength': 'none', 'reason': 'no_successful_analyses'}
+        
+        causality_percentage = positive_causality_count / successful_analyses
+        consistency_score = cross_band_consistency.get('score', 0.0)
+        
+        # Enhanced decision logic
+        if causality_percentage >= 0.75 and consistency_score >= 0.6:
+            evidence_strength = 'strong'
+            base_confidence = 0.85
+            causality_decision = True
+        elif causality_percentage >= 0.5 and consistency_score >= 0.4:
+            evidence_strength = 'moderate'
+            base_confidence = 0.65
+            causality_decision = True
+        elif causality_percentage >= 0.3:
+            evidence_strength = 'weak'
+            base_confidence = 0.4
+            causality_decision = True
+        else:
+            evidence_strength = 'none'
+            base_confidence = 0.1
+            causality_decision = False
+        
+        # Adjust confidence based on number of successful analyses
+        if successful_analyses >= 4:
+            confidence_multiplier = 1.0
+        elif successful_analyses >= 2:
+            confidence_multiplier = 0.8
+        else:
+            confidence_multiplier = 0.6
+        
+        final_confidence = base_confidence * confidence_multiplier * (0.5 + 0.5 * consistency_score)
+        
+        return {
+            'causality': causality_decision,
+            'confidence': float(np.clip(final_confidence, 0.0, 1.0)),
+            'evidence_strength': evidence_strength,
+            'causality_percentage': causality_percentage,
+            'consistency_score': consistency_score
+        }
+    
+    def collect_quality_warnings(self, band_results: Dict) -> List[str]:
+        """Collect and prioritize quality warnings"""
+        warning_counts = {}
+        
+        for result in band_results.values():
+            for flag in result.get('quality_flags', []):
+                warning_counts[flag] = warning_counts.get(flag, 0) + 1
+        
+        # Sort by frequency (most common first)
+        sorted_warnings = sorted(warning_counts.items(), key=lambda x: x[1], reverse=True)
+        return [f"{warning} ({count} bands)" for warning, count in sorted_warnings]
+    
+    def plot_results(self, result: Optional[Dict] = None, show_details: bool = True, figsize: Tuple[int, int] = (15, 10)):
+        """
+        ENHANCED: Better visualization with more information
+        """
+        if result is None:
+            result = self.last_result
+        
+        if result is None:
+            raise ValueError("No results to plot. Run analysis first.")
+        
+        band_results = result['band_results']
+        band_names = list(band_results.keys())
+        
+        if not band_names:
+            print("No band results to plot.")
+            return
+        
+        # Extract data safely
+        causality_values = []
+        bic_ratios = []
+        p_values = []
+        quality_scores = []
+        delays = []
+        
+        for name in band_names:
+            result_data = band_results[name]
+            causality_values.append(int(result_data.get('causality', False)))
+            bic_ratios.append(result_data.get('bic_ratio', 0.0))
+            p_values.append(max(result_data.get('p_value', 1.0), 1e-10))  # Avoid log(0)
+            quality_scores.append(result_data.get('quality', 'unknown'))
+            delays.append(result_data.get('detected_delay', 0))
+        
+        # Color mapping
+        quality_colors = {'good': 'green', 'warning': 'orange', 'poor': 'red', 'unknown': 'gray'}
+        colors = [quality_colors.get(q, 'gray') for q in quality_scores]
+        
+        # Create plots
+        if show_details:
+            fig, ((ax1, ax2), (ax3, ax4)) = plt.subplots(2, 2, figsize=figsize)
+        else:
+            fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 6))
+        
+        y_pos = np.arange(len(band_names))
+        
+        # Plot 1: Causality by band
+        bars1 = ax1.barh(y_pos, causality_values, color=colors, alpha=0.7)
+        ax1.set_yticks(y_pos)
+        ax1.set_yticklabels(band_names)
+        ax1.set_xlabel('Causality Detected')
+        ax1.set_title('Causality Detection by Frequency Band')
+        ax1.set_xlim([0, 1.1])
+        
+        # Add quality legend
+        from matplotlib.patches import Patch
+        legend_elements = [Patch(facecolor=color, label=quality.title()) 
+                          for quality, color in quality_colors.items() 
+                          if quality in quality_scores]
+        ax1.legend(handles=legend_elements, title='Band Quality', loc='lower right')
+        
+        # Plot 2: BIC ratios
+        bars2 = ax1.barh(y_pos, bic_ratios, color=colors, alpha=0.7)
+        ax2.set_yticks(y_pos)
+        ax2.set_yticklabels(band_names)
+        ax2.set_xlabel('BIC Difference Ratio')
+        ax2.set_title('Causality Strength (BIC Ratio)')
+        ax2.axvline(x=0.3, color='red', linestyle='--', alpha=0.5, label='Threshold (γ=0.3)')
+        ax2.legend()
+        
+        if show_details:
+            # Plot 3: P-values (log scale)
+            log_p_values = -np.log10(p_values)
+            bars3 = ax3.barh(y_pos, log_p_values, color=colors, alpha=0.7)
+            ax3.set_yticks(y_pos)
+            ax3.set_yticklabels(band_names)
+            ax3.set_xlabel('-log₁₀(p-value)')
+            ax3.set_title('Statistical Significance')
+            ax3.axvline(x=-np.log10(0.05), color='red', linestyle='--', alpha=0.5, label='p=0.05')
+            ax3.legend()
+            
+            # Plot 4: Summary information
+            ax4.axis('off')
+            
+            # Format summary text
+            consistency_info = result.get('cross_band_consistency', {})
+            summary_text = f"""Overall Analysis Results:
+
+Causality Decision: {result['overall_causality']}
+Confidence: {result['confidence']:.3f}
+Evidence Strength: {result['evidence_strength']}
+
+Cross-Band Consistency: {consistency_info.get('score', 0):.3f}
+Reliable Bands: {consistency_info.get('reliable_bands_count', 0)}
+
+Summary Statistics:
+• Bands Analyzed: {result['summary_stats']['valid_bands_analyzed']}
+• Successful Analyses: {result['summary_stats']['successful_analyses']}
+• Positive Results: {result['summary_stats']['positive_causality_count']}
+• Success Rate: {result['summary_stats']['causality_percentage']:.1%}
+
+Quality Warnings:
+{chr(10).join(['• ' + w for w in result['quality_warnings'][:5]]) if result['quality_warnings'] else '• None'}
+"""
+            
+            ax4.text(0.05, 0.95, summary_text, transform=ax4.transAxes, 
+                    verticalalignment='top', fontsize=9, fontfamily='monospace',
+                    bbox=dict(boxstyle="round,pad=0.3", facecolor="lightgray", alpha=0.5))
+        
+        plt.tight_layout()
+        plt.show()
+
+# Convenience function with better defaults
+def frequency_band_vl_granger_analysis(X, Y, fs, frequency_bands=None, 
+                                      band_names=None, gamma=0.3, **kwargs):
+    """
+    IMPROVED: Convenience function with better defaults
+    """
+
+    analyzer = FrequencyBandVLGranger()
+    return analyzer.multi_band_vl_granger(X, Y, fs, frequency_bands, band_names, 
+                                        gamma=gamma, **kwargs)

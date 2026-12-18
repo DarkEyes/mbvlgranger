@@ -1,0 +1,8 @@
+{
+  "notebook_sha256": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+  "frozen_manifest_sha256": "4a0745810de949165bbca10875fc21f6586cd89ee3b77c56e764b8baef7d9f2a",
+  "signed_band_fits_sha256": "3a26a7ab8bbc0da5b0b32619aac648712477c299a8586e3b7b80f3ea3ad372f7",
+  "june_reference_commit": "c6eb9d85",
+  "signed_prediction_parity": 300,
+  "restricted_fixed_matches": 30
+}

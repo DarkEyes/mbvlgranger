@@ -1,0 +1,34 @@
+{
+  "frozen_mat_hashes_checked": 300,
+  "frozen_causal_datasets_scored": 150,
+  "proportion_causal_datasets_scored": 180,
+  "frozen_exports_verified_against_live_alignment": 10,
+  "supplementary_order_rows_and_bic_checks": 180,
+  "source_sha256": {
+    "bandpass-granger.ipynb": "52ab60d5713cbc6a72ffd9551da50331c748bb74b5c055177a05a352c84a740e",
+    "synthetic_final/dataset_hashes.csv": "4a0745810de949165bbca10875fc21f6586cd89ee3b77c56e764b8baef7d9f2a",
+    "synthetic_final/data/dataset_metadata.json": "e94dd6e6007ea4d1fc6afff31c4c6e00eff83df037188301285974254f25d26e",
+    "synthetic_final/mb_band_regressions_and_lags.csv": "3a26a7ab8bbc0da5b0b32619aac648712477c299a8586e3b7b80f3ea3ad372f7",
+    "synthetic_final/config.json": "f7a50b2b304015cbf3fb1f83aef83f0f04aa10e200c1f1dfa685cea70f187ef4",
+    "synthetic_final/evaluate_notebook.py": "bb8beb4711b6fa6239ef5b4522495c75c70d26c0a489e86b66c50546ae2fd74c",
+    "variable_lag_proportion/generate.R": "97fb78584cf8eee03b5bc676f2935a975aedd484d41c997f92655d8b7820264d",
+    "variable_lag_proportion/config.json": "05a12b947f65f3469aedfa515dfb48dd22b889968621a0d4dfee8a5730b5d363",
+    "variable_lag_proportion/datasets.csv": "2a9a52db65e38584f1f5b2849bac09e4ac670dcad3c533adb93ccef11864068d",
+    "variable_lag_proportion/delay_maps.csv": "d34c85b95ebdbb9b5736237d8bd5bdfe4f8abb126d5160cdf7145cc066b454ea",
+    "variable_lag_proportion/notebook_predictions.csv": "a28f87c948e8bbfa3f7f0760eca3764ce57d75f57ecad70bdd265e6e7e7efced",
+    "synthetic_revision/generate.py": "9a8e269a62613f0fcc1efb2dd7e85c6f037d0dd2b00053590a1a8544b2e772f2",
+    "gg_differentiation/vlgc_paper_replication/generate.R": "1543e041fb21a6bfb4972b004788581709d4680684c7a1bf820c5ba8355879c5",
+    "gg_differentiation/vlgc_paper_replication/pack.py": "226d51c36dc86aa357b86793dfde2a8572e61b07702d04f2c24d3224fcd31180",
+    "lag_failure_diagnostics/r_installed_source.txt": "ac8ec6d4c3bf30b29c1eedf03549f43efa4c9457a5a524b57ff7328413cccbff"
+  },
+  "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "native_VLTimeCausality": "0.1.5",
+  "python_dependencies": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "statsmodels": "0.14.4",
+    "dtaidistance": "2.3.13",
+    "matplotlib": "3.10.3"
+  }
+}
