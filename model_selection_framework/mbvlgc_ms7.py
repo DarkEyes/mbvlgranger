@@ -16,6 +16,7 @@ Outputs added on 19 December 2026 (they do not change any decision; 153 saved de
   bands        the bands of H3 when H3 is the selected model;
   band_p       with band_test=True, a p value per tested band (see the comment in _direction);
   tested_bands the bands that band_p refers to: the bands of H3, or every band of the user if bands is given.
+  delay_path   the delay path of H2, one value per sample.
 Option added on 19 December 2026: bands=[(low, high), ...] replaces the octave bands by bands from the user.
 All reported tables use the octave bands.
 """
@@ -116,8 +117,10 @@ def _direction(source, target, fs, hmax, seed, h1_removed, h1_yes, band_test=Fal
                 tb = aligned(y, np.roll(x, int(sft)), c[0], fs, hmax, half, c[2], c[3])[0][rows]
                 ge += int(oos_t(tgt, others, np.hstack([others, tb]))[0] >= t_real)
             band_p.append((1 + ge) / (20 * m))
+    # delay_path: the delay of H2 at every sample (in samples, between 1 and hmax), estimated from past data only.
+    # Output only. The decision above does not use this return value.
     return dict(flag=flag, selected=selected, reported=selected if flag else "H0", gain=gain, bands=bands_h3, band_p=band_p,
-                tested_bands=[c[0] for c in tested])
+                tested_bands=[c[0] for c in tested], delay_path=np.asarray(bb[4]))
 
 
 def mbvlgc_pair(x, y, fs=1.0, hmax=25, seed=0, band_test=False, bands=None):

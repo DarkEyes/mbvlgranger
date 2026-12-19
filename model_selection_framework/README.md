@@ -22,12 +22,104 @@ For the question "does X cause Y?", the framework compares four prediction model
   pair, and the decision uses H2 and H3 only.
 - **Input.** The user gives the maximum delay only. Bands from the user are an option.
 
+## Manual
+
+### 1. Setup
+
+- Clone this repository and work inside the folder `model_selection_framework`.
+- Install the Python packages: `pip install numpy scipy pandas`.
+- Make sure that a C compiler (`gcc`) is available. The method compiles one small C function at the first call.
+- Note that the method file reads one configuration file from `real_world_camels/final_execution`. Hence, the folder
+  must stay inside the repository.
+
+### 2. Quick start
+
 ```python
+import numpy as np
 from mbvlgc_ms7 import mbvlgc_pair
-r = mbvlgc_pair(x, y, fs=1.0, hmax=60)          # x, y: one-dimensional arrays; hmax: maximum delay in samples
-r["flag_fwd"], r["reported_fwd"]                # decision and reported model for "x causes y"
-r["flag_rev"], r["reported_rev"]                # decision and reported model for "y causes x"
+
+rng = np.random.default_rng(0)
+x = rng.standard_normal(4000)
+y = np.r_[np.zeros(20), x[:-20]] + rng.standard_normal(4000)   # x causes y with a delay of 20 samples
+
+r = mbvlgc_pair(x, y, fs=1.0, hmax=60)
+print(r["flag_fwd"], r["reported_fwd"])            # True H2    "x causes y", with one time-varying delay
+print(r["flag_rev"], r["reported_rev"])            # False H0   no claim for "y causes x"
+print(np.median(r["delay_path_fwd"][2000:]))       # 20.0       the estimated delay in samples
 ```
+
+This call takes about three seconds on one processor core.
+
+### 3. Inputs
+
+| Argument | Meaning | Default |
+|---|---|---|
+| `x`, `y` | Two series of equal length, sampled at the same times. The framework needs at least 128 samples. Our results use 4000 samples or more. | required |
+| `hmax` | The maximum delay in samples. This is the only choice that the user must make. | 25 |
+| `fs` | The sampling rate. It only sets the unit of the bands. With `fs=160`, a band `(4, 8)` means 4 to 8 Hz. | 1.0 |
+| `seed` | The random seed of the shifted copies in the test. | 0 |
+| `bands` | Optional bands from the user as a list of `(low, high)` in the unit of `fs`. `None` marks an open end. | octave bands |
+| `band_test` | If `True`, the framework also runs the test per band (Section 6). | `False` |
+
+**How to choose `hmax`.** Set `hmax` to the longest delay that is plausible for the system, in samples. If you
+compare with other methods, then give every method the same maximum delay.
+
+### 4. Outputs
+
+`mbvlgc_pair` returns a dictionary. Keys that end in `_fwd` answer "does x cause y?". Keys that end in `_rev` answer
+"does y cause x?".
+
+| Key | Meaning |
+|---|---|
+| `flag` | The decision: `True` means yes at level 0.05. |
+| `selected` | The model that the framework chose on the first half of the record: `H1`, `H2`, or `H3`. |
+| `reported` | The chosen model if the decision is yes, and `H0` if the decision is no. |
+| `gain` | The share of the squared prediction error of H0 that the chosen model removes on the second half. |
+| `delay_path` | The delay of H2 at every sample, in samples, estimated from past data only. |
+| `bands` | The bands of H3, if H3 is the chosen model. |
+| `tested_bands`, `band_p` | With `band_test=True`: the tested bands and one p value per band (Section 6). |
+| `granger_p` | The p value of the standard Granger test on the whole record. |
+| `h1_both` (no suffix) | `True` if the standard Granger test says yes in both directions. Then H1 was removed for this pair. |
+
+### 5. How to read the answer
+
+| `flag_fwd` | `flag_rev` | Reading |
+|---|---|---|
+| `True` | `False` | x causes y. |
+| `False` | `True` | y causes x. |
+| `True` | `True` | A relation in both directions. This is correct for a system with feedback. Otherwise, the direction is unknown. |
+| `False` | `False` | No claim. |
+
+- **The model.** `H1` means that fixed lags describe the relation. `H2` means one delay that can change over time.
+  `H3` means a separate delay per frequency band.
+- **The delay.** Use `delay_path` to see how the delay changes over time. We checked this output for `H2` only.
+
+### 6. Bands from the user and the test per band
+
+```python
+eeg_bands = [(1, 4), (4, 8), (8, 13), (13, 30), (30, 45)]        # delta, theta, alpha, beta, low gamma in Hz
+r = mbvlgc_pair(x, y, fs=160.0, hmax=19, bands=eeg_bands, band_test=True)
+m = len(r["tested_bands_fwd"])
+for band, p in zip(r["tested_bands_fwd"], r["band_p_fwd"]):
+    print(band, "passes" if p <= 0.05 / m else "does not pass")
+```
+
+- **Question of the test.** "Does this band improve the prediction beyond the other bands?"
+- **Rule.** A band passes if its p value is at most 0.05 divided by the number of tested bands.
+- **With bands from the user.** The test covers every band of the user for every positive decision.
+- **With the default octave bands.** The test covers the bands of H3 and runs only if H3 is the chosen model.
+- **Time.** The test adds between a few seconds and one minute per pair.
+- **Caution.** The set in `bands` can contain a band without a relation. Use the test per band before you name a
+  band. A band next to a band with a relation can pass, because the filters are not sharp.
+
+### 7. Limits
+
+- The framework uses the first half of the record for the choice and the second half for the test. Hence, it needs a
+  longer record than a method with one test on the whole record.
+- A cause with a dominant periodic component does not allow a decision on the direction.
+- The framework analyzes one pair of series. It does not handle hidden common drivers.
+
+## Files of the method
 
 `mbvlgc_ms7.py` is the final method. It imports helper functions from `mbvlgc_ms.py`, `mbvlgc_ms3.py`,
 `mbvlgc_ms4.py`, `mbvlgc_v2.py`, `mbvlgc_v3.py`, and `mbvlgc_direction.py`. These files are unchanged copies of the
@@ -78,7 +170,7 @@ after a stop.
 - A C compiler (`gcc`). The online alignment compiles a small C function at the first call.
 - R with `VLTimeCausality` (0.1.5) and `RTransferEntropy` (0.2.21) for the three R baselines.
 
-## Honest limits
+## Limits of the reported results
 
 - The claims hold for records of 4000 samples or more and a coupling of at least 0.5 in the simulation.
 - On CAMELS, the framework makes no claim in 22 of 90 basins.

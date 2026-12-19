@@ -59,4 +59,11 @@ Raw CAMELS and EEG inputs are acquired from their cited datasets under their res
 
 ## Model selection framework (19 December 2026)
 
-The folder [`model_selection_framework`](model_selection_framework/README.md) holds the version of MB-VLGC that selects among the standard Granger model, one time-varying delay, and one time-varying delay per frequency band, together with its experiments and saved results. It adds to this repository and changes none of the files above.
+The folder [`model_selection_framework`](model_selection_framework/README.md) holds the version of MB-VLGC that selects among the standard Granger model, one time-varying delay, and one time-varying delay per frequency band, together with its experiments and saved results. It adds to this repository and changes none of the files above. Its README is the manual of this version.
+
+```python
+from mbvlgc_ms7 import mbvlgc_pair              # run inside the folder model_selection_framework
+r = mbvlgc_pair(x, y, fs=1.0, hmax=60)          # hmax: the maximum delay in samples, the only required choice
+r["flag_fwd"], r["reported_fwd"]                # decision and model for "x causes y"
+r["flag_rev"], r["reported_rev"]                # decision and model for "y causes x"
+```
