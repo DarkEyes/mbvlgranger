@@ -1,0 +1,5 @@
+case,ours_fwd,ours_rev,form_fwd,form_rev,h1_both,granger_fwd,granger_rev,pcmci_fwd,vlg_fwd,gg_fwd,pcmci_rev,vlg_rev,gg_rev
+observed,True,False,H2,H0,True,True,True,True,False,True,False,False,True
+upstream shifted 30 days,False,False,H0,H0,False,False,False,False,False,False,False,False,False
+upstream shifted 60 days,False,False,H0,H0,False,False,False,False,False,False,False,False,False
+upstream shifted 90 days,False,False,H0,H0,False,False,False,False,False,False,False,False,False

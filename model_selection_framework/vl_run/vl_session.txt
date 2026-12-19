@@ -1,0 +1,4 @@
+R version 4.5.0 (2025-04-11)
+VLTimeCausality 0.1.5
+RTransferEntropy 0.2.21
+dtw 1.23.1

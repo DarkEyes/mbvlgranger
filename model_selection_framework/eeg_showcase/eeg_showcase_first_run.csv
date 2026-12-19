@@ -1,0 +1,21 @@
+subject,run,condition,n,h1_both,flag_fwd,selected_fwd,reported_fwd,in_delta_fwd,p_delta_fwd,pass_delta_fwd,in_theta_fwd,p_theta_fwd,pass_theta_fwd,in_alpha_fwd,p_alpha_fwd,pass_alpha_fwd,in_beta_fwd,p_beta_fwd,pass_beta_fwd,in_low_gamma_fwd,p_low_gamma_fwd,pass_low_gamma_fwd,flag_rev,selected_rev,reported_rev,in_delta_rev,p_delta_rev,pass_delta_rev,in_theta_rev,p_theta_rev,pass_theta_rev,in_alpha_rev,p_alpha_rev,pass_alpha_rev,in_beta_rev,p_beta_rev,pass_beta_rev,in_low_gamma_rev,p_low_gamma_rev,pass_low_gamma_rev
+S001,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S002,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S003,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S004,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S005,R01,eyes open,9440,True,True,H3,H3,True,0.0125,True,True,0.0125,True,True,0.175,False,True,0.0125,True,False,,False,False,H2,H0,False,,False,False,,False,False,,False,False,,False,False,,False
+S006,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S007,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S008,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S009,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,False,H2,H0,False,,False,False,,False,False,,False,False,,False,False,,False
+S010,R01,eyes open,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,False,H2,H0,False,,False,False,,False,False,,False,False,,False,False,,False
+S001,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S002,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S003,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S004,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H3,H3,True,0.016666666666666666,True,True,0.016666666666666666,True,True,0.95,False,False,,False,False,,False
+S005,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,False,H2,H0,False,,False,False,,False,False,,False,False,,False,False,,False
+S006,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S007,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S008,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False
+S009,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,False,H2,H0,False,,False,False,,False,False,,False,False,,False,False,,False
+S010,R02,eyes closed,9440,True,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False,True,H2,H2,False,,False,False,,False,False,,False,False,,False,False,,False

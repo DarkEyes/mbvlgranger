@@ -1,0 +1,43 @@
+Showcase: bands from the user and the test per band on resting EEG (PhysioNet EEG Motor Movement/Imagery, 160 Hz).
+
+Settings fixed before the run (taken from the EEG protocol of 18 December 2026, eeg_physionet/config.json):
+  recordings     subjects S001 to S010, run R01 (eyes open) and run R02 (eyes closed), recorded reference
+  pair           F1 and FC1. Direction "fwd" is F1 -> FC1 (anterior to posterior), "rev" is FC1 -> F1.
+  preparation    one second removed at each end (9440 samples remain); no other filter
+  maximum delay  19 samples (118.75 ms), the primary horizon of the protocol
+  bands (Hz)     delta 1-4, theta 4-8, alpha 8-13, beta 13-30, low gamma 30-45, given to the method as user bands
+Expectation written before the run (Hillebrand et al., PNAS 2016; eyes-closed resting state):
+  theta: F1 -> FC1.   alpha and beta: FC1 -> F1.   delta and low gamma: no expectation.
+Method: mbvlgc_ms7.mbvlgc_pair(..., bands=user bands, band_test=True).
+
+Two analyses exist, and both are kept.
+  First run (eeg_showcase/eeg_showcase_first_run.csv, eeg_showcase_first_run_summary.txt): the test per band was
+    reported only if the multi-band model H3 was the selected model. The framework selected H2 in 38 of 40 cases,
+    so a band result existed for 2 cases only.
+  Second analysis (this script): with bands from the user, the test covers every band of the user and is reported
+    for every positive decision, whether or not H3 is selected. We chose this design after we saw the first run.
+    The pair, the bands, the maximum delay, the seeds, and the expectation are unchanged. The decisions are the same
+    as in the first run. The band results of this analysis are exploratory.
+Input files: eeg_showcase/inputs/SxxxRyy.edf (not in the package; https://physionet.org/content/eegmmidb/1.0.0/).
+Outputs: eeg_showcase/eeg_showcase.csv and eeg_showcase_summary.txt. Results are saved after every recording.
+
+eyes closed: 10 recordings | standard Granger test yes in both directions: 10
+  F1 -> FC1: decision yes in 10 | reported form {'H2': 10}
+  FC1 -> F1: decision yes in 8 | reported form {'H2': 7, 'H0': 2, 'H3': 1}
+  band          expected | F1 -> FC1: tested, passes | FC1 -> F1: tested, passes   (number of subjects, of 10)
+  delta             none |        10       8        |         8       4
+  theta        F1 -> FC1 |        10       7        |         8       2
+  alpha        FC1 -> F1 |        10       4        |         8       5
+  beta         FC1 -> F1 |        10       1        |         8       2
+  low_gamma         none |        10       3        |         8       2
+
+eyes open: 10 recordings | standard Granger test yes in both directions: 10
+  F1 -> FC1: decision yes in 10 | reported form {'H2': 9, 'H3': 1}
+  FC1 -> F1: decision yes in 7 | reported form {'H2': 7, 'H0': 3}
+  band          expected | F1 -> FC1: tested, passes | FC1 -> F1: tested, passes   (number of subjects, of 10)
+  delta             none |        10       8        |         7       4
+  theta        F1 -> FC1 |        10       6        |         7       3
+  alpha        FC1 -> F1 |        10       3        |         7       2
+  beta         FC1 -> F1 |        10       1        |         7       1
+  low_gamma         none |        10       3        |         7       0
+

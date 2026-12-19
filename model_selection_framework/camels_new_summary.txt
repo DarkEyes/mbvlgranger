@@ -1,0 +1,7 @@
+CAMELS, 60 new basins: 60 basins, 240 tests on shifted rainfall; H1 yes in both directions: 40 basins, 2 shifted pairs
+  method                  fwd  rev  shifted  precision  recall     F1
+  MB-VLGC (ours)           40    8   10/240      0.690   0.667  0.678
+  PCMCI+                   53   31   77/240      0.329   0.883  0.480
+  Granger-Geweke           57   36    3/240      0.594   0.950  0.731
+  Normal Granger           57   43   16/240      0.491   0.950  0.648
+  Variable-Lag Granger      0    0    0/240        nan   0.000    nan
