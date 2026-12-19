@@ -1,0 +1,38 @@
+Small case for the test per band of the multi-band model H3 (pilot size).
+
+Question: if only one part of the cause carries the relation, does the test per band name the bands of this part?
+Source and noise as in run_final_sim.py (4000 samples, maximum delay 60, coupling 1.0). Cases, 10 pairs each:
+  FAST   S(t) = X_fast(t - d_t), one delay that moves between the 4 values 8, 24, 40, 56. True bands: above 1/16.
+  SLOW   S(t) = X_slow(t - d_t), the same kind of delay. True bands: below 1/16 cycles per sample.
+  BOTH   S(t) = X_slow(t - 44) + X_fast(t - 20), the family B. True bands: all.
+The split of X into the slow and the fast part uses a second-order filter. Hence the octave bands next to
+1/16 (1/32 to 1/16 and 1/16 to 1/8) contain a share of both parts.
+New seeds (50000000+). Output: bandcase/bandcase.csv and bandcase_summary.txt. Results are saved after every pair.
+
+FAST: 10 pairs | correct direction 9 | reported form {'H3': 10}
+  band (cycles per sample)    true  in the set  passes test   (of 10 pairs with a reported H3)
+  above 1/4                    yes          10           10
+  1/8 to 1/4                   yes          10           10
+  1/16 to 1/8                  yes          10            4
+  1/32 to 1/16                  no           8            0
+  1/64 to 1/32                  no           8            0
+  below 1/64                    no           8            0
+
+SLOW: 10 pairs | correct direction 9 | reported form {'H2': 8, 'H3': 2}
+  band (cycles per sample)    true  in the set  passes test   (of 2 pairs with a reported H3)
+  above 1/4                     no           0            0
+  1/8 to 1/4                    no           1            0
+  1/16 to 1/8                   no           2            2
+  1/32 to 1/16                 yes           2            1
+  1/64 to 1/32                 yes           2            0
+  below 1/64                   yes           2            2
+
+BOTH: 10 pairs | correct direction 10 | reported form {'H3': 10}
+  band (cycles per sample)    true  in the set  passes test   (of 10 pairs with a reported H3)
+  above 1/4                    yes          10           10
+  1/8 to 1/4                   yes          10           10
+  1/16 to 1/8                  yes          10           10
+  1/32 to 1/16                 yes          10           10
+  1/64 to 1/32                 yes          10            6
+  below 1/64                   yes          10           10
+

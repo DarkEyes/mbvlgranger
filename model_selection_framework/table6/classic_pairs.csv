@@ -1,0 +1,4 @@
+pair,n,hmax,ours,form,granger,pcmci,gg,vlg
+Old Faithful,271,4,1/0,H1,1/0,1/0,1/0,1/0
+Gas Furnace,296,6,1/0,H1,1/0,0/0,1/0,0/0
+Chicken-Egg (egg -> chicken),54,11,error: Digital filter critical frequencies must be 0 < Wn < fs/2 (f,,,0/0,1/0,0/0

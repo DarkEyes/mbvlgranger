@@ -1,0 +1,70 @@
+All families, coupling 0.5 and 1.0: 360 causal pairs, 480 negatives
+  method                  fwd  rev   indep.  precision  recall     F1
+  MB-VLGC (ours)          354   21    3/120      0.937   0.983  0.959
+  PCMCI+                  360   48   17/120      0.847   1.000  0.917
+  Variable-Lag Granger    181    0    1/120      0.995   0.503  0.668
+  Normal Granger          198   40    4/120      0.818   0.550  0.658
+  Granger-Geweke          184    9    0/120      0.953   0.511  0.665
+
+Coupling 0.5: 180 causal pairs, 300 negatives
+  method                  fwd  rev   indep.  precision  recall     F1
+  MB-VLGC (ours)          174   15    3/120      0.906   0.967  0.935
+  PCMCI+                  180   29   17/120      0.796   1.000  0.887
+  Variable-Lag Granger     58    0    1/120      0.983   0.322  0.485
+  Normal Granger           68   20    4/120      0.739   0.378  0.500
+  Granger-Geweke           61    2    0/120      0.968   0.339  0.502
+
+Coupling 1.0: 180 causal pairs, 300 negatives
+  method                  fwd  rev   indep.  precision  recall     F1
+  MB-VLGC (ours)          180    6    3/120      0.952   1.000  0.976
+  PCMCI+                  180   19   17/120      0.833   1.000  0.909
+  Variable-Lag Granger    123    0    1/120      0.992   0.683  0.809
+  Normal Granger          130   20    4/120      0.844   0.722  0.778
+  Granger-Geweke          123    7    0/120      0.946   0.683  0.794
+
+Fixed response over short lags: 40 causal pairs, 160 negatives
+  method                  fwd  rev   indep.  precision  recall     F1
+  MB-VLGC (ours)           40    2    3/120      0.889   1.000  0.941
+  PCMCI+                   40    2   17/120      0.678   1.000  0.808
+  Variable-Lag Granger      0    0    1/120      0.000   0.000    nan
+  Normal Granger           40   16    4/120      0.667   1.000  0.800
+  Granger-Geweke           40    6    0/120      0.870   1.000  0.930
+
+One delay, long or moving: 160 causal pairs, 280 negatives
+  method                  fwd  rev   indep.  precision  recall     F1
+  MB-VLGC (ours)          158    8    3/120      0.935   0.988  0.960
+  PCMCI+                  160   21   17/120      0.808   1.000  0.894
+  Variable-Lag Granger    104    0    1/120      0.990   0.650  0.785
+  Normal Granger           86   11    4/120      0.851   0.537  0.659
+  Granger-Geweke           77    1    0/120      0.987   0.481  0.647
+
+Moving delay per band: 120 causal pairs, 240 negatives
+  method                  fwd  rev   indep.  precision  recall     F1
+  MB-VLGC (ours)          116   10    3/120      0.899   0.967  0.932
+  PCMCI+                  120   21   17/120      0.759   1.000  0.863
+  Variable-Lag Granger     58    0    1/120      0.983   0.483  0.648
+  Normal Granger           32    9    4/120      0.711   0.267  0.388
+  Granger-Geweke           27    2    0/120      0.931   0.225  0.362
+
+Constant delay per band: 40 causal pairs, 160 negatives
+  method                  fwd  rev   indep.  precision  recall     F1
+  MB-VLGC (ours)           40    1    3/120      0.909   1.000  0.952
+  PCMCI+                   40    4   17/120      0.656   1.000  0.792
+  Variable-Lag Granger     19    0    1/120      0.950   0.475  0.633
+  Normal Granger           40    4    4/120      0.833   1.000  0.909
+  Granger-Geweke           40    0    0/120      1.000   1.000  1.000
+
+Form reported by ours, forward, counts per family (both couplings)
+form_fwd  H1  H2  H3  H0
+family                  
+P1        24  16   0   0
+P2-1       5  35   0   0
+P2-2       0  34   5   1
+P2-4       0  35   5   0
+P2-6       0  30   9   1
+P3-2       0  21  19   0
+P3-4       0   3  36   1
+P3-6       0   3  34   3
+B          0   0  40   0
+Matching form reported: 287 of 360 causal pairs (80%)
+H1 said yes in both directions: 24 of 360 causal pairs, 0 of 60 independent pairs

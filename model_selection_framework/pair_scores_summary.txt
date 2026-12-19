@@ -1,0 +1,280 @@
+Pair-level scores from saved results. No method is run here.
+
+Definitions
+  causal pair      a pair (X, Y) where X causes Y by construction (simulation) or by physics (rainfall and discharge)
+  unrelated pair   a pair with no relation (independent series, or rainfall shifted by 5 or 9 years)
+  answer           the two decisions of a method on a pair: "X causes Y" (true direction) and "Y causes X" (reverse)
+  correct answer   causal pair: yes for the true direction and no for the reverse. Unrelated pair: no for both.
+  claim            a pair where the method says yes in at least one direction
+  true positive    a causal pair with a correct answer
+  precision        true positives / pairs with a claim (causal and unrelated)
+  recall           true positives / causal pairs
+  F1               2 * precision * recall / (precision + recall)
+  both             causal pairs with yes in both directions (counted as wrong)
+  reverse only     causal pairs with yes for the reverse direction only (a claim, not a true positive)
+  no claim         causal pairs with no in both directions
+  false claims     unrelated pairs with a claim
+  average row      the plain mean over the rows above it
+
+Methods from the R package VLTimeCausality 0.1.5 (CRAN), run by vl_run/run_vl.R on the same series (export_vl_run.py)
+  VLGC             Variable-Lag Granger causality, main flag of the package (BIC difference ratio >= 0.5)
+  VLGC, F test     the same method with its F test flag at level 0.05 (shown for information)
+  TE               transfer entropy, yes if TE(X -> Y) / TE(Y -> X) > 1 (no test, nboot = 0)
+  VLTE             variable-lag transfer entropy, flag of the package with nboot = 0 (ratio > 1, no test)
+The Python port of Variable-Lag Granger used in earlier summaries is replaced by the R package here.
+
+============================== SIMULATION (4000 samples, maximum delay 60 for every method)
+
+All families, coupling 0.5 and 1.0: 360 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)             334    20        1        5        3/60      0.933   0.928  0.930
+  PCMCI+                     312    48        0        0       17/60      0.828   0.867  0.847
+  Granger-Geweke             177     7        2      174        0/60      0.952   0.492  0.648
+  Normal Granger             174    24       16      146        4/60      0.798   0.483  0.602
+  VLGC (R)                    16     0        0      344        0/60      1.000   0.044  0.085
+  TE (R)                     184     0      176        0       60/60      0.438   0.511  0.472
+  VLTE (R)                   304     0        0       56       46/60      0.869   0.844  0.856
+  VLGC, F test (R)           360     0        0        0       59/60      0.859   1.000  0.924
+
+Coupling 0.5: 180 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)             160    14        1        5        3/60      0.899   0.889  0.894
+  PCMCI+                     151    29        0        0       17/60      0.766   0.839  0.801
+  Granger-Geweke              60     1        1      118        0/60      0.968   0.333  0.496
+  Normal Granger              60     8       12      100        4/60      0.714   0.333  0.455
+  VLGC (R)                     0     0        0      180        0/60        nan   0.000  0.000
+  TE (R)                      80     0      100        0       60/60      0.333   0.444  0.381
+  VLTE (R)                   152     0        0       28       46/60      0.768   0.844  0.804
+  VLGC, F test (R)           180     0        0        0       59/60      0.753   1.000  0.859
+
+Coupling 1.0: 180 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)             174     6        0        0        3/60      0.951   0.967  0.959
+  PCMCI+                     161    19        0        0       17/60      0.817   0.894  0.854
+  Granger-Geweke             117     6        1       56        0/60      0.944   0.650  0.770
+  Normal Granger             114    16        4       46        4/60      0.826   0.633  0.717
+  VLGC (R)                    16     0        0      164        0/60      1.000   0.089  0.163
+  TE (R)                     104     0       76        0       60/60      0.433   0.578  0.495
+  VLTE (R)                   152     0        0       28       46/60      0.768   0.844  0.804
+  VLGC, F test (R)           180     0        0        0       59/60      0.753   1.000  0.859
+
+Fixed response over short lags: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              38     2        0        0        3/60      0.884   0.950  0.916
+  PCMCI+                      38     2        0        0       17/60      0.667   0.950  0.784
+  Granger-Geweke              34     6        0        0        0/60      0.850   0.850  0.850
+  Normal Granger              24    16        0        0        4/60      0.545   0.600  0.571
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      40     0        0        0       60/60      0.400   1.000  0.571
+  VLTE (R)                    40     0        0        0       46/60      0.465   1.000  0.635
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+One delay, long or moving: 160 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)             150     8        0        2        3/60      0.932   0.938  0.935
+  PCMCI+                     139    21        0        0       17/60      0.785   0.869  0.825
+  Granger-Geweke              76     1        0       83        0/60      0.987   0.475  0.641
+  Normal Granger              82     4        7       67        4/60      0.845   0.512  0.638
+  VLGC (R)                    16     0        0      144        0/60      1.000   0.100  0.182
+  TE (R)                      67     0       93        0       60/60      0.305   0.419  0.353
+  VLTE (R)                   138     0        0       22       46/60      0.750   0.863  0.802
+  VLGC, F test (R)           160     0        0        0       59/60      0.731   1.000  0.844
+
+Moving delay per band: 120 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)             107     9        1        3        3/60      0.892   0.892  0.892
+  PCMCI+                      99    21        0        0       17/60      0.723   0.825  0.770
+  Granger-Geweke              27     0        2       91        0/60      0.931   0.225  0.362
+  Normal Granger              32     0        9       79        4/60      0.711   0.267  0.388
+  VLGC (R)                     0     0        0      120        0/60        nan   0.000  0.000
+  TE (R)                      56     0       64        0       60/60      0.311   0.467  0.373
+  VLTE (R)                    97     0        0       23       46/60      0.678   0.808  0.738
+  VLGC, F test (R)           120     0        0        0       59/60      0.670   1.000  0.803
+
+Constant delay per band: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              39     1        0        0        3/60      0.907   0.975  0.940
+  PCMCI+                      36     4        0        0       17/60      0.632   0.900  0.742
+  Granger-Geweke              40     0        0        0        0/60      1.000   1.000  1.000
+  Normal Granger              36     4        0        0        4/60      0.818   0.900  0.857
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      21     0       19        0       60/60      0.210   0.525  0.300
+  VLTE (R)                    29     0        0       11       46/60      0.387   0.725  0.504
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P1: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              38     2        0        0        3/60      0.884   0.950  0.916
+  PCMCI+                      38     2        0        0       17/60      0.667   0.950  0.784
+  Granger-Geweke              34     6        0        0        0/60      0.850   0.850  0.850
+  Normal Granger              24    16        0        0        4/60      0.545   0.600  0.571
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      40     0        0        0       60/60      0.400   1.000  0.571
+  VLTE (R)                    40     0        0        0       46/60      0.465   1.000  0.635
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P2-1: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              40     0        0        0        3/60      0.930   1.000  0.964
+  PCMCI+                      33     7        0        0       17/60      0.579   0.825  0.680
+  Granger-Geweke              39     1        0        0        0/60      0.975   0.975  0.975
+  Normal Granger              37     3        0        0        4/60      0.841   0.925  0.881
+  VLGC (R)                    16     0        0       24        0/60      1.000   0.400  0.571
+  TE (R)                      17     0       23        0       60/60      0.170   0.425  0.243
+  VLTE (R)                    37     0        0        3       46/60      0.446   0.925  0.602
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P2-2: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              36     3        0        1        3/60      0.857   0.900  0.878
+  PCMCI+                      32     8        0        0       17/60      0.561   0.800  0.660
+  Granger-Geweke              20     0        0       20        0/60      1.000   0.500  0.667
+  Normal Granger              20     1        1       18        4/60      0.769   0.500  0.606
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      22     0       18        0       60/60      0.220   0.550  0.314
+  VLTE (R)                    38     0        0        2       46/60      0.452   0.950  0.613
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P2-4: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              37     3        0        0        3/60      0.860   0.925  0.892
+  PCMCI+                      38     2        0        0       17/60      0.667   0.950  0.784
+  Granger-Geweke              16     0        0       24        0/60      1.000   0.400  0.571
+  Normal Granger              19     0        3       18        4/60      0.731   0.475  0.576
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      16     0       24        0       60/60      0.160   0.400  0.229
+  VLTE (R)                    29     0        0       11       46/60      0.387   0.725  0.504
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P2-6: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              37     2        0        1        3/60      0.881   0.925  0.902
+  PCMCI+                      36     4        0        0       17/60      0.632   0.900  0.742
+  Granger-Geweke               1     0        0       39        0/60      1.000   0.025  0.049
+  Normal Granger               6     0        3       31        4/60      0.462   0.150  0.226
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      12     0       28        0       60/60      0.120   0.300  0.171
+  VLTE (R)                    34     0        0        6       46/60      0.425   0.850  0.567
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P3-2: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              38     2        0        0        3/60      0.884   0.950  0.916
+  PCMCI+                      32     8        0        0       17/60      0.561   0.800  0.660
+  Granger-Geweke              20     0        1       19        0/60      0.952   0.500  0.656
+  Normal Granger              21     0        2       17        4/60      0.778   0.525  0.627
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      17     0       23        0       60/60      0.170   0.425  0.243
+  VLTE (R)                    34     0        0        6       46/60      0.425   0.850  0.567
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P3-4: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              36     3        0        1        3/60      0.857   0.900  0.878
+  PCMCI+                      34     6        0        0       17/60      0.596   0.850  0.701
+  Granger-Geweke               6     0        0       34        0/60      1.000   0.150  0.261
+  Normal Granger               8     0        3       29        4/60      0.533   0.200  0.291
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      22     0       18        0       60/60      0.220   0.550  0.314
+  VLTE (R)                    32     0        0        8       46/60      0.410   0.800  0.542
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family P3-6: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              33     4        1        2        3/60      0.805   0.825  0.815
+  PCMCI+                      33     7        0        0       17/60      0.579   0.825  0.680
+  Granger-Geweke               1     0        1       38        0/60      0.500   0.025  0.048
+  Normal Granger               3     0        4       33        4/60      0.273   0.075  0.118
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      17     0       23        0       60/60      0.170   0.425  0.243
+  VLTE (R)                    31     0        0        9       46/60      0.403   0.775  0.530
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+Family B: 40 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              39     1        0        0        3/60      0.907   0.975  0.940
+  PCMCI+                      36     4        0        0       17/60      0.632   0.900  0.742
+  Granger-Geweke              40     0        0        0        0/60      1.000   1.000  1.000
+  Normal Granger              36     4        0        0        4/60      0.818   0.900  0.857
+  VLGC (R)                     0     0        0       40        0/60        nan   0.000  0.000
+  TE (R)                      21     0       19        0       60/60      0.210   0.525  0.300
+  VLTE (R)                    29     0        0       11       46/60      0.387   0.725  0.504
+  VLGC, F test (R)            40     0        0        0       59/60      0.404   1.000  0.576
+
+F1 by coupling
+  row                                  MB-VLGC (ours)           PCMCI+   Granger-Geweke   Normal Granger         VLGC (R)           TE (R)         VLTE (R)  VLGC, F test (R
+  Coupling 0.5                                  0.894            0.801            0.496            0.455            0.000            0.381            0.804            0.859
+  Coupling 1.0                                  0.959            0.854            0.770            0.717            0.163            0.495            0.804            0.859
+  Average                                       0.926            0.828            0.633            0.586            0.082            0.438            0.804            0.859
+  Rows with the highest F1 (ties)                   2                0                0                0                0                0                0                0
+
+F1 by property of the data
+  row                                  MB-VLGC (ours)           PCMCI+   Granger-Geweke   Normal Granger         VLGC (R)           TE (R)         VLTE (R)  VLGC, F test (R
+  Fixed response over short lags                0.916            0.784            0.850            0.571            0.000            0.571            0.635            0.576
+  One delay, long or moving                     0.935            0.825            0.641            0.638            0.182            0.353            0.802            0.844
+  Moving delay per band                         0.892            0.770            0.362            0.388            0.000            0.373            0.738            0.803
+  Constant delay per band                       0.940            0.742            1.000            0.857            0.000            0.300            0.504            0.576
+  Average                                       0.920            0.780            0.713            0.614            0.045            0.399            0.670            0.700
+  Rows with the highest F1 (ties)                   3                0                1                0                0                0                0                0
+
+F1 by family
+  row                                  MB-VLGC (ours)           PCMCI+   Granger-Geweke   Normal Granger         VLGC (R)           TE (R)         VLTE (R)  VLGC, F test (R
+  P1                                            0.916            0.784            0.850            0.571            0.000            0.571            0.635            0.576
+  P2-1                                          0.964            0.680            0.975            0.881            0.571            0.243            0.602            0.576
+  P2-2                                          0.878            0.660            0.667            0.606            0.000            0.314            0.613            0.576
+  P2-4                                          0.892            0.784            0.571            0.576            0.000            0.229            0.504            0.576
+  P2-6                                          0.902            0.742            0.049            0.226            0.000            0.171            0.567            0.576
+  P3-2                                          0.916            0.660            0.656            0.627            0.000            0.243            0.567            0.576
+  P3-4                                          0.878            0.701            0.261            0.291            0.000            0.314            0.542            0.576
+  P3-6                                          0.815            0.680            0.048            0.118            0.000            0.243            0.530            0.576
+  B                                             0.940            0.742            1.000            0.857            0.000            0.300            0.504            0.576
+  Average                                       0.900            0.715            0.564            0.528            0.063            0.292            0.563            0.576
+  Rows with the highest F1 (ties)                   7                0                2                0                0                0                0                0
+
+============================== CAMELS (6575 daily samples, maximum delay 45 days for every method)
+
+30 basins of the first cohort: 30 causal pairs, 60 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              19     0        5        6        5/60      0.655   0.633  0.644
+  PCMCI+                      12    13        3        2       23/60      0.235   0.400  0.296
+  Granger-Geweke              11    16        3        0        2/60      0.344   0.367  0.355
+  Normal Granger               7    21        2        0        5/60      0.200   0.233  0.215
+  VLGC (R)                     0     0        0       30        0/60        nan   0.000  0.000
+  TE (R)                      19     0       11        0       60/60      0.211   0.633  0.317
+  VLTE (R)                     8    22        0        0       42/60      0.111   0.267  0.157
+  VLGC, F test (R)            12    14        3        1       44/60      0.164   0.400  0.233
+
+60 basins of the second cohort: 60 causal pairs, 120 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              36     4        4       16       10/120     0.667   0.600  0.632
+  PCMCI+                      27    26        5        2       59/120     0.231   0.450  0.305
+  Granger-Geweke              24    33        3        0        3/120     0.381   0.400  0.390
+  Normal Granger              17    40        3        0       14/120     0.230   0.283  0.254
+  VLGC (R)                     0     0        0       60        0/120       nan   0.000  0.000
+  TE (R)                      39     0       21        0      120/120     0.217   0.650  0.325
+  VLTE (R)                    20    38        0        2       78/120     0.147   0.333  0.204
+  VLGC, F test (R)            30    22        7        1       88/120     0.204   0.500  0.290
+
+All 90 basins: 90 causal pairs, 180 unrelated pairs
+  method                 correct  both rev.only no claim false claims precision  recall     F1
+  MB-VLGC (ours)              55     4        9       22       15/180     0.663   0.611  0.636
+  PCMCI+                      39    39        8        4       82/180     0.232   0.433  0.302
+  Granger-Geweke              35    49        6        0        5/180     0.368   0.389  0.378
+  Normal Granger              24    61        5        0       19/180     0.220   0.267  0.241
+  VLGC (R)                     0     0        0       90        0/180       nan   0.000  0.000
+  TE (R)                      58     0       32        0      180/180     0.215   0.644  0.322
+  VLTE (R)                    28    60        0        2      120/180     0.135   0.311  0.188
+  VLGC, F test (R)            42    36       10        2      132/180     0.191   0.467  0.271
+
+F1 by cohort
+  row                                  MB-VLGC (ours)           PCMCI+   Granger-Geweke   Normal Granger         VLGC (R)           TE (R)         VLTE (R)  VLGC, F test (R
+  30 basins                                     0.644            0.296            0.355            0.215            0.000            0.317            0.157            0.233
+  60 basins                                     0.632            0.305            0.390            0.254            0.000            0.325            0.204            0.290
+  Average                                       0.638            0.301            0.373            0.235            0.000            0.321            0.180            0.261
+  Rows with the highest F1 (ties)                   2                0                0                0                0                0                0                0
+
+============================== SINGLE PAIRS (answer for the true direction / for the reverse direction)
+
+  Old Faithful   n =   271, maximum delay  4:  VLGC yes/no  VLGC F test yes/no  TE yes/no  VLTE yes/no
+  Gas Furnace    n =   296, maximum delay  6:  VLGC no/no  VLGC F test yes/no  TE yes/no  VLTE yes/no
+  Potomac River  n =  8759, maximum delay 48:  VLGC no/no  VLGC F test yes/no  TE yes/no  VLTE yes/no
