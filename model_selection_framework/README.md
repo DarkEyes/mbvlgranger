@@ -26,17 +26,24 @@ For the question "does X cause Y?", the framework compares four prediction model
 
 ### 1. Setup
 
-- Clone this repository and work inside the folder `model_selection_framework`.
-- Install the Python packages: `pip install numpy scipy pandas`.
-- Make sure that a C compiler (`gcc`) is available. The method compiles one small C function at the first call.
-- Note that the method file reads one configuration file from `real_world_camels/final_execution`. Hence, the folder
-  must stay inside the repository.
+- The method is one file, `mbvlgc.py`. It needs NumPy and SciPy only, and it reads no other file. Hence, you can copy
+  this file into any project.
+- Install the packages: `pip install numpy scipy`, or `pip install -r requirements.txt` for the experiment scripts too.
+- A C compiler (`gcc`) is optional. With a compiler, the method compiles one small C function at the first call.
+  Without a compiler, the method uses a Python version of the same function, which gives the same result and runs slower.
+- In Google Colab, one cell is enough:
+
+```python
+!git clone https://github.com/Teddy50060/mbvlgranger
+%cd mbvlgranger/model_selection_framework
+from mbvlgc import mbvlgc_pair
+```
 
 ### 2. Quick start
 
 ```python
 import numpy as np
-from mbvlgc_ms7 import mbvlgc_pair
+from mbvlgc import mbvlgc_pair
 
 rng = np.random.default_rng(0)
 x = rng.standard_normal(4000)
@@ -48,7 +55,7 @@ print(r["flag_rev"], r["reported_rev"])            # False H0   no claim for "y 
 print(np.median(r["delay_path_fwd"][2000:]))       # 20.0       the estimated delay in samples
 ```
 
-This call takes about three seconds on one processor core.
+This call takes about three seconds on one processor core. The command `python mbvlgc.py` runs the same example.
 
 ### 3. Inputs
 
@@ -121,9 +128,13 @@ for band, p in zip(r["tested_bands_fwd"], r["band_p_fwd"]):
 
 ## Files of the method
 
-`mbvlgc_ms7.py` is the final method. It imports helper functions from `mbvlgc_ms.py`, `mbvlgc_ms3.py`,
-`mbvlgc_ms4.py`, `mbvlgc_v2.py`, `mbvlgc_v3.py`, and `mbvlgc_direction.py`. These files are unchanged copies of the
-development files, so that every saved decision can be reproduced exactly.
+- **`mbvlgc.py`** is the final method in one stand-alone file.
+- **`mbvlgc_ms7.py`** is the name of the method during the development. It now only forwards to `mbvlgc.py`, so that
+  the experiment scripts keep working. The outputs of `mbvlgc.py` and of the development version were compared on six
+  pairs, and every output was identical.
+- **The other `mbvlgc_*.py` files** are the development versions. The older experiment scripts use them. Some of them
+  read the configuration of the CAMELS runner in `real_world_camels/final_execution`, so these scripts run only inside
+  this repository. The method itself does not.
 
 ## Measures
 
@@ -166,8 +177,8 @@ after a stop.
 
 ## Requirements
 
-- Python with NumPy, SciPy, and pandas. PCMCI+ needs `tigramite` (version 5.2.8.1 was used).
-- A C compiler (`gcc`). The online alignment compiles a small C function at the first call.
+- **The method.** Python with NumPy and SciPy. A C compiler (`gcc`) is optional and makes the method faster.
+- **The experiment scripts.** Also pandas. PCMCI+ needs `tigramite` (version 5.2.8.1 was used).
 - R with `VLTimeCausality` (0.1.5) and `RTransferEntropy` (0.2.21) for the three R baselines.
 
 ## Limits of the reported results

@@ -1,0 +1,5 @@
+# The method (mbvlgc.py) needs only these two packages. Tested with Python 3.13, NumPy 2.2, and SciPy 1.15.
+numpy
+scipy
+# The experiment scripts also need pandas. The PCMCI+ baseline needs tigramite (version 5.2.8.1 was used).
+pandas
