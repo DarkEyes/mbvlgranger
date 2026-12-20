@@ -165,9 +165,14 @@ after a stop.
 
 ## Data that are not in this folder
 
-- **CAMELS, first cohort.** Nothing to download. The input files of the 30 basins are in
-  `archive/real_world_camels/final_execution/inputs/`, next to the CAMELS runner and its configuration.
-- **CAMELS, second cohort.** The 60 basins (`camels_new60.csv`) need the CAMELS source files in `camels_new/source/`.
+- **CAMELS.** Nothing to download. The prepared files of all 90 basins are in
+  `archive/real_world_camels/final_execution/inputs/`. Each file holds the daily precipitation and the daily discharge
+  of one basin from 1989-10-01 to 2009-09-30.
+- **CAMELS from the raw data.** To rebuild the prepared files, download CAMELS-US, version 1.2
+  ([Zenodo record 15529996](https://zenodo.org/records/15529996)), and run
+  `python prepare_camels.py <folder of the raw download>`. The script reads two text files per basin, checks the
+  values, and writes the prepared files. For two basins, we checked that the script gives exactly the files that the
+  experiments of the first cohort used.
 - **Rivers.** The discharge files of the United States Geological Survey go to `river/`.
 - **EEG.** The EDF files of the PhysioNet EEG Motor Movement/Imagery data set go to `eeg_showcase/inputs/`.
 - **R baselines.** `export_vl_run.py` writes the input series to `vl_run/data/`.

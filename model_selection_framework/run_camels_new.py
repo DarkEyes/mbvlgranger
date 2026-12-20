@@ -2,9 +2,10 @@
 
 Basins: camels_new60.csv, drawn with a fixed seed from the 244 basins that pass Teddy's eligibility rules and are
 not among his 30 basins. The draw was made before any of these data were read.
-Source files: CAMELS-US v1.2 (Zenodo record 15529996), Daymet basin-mean precipitation and USGS daily discharge,
-copied unchanged into camels_new/source. Window 1989-10-01 to 2009-09-30, as in Teddy's preparation. The reader
-reproduces Teddy's prepared inputs exactly for two of his basins (checked on 08066200 and 05508805).
+Data: the prepared files of the basins (see prepare_camels.py). They hold the Daymet basin-mean precipitation and
+the USGS daily discharge of CAMELS-US v1.2 (Zenodo record 15529996) for the window 1989-10-01 to 2009-09-30.
+If the raw files of a basin are in camels_new/source, then the script reads the raw files instead. The reader of
+the raw files reproduces the prepared files of the first cohort exactly (checked on 08066200 and 05508805).
 Preparation and tests as in run_ms7_small.py: annual harmonics removed, one year trimmed at each end, both
 directions, controls with rainfall shifted by 5 and by 9 years. Maximum delay 45 days for every method.
 Results are saved every 6 pairs. A restarted run continues where it stopped.
@@ -16,6 +17,7 @@ import numpy as np
 import pandas as pd
 
 import bench_common as bc
+import prepare_camels as pc
 import mbvlgc_direction as m
 import run_ladder3_baselines as bl
 from mbvlgc_ms import gg_bc
@@ -29,12 +31,11 @@ H = 45
 
 
 def read(g):
-    f = pd.read_csv(OUT / "source" / f"{g}_lump_cida_forcing_leap.txt", sep=r"\s+", skiprows=4, header=None)
-    q = pd.read_csv(OUT / "source" / f"{g}_streamflow_qc.txt", sep=r"\s+", header=None, dtype={0: str})
-    p = pd.Series(f[5].to_numpy(), pd.to_datetime(dict(year=f[0], month=f[1], day=f[2]))).reindex(DATES)
-    d = pd.to_datetime(dict(year=q[1], month=q[2], day=q[3]))
-    flow, code = pd.Series(q[4].to_numpy(), d).reindex(DATES), pd.Series(q[5].to_numpy(), d).reindex(DATES)
-    return np.column_stack([p.to_numpy(), flow.to_numpy()]), code
+    """Precipitation and discharge of basin g: from the raw files if they are in camels_new/source, otherwise from
+    the prepared file. The second return value is the approval code per day (None for a prepared file)."""
+    if list((OUT / "source").glob(f"{g}_*")):
+        return pc.read_raw(OUT / "source", g)
+    return pc.load(g)[0], None
 
 
 def run(job):
@@ -66,7 +67,7 @@ if __name__ == "__main__":
     bad = []
     for g in basins:
         raw, code = read(g)
-        if not np.isfinite(raw).all() or (raw[:, 1] < 0).any() or not set(code.dropna().unique()) <= {"A", "A:e"} or code.isna().any():
+        if code is not None and not pc.usable(raw, code):       # a prepared file has passed this check already
             bad.append(g)
     print("basins:", len(basins), "with missing or unapproved values in the window:", bad, flush=True)
     basins = [g for g in basins if g not in bad]
