@@ -6,8 +6,10 @@ import pandas as pd
 from scipy.io import loadmat
 
 HERE = Path(__file__).resolve().parent
-# Root of the mbvlgranger repository. Inside the repository, this folder lies directly under the root.
-REPO = Path(os.environ.get("MBVLGC_REPO", HERE / "mbvlgranger" if (HERE / "mbvlgranger").exists() else HERE.parent))
+# Folder with the simulated data, the classic data sets, and the CAMELS runner.
+# Inside the repository, this is the folder archive next to this folder.
+_PREV = HERE.parent / "archive"
+REPO = Path(os.environ.get("MBVLGC_REPO", HERE / "mbvlgranger" if (HERE / "mbvlgranger").exists() else (_PREV if _PREV.exists() else HERE.parent)))
 SYNTH = Path(os.environ.get("SYNTH_ARCHIVE", HERE / "synthetic_final"))   # unzipped synthetic-benchmark/archive/synthetic_final.zip
 sys.path.insert(0, str(REPO / "synthetic-benchmark"))
 import benchmark_mb  # noqa: E402

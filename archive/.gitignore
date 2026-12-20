@@ -1,0 +1,7 @@
+# Ignore rules for the files in this folder
+/data/
+/research/
+/eeg_physionet/results/staged/
+/eeg_physionet/results/shards/surrogates/
+/real_world_camels/final_execution/receipt.json
+/real_world_camels/final_execution/results/gg_inputs/

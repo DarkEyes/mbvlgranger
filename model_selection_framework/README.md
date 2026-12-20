@@ -2,7 +2,7 @@
 
 This folder holds the method, the experiments, and the saved results of the paper version of 19 December 2026,
 "Multi-Band Variable-Lag Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific
-Delays". The folder adds to the repository. It changes no other file.
+Delays". This folder holds the method, the experiment scripts, the saved results, and this manual.
 
 ## The method in short
 
@@ -133,7 +133,7 @@ for band, p in zip(r["tested_bands_fwd"], r["band_p_fwd"]):
   the experiment scripts keep working. The outputs of `mbvlgc.py` and of the development version were compared on six
   pairs, and every output was identical.
 - **The other `mbvlgc_*.py` files** are the development versions. The older experiment scripts use them. Some of them
-  read the configuration of the CAMELS runner in `real_world_camels/final_execution`, so these scripts run only inside
+  read the configuration of the CAMELS runner in `archive/real_world_camels/final_execution`, so these scripts run only inside
   this repository. The method itself does not.
 
 ## Measures
@@ -169,7 +169,7 @@ after a stop.
 
 ## Data that are not in this folder
 
-- **CAMELS.** The 30 basin inputs of the first cohort come from `real_world_camels` in this repository. The 60 basins
+- **CAMELS.** The 30 basin inputs of the first cohort come from `archive/real_world_camels` in this repository. The 60 basins
   of the second cohort (`camels_new60.csv`) need the CAMELS source files in `camels_new/source/`.
 - **Rivers.** The discharge files of the United States Geological Survey go to `river/`.
 - **EEG.** The EDF files of the PhysioNet EEG Motor Movement/Imagery data set go to `eeg_showcase/inputs/`.

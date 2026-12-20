@@ -11,10 +11,3 @@ dist/
 *.edf
 *.dylib
 *.so
-# Local data acquisition and full-fit staging
-/data/
-/research/
-/eeg_physionet/results/staged/
-/eeg_physionet/results/shards/surrogates/
-/real_world_camels/final_execution/receipt.json
-/real_world_camels/final_execution/results/gg_inputs/

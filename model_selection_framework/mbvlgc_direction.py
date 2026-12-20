@@ -19,8 +19,10 @@ from scipy import signal, stats
 # Unzipped CAMELS_final_results_review.zip. Default: a folder of that name next to this file.
 _HERE = Path(__file__).resolve().parent
 _LOCAL = _HERE / "CAMELS_final_results_review"
-# Inside the repository, the frozen CAMELS runner and its configuration lie in real_world_camels/final_execution.
-ARCH = Path(os.environ.get("CAMELS_ARCHIVE", _LOCAL if _LOCAL.exists() else _HERE.parent / "real_world_camels" / "final_execution"))
+# Inside the repository, the frozen CAMELS runner and its configuration lie in
+# archive/real_world_camels/final_execution.
+_PREV = _HERE.parent / "archive"
+ARCH = Path(os.environ.get("CAMELS_ARCHIVE", _LOCAL if _LOCAL.exists() else (_PREV if _PREV.exists() else _HERE.parent) / "real_world_camels" / "final_execution"))
 sys.path.insert(0, str(ARCH))
 import runner  # noqa: E402  (Teddy's archived runner: config and notebook loader)
 
