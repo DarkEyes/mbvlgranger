@@ -78,8 +78,8 @@ The [manual](model_selection_framework/README.md) covers the rest:
 - [Limits](model_selection_framework/README.md#7-limits) of the method.
 - [How to rebuild the tables of the paper](model_selection_framework/README.md#reproduce-the-tables-from-the-saved-results-seconds-no-long-run)
   from the saved results in seconds.
-- [How to run the experiments again](model_selection_framework/README.md#run-the-experiments-again), and which
-  [public data](model_selection_framework/README.md#data-that-are-not-in-this-folder) to download first.
+- [How to run the experiments again](model_selection_framework/README.md#run-the-experiments-again), and where the
+  [data](model_selection_framework/README.md#data) come from. The repository holds all data that the experiments need.
 
 ## Layout of the repository
 

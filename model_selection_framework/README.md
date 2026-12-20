@@ -163,7 +163,9 @@ Both commands run from this folder with no path to edit. They read the saved res
 The running times are measurements or estimates from one machine. The long runs save partial results and continue
 after a stop.
 
-## Data that are not in this folder
+## Data
+
+Every experiment runs from a clone of the repository. No download is needed.
 
 - **CAMELS.** Nothing to download. The prepared files of all 90 basins are in
   `archive/real_world_camels/final_execution/inputs/`. Each file holds the daily precipitation and the daily discharge
@@ -173,9 +175,20 @@ after a stop.
   `python prepare_camels.py <folder of the raw download>`. The script reads two text files per basin, checks the
   values, and writes the prepared files. For two basins, we checked that the script gives exactly the files that the
   experiments of the first cohort used.
-- **Rivers.** The discharge files of the United States Geological Survey go to `river/`.
-- **EEG.** The EDF files of the PhysioNet EEG Motor Movement/Imagery data set go to `eeg_showcase/inputs/`.
-- **R baselines.** `export_vl_run.py` writes the input series to `vl_run/data/`.
+- **Rivers.** Nothing to download. The two discharge files of the United States Geological Survey (USGS) are in
+  `river/`, as downloaded on 18 December 2026 from the USGS National Water Information System
+  (https://waterdata.usgs.gov/nwis). The script reads these raw files directly.
+    - `potomac_2018.txt`: discharge every 15 minutes in 2018 at the sites 01638500 (Point of Rocks) and 01646500
+      (Little Falls).
+    - `yellowstone_2019.txt`: discharge every 15 minutes from April to October 2019 at the sites 06191500 (Corwin
+      Springs) and 06192500 (near Livingston).
+- **EEG.** Nothing to download. `eeg_showcase/F1_FC1.npz` holds the two channels that the showcase uses, F1 and FC1,
+  for the 20 recordings (subjects S001 to S010, runs R01 and R02), in microvolts.
+- **EEG from the raw data.** Download the 20 EDF files of the
+  [PhysioNet EEG Motor Movement/Imagery data set](https://physionet.org/content/eegmmidb/1.0.0/) into
+  `eeg_showcase/inputs/`, and run `python run_eeg_showcase.py prepare`. With the EDF files in place, the script reads
+  them directly.
+- **R baselines.** `export_vl_run.py` writes the input series of all pairs to `vl_run/data/`.
 
 ## Requirements
 

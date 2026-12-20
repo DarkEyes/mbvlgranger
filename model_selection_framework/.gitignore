@@ -1,6 +1,5 @@
 __pycache__/
 *.pyc
 camels_new/source/
-river/*.txt
 eeg_showcase/inputs/
 vl_run/data/
