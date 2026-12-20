@@ -22,6 +22,7 @@ Both-directions rule: if the standard Granger test says yes in both directions, 
 direction. H1 is removed for this pair, and each direction is decided with H2 and H3 only.
 
 The only required input besides the two series is hmax, the maximum delay in samples.
+Option: p_value=True adds a p value per direction. It does not change any decision.
 
 Use:
     from mbvlgc import mbvlgc_pair
@@ -360,7 +361,8 @@ def oos_t(tgt, X0, X1, blocks=5):
 # ---------------------------------------------------------------------------------------------------------
 # The framework
 # ---------------------------------------------------------------------------------------------------------
-def _direction(source, target, fs, hmax, seed, h1_removed, h1_yes, band_test=False, user_bands=None):
+def _direction(source, target, fs, hmax, seed, h1_removed, h1_yes, band_test=False, user_bands=None,
+               p_value=False, n_shifts=99, h1_p=None):
     """Decision for "source causes target". h1_removed: the both-directions rule applies to this pair.
     h1_yes: the answer of the standard Granger test for this direction."""
     x, y, n, half = _prepare(np.asarray(source, float), np.asarray(target, float), hmax)
@@ -452,11 +454,30 @@ def _direction(source, target, fs, hmax, seed, h1_removed, h1_yes, band_test=Fal
             band_p.append((1 + ge) / (20 * m))
     # delay_path: the delay of H2 at every sample (in samples, between 1 and hmax), estimated from past data only.
     # Output only. The decision above does not use this return value.
-    return dict(flag=flag, selected=selected, reported=selected if flag else "H0", gain=gain, bands=bands_h3, band_p=band_p,
-                tested_bands=[c[0] for c in tested], delay_path=np.asarray(bb[4]))
+    out = dict(flag=flag, selected=selected, reported=selected if flag else "H0", gain=gain, bands=bands_h3, band_p=band_p,
+               tested_bands=[c[0] for c in tested], delay_path=np.asarray(bb[4]))
+    # Optional p value of the selected model (off by default). This block runs after the decision and uses its own
+    # random numbers. Hence, it never changes the decision or any other output.
+    # H1: the p value of the standard Granger F test on the whole record.
+    # H2 and H3: the statistic of the decision (Clark-West statistic of the selected model against H0 on the second
+    # half) is compared with the same statistic for n_shifts circularly shifted copies of X.
+    # p value = (1 + number of copies with a statistic at least as large) / (n_shifts + 1).
+    if p_value:
+        if selected == "H1":
+            out["p_value"] = float(h1_p)
+        else:
+            rng3 = np.random.default_rng(seed + 15485863)
+            config3 = [(None, bb[1], bb[2])] if selected == "H2" else [(c[0], c[2], c[3]) for c in kept]
+            ge = 0
+            for sft in rng3.integers(n // 4, 3 * n // 4, int(n_shifts)):
+                xs = np.roll(x, int(sft))
+                cols = [X0] + [aligned(y, xs, band, fs, hmax, half, al, w)[0][rows] for band, al, w in config3]
+                ge += int(oos_t(tgt, X0, np.hstack(cols))[0] >= t_sel)
+            out["p_value"] = (1 + ge) / (int(n_shifts) + 1)
+    return out
 
 
-def mbvlgc_pair(x, y, fs=1.0, hmax=25, seed=0, band_test=False, bands=None):
+def mbvlgc_pair(x, y, fs=1.0, hmax=25, seed=0, band_test=False, bands=None, p_value=False, n_shifts=99):
     """Decisions for "x causes y" (keys ending in _fwd) and "y causes x" (keys ending in _rev).
 
     Inputs:
@@ -465,7 +486,9 @@ def mbvlgc_pair(x, y, fs=1.0, hmax=25, seed=0, band_test=False, bands=None):
       hmax       maximum delay in samples (the only required choice);
       seed       seed of the random shifts in the test;
       band_test  True adds a test per band (see band_p below);
-      bands      optional list of bands (low, high) in the units of fs, in place of the octave bands.
+      bands      optional list of bands (low, high) in the units of fs, in place of the octave bands;
+      p_value    True adds a p value per direction (see p_value below). The decisions do not change;
+      n_shifts   number of shifted copies of X for the p value of H2 and H3. The smallest p value is 1 / (n_shifts + 1).
     Outputs (per direction):
       flag          True if the framework claims this direction;
       selected      the chosen model, "H1", "H2", or "H3";
@@ -474,14 +497,17 @@ def mbvlgc_pair(x, y, fs=1.0, hmax=25, seed=0, band_test=False, bands=None):
       bands         the bands of H3 when H3 is the chosen model;
       band_p        with band_test=True, one p value per tested band;
       tested_bands  the bands that band_p refers to;
-      delay_path    the delay of H2 at every sample.
+      delay_path    the delay of H2 at every sample;
+      p_value       with p_value=True, the p value of the chosen model against H0. For H1, it is the p value of the
+                    standard Granger F test. For H2 and H3, it comes from n_shifts shifted copies of X. The decision
+                    flag keeps its own test with 19 copies, so flag and p_value can disagree near 0.05.
     Outputs (per pair): h1_both (the both-directions rule applied), granger_p_fwd, granger_p_rev.
     """
     pm = max_order(len(y), hmax)
     gf, gr = granger_standard(x, y, pm)["p"], granger_standard(y, x, pm)["p"]
     both = bool(gf <= 0.05 and gr <= 0.05)
-    f = _direction(x, y, fs, hmax, seed, both, gf <= 0.05, band_test, bands)
-    r = _direction(y, x, fs, hmax, seed + 1, both, gr <= 0.05, band_test, bands)
+    f = _direction(x, y, fs, hmax, seed, both, gf <= 0.05, band_test, bands, p_value, n_shifts, gf)
+    r = _direction(y, x, fs, hmax, seed + 1, both, gr <= 0.05, band_test, bands, p_value, n_shifts, gr)
     out = dict(h1_both=both, granger_p_fwd=gf, granger_p_rev=gr)
     out.update({f"{k}_fwd": v for k, v in f.items()})
     out.update({f"{k}_rev": v for k, v in r.items()})

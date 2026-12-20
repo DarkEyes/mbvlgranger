@@ -1,69 +1,114 @@
-# Multi-band variable-lag Granger causality (MB-VLGC)
+# MB-VLGC: Multi-Band Variable-Lag Granger Causality
 
-**ECML-PKDD review snapshot · 18 December 2026 · v0.1.4**
+MB-VLGC answers one question for two time series X and Y: does X cause Y, in the sense that the past of X improves
+the prediction of Y? The method chooses the form of the delay between the cause and the effect from the data: a fixed
+delay, one delay that varies over time, or one such delay per frequency band.
 
-This repository accompanies the consolidated review manuscript. It contains the evaluated Python estimator, archived decisions and configurations, and archive-only reproduction scripts. The study compares detection scores and component-specific retrospective timing, with exploratory component-pair analysis.
+This repository holds the code, the experiments, and the saved results of the paper "Multi-Band Variable-Lag Granger
+Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific Delays" by Chakattrai
+Sookkongwaree, Tattep Lakmuang, and Chainarong Amornbunchornvej.
 
-## Getting started
+## The method in short
 
-Use Python 3.12.3 and the pinned numerical dependencies. From the repository root:
+For the question "does X cause Y?", the framework compares four prediction models of Y.
+
+| Model | Predictors |
+|---|---|
+| H0 | the past of Y |
+| H1 | H0 and fixed lags of X (the standard Granger test) |
+| H2 | H0 and X shifted by one time-varying delay |
+| H3 | H0 and each frequency band of X shifted by its own time-varying delay |
+
+- **Choice.** The framework chooses the simplest model among H1, H2, and H3 whose prediction error on the first half
+  of the record is within one standard error of the best model.
+- **Test.** The framework tests the chosen model against H0 on the second half of the record.
+- **Both-directions rule.** If the standard Granger test says yes in both directions, then H1 is removed for this
+  pair, and the decision uses H2 and H3 only.
+- **Input.** The user gives the maximum delay only. Bands from the user are an option.
+
+## Install
+
+The method is one file, [`model_selection_framework/mbvlgc.py`](model_selection_framework/mbvlgc.py). It needs NumPy
+and SciPy only, and it reads no other file. Hence, you can copy this file into any project.
 
 ```sh
-python -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m pip install --no-deps -e .
+git clone https://github.com/Teddy50060/mbvlgranger
+cd mbvlgranger/model_selection_framework
+pip install numpy scipy
 ```
 
-To analyze a supplied equal-length, regularly sampled source `x` and target `y` with the evaluated AO synthetic multi-frequency settings:
+## Quick start
 
 ```python
-from mbvlgranger import vlf_granger
+import numpy as np
+from mbvlgc import mbvlgc_pair
 
-result = vlf_granger(
-    x, y, fs=250, max_lag=25,
-    bands={"low": (1, 20), "middle": (20, 60), "high": (60, 100)},
-    alpha=0.05, gamma=0.5, allow_neg_lag=True,
-    adaptive_lag=False, noise_aware=False,
-    combination_method="fisher", filter_method="butter_zerophase",
-)
+rng = np.random.default_rng(0)
+x = rng.standard_normal(4000)
+y = np.r_[np.zeros(20), x[:-20]] + rng.standard_normal(4000)   # x causes y with a delay of 20 samples
+
+r = mbvlgc_pair(x, y, fs=1.0, hmax=60)             # hmax: the maximum delay in samples, the only required choice
+print(r["flag_fwd"], r["reported_fwd"])            # True H2    "x causes y", with one time-varying delay
+print(r["flag_rev"], r["reported_rev"])            # False H0   no claim for "y causes x"
+print(np.median(r["delay_path_fwd"][2000:]))       # 20.0       the estimated delay in samples
 ```
 
-An invocation fits the supplied pair. The archive verification commands below only score saved decisions and use deterministic acceptance fixtures. `vlf_granger` takes source first; `VLGrangerCausality.analyze_causality` takes target first. The existing notebook callable defaults are retained. The evaluated settings above explicitly select the signed, AO, nonadaptive, noise-aware-off route. The original `mbvl_granger` and `quick_mbvlgranger` public names now delegate to the evaluated dispatcher with these detection defaults. Legacy v0.1.3 files, settings and demos are preserved in Git history at commit `5f3d9ec`. The earlier data-generation and evaluation utilities remain historical; the archive replay scripts reproduce the manuscript tables.
+This call takes about three seconds on one processor core. The command `python mbvlgc.py` runs the same example.
 
-## Evaluated configurations
+## How to read the answer
 
-| Study | Sampling and horizon | Regression and decision |
-| --- | --- | --- |
-| Synthetic (Tables 1–5) | 250 Hz; 25 samples or `round(0.20*N)` scaled single-component | Historical HC and AO; broadband BIC ratio, banded Fisher |
-| Old Faithful | 1 sample per eruption step, completion-indexed 271 rows; 4/8 steps | AO; signed enhanced broadband and Fisher MB |
-| Gas Furnace | 1/9 Hz (one sample every **9 seconds**), 296 rows; 6/12 samples | AO; signed enhanced broadband and Fisher MB |
-| Chicken–Egg (appendix) | 1 sample/year, 54 levels or 53 differences; 3/6 years | AO; signed enhanced broadband and Fisher MB; retrospectively excluded from main table |
-| CAMELS-US | 1 sample/day; 5 days high, 45 days low/broadband and shared sensitivity | fixed `p=3`; primary enhanced OR across both bands; Fisher and strict broadband sensitivity |
-| PhysioNet resting EEG | **160 Hz native**; 19 samples primary, 8/32 sensitivity | fixed `p=3`; S001 `p=8` sensitivity; enhanced broadband and Fisher MB |
+| `flag_fwd` | `flag_rev` | Reading |
+|---|---|---|
+| `True` | `False` | x causes y. |
+| `False` | `True` | y causes x. |
+| `True` | `True` | A relation in both directions. This is correct for a system with feedback. Otherwise, the direction is unknown. |
+| `False` | `False` | No claim. |
 
-All lags are in samples, or steps/days as appropriate. Classic frequency partitions are specified in cycles/sample and converted using each sampling rate. CAMELS uses cycles/day; EEG and synthetic bands use Hz. See [method and configuration](docs/method.md) for edge clipping, regression, decision and optional nonnegative characterization. The [examples](examples/configured_pair.py) use the actual furnace and synthetic clocks. The full notebook includes historical demonstrations, including superseded EEG preprocessing; its evaluated cells are pinned in the release record.
+- **The model.** `reported_fwd` and `reported_rev` give the model of each claim. `H1` means that fixed lags describe
+  the relation. `H2` means one delay that can change over time. `H3` means a separate delay per frequency band.
+- **The delay.** `delay_path_fwd` gives the delay of H2 at every sample.
 
-## Archive-only reproduction
+## P value
 
-Start with [reproduction and data access](docs/reproduction.md) and the [manuscript crosswalk](docs/review-crosswalk.md). See the [review checks](docs/review-checks.md) for acceptance results, the documented historical nominal-F calibration failure and release provenance. The principal archived packages are:
-
-- [Synthetic benchmark, GG/PCMCI+ baselines and sensitivity](synthetic-benchmark/README.md)
-- [CAMELS A5 timing, component and GG evidence](camels-a5/README.md) and [PCMCI+ supplement](camels_pcmciplus/README.md)
-- [Corrected classics](real_world_classics/README.md) and [resting EEG](eeg_physionet/README.md)
-- [Historical and unsuccessful configurations](docs/archive-index.md)
-
-Source cells 3, 5 and 7 are the exact evaluated definitions, loaded without running notebook experiments. The signed search is the detection route. Nonnegative search is an optional characterization setting for an independently established direction. Results describe retrospective fitted associations and selected alignments. The nominal F/Fisher flags, reverse controls and estimated offsets require the qualifications in the manuscript.
-
-Raw CAMELS and EEG inputs are acquired from their cited datasets under their respective data terms. The released evidence is derived output, ledgers and checksums. The original sealed research artifacts are retained for authorized full-run reproduction. The review snapshot has been authorized for repository publication. Manuscript submission/reviewer access arrangements are separate.
-
-## Model selection framework (19 December 2026)
-
-The folder [`model_selection_framework`](model_selection_framework/README.md) holds the version of MB-VLGC that selects among the standard Granger model, one time-varying delay, and one time-varying delay per frequency band, together with its experiments and saved results. It adds to this repository and changes none of the files above. Its README is the manual of this version.
+Many users of Granger causality need a p value. The option `p_value=True` adds one p value per direction.
 
 ```python
-from mbvlgc import mbvlgc_pair                  # one stand-alone file: model_selection_framework/mbvlgc.py
-r = mbvlgc_pair(x, y, fs=1.0, hmax=60)          # hmax: the maximum delay in samples, the only required choice
-r["flag_fwd"], r["reported_fwd"]                # decision and model for "x causes y"
-r["flag_rev"], r["reported_rev"]                # decision and model for "y causes x"
+r = mbvlgc_pair(x, y, fs=1.0, hmax=60, p_value=True)
+print(r["p_value_fwd"], r["p_value_rev"])          # 0.01 0.15   for the example above
 ```
+
+- **What it tests.** The p value compares the chosen model (`selected_fwd`, `selected_rev`) with H0, the model that
+  uses the past of Y only. A small p value means that X improves the prediction of Y.
+- **H1.** The p value is the p value of the standard Granger F test.
+- **H2 and H3.** The framework computes the statistic of the chosen model for 99 shifted copies of X. A shifted copy
+  is X moved in a circle by a random number of samples, which breaks its relation to Y in time. The p value is
+  (1 + the number of copies that reach the statistic of the real X) / 100. Hence, the smallest p value is 0.01.
+- **Finer p values.** `n_shifts=999` gives a smallest p value of 0.001. The running time grows with `n_shifts`.
+- **The decision does not change.** The option changes no other output. `flag_fwd` and `flag_rev` keep the test of
+  the paper, which uses 19 shifted copies. Hence, a flag and a p value can disagree when the p value is close to 0.05.
+  The results of the paper use the flags.
+- **Time.** The example takes about 6 seconds with the option, instead of about 3 seconds.
+
+## Manual and experiments
+
+The [manual](model_selection_framework/README.md) covers the rest:
+
+- [Inputs](model_selection_framework/README.md#3-inputs) and [outputs](model_selection_framework/README.md#4-outputs)
+  of `mbvlgc_pair`.
+- [Bands from the user and the test per band](model_selection_framework/README.md#6-bands-from-the-user-and-the-test-per-band).
+- [Limits](model_selection_framework/README.md#8-limits) of the method.
+- [How to rebuild the tables of the paper](model_selection_framework/README.md#reproduce-the-tables-from-the-saved-results-seconds-no-long-run)
+  from the saved results in seconds.
+- [How to run the experiments again](model_selection_framework/README.md#run-the-experiments-again), and where the
+  [data](model_selection_framework/README.md#data) come from. The repository holds all data that the experiments need.
+
+## Layout of the repository
+
+| Folder | Content |
+|---|---|
+| [`model_selection_framework`](model_selection_framework) | The method, the experiment scripts, the saved results of all methods, and the manual. |
+| [`archive`](archive) | Input files of the experiment scripts: the simulated data, the classic data sets, and the CAMELS runner. The method does not need this folder. |
+
+## License
+
+See [LICENSE](LICENSE).

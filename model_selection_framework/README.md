@@ -1,8 +1,8 @@
 # MB-VLGC as a model selection framework
 
-This folder holds the method, the experiments, and the saved results of the paper version of 19 December 2026,
-"Multi-Band Variable-Lag Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific
-Delays". The folder adds to the repository. It changes no other file.
+This folder holds the method, the experiment scripts, and the saved results of the paper "Multi-Band Variable-Lag
+Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific Delays". This file is the
+manual.
 
 ## The method in short
 
@@ -67,6 +67,8 @@ This call takes about three seconds on one processor core. The command `python m
 | `seed` | The random seed of the shifted copies in the test. | 0 |
 | `bands` | Optional bands from the user as a list of `(low, high)` in the unit of `fs`. `None` marks an open end. | octave bands |
 | `band_test` | If `True`, the framework also runs the test per band (Section 6). | `False` |
+| `p_value` | If `True`, the framework also returns a p value per direction (Section 7). The decisions do not change. | `False` |
+| `n_shifts` | The number of shifted copies of X for the p value of H2 and H3. The smallest p value is 1 / (`n_shifts` + 1). | 99 |
 
 **How to choose `hmax`.** Set `hmax` to the longest delay that is plausible for the system, in samples. If you
 compare with other methods, then give every method the same maximum delay.
@@ -85,6 +87,7 @@ compare with other methods, then give every method the same maximum delay.
 | `delay_path` | The delay of H2 at every sample, in samples, estimated from past data only. |
 | `bands` | The bands of H3, if H3 is the chosen model. |
 | `tested_bands`, `band_p` | With `band_test=True`: the tested bands and one p value per band (Section 6). |
+| `p_value` | With `p_value=True`: the p value of the chosen model against H0 (Section 7). |
 | `granger_p` | The p value of the standard Granger test on the whole record. |
 | `h1_both` (no suffix) | `True` if the standard Granger test says yes in both directions. Then H1 was removed for this pair. |
 
@@ -119,7 +122,30 @@ for band, p in zip(r["tested_bands_fwd"], r["band_p_fwd"]):
 - **Caution.** The set in `bands` can contain a band without a relation. Use the test per band before you name a
   band. A band next to a band with a relation can pass, because the filters are not sharp.
 
-### 7. Limits
+### 7. P value
+
+Many users of Granger causality need a p value. The option `p_value=True` adds the outputs `p_value_fwd` and
+`p_value_rev`.
+
+```python
+r = mbvlgc_pair(x, y, fs=1.0, hmax=60, p_value=True)
+print(r["p_value_fwd"], r["p_value_rev"])          # 0.01 0.15   for the example of Section 2
+```
+
+- **What it tests.** The p value compares the chosen model (`selected`) with H0. A small p value means that X improves
+  the prediction of Y.
+- **H1.** The p value is the p value of the standard Granger F test (the same number as `granger_p`).
+- **H2 and H3.** The statistic is the out-of-sample statistic of the decision. The framework computes it for
+  `n_shifts` shifted copies of X. A shifted copy is X moved in a circle by a random number of samples. The p value is
+  (1 + the number of copies that reach the statistic of the real X) / (`n_shifts` + 1).
+- **Resolution.** With the default of 99 copies, the smallest p value is 0.01. With `n_shifts=999`, it is 0.001.
+  The running time grows with `n_shifts`.
+- **The decision does not change.** The option runs after the decision, with its own random numbers. It changes no
+  other output. `flag` keeps the test of the paper with 19 copies. Hence, `flag` and `p_value` can disagree when the
+  p value is close to 0.05. The results of the paper use `flag` and do not use this option.
+- **Without the option,** the function returns exactly the outputs of the paper version.
+
+### 8. Limits
 
 - The framework uses the first half of the record for the choice and the second half for the test. Hence, it needs a
   longer record than a method with one test on the whole record.
@@ -128,13 +154,9 @@ for band, p in zip(r["tested_bands_fwd"], r["band_p_fwd"]):
 
 ## Files of the method
 
-- **`mbvlgc.py`** is the final method in one stand-alone file.
-- **`mbvlgc_ms7.py`** is the name of the method during the development. It now only forwards to `mbvlgc.py`, so that
-  the experiment scripts keep working. The outputs of `mbvlgc.py` and of the development version were compared on six
-  pairs, and every output was identical.
-- **The other `mbvlgc_*.py` files** are the development versions. The older experiment scripts use them. Some of them
-  read the configuration of the CAMELS runner in `real_world_camels/final_execution`, so these scripts run only inside
-  this repository. The method itself does not.
+- **`mbvlgc.py`** is the method in one stand-alone file. It reads no other file.
+- **The other `mbvlgc_*.py` files** are helper files of the experiment scripts. Some of them read the CAMELS runner in
+  `archive/real_world_camels/final_execution`. Hence, the experiment scripts run inside this repository only.
 
 ## Measures
 
@@ -167,13 +189,32 @@ Both commands run from this folder with no path to edit. They read the saved res
 The running times are measurements or estimates from one machine. The long runs save partial results and continue
 after a stop.
 
-## Data that are not in this folder
+## Data
 
-- **CAMELS.** The 30 basin inputs of the first cohort come from `real_world_camels` in this repository. The 60 basins
-  of the second cohort (`camels_new60.csv`) need the CAMELS source files in `camels_new/source/`.
-- **Rivers.** The discharge files of the United States Geological Survey go to `river/`.
-- **EEG.** The EDF files of the PhysioNet EEG Motor Movement/Imagery data set go to `eeg_showcase/inputs/`.
-- **R baselines.** `export_vl_run.py` writes the input series to `vl_run/data/`.
+Every experiment runs from a clone of the repository. No download is needed.
+
+- **CAMELS.** Nothing to download. The prepared files of all 90 basins are in
+  `archive/real_world_camels/final_execution/inputs/`. Each file holds the daily precipitation and the daily discharge
+  of one basin from 1989-10-01 to 2009-09-30.
+- **CAMELS from the raw data.** To rebuild the prepared files, download CAMELS-US, version 1.2
+  ([Zenodo record 15529996](https://zenodo.org/records/15529996)), and run
+  `python prepare_camels.py <folder of the raw download>`. The script reads two text files per basin, checks the
+  values, and writes the prepared files. For two basins, we checked that the script gives exactly the files that the
+  experiments of the first cohort used.
+- **Rivers.** Nothing to download. The two discharge files of the United States Geological Survey (USGS) are in
+  `river/`, as downloaded on 18 December 2026 from the USGS National Water Information System
+  (https://waterdata.usgs.gov/nwis). The script reads these raw files directly.
+    - `potomac_2018.txt`: discharge every 15 minutes in 2018 at the sites 01638500 (Point of Rocks) and 01646500
+      (Little Falls).
+    - `yellowstone_2019.txt`: discharge every 15 minutes from April to October 2019 at the sites 06191500 (Corwin
+      Springs) and 06192500 (near Livingston).
+- **EEG.** Nothing to download. `eeg_showcase/F1_FC1.npz` holds the two channels that the showcase uses, F1 and FC1,
+  for the 20 recordings (subjects S001 to S010, runs R01 and R02), in microvolts.
+- **EEG from the raw data.** Download the 20 EDF files of the
+  [PhysioNet EEG Motor Movement/Imagery data set](https://physionet.org/content/eegmmidb/1.0.0/) into
+  `eeg_showcase/inputs/`, and run `python run_eeg_showcase.py prepare`. With the EDF files in place, the script reads
+  them directly.
+- **R baselines.** `export_vl_run.py` writes the input series of all pairs to `vl_run/data/`.
 
 ## Requirements
 

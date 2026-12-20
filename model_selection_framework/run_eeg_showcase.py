@@ -18,7 +18,10 @@ Two analyses exist, and both are kept.
     for every positive decision, whether or not H3 is selected. We chose this design after we saw the first run.
     The pair, the bands, the maximum delay, the seeds, and the expectation are unchanged. The decisions are the same
     as in the first run. The band results of this analysis are exploratory.
-Input files: eeg_showcase/inputs/SxxxRyy.edf (not in the package; https://physionet.org/content/eegmmidb/1.0.0/).
+Input: eeg_showcase/F1_FC1.npz, the two channels F1 and FC1 of the 20 recordings, in microvolts.
+Raw data: the EDF files SxxxRyy.edf of https://physionet.org/content/eegmmidb/1.0.0/. If the EDF files are in
+eeg_showcase/inputs, then the script reads them instead. "python run_eeg_showcase.py prepare" builds F1_FC1.npz
+from the EDF files.
 Outputs: eeg_showcase/eeg_showcase.csv and eeg_showcase_summary.txt. Results are saved after every recording.
 """
 import warnings
@@ -58,11 +61,33 @@ def read_edf(path, labels):
     return out, spr[0] / dur
 
 
+def load(subject, runid):
+    """The channels F1 and FC1 of one recording: from the EDF file if it is in eeg_showcase/inputs, otherwise from
+    the prepared file F1_FC1.npz."""
+    edf = D / "inputs" / f"{subject}{runid}.edf"
+    if edf.exists():
+        return read_edf(edf, ["F1", "FC1"])
+    a = np.load(D / "F1_FC1.npz")[f"{subject}{runid}"]
+    return {"F1": a[0], "FC1": a[1]}, FS
+
+
+def prepare():
+    """Write F1_FC1.npz from the 20 EDF files in eeg_showcase/inputs."""
+    out = {}
+    for runid in RUNS:
+        for subject in SUBJECTS:
+            sig, fs = read_edf(D / "inputs" / f"{subject}{runid}.edf", ["F1", "FC1"])
+            assert fs == FS
+            out[f"{subject}{runid}"] = np.vstack([sig["F1"], sig["FC1"]])
+    np.savez_compressed(D / "F1_FC1.npz", **out)
+    print("written:", len(out), "recordings")
+
+
 def run(job):
     warnings.simplefilter("ignore")
     from mbvlgc_ms7 import mbvlgc_pair
     k, subject, runid = job
-    sig, fs = read_edf(D / "inputs" / f"{subject}{runid}.edf", ["F1", "FC1"])
+    sig, fs = load(subject, runid)
     assert fs == FS
     x, y = sig["F1"][TRIM:-TRIM], sig["FC1"][TRIM:-TRIM]
     r = mbvlgc_pair(x, y, FS, H, seed=80000 + 2 * k, band_test=True, bands=list(BANDS.values()))
@@ -80,6 +105,10 @@ def run(job):
 
 
 if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] == ["prepare"]:
+        prepare()
+        sys.exit()
     f = D / "eeg_showcase.csv"
     rows = pd.read_csv(f).to_dict("records") if f.exists() else []
     done = {(r["subject"], r["run"]) for r in rows}
