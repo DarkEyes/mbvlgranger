@@ -165,10 +165,8 @@ after a stop.
 
 ## Data that are not in this folder
 
-- **CAMELS, first cohort.** The repository holds the CAMELS runner and its configuration in
-  `archive/real_world_camels/final_execution`. It does not hold the input files of the 30 basins. These files are in
-  the archive `CAMELS_final_results_review.zip` of the authors. Unzip this archive into this folder, so that the files
-  are `CAMELS_final_results_review/inputs/<basin>.npz`. The CAMELS source record is named in `archive/docs/reproduction.md`.
+- **CAMELS, first cohort.** Nothing to download. The input files of the 30 basins are in
+  `archive/real_world_camels/final_execution/inputs/`, next to the CAMELS runner and its configuration.
 - **CAMELS, second cohort.** The 60 basins (`camels_new60.csv`) need the CAMELS source files in `camels_new/source/`.
 - **Rivers.** The discharge files of the United States Geological Survey go to `river/`.
 - **EEG.** The EDF files of the PhysioNet EEG Motor Movement/Imagery data set go to `eeg_showcase/inputs/`.
