@@ -25,6 +25,8 @@ For the question "does X cause Y?", the framework compares four prediction model
 - **Both-directions rule.** If the standard Granger test says yes in both directions, then H1 is removed for this
   pair, and the decision uses H2 and H3 only.
 - **Input.** The user gives the maximum delay only. Bands from the user are an option.
+- **Short records.** H3 needs at least 128 samples. For a shorter record, the framework chooses between H1 and H2.
+  The shortest record that runs has about 45 samples for a maximum delay of 5, and about 60 for a maximum delay of 20.
 
 ## Install
 
@@ -34,8 +36,10 @@ and SciPy only, and it reads no other file. Hence, you can copy this file into a
 ```sh
 git clone https://github.com/Teddy50060/mbvlgranger
 cd mbvlgranger/model_selection_framework
-pip install numpy scipy
+python3 -m pip install numpy scipy
 ```
+
+On Windows, write `python` in place of `python3`.
 
 ## Quick start
 
@@ -53,7 +57,7 @@ print(r["flag_rev"], r["reported_rev"])            # False H0   no claim for "y 
 print(np.median(r["delay_path_fwd"][2000:]))       # 20.0       the estimated delay in samples
 ```
 
-This call takes about three seconds on one processor core. The command `python mbvlgc.py` runs the same example.
+This call takes about three seconds on one processor core. The command `python3 mbvlgc.py` runs the same example.
 
 ## How to read the answer
 
