@@ -20,6 +20,8 @@ Steps for one direction:
      For H1, the decision is the standard Granger F test on the whole record.
 Both-directions rule: if the standard Granger test says yes in both directions, then H1 cannot tell the
 direction. H1 is removed for this pair, and each direction is decided with H2 and H3 only.
+Short records: the bands of H3 need at least 128 samples. For a shorter record, the framework chooses between
+H1 and H2 only. A record that leaves fewer than 30 rows for the fits stops with a clear message.
 
 The only required input besides the two series is hmax, the maximum delay in samples.
 Option: p_value=True adds a p value per direction. It does not change any decision.
@@ -45,6 +47,8 @@ __all__ = ["mbvlgc_pair", "granger_standard", "octave_bands", "max_order"]
 Q = 3                       # number of aligned terms per component in H2 and H3
 WINDOWS = (50, 150, 450)    # candidate windows (in samples) of the delay estimators
 N_SURR = 19                 # number of circularly shifted copies of X in the test of H2 and H3
+MIN_BANDS = 128             # shortest record with octave bands (one band whose period of 4 samples fits 32 times)
+MIN_ROWS = 30               # fewest rows that must remain for the fits after the start of the record is set aside
 
 
 # ---------------------------------------------------------------------------------------------------------
@@ -361,6 +365,11 @@ def oos_t(tgt, X0, X1, blocks=5):
 # ---------------------------------------------------------------------------------------------------------
 # The framework
 # ---------------------------------------------------------------------------------------------------------
+def _too_short(n, hmax, rows):
+    return (f"The record is too short for this maximum delay: {n} samples with hmax = {hmax} leave {max(rows, 0)} rows "
+            f"for the fits, and the framework needs at least {MIN_ROWS}. Use a longer record or a smaller hmax.")
+
+
 def _direction(source, target, fs, hmax, seed, h1_removed, h1_yes, band_test=False, user_bands=None,
                p_value=False, n_shifts=99, h1_p=None):
     """Decision for "source causes target". h1_removed: the both-directions rule applies to this pair.
@@ -370,6 +379,8 @@ def _direction(source, target, fs, hmax, seed, h1_removed, h1_yes, band_test=Fal
     p = select_order(x[:half], y[:half], max_order(n, hmax))
     start = max(p, Q) + hmax + max(windows) // 2
     rows = np.arange(start, n)
+    if len(rows) < MIN_ROWS:
+        raise ValueError(_too_short(n, hmax, len(rows)))
     tgt = y[rows]
     X0 = np.hstack([np.ones((len(rows), 1)), lag_matrix(y, p)[rows - p]])
     first = len(rows) // 2
@@ -398,13 +409,19 @@ def _direction(source, target, fs, hmax, seed, h1_removed, h1_yes, band_test=Fal
     base = float(cv_err(X0, (0, 2)).sum())
     bb = best_candidate(None)
     # Default: octave bands. Option: bands from the user as (low, high) in the units of fs; None marks an open end.
-    bands = list(user_bands) if user_bands is not None else octave_bands(n, fs, hmax, "hmax")[0]
+    # Short records: the octave bands need at least MIN_BANDS samples. Below this length, and without bands from the
+    # user, H3 is not available, and the framework chooses between H1 and H2 (H2 only under the both-directions rule).
+    if user_bands is not None:
+        bands = list(user_bands)
+    else:
+        bands = octave_bands(n, fs, hmax, "hmax")[0] if n >= MIN_BANDS else []
     per_band = [(band,) + best_candidate(band) for band in bands]
-    kept = [c for c in per_band if c[1] < base] or [min(per_band, key=lambda c: c[1])]
+    kept = ([c for c in per_band if c[1] < base] or [min(per_band, key=lambda c: c[1])]) if per_band else []
     designs = {"H1": np.hstack([X0, lag_matrix(x, p)[rows - p]]),
-               "H2": np.hstack([X0, bb[3]]),
-               "H3": np.hstack([X0] + [c[4] for c in kept])}
-    order = ("H2", "H3") if h1_removed else ("H1", "H2", "H3")
+               "H2": np.hstack([X0, bb[3]])}
+    if kept:
+        designs["H3"] = np.hstack([X0] + [c[4] for c in kept])
+    order = tuple(k for k in (("H2", "H3") if h1_removed else ("H1", "H2", "H3")) if k in designs)
     err = {k: cv_err(designs[k], (1, 3)) for k in order}
     best = min(order, key=lambda k: err[k].mean())
     selected = best
@@ -481,7 +498,8 @@ def mbvlgc_pair(x, y, fs=1.0, hmax=25, seed=0, band_test=False, bands=None, p_va
     """Decisions for "x causes y" (keys ending in _fwd) and "y causes x" (keys ending in _rev).
 
     Inputs:
-      x, y       two series of equal length, sampled at the same times, without missing values;
+      x, y       two series of equal length, sampled at the same times, without missing values. With fewer than
+                 128 samples, H3 is not available, and the framework chooses between H1 and H2;
       fs         sampling rate (only the units of the bands depend on it);
       hmax       maximum delay in samples (the only required choice);
       seed       seed of the random shifts in the test;
@@ -503,6 +521,12 @@ def mbvlgc_pair(x, y, fs=1.0, hmax=25, seed=0, band_test=False, bands=None, p_va
                     flag keeps its own test with 19 copies, so flag and p_value can disagree near 0.05.
     Outputs (per pair): h1_both (the both-directions rule applied), granger_p_fwd, granger_p_rev.
     """
+    n = len(y)
+    if len(x) != n:
+        raise ValueError(f"x and y must have the same length (got {len(x)} and {n}).")
+    rows = n - (Q + int(hmax) + min(max(WINDOWS), n // 4) // 2)       # the most rows that can remain for the fits
+    if rows < MIN_ROWS:
+        raise ValueError(_too_short(n, hmax, rows))
     pm = max_order(len(y), hmax)
     gf, gr = granger_standard(x, y, pm)["p"], granger_standard(y, x, pm)["p"]
     both = bool(gf <= 0.05 and gr <= 0.05)

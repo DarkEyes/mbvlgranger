@@ -28,7 +28,7 @@ For the question "does X cause Y?", the framework compares four prediction model
 
 - The method is one file, `mbvlgc.py`. It needs NumPy and SciPy only, and it reads no other file. Hence, you can copy
   this file into any project.
-- Install the packages: `pip install numpy scipy`, or `pip install -r requirements.txt` for the experiment scripts too.
+- Install the packages: `python3 -m pip install numpy scipy`, or `python3 -m pip install -r requirements.txt` for the experiment scripts too.
 - A C compiler (`gcc`) is optional. With a compiler, the method compiles one small C function at the first call.
   Without a compiler, the method uses a Python version of the same function, which gives the same result and runs slower.
 - In Google Colab, one cell is enough:
@@ -38,6 +38,8 @@ For the question "does X cause Y?", the framework compares four prediction model
 %cd mbvlgranger/model_selection_framework
 from mbvlgc import mbvlgc_pair
 ```
+
+- On Windows, write `python` in place of `python3` in every command of this manual.
 
 ### 2. Quick start
 
@@ -55,13 +57,13 @@ print(r["flag_rev"], r["reported_rev"])            # False H0   no claim for "y 
 print(np.median(r["delay_path_fwd"][2000:]))       # 20.0       the estimated delay in samples
 ```
 
-This call takes about three seconds on one processor core. The command `python mbvlgc.py` runs the same example.
+This call takes about three seconds on one processor core. The command `python3 mbvlgc.py` runs the same example.
 
 ### 3. Inputs
 
 | Argument | Meaning | Default |
 |---|---|---|
-| `x`, `y` | Two series of equal length, sampled at the same times. The framework needs at least 128 samples. Our results use 4000 samples or more. | required |
+| `x`, `y` | Two series of equal length, sampled at the same times. With fewer than 128 samples, H3 is not available, and the framework chooses between H1 and H2 (Section 8). | required |
 | `hmax` | The maximum delay in samples. This is the only choice that the user must make. | 25 |
 | `fs` | The sampling rate. It only sets the unit of the bands. With `fs=160`, a band `(4, 8)` means 4 to 8 Hz. | 1.0 |
 | `seed` | The random seed of the shifted copies in the test. | 0 |
@@ -149,6 +151,16 @@ print(r["p_value_fwd"], r["p_value_rev"])          # 0.01 0.15   for the example
 
 - The framework uses the first half of the record for the choice and the second half for the test. Hence, it needs a
   longer record than a method with one test on the whole record.
+- **Short records.** The bands of H3 need at least 128 samples. For a shorter record, the framework chooses between H1
+  and H2 (H2 only under the both-directions rule). The results of the paper use records of 272 samples or more, so this
+  rule does not touch them.
+- **Shortest record.** At least 30 rows must remain for the fits after the start of the record is set aside. The
+  shortest record that runs has 42, 44, 50, 60, and 106 samples for `hmax` = 3, 5, 10, 20, and 60. A shorter record
+  stops with a message that says so.
+- **What to expect from a short record.** In a small test on unrelated pairs, the rate of pairs with a false claim
+  stayed near 10% from 50 to 200 samples, which is the rate of two tests at level 0.05. The chance to find a true
+  relation falls with the length. H1 uses at most one lag per 20 samples, so a fixed delay of d samples needs a
+  record of about 20 d samples. For a delay that changes over time, use a record of thousands of samples.
 - A cause with a dominant periodic component does not allow a decision on the direction.
 - The framework analyzes one pair of series. It does not handle hidden common drivers.
 
@@ -168,8 +180,8 @@ one direction of an unrelated pair. Precision, recall, and the F1 score use thes
 
 | Output | Command | Time |
 |---|---|---|
-| All scores of the simulation, CAMELS, and the single pairs | `python rescore_pairs.py` | 5 s |
-| The table rows of the paper | `python make_paper_tables.py` | 5 s |
+| All scores of the simulation, CAMELS, and the single pairs | `python3 rescore_pairs.py` | 5 s |
+| The table rows of the paper | `python3 make_paper_tables.py` | 5 s |
 
 Both commands run from this folder with no path to edit. They read the saved results listed below.
 
@@ -177,14 +189,14 @@ Both commands run from this folder with no path to edit. They read the saved res
 
 | Experiment | Command | Time | Result file |
 |---|---|---|---|
-| Simulation, 420 pairs, all Python methods | `python run_final_sim.py`, then `python summarize_final_sim.py` | about 1 hour on 2 cores | `final_sim/final_sim.csv` |
-| CAMELS, 60 basins of the second cohort | `python run_camels_new.py` | about 1 hour on 2 cores | `camels_new/camels_new.csv` |
-| CAMELS, 30 basins of the first cohort | `python run_ms7_small.py`, `python run_pc.py camels` | about 1 hour on 2 cores | `ms7/camels.csv`, `pc/camels.csv` |
-| River pairs | `python run_river_pilot.py potomac_2018.txt 01638500 01646500 48` | minutes | `river/` |
-| R baselines (VLGC, TE, VLTE) | `python export_vl_run.py full`, then `Rscript vl_run/run_vl.R` | about 1.5 hours with four parts | `vl_run/vl_results_all.csv` |
-| Bands of H3 | `python run_bands.py` | 5 min | `bands/bands.csv` |
-| Small case for the test per band | `python run_bandcase.py` | 5 min | `bandcase/bandcase.csv` |
-| EEG showcase | `python run_eeg_showcase.py` | 5 min | `eeg_showcase/eeg_showcase.csv` |
+| Simulation, 420 pairs, all Python methods | `python3 run_final_sim.py`, then `python3 summarize_final_sim.py` | about 1 hour on 2 cores | `final_sim/final_sim.csv` |
+| CAMELS, 60 basins of the second cohort | `python3 run_camels_new.py` | about 1 hour on 2 cores | `camels_new/camels_new.csv` |
+| CAMELS, 30 basins of the first cohort | `python3 run_ms7_small.py`, `python3 run_pc.py camels` | about 1 hour on 2 cores | `ms7/camels.csv`, `pc/camels.csv` |
+| River pairs | `python3 run_river_pilot.py potomac_2018.txt 01638500 01646500 48` | minutes | `river/` |
+| R baselines (VLGC, TE, VLTE) | `python3 export_vl_run.py full`, then `Rscript vl_run/run_vl.R` | about 1.5 hours with four parts | `vl_run/vl_results_all.csv` |
+| Bands of H3 | `python3 run_bands.py` | 5 min | `bands/bands.csv` |
+| Small case for the test per band | `python3 run_bandcase.py` | 5 min | `bandcase/bandcase.csv` |
+| EEG showcase | `python3 run_eeg_showcase.py` | 5 min | `eeg_showcase/eeg_showcase.csv` |
 
 The running times are measurements or estimates from one machine. The long runs save partial results and continue
 after a stop.
@@ -198,7 +210,7 @@ Every experiment runs from a clone of the repository. No download is needed.
   of one basin from 1989-10-01 to 2009-09-30.
 - **CAMELS from the raw data.** To rebuild the prepared files, download CAMELS-US, version 1.2
   ([Zenodo record 15529996](https://zenodo.org/records/15529996)), and run
-  `python prepare_camels.py <folder of the raw download>`. The script reads two text files per basin, checks the
+  `python3 prepare_camels.py <folder of the raw download>`. The script reads two text files per basin, checks the
   values, and writes the prepared files. For two basins, we checked that the script gives exactly the files that the
   experiments of the first cohort used.
 - **Rivers.** Nothing to download. The two discharge files of the United States Geological Survey (USGS) are in
@@ -212,7 +224,7 @@ Every experiment runs from a clone of the repository. No download is needed.
   for the 20 recordings (subjects S001 to S010, runs R01 and R02), in microvolts.
 - **EEG from the raw data.** Download the 20 EDF files of the
   [PhysioNet EEG Motor Movement/Imagery data set](https://physionet.org/content/eegmmidb/1.0.0/) into
-  `eeg_showcase/inputs/`, and run `python run_eeg_showcase.py prepare`. With the EDF files in place, the script reads
+  `eeg_showcase/inputs/`, and run `python3 run_eeg_showcase.py prepare`. With the EDF files in place, the script reads
   them directly.
 - **R baselines.** `export_vl_run.py` writes the input series of all pairs to `vl_run/data/`.
 
