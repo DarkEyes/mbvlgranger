@@ -68,6 +68,27 @@ This call takes about three seconds on one processor core. The command `python m
   the relation. `H2` means one delay that can change over time. `H3` means a separate delay per frequency band.
 - **The delay.** `delay_path_fwd` gives the delay of H2 at every sample.
 
+## P value
+
+Many users of Granger causality need a p value. The option `p_value=True` adds one p value per direction.
+
+```python
+r = mbvlgc_pair(x, y, fs=1.0, hmax=60, p_value=True)
+print(r["p_value_fwd"], r["p_value_rev"])          # 0.01 0.15   for the example above
+```
+
+- **What it tests.** The p value compares the chosen model (`selected_fwd`, `selected_rev`) with H0, the model that
+  uses the past of Y only. A small p value means that X improves the prediction of Y.
+- **H1.** The p value is the p value of the standard Granger F test.
+- **H2 and H3.** The framework computes the statistic of the chosen model for 99 shifted copies of X. A shifted copy
+  is X moved in a circle by a random number of samples, which breaks its relation to Y in time. The p value is
+  (1 + the number of copies that reach the statistic of the real X) / 100. Hence, the smallest p value is 0.01.
+- **Finer p values.** `n_shifts=999` gives a smallest p value of 0.001. The running time grows with `n_shifts`.
+- **The decision does not change.** The option changes no other output. `flag_fwd` and `flag_rev` keep the test of
+  the paper, which uses 19 shifted copies. Hence, a flag and a p value can disagree when the p value is close to 0.05.
+  The results of the paper use the flags.
+- **Time.** The example takes about 6 seconds with the option, instead of about 3 seconds.
+
 ## Manual and experiments
 
 The [manual](model_selection_framework/README.md) covers the rest:
@@ -75,7 +96,7 @@ The [manual](model_selection_framework/README.md) covers the rest:
 - [Inputs](model_selection_framework/README.md#3-inputs) and [outputs](model_selection_framework/README.md#4-outputs)
   of `mbvlgc_pair`.
 - [Bands from the user and the test per band](model_selection_framework/README.md#6-bands-from-the-user-and-the-test-per-band).
-- [Limits](model_selection_framework/README.md#7-limits) of the method.
+- [Limits](model_selection_framework/README.md#8-limits) of the method.
 - [How to rebuild the tables of the paper](model_selection_framework/README.md#reproduce-the-tables-from-the-saved-results-seconds-no-long-run)
   from the saved results in seconds.
 - [How to run the experiments again](model_selection_framework/README.md#run-the-experiments-again), and where the

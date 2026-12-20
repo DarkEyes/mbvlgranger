@@ -67,6 +67,8 @@ This call takes about three seconds on one processor core. The command `python m
 | `seed` | The random seed of the shifted copies in the test. | 0 |
 | `bands` | Optional bands from the user as a list of `(low, high)` in the unit of `fs`. `None` marks an open end. | octave bands |
 | `band_test` | If `True`, the framework also runs the test per band (Section 6). | `False` |
+| `p_value` | If `True`, the framework also returns a p value per direction (Section 7). The decisions do not change. | `False` |
+| `n_shifts` | The number of shifted copies of X for the p value of H2 and H3. The smallest p value is 1 / (`n_shifts` + 1). | 99 |
 
 **How to choose `hmax`.** Set `hmax` to the longest delay that is plausible for the system, in samples. If you
 compare with other methods, then give every method the same maximum delay.
@@ -85,6 +87,7 @@ compare with other methods, then give every method the same maximum delay.
 | `delay_path` | The delay of H2 at every sample, in samples, estimated from past data only. |
 | `bands` | The bands of H3, if H3 is the chosen model. |
 | `tested_bands`, `band_p` | With `band_test=True`: the tested bands and one p value per band (Section 6). |
+| `p_value` | With `p_value=True`: the p value of the chosen model against H0 (Section 7). |
 | `granger_p` | The p value of the standard Granger test on the whole record. |
 | `h1_both` (no suffix) | `True` if the standard Granger test says yes in both directions. Then H1 was removed for this pair. |
 
@@ -119,7 +122,30 @@ for band, p in zip(r["tested_bands_fwd"], r["band_p_fwd"]):
 - **Caution.** The set in `bands` can contain a band without a relation. Use the test per band before you name a
   band. A band next to a band with a relation can pass, because the filters are not sharp.
 
-### 7. Limits
+### 7. P value
+
+Many users of Granger causality need a p value. The option `p_value=True` adds the outputs `p_value_fwd` and
+`p_value_rev`.
+
+```python
+r = mbvlgc_pair(x, y, fs=1.0, hmax=60, p_value=True)
+print(r["p_value_fwd"], r["p_value_rev"])          # 0.01 0.15   for the example of Section 2
+```
+
+- **What it tests.** The p value compares the chosen model (`selected`) with H0. A small p value means that X improves
+  the prediction of Y.
+- **H1.** The p value is the p value of the standard Granger F test (the same number as `granger_p`).
+- **H2 and H3.** The statistic is the out-of-sample statistic of the decision. The framework computes it for
+  `n_shifts` shifted copies of X. A shifted copy is X moved in a circle by a random number of samples. The p value is
+  (1 + the number of copies that reach the statistic of the real X) / (`n_shifts` + 1).
+- **Resolution.** With the default of 99 copies, the smallest p value is 0.01. With `n_shifts=999`, it is 0.001.
+  The running time grows with `n_shifts`.
+- **The decision does not change.** The option runs after the decision, with its own random numbers. It changes no
+  other output. `flag` keeps the test of the paper with 19 copies. Hence, `flag` and `p_value` can disagree when the
+  p value is close to 0.05. The results of the paper use `flag` and do not use this option.
+- **Without the option,** the function returns exactly the outputs of the paper version.
+
+### 8. Limits
 
 - The framework uses the first half of the record for the choice and the second half for the test. Hence, it needs a
   longer record than a method with one test on the whole record.
