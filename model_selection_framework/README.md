@@ -1,8 +1,8 @@
 # MB-VLGC as a model selection framework
 
-This folder holds the method, the experiments, and the saved results of the paper version of 19 December 2026,
-"Multi-Band Variable-Lag Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific
-Delays". This folder holds the method, the experiment scripts, the saved results, and this manual.
+This folder holds the method, the experiment scripts, and the saved results of the paper "Multi-Band Variable-Lag
+Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific Delays". This file is the
+manual.
 
 ## The method in short
 
@@ -128,13 +128,9 @@ for band, p in zip(r["tested_bands_fwd"], r["band_p_fwd"]):
 
 ## Files of the method
 
-- **`mbvlgc.py`** is the final method in one stand-alone file.
-- **`mbvlgc_ms7.py`** is the name of the method during the development. It now only forwards to `mbvlgc.py`, so that
-  the experiment scripts keep working. The outputs of `mbvlgc.py` and of the development version were compared on six
-  pairs, and every output was identical.
-- **The other `mbvlgc_*.py` files** are the development versions. The older experiment scripts use them. Some of them
-  read the configuration of the CAMELS runner in `archive/real_world_camels/final_execution`, so these scripts run only inside
-  this repository. The method itself does not.
+- **`mbvlgc.py`** is the method in one stand-alone file. It reads no other file.
+- **The other `mbvlgc_*.py` files** are helper files of the experiment scripts. Some of them read the CAMELS runner in
+  `archive/real_world_camels/final_execution`. Hence, the experiment scripts run inside this repository only.
 
 ## Measures
 
@@ -169,8 +165,11 @@ after a stop.
 
 ## Data that are not in this folder
 
-- **CAMELS.** The 30 basin inputs of the first cohort come from `archive/real_world_camels` in this repository. The 60 basins
-  of the second cohort (`camels_new60.csv`) need the CAMELS source files in `camels_new/source/`.
+- **CAMELS, first cohort.** The repository holds the CAMELS runner and its configuration in
+  `archive/real_world_camels/final_execution`. It does not hold the input files of the 30 basins. These files are in
+  the archive `CAMELS_final_results_review.zip` of the authors. Unzip this archive into this folder, so that the files
+  are `CAMELS_final_results_review/inputs/<basin>.npz`. The CAMELS source record is named in `archive/docs/reproduction.md`.
+- **CAMELS, second cohort.** The 60 basins (`camels_new60.csv`) need the CAMELS source files in `camels_new/source/`.
 - **Rivers.** The discharge files of the United States Geological Survey go to `river/`.
 - **EEG.** The EDF files of the PhysioNet EEG Motor Movement/Imagery data set go to `eeg_showcase/inputs/`.
 - **R baselines.** `export_vl_run.py` writes the input series to `vl_run/data/`.
